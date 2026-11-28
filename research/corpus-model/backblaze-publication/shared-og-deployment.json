@@ -1,0 +1,48 @@
+{
+  "status": "deployed",
+  "recordedAt": "2026-11-28T21:33:48.333111+00:00",
+  "worker": "openartha",
+  "sourceCommit": "636504ac301fa6f3e2989c87ad4efe2eb2d471ea",
+  "pullRequest": "https://github.com/rittmang/openartha/pull/2",
+  "validatedPrHead": "4059766da99dbb0f331376bbc6f5efb5c601f47a",
+  "mergedTreeMatchesValidatedHead": true,
+  "method": "Local Cloudflare OAuth login after GitHub deployment token rejection",
+  "command": "pnpm exec vinext-cloudflare deploy --skip-build",
+  "versionId": "8345b2e1-de9c-41ad-a96e-2d06133a3d0b",
+  "url": "https://openartha.rittmang.xyz",
+  "legacyAlias": "https://gita.rittmang.xyz",
+  "localBuildEntrySha256": "c45bb893f900d80c5abb737ec996ec9b032150f56523e8cbfb98f86933469997",
+  "publicationPin": {
+    "release": "reading-62e7ee080cfe44ff25252ddc",
+    "workReleases": {
+      "gita": "reading-972254d26834a904d37869cb",
+      "bible": "reading-62e7ee080cfe44ff25252ddc",
+      "quran": "reading-62e7ee080cfe44ff25252ddc"
+    },
+    "origin": "https://f000.backblazeb2.com/file/openartha",
+    "maxObjectBytes": 8388608
+  },
+  "githubDeployment": {
+    "url": "https://github.com/rittmang/openartha/actions/runs/46191905247",
+    "status": "failed-before-upload",
+    "reason": "CLOUDFLARE_API_TOKEN rejected: authentication error 10000 / invalid access token 9109",
+    "repair": "A replacement Cloudflare Workers deployment API token is required for GitHub automation."
+  },
+  "validation": {
+    "tests": 88,
+    "testsPassed": true,
+    "typescript": "passed",
+    "corpusAndTei": "passed",
+    "lint": "passed with one existing scale-prototype warning",
+    "productionBuild": "passed",
+    "githubPrCheck": "passed"
+  },
+  "authorization": "User requested PR, merge and deployment, then asked to continue.",
+  "browserUsed": false,
+  "postDeploymentApplicationChecks": false,
+  "databaseWrites": false,
+  "d1Changed": false,
+  "bucketObjectsChanged": false,
+  "billingChanged": false,
+  "notes": "The deployment receipt comes from the deployment command, not a production HTTP verification. Source/import tooling and evidence are now merged in GitHub; existing generated publications remain in Backblaze."
+}

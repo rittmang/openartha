@@ -1,6 +1,6 @@
 # Page Open Graph images
 
-Status: shared-card implementation validated locally; GitHub reconciliation, PR merge and deployment in progress. Per-page cards were explored and then dropped.
+Status: GitHub reconciliation, PR merge and deployment complete. GitHub automatic deployment is blocked by an invalid Cloudflare token; the release used the working local OAuth login. Per-page cards were explored and then dropped.
 
 ## Decision
 
@@ -27,7 +27,9 @@ The user authorized “ok so pr merge deploy”, then “pr merge deploy necessa
 - [x] Add streaming metadata for existing publications and cache/ETag invalidation.
 - [x] Pass all 88 tests, including actual local workerd gzip/cache/metadata coverage; TypeScript, corpus and TEI validation, and lint (one existing warning).
 - [x] Complete production build.
-- [ ] Create the consolidated PR and merge it.
-- [ ] Deploy the merged commit and record the deployment receipt without post-deployment checks.
+- [x] Create and merge [PR #2](https://github.com/rittmang/openartha/pull/2) after its validation check passed on `4059766`; merged as `636504ac301fa6f3e2989c87ad4efe2eb2d471ea`.
+- [x] Deploy the merged commit and record the [deployment receipt](../../research/corpus-model/backblaze-publication/shared-og-deployment.json) without post-deployment checks.
 
 CI now runs TypeScript and lint alongside corpus validation, tests and build. Deployment uses `--skip-build` to upload the artifact built by that same workflow.
+
+The [GitHub deployment run](https://github.com/rittmang/openartha/actions/runs/46191905247) passed validation and build, then failed before upload: its stored `CLOUDFLARE_API_TOKEN` was rejected with Cloudflare authentication codes `10000` / `9109`. The local Cloudflare OAuth login remained valid for the existing account. Deploying the already-tested local build with `--skip-build` succeeded as version `8345b2e1-de9c-41ad-a96e-2d06133a3d0b` for both existing custom domains. The merged source tree exactly matches the validated PR head. No browser or post-deployment application checks, database writes, bucket changes or billing changes were made. GitHub automation needs a replacement deployment API token; an expiring local OAuth credential is not a suitable replacement.
