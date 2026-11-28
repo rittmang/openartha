@@ -1,0 +1,497 @@
+[
+  {
+    "name": "realizations",
+    "kind": "r",
+    "columns": [
+      [
+        "reference_id",
+        "text",
+        true,
+        null
+      ],
+      [
+        "revision_id",
+        "text",
+        true,
+        null
+      ],
+      [
+        "unit_id",
+        "text",
+        true,
+        null
+      ],
+      [
+        "ref_ordinal",
+        "bigint",
+        true,
+        null
+      ],
+      [
+        "role",
+        "text",
+        true,
+        null
+      ],
+      [
+        "state",
+        "text",
+        true,
+        null
+      ],
+      [
+        "start_offset",
+        "bigint",
+        true,
+        null
+      ],
+      [
+        "end_offset",
+        "bigint",
+        true,
+        null
+      ],
+      [
+        "descriptor_json",
+        "text",
+        true,
+        null
+      ]
+    ],
+    "constraints": [
+      [
+        "realizations_check",
+        "c",
+        "CHECK ((end_offset >= start_offset))"
+      ],
+      [
+        "realizations_descriptor_json_check",
+        "c",
+        "CHECK (((descriptor_json)::json IS NOT NULL))"
+      ],
+      [
+        "realizations_pkey",
+        "p",
+        "PRIMARY KEY (unit_id, ref_ordinal)"
+      ],
+      [
+        "realizations_ref_ordinal_check",
+        "c",
+        "CHECK ((ref_ordinal >= 0))"
+      ],
+      [
+        "realizations_reference_id_fkey",
+        "f",
+        "FOREIGN KEY (reference_id) REFERENCES openartha.reference_entries(id)"
+      ],
+      [
+        "realizations_revision_id_fkey",
+        "f",
+        "FOREIGN KEY (revision_id) REFERENCES openartha.revisions(id)"
+      ],
+      [
+        "realizations_role_check",
+        "c",
+        "CHECK ((role = ANY (ARRAY['primary'::text, 'additional'::text])))"
+      ],
+      [
+        "realizations_start_offset_check",
+        "c",
+        "CHECK ((start_offset >= 0))"
+      ],
+      [
+        "realizations_state_check",
+        "c",
+        "CHECK ((state = ANY (ARRAY['present'::text, 'omitted'::text, 'partial'::text])))"
+      ],
+      [
+        "realizations_unit_id_revision_id_fkey",
+        "f",
+        "FOREIGN KEY (unit_id, revision_id) REFERENCES openartha.units(id, revision_id)"
+      ]
+    ],
+    "indexes": [
+      "CREATE INDEX realizations_lookup ON openartha.realizations USING btree (reference_id, revision_id)",
+      "CREATE UNIQUE INDEX realizations_pkey ON openartha.realizations USING btree (unit_id, ref_ordinal)"
+    ]
+  },
+  {
+    "name": "reference_entries",
+    "kind": "r",
+    "columns": [
+      [
+        "id",
+        "text",
+        true,
+        null
+      ],
+      [
+        "work_id",
+        "text",
+        true,
+        null
+      ],
+      [
+        "system",
+        "text",
+        true,
+        null
+      ],
+      [
+        "path_json",
+        "text",
+        true,
+        null
+      ]
+    ],
+    "constraints": [
+      [
+        "reference_entries_path_json_check",
+        "c",
+        "CHECK (((path_json)::json IS NOT NULL))"
+      ],
+      [
+        "reference_entries_pkey",
+        "p",
+        "PRIMARY KEY (id)"
+      ],
+      [
+        "reference_entries_work_id_fkey",
+        "f",
+        "FOREIGN KEY (work_id) REFERENCES openartha.works(id)"
+      ],
+      [
+        "reference_entries_work_id_system_path_json_key",
+        "u",
+        "UNIQUE (work_id, system, path_json)"
+      ]
+    ],
+    "indexes": [
+      "CREATE UNIQUE INDEX reference_entries_pkey ON openartha.reference_entries USING btree (id)",
+      "CREATE UNIQUE INDEX reference_entries_work_id_system_path_json_key ON openartha.reference_entries USING btree (work_id, system, path_json)"
+    ]
+  },
+  {
+    "name": "relations",
+    "kind": "r",
+    "columns": [
+      [
+        "id",
+        "text",
+        true,
+        null
+      ],
+      [
+        "unit_id",
+        "text",
+        true,
+        null
+      ],
+      [
+        "target_reference_id",
+        "text",
+        true,
+        null
+      ],
+      [
+        "ordinal",
+        "bigint",
+        true,
+        null
+      ],
+      [
+        "predicate",
+        "text",
+        true,
+        null
+      ],
+      [
+        "descriptor_json",
+        "text",
+        true,
+        null
+      ]
+    ],
+    "constraints": [
+      [
+        "relations_descriptor_json_check",
+        "c",
+        "CHECK (((descriptor_json)::json IS NOT NULL))"
+      ],
+      [
+        "relations_ordinal_check",
+        "c",
+        "CHECK ((ordinal >= 0))"
+      ],
+      [
+        "relations_pkey",
+        "p",
+        "PRIMARY KEY (id)"
+      ],
+      [
+        "relations_target_reference_id_fkey",
+        "f",
+        "FOREIGN KEY (target_reference_id) REFERENCES openartha.reference_entries(id)"
+      ],
+      [
+        "relations_unit_id_fkey",
+        "f",
+        "FOREIGN KEY (unit_id) REFERENCES openartha.units(id)"
+      ],
+      [
+        "relations_unit_id_ordinal_key",
+        "u",
+        "UNIQUE (unit_id, ordinal)"
+      ]
+    ],
+    "indexes": [
+      "CREATE UNIQUE INDEX relations_pkey ON openartha.relations USING btree (id)",
+      "CREATE INDEX relations_target ON openartha.relations USING btree (target_reference_id, predicate)",
+      "CREATE UNIQUE INDEX relations_unit_id_ordinal_key ON openartha.relations USING btree (unit_id, ordinal)"
+    ]
+  },
+  {
+    "name": "revisions",
+    "kind": "r",
+    "columns": [
+      [
+        "id",
+        "text",
+        true,
+        null
+      ],
+      [
+        "edition_id",
+        "text",
+        true,
+        null
+      ],
+      [
+        "work_id",
+        "text",
+        true,
+        null
+      ],
+      [
+        "title",
+        "text",
+        true,
+        null
+      ],
+      [
+        "language",
+        "text",
+        true,
+        null
+      ],
+      [
+        "kind",
+        "text",
+        true,
+        null
+      ],
+      [
+        "source_json",
+        "text",
+        true,
+        null
+      ],
+      [
+        "metadata_json",
+        "text",
+        true,
+        null
+      ],
+      [
+        "header_json",
+        "text",
+        true,
+        null
+      ],
+      [
+        "checksum",
+        "text",
+        true,
+        null
+      ],
+      [
+        "record_count",
+        "bigint",
+        true,
+        null
+      ]
+    ],
+    "constraints": [
+      [
+        "revisions_checksum_key",
+        "u",
+        "UNIQUE (checksum)"
+      ],
+      [
+        "revisions_header_json_check",
+        "c",
+        "CHECK (((header_json)::json IS NOT NULL))"
+      ],
+      [
+        "revisions_metadata_json_check",
+        "c",
+        "CHECK (((metadata_json)::json IS NOT NULL))"
+      ],
+      [
+        "revisions_pkey",
+        "p",
+        "PRIMARY KEY (id)"
+      ],
+      [
+        "revisions_record_count_check",
+        "c",
+        "CHECK ((record_count >= 0))"
+      ],
+      [
+        "revisions_source_json_check",
+        "c",
+        "CHECK (((source_json)::json IS NOT NULL))"
+      ],
+      [
+        "revisions_work_id_fkey",
+        "f",
+        "FOREIGN KEY (work_id) REFERENCES openartha.works(id)"
+      ]
+    ],
+    "indexes": [
+      "CREATE UNIQUE INDEX revisions_checksum_key ON openartha.revisions USING btree (checksum)",
+      "CREATE UNIQUE INDEX revisions_pkey ON openartha.revisions USING btree (id)",
+      "CREATE INDEX revisions_work ON openartha.revisions USING btree (work_id, edition_id)"
+    ]
+  },
+  {
+    "name": "units",
+    "kind": "r",
+    "columns": [
+      [
+        "id",
+        "text",
+        true,
+        null
+      ],
+      [
+        "revision_id",
+        "text",
+        true,
+        null
+      ],
+      [
+        "source_key",
+        "text",
+        true,
+        null
+      ],
+      [
+        "ordinal",
+        "bigint",
+        true,
+        null
+      ],
+      [
+        "kind",
+        "text",
+        true,
+        null
+      ],
+      [
+        "text",
+        "text",
+        true,
+        null
+      ],
+      [
+        "text_checksum",
+        "text",
+        true,
+        null
+      ],
+      [
+        "metadata_json",
+        "text",
+        true,
+        null
+      ],
+      [
+        "extras_json",
+        "text",
+        true,
+        null
+      ]
+    ],
+    "constraints": [
+      [
+        "units_extras_json_check",
+        "c",
+        "CHECK (((extras_json)::json IS NOT NULL))"
+      ],
+      [
+        "units_id_revision_id_key",
+        "u",
+        "UNIQUE (id, revision_id)"
+      ],
+      [
+        "units_metadata_json_check",
+        "c",
+        "CHECK (((metadata_json)::json IS NOT NULL))"
+      ],
+      [
+        "units_ordinal_check",
+        "c",
+        "CHECK ((ordinal >= 0))"
+      ],
+      [
+        "units_pkey",
+        "p",
+        "PRIMARY KEY (id)"
+      ],
+      [
+        "units_revision_id_fkey",
+        "f",
+        "FOREIGN KEY (revision_id) REFERENCES openartha.revisions(id)"
+      ],
+      [
+        "units_revision_id_ordinal_key",
+        "u",
+        "UNIQUE (revision_id, ordinal)"
+      ],
+      [
+        "units_revision_id_source_key_key",
+        "u",
+        "UNIQUE (revision_id, source_key)"
+      ]
+    ],
+    "indexes": [
+      "CREATE UNIQUE INDEX units_id_revision_id_key ON openartha.units USING btree (id, revision_id)",
+      "CREATE UNIQUE INDEX units_pkey ON openartha.units USING btree (id)",
+      "CREATE UNIQUE INDEX units_revision_id_ordinal_key ON openartha.units USING btree (revision_id, ordinal)",
+      "CREATE UNIQUE INDEX units_revision_id_source_key_key ON openartha.units USING btree (revision_id, source_key)"
+    ]
+  },
+  {
+    "name": "works",
+    "kind": "r",
+    "columns": [
+      [
+        "id",
+        "text",
+        true,
+        null
+      ]
+    ],
+    "constraints": [
+      [
+        "works_pkey",
+        "p",
+        "PRIMARY KEY (id)"
+      ]
+    ],
+    "indexes": [
+      "CREATE UNIQUE INDEX works_pkey ON openartha.works USING btree (id)"
+    ]
+  }
+]

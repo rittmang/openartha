@@ -1,0 +1,135 @@
+{
+  "status": "passed",
+  "publication": "reading-fabd2c76cbe6ee3c3f07b2b6",
+  "browserUsed": false,
+  "requests": 29,
+  "results": [
+    {
+      "path": "/bible/GEN/1/1",
+      "status": 200,
+      "primary": "KJV"
+    },
+    {
+      "path": "/bible/MAT/6/13",
+      "status": 200,
+      "primary": "KJV"
+    },
+    {
+      "path": "/bible/ACT/8/37",
+      "status": 200,
+      "primary": "KJV"
+    },
+    {
+      "path": "/bible/ACT/15/34",
+      "status": 200,
+      "primary": "KJV"
+    },
+    {
+      "path": "/bible/ACT/24/7",
+      "status": 200,
+      "primary": "KJV"
+    },
+    {
+      "path": "/bible/LUK/17/36",
+      "status": 200,
+      "primary": "KJV"
+    },
+    {
+      "path": "/bible/ROM/16/25",
+      "status": 200,
+      "primary": "KJV"
+    },
+    {
+      "path": "/bible/1JN/5/7",
+      "status": 200,
+      "primary": "KJV"
+    },
+    {
+      "path": "/bible/PSA/3/1",
+      "status": 200,
+      "primary": "KJV"
+    },
+    {
+      "path": "/bible/NEH/7/68",
+      "status": 200,
+      "primary": "KJV"
+    },
+    {
+      "path": "/bible/2CO/13/14",
+      "status": 200,
+      "primary": "KJV"
+    },
+    {
+      "path": "/bible/2ES/7/36",
+      "status": 200,
+      "primary": "WEB fallback"
+    },
+    {
+      "path": "/bible/TOB/1/1",
+      "status": 200,
+      "primary": "WEB fallback"
+    },
+    {
+      "path": "/bible/ROM/14/24",
+      "status": 200,
+      "primary": "WEB fallback"
+    },
+    {
+      "path": "/bible/GEN/1",
+      "status": 200
+    },
+    {
+      "path": "/bible/ACT/8",
+      "status": 200
+    },
+    {
+      "path": "/bible/TOB/1",
+      "status": 200
+    },
+    {
+      "path": "/bible",
+      "status": 200
+    },
+    {
+      "path": "/texts",
+      "status": 200
+    },
+    {
+      "path": "/sources",
+      "status": 200
+    },
+    {
+      "path": "/gita/1/1",
+      "status": 200,
+      "publication": "reading-972254d26834a904d37869cb"
+    },
+    {
+      "path": "/quran/2/255",
+      "status": 200,
+      "publication": "reading-9a0174a548719120aa139a1c"
+    },
+    {
+      "path": "/bible/edition",
+      "status": 200,
+      "edition": "WEB"
+    },
+    {
+      "path": "/bible?q=heaven",
+      "status": 200,
+      "edition": "WEB"
+    }
+  ],
+  "tabletIp": "http://100.103.235.35:5177",
+  "checks": [
+    "main KJV and explicit WEB fallback",
+    "omitted WEB verse still displays KJV",
+    "one KJV comparison",
+    "shared-site publication",
+    "unchanged Gita/Quran pins",
+    "WEB dynamic source order/search",
+    "tablet IP",
+    "HEAD/ETag",
+    "stylesheet delivery",
+    "decoded HTML transport"
+  ]
+}

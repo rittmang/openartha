@@ -1,0 +1,42 @@
+{
+  "status": "ready-for-local-review",
+  "recordedAt": "2026-11-17T04:18:47.912364+00:00",
+  "bucket": "openartha",
+  "account": "same as ror-php (credentials omitted)",
+  "pin": {
+    "release": "reading-972254d26834a904d37869cb",
+    "workReleases": {
+      "gita": "reading-972254d26834a904d37869cb",
+      "bible": "reading-9a0174a548719120aa139a1c",
+      "quran": "reading-9a0174a548719120aa139a1c"
+    },
+    "origin": "https://f000.backblazeb2.com/file/openartha",
+    "maxObjectBytes": 8388608
+  },
+  "checks": {
+    "tests": 85,
+    "testsFailed": 0,
+    "typecheck": "passed",
+    "lintErrors": 0,
+    "existingLintWarnings": 1,
+    "build": "passed",
+    "browserUsed": false,
+    "localWorkerColdAndWarmHttp": "passed",
+    "remoteInventory": "passed"
+  },
+  "build": {
+    "sha256": "4dbcf7c26d82e18315bc08a6f33c3378b85e6113d9bd193722734474b62fa62d",
+    "files": 124,
+    "clientAssetFiles": 20,
+    "serverBytes": 1946476,
+    "clientBytes": 1721396
+  },
+  "deploymentPerformed": false,
+  "productionPointerChanged": false,
+  "hostedDatabaseWrites": false,
+  "d1Changed": false,
+  "otherBucketsChanged": false,
+  "billingChanged": false,
+  "reviewUrl": "http://100.103.235.35:5178",
+  "activationGate": "Local user confirmation required by AGENTS.md; deploy reviewed build without post-deployment checks."
+}

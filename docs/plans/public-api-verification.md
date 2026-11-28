@@ -2,6 +2,27 @@
 
 Status: complete. All seven audit findings have been fixed, pushed, deployed, and verified in production. Application commit `234fece` is deployed as Cloudflare version `5502f8a7-ab36-40d3-a103-030b1f8ade28`. Final local and production audits each pass 4,016 HTTP requests and 54,044 assertions with zero failures.
 
+## D1 cost requirement — October 19, 2026
+
+Status: complete for the current Workers Free account, as explicitly confirmed by the user. The user requires that this project's D1 usage cannot produce a bill.
+
+- [x] Check plan access and establish the plan with the account owner. Read-only account/script settings return `usage_model: standard`, which alone does not establish the subscription. `/accounts/{id}/subscriptions` returns HTTP 403/code 10000 because the existing Wrangler OAuth login lacks Billing Read. The user answered **Workers Free** when asked specifically about the Workers subscription, rather than the domain plan. Billing status was therefore confirmed by the user, not independently verified through the subscription API; no invoice claim is made.
+- [x] Check storage and quota behavior. Wrangler/D1 REST reports `agentic-gita` uses **108,314,624 bytes**, below the Free per-database 500 MB cap. The complete three-database account listing totals **108,339,200 bytes**, below the Free account 5 GB cap. Other databases were not changed. Wrangler's rolling last-24-hour metrics reported 3,663,751 rows read and 20,333 rows written for this project; these are not a complete account-wide UTC-day quota measurement.
+- [x] Verify the hard-stop behavior in [official D1 pricing](https://developers.cloudflare.com/d1/platform/pricing/), [limits](https://developers.cloudflare.com/d1/platform/limits/), and the [September 1, 2026 enforcement announcement](https://developers.cloudflare.com/changelog/post/2026-09-01-d1-free-tier-limit-enforcement/). Workers Free includes 5 million rows read/day and 100,000 rows written/day across the account. Exhaustion rejects queries until midnight UTC; storage exhaustion blocks growth. No paid overages are enabled by quota exhaustion. Workers Paid would permit metered D1 charges and does not satisfy the same assurance merely by staying below current included usage.
+- [x] Retain the requirement in `AGENTS.md` and document the operational limits in the README. Future general deployment authorization does not authorize a paid upgrade; preserve Free and optimize/wait when limits are reached. Recheck the cost requirement if the account/plan changes. Cloudflare's Free quotas enforce the hard stop; repository instructions cannot prevent an account owner from upgrading externally.
+- No application/runtime change, remote migration, subscription mutation, push, or deployment was needed. All inspection used HTTP/CLI; no browser or quota-exhaustion traffic was used. Documentation changes pass `git diff --check`.
+
+## Exact Worker failure scenario recheck
+
+The user specifically requested another production attempt at the earlier Cloudflare resource-limit failure. This read-only HTTP verification is explicitly authorized; no browser is used.
+
+- [x] Replay the exact original 21 requests from `search-delivery-rechecks.json` in their original order, including `limit=0`, `limit=2.9`, `Dharmakshetra`, and the syntax-like OR query. Preserve the original 11/21 failure baseline.
+- [x] Exercise the same seven cases 49 more times with four concurrent requests and unique cache-busting query values. Request cache revalidation and retain cache headers, Cloudflare Ray IDs, timing, JSON completeness, and returned-content checksum checks without application retries.
+- [x] Save a separate reproducible runner/report and record the observed outcome and limitations.
+- Result: the exact serial replay passes 21/21 and the concurrent/cache-busted phase passes 49/49. All 70 responses are HTTP 200 with complete JSON; zero resource-limit errors and zero reported cache hits. The prior recorded baseline failed 11/21 with Worker resource-limit errors. The earlier failure was not reproduced in this check.
+- Evidence: `docs/reports/public-api/worker-limits-retest.json`; repeat with `pnpm exec node scripts/recheck-worker-limits.mjs`. The runner also checks query/returned-count/limit contracts and commentary content checksums; at limits 1/2, root-only top-ranked results are valid. Source-witness presence is required for the known positive V2 queries at limit 100.
+- The runner passes ESLint and Node syntax checks. No application code or deployment was changed. These requests do not force a fresh Worker isolate and do not establish behavior under every future query/load level; exact replay and cache busting are recorded separately.
+
 ## Remediation milestone
 
 - The user's current request explicitly authorizes push/deployment and post-deployment production HTTP verification, superseding the repository's default local confirmation/post-deployment-check restrictions for this work. Browser verification remains prohibited.

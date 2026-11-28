@@ -1,0 +1,1756 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openartha.rittmang.xyz/api-spec/v3/schema.json",
+  "$defs": {
+    "Meta": {
+      "type": "object",
+      "properties": {
+        "apiVersion": {
+          "const": "3.0.0-preview.1"
+        },
+        "release": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string"
+            },
+            "checksum": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            }
+          },
+          "required": [
+            "id",
+            "checksum"
+          ],
+          "additionalProperties": false
+        },
+        "selection": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "offsetUnit": {
+          "const": "utf16-code-unit"
+        },
+        "normalization": {
+          "const": "none"
+        },
+        "resolution": {
+          "type": "object",
+          "properties": {
+            "state": {
+              "enum": [
+                "unmapped",
+                "omitted",
+                "partial",
+                "split",
+                "present"
+              ]
+            },
+            "parts": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "mappedReferences": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "requestedReferences": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "required": [
+            "state",
+            "parts",
+            "mappedReferences",
+            "requestedReferences"
+          ],
+          "additionalProperties": false
+        },
+        "coverage": {
+          "enum": [
+            "mapped-descendants",
+            "selected-reference"
+          ]
+        },
+        "searchProfile": {
+          "const": "unicode-literal-substring-v1"
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "revisionId": {
+                "type": "string"
+              },
+              "url": {
+                "type": "string"
+              },
+              "attribution": {
+                "type": "string"
+              },
+              "notices": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "revisionId"
+            ],
+            "additionalProperties": true
+          }
+        }
+      },
+      "required": [
+        "apiVersion",
+        "release",
+        "selection",
+        "offsetUnit",
+        "normalization"
+      ],
+      "additionalProperties": false
+    },
+    "Discovery": {
+      "type": "object",
+      "properties": {
+        "contract": {
+          "type": "string"
+        },
+        "status": {
+          "const": "preview"
+        },
+        "capabilities": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "limits": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "search": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "documentation": {
+          "type": "string"
+        },
+        "licensePolicy": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "contract",
+        "status",
+        "capabilities",
+        "limits",
+        "search",
+        "documentation",
+        "licensePolicy"
+      ],
+      "additionalProperties": false
+    },
+    "Release": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "checksum": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "corpusChecksum": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "workCount": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "versionCount": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "revisionCount": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "status": {
+          "const": "preview"
+        },
+        "publication": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "checksum",
+        "corpusChecksum",
+        "workCount",
+        "versionCount",
+        "revisionCount",
+        "status",
+        "publication"
+      ],
+      "additionalProperties": false
+    },
+    "ReferenceEntry": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "path": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 16,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 128
+          }
+        },
+        "ordinal": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "refOrdinal": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "anchorIndex": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "id",
+        "path",
+        "ordinal",
+        "refOrdinal"
+      ],
+      "additionalProperties": false
+    },
+    "ReferenceSystem": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "components": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "sectionDepths": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "anchorRevision": {
+          "type": "string"
+        },
+        "referenceCount": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "storage": {
+          "const": "database"
+        },
+        "anchorRevisions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "firstReference": {
+          "$ref": "#/$defs/ReferenceEntry"
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "components",
+        "sectionDepths",
+        "anchorRevision",
+        "referenceCount"
+      ],
+      "additionalProperties": false
+    },
+    "Work": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "originalTitle": {
+          "type": "string"
+        },
+        "language": {
+          "type": "string"
+        },
+        "defaultVersion": {
+          "type": "string"
+        },
+        "defaultSystem": {
+          "type": "string"
+        },
+        "referenceSystems": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ReferenceSystem"
+          }
+        },
+        "links": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "coverage": {}
+      },
+      "required": [
+        "id",
+        "title",
+        "originalTitle",
+        "language",
+        "defaultVersion",
+        "defaultSystem",
+        "referenceSystems",
+        "links"
+      ],
+      "additionalProperties": false
+    },
+    "RevisionSummary": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "versionId": {
+          "type": "string"
+        },
+        "datasetId": {
+          "type": "string"
+        },
+        "workId": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "language": {
+          "type": "string"
+        },
+        "kind": {
+          "type": "string"
+        },
+        "checksum": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "recordCount": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "current": {
+          "type": "boolean"
+        },
+        "links": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "source": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "attribution": {
+          "type": "string"
+        },
+        "notices": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "coverage": {},
+        "firstReference": {
+          "type": "object",
+          "properties": {
+            "system": {
+              "type": "string"
+            },
+            "path": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 16,
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 128
+              }
+            }
+          },
+          "required": [
+            "system",
+            "path"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "id",
+        "versionId",
+        "datasetId",
+        "workId",
+        "title",
+        "language",
+        "kind",
+        "checksum",
+        "recordCount",
+        "current",
+        "links"
+      ],
+      "additionalProperties": false
+    },
+    "Reference": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "path": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 16,
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 128
+          }
+        },
+        "ordinal": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "refOrdinal": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "workId": {
+          "type": "string"
+        },
+        "system": {
+          "type": "string"
+        },
+        "links": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "anchorIndex": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "id",
+        "path",
+        "ordinal",
+        "refOrdinal",
+        "workId",
+        "system",
+        "links"
+      ],
+      "additionalProperties": false
+    },
+    "Unit": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "revisionId": {
+          "type": "string"
+        },
+        "sourceKey": {
+          "type": "string"
+        },
+        "ordinal": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "kind": {
+          "type": "string"
+        },
+        "text": {
+          "type": "string"
+        },
+        "checksum": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "metadata": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "extras": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "links": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "id",
+        "revisionId",
+        "sourceKey",
+        "ordinal",
+        "kind",
+        "text",
+        "checksum",
+        "metadata",
+        "extras",
+        "links"
+      ],
+      "additionalProperties": false
+    },
+    "Part": {
+      "type": "object",
+      "properties": {
+        "referenceId": {
+          "type": "string"
+        },
+        "position": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unitId": {
+          "type": "string"
+        },
+        "revisionId": {
+          "type": "string"
+        },
+        "unitOrdinal": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "mappingOrdinal": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "state": {
+          "enum": [
+            "omitted",
+            "partial",
+            "present"
+          ]
+        },
+        "via": {
+          "enum": [
+            "realization",
+            "relation"
+          ]
+        },
+        "predicate": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "descriptor": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "start": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "end": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "text": {
+          "type": "string"
+        },
+        "checksum": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "unitChecksum": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "metadata": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "versionId": {
+          "type": "string"
+        },
+        "links": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "referenceId",
+        "position",
+        "unitId",
+        "revisionId",
+        "unitOrdinal",
+        "mappingOrdinal",
+        "state",
+        "via",
+        "predicate",
+        "descriptor",
+        "start",
+        "end",
+        "text",
+        "checksum",
+        "unitChecksum",
+        "metadata",
+        "versionId",
+        "links"
+      ],
+      "additionalProperties": false
+    },
+    "Problem": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "type": "string",
+          "format": "uri"
+        },
+        "title": {
+          "type": "string"
+        },
+        "status": {
+          "type": "integer",
+          "minimum": 400,
+          "maximum": 599
+        },
+        "detail": {
+          "type": "string"
+        },
+        "instance": {
+          "type": "string"
+        },
+        "code": {
+          "type": "string"
+        },
+        "apiVersion": {
+          "const": "3.0.0-preview.1"
+        },
+        "release": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "type",
+        "title",
+        "status",
+        "detail",
+        "instance",
+        "code",
+        "apiVersion",
+        "release"
+      ],
+      "additionalProperties": false
+    },
+    "Realization": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "ordinal": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "reference": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string"
+            },
+            "workId": {
+              "type": "string"
+            },
+            "system": {
+              "type": "string"
+            },
+            "path": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 16,
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 128
+              }
+            }
+          },
+          "required": [
+            "id",
+            "workId",
+            "system",
+            "path"
+          ],
+          "additionalProperties": false
+        },
+        "descriptor": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "role": {
+          "enum": [
+            "primary",
+            "additional"
+          ]
+        },
+        "state": {
+          "enum": [
+            "omitted",
+            "partial",
+            "present"
+          ]
+        },
+        "start": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "end": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "id",
+        "ordinal",
+        "reference",
+        "descriptor",
+        "role",
+        "state",
+        "start",
+        "end"
+      ],
+      "additionalProperties": false
+    },
+    "Target": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "ordinal": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "reference": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string"
+            },
+            "workId": {
+              "type": "string"
+            },
+            "system": {
+              "type": "string"
+            },
+            "path": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 16,
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 128
+              }
+            }
+          },
+          "required": [
+            "id",
+            "workId",
+            "system",
+            "path"
+          ],
+          "additionalProperties": false
+        },
+        "descriptor": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "predicate": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "ordinal",
+        "reference",
+        "descriptor",
+        "predicate"
+      ],
+      "additionalProperties": false
+    },
+    "Mapping": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/Realization"
+        },
+        {
+          "$ref": "#/$defs/Target"
+        }
+      ]
+    },
+    "RevisionDetail": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "versionId": {
+          "type": "string"
+        },
+        "datasetId": {
+          "type": "string"
+        },
+        "workId": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "language": {
+          "type": "string"
+        },
+        "kind": {
+          "type": "string"
+        },
+        "checksum": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "recordCount": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "current": {
+          "type": "boolean"
+        },
+        "links": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "source": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "attribution": {
+          "type": "string"
+        },
+        "notices": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "coverage": {},
+        "firstReference": {
+          "type": "object",
+          "properties": {
+            "system": {
+              "type": "string"
+            },
+            "path": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 16,
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 128
+              }
+            }
+          },
+          "required": [
+            "system",
+            "path"
+          ],
+          "additionalProperties": false
+        },
+        "metadata": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "header": {
+          "type": "object",
+          "additionalProperties": true
+        }
+      },
+      "required": [
+        "id",
+        "versionId",
+        "datasetId",
+        "workId",
+        "title",
+        "language",
+        "kind",
+        "checksum",
+        "recordCount",
+        "current",
+        "links",
+        "source",
+        "metadata",
+        "header"
+      ],
+      "additionalProperties": false
+    },
+    "discovery": {
+      "type": "object",
+      "properties": {
+        "data": {
+          "$ref": "#/$defs/Discovery"
+        },
+        "meta": {
+          "$ref": "#/$defs/Meta"
+        },
+        "links": {
+          "type": "object",
+          "properties": {
+            "self": {
+              "type": "string"
+            },
+            "root": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "self",
+            "root"
+          ],
+          "additionalProperties": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      },
+      "required": [
+        "data",
+        "meta",
+        "links"
+      ],
+      "additionalProperties": false
+    },
+    "release": {
+      "type": "object",
+      "properties": {
+        "data": {
+          "$ref": "#/$defs/Release"
+        },
+        "meta": {
+          "$ref": "#/$defs/Meta"
+        },
+        "links": {
+          "type": "object",
+          "properties": {
+            "self": {
+              "type": "string"
+            },
+            "root": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "self",
+            "root"
+          ],
+          "additionalProperties": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      },
+      "required": [
+        "data",
+        "meta",
+        "links"
+      ],
+      "additionalProperties": false
+    },
+    "works": {
+      "type": "object",
+      "properties": {
+        "data": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Work"
+          }
+        },
+        "meta": {
+          "$ref": "#/$defs/Meta"
+        },
+        "links": {
+          "type": "object",
+          "properties": {
+            "self": {
+              "type": "string"
+            },
+            "root": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "self",
+            "root"
+          ],
+          "additionalProperties": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      },
+      "required": [
+        "data",
+        "meta",
+        "links"
+      ],
+      "additionalProperties": false
+    },
+    "work": {
+      "type": "object",
+      "properties": {
+        "data": {
+          "$ref": "#/$defs/Work"
+        },
+        "meta": {
+          "$ref": "#/$defs/Meta"
+        },
+        "links": {
+          "type": "object",
+          "properties": {
+            "self": {
+              "type": "string"
+            },
+            "root": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "self",
+            "root"
+          ],
+          "additionalProperties": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      },
+      "required": [
+        "data",
+        "meta",
+        "links"
+      ],
+      "additionalProperties": false
+    },
+    "versions": {
+      "type": "object",
+      "properties": {
+        "data": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/RevisionSummary"
+          }
+        },
+        "meta": {
+          "$ref": "#/$defs/Meta"
+        },
+        "links": {
+          "type": "object",
+          "properties": {
+            "self": {
+              "type": "string"
+            },
+            "root": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "self",
+            "root"
+          ],
+          "additionalProperties": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      },
+      "required": [
+        "data",
+        "meta",
+        "links"
+      ],
+      "additionalProperties": false
+    },
+    "revisions": {
+      "type": "object",
+      "properties": {
+        "data": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/RevisionSummary"
+          }
+        },
+        "meta": {
+          "$ref": "#/$defs/Meta"
+        },
+        "links": {
+          "type": "object",
+          "properties": {
+            "self": {
+              "type": "string"
+            },
+            "root": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "self",
+            "root"
+          ],
+          "additionalProperties": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      },
+      "required": [
+        "data",
+        "meta",
+        "links"
+      ],
+      "additionalProperties": false
+    },
+    "revision": {
+      "type": "object",
+      "properties": {
+        "data": {
+          "$ref": "#/$defs/RevisionDetail"
+        },
+        "meta": {
+          "$ref": "#/$defs/Meta"
+        },
+        "links": {
+          "type": "object",
+          "properties": {
+            "self": {
+              "type": "string"
+            },
+            "root": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "self",
+            "root"
+          ],
+          "additionalProperties": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      },
+      "required": [
+        "data",
+        "meta",
+        "links"
+      ],
+      "additionalProperties": false
+    },
+    "systems": {
+      "type": "object",
+      "properties": {
+        "data": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ReferenceSystem"
+          }
+        },
+        "meta": {
+          "$ref": "#/$defs/Meta"
+        },
+        "links": {
+          "type": "object",
+          "properties": {
+            "self": {
+              "type": "string"
+            },
+            "root": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "self",
+            "root"
+          ],
+          "additionalProperties": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      },
+      "required": [
+        "data",
+        "meta",
+        "links"
+      ],
+      "additionalProperties": false
+    },
+    "references": {
+      "type": "object",
+      "properties": {
+        "data": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Reference"
+          }
+        },
+        "meta": {
+          "$ref": "#/$defs/Meta"
+        },
+        "links": {
+          "type": "object",
+          "properties": {
+            "self": {
+              "type": "string"
+            },
+            "root": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "self",
+            "root"
+          ],
+          "additionalProperties": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      },
+      "required": [
+        "data",
+        "meta",
+        "links"
+      ],
+      "additionalProperties": false
+    },
+    "reference": {
+      "type": "object",
+      "properties": {
+        "data": {
+          "$ref": "#/$defs/Reference"
+        },
+        "meta": {
+          "$ref": "#/$defs/Meta"
+        },
+        "links": {
+          "type": "object",
+          "properties": {
+            "self": {
+              "type": "string"
+            },
+            "root": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "self",
+            "root"
+          ],
+          "additionalProperties": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      },
+      "required": [
+        "data",
+        "meta",
+        "links"
+      ],
+      "additionalProperties": false
+    },
+    "units": {
+      "type": "object",
+      "properties": {
+        "data": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Unit"
+          }
+        },
+        "meta": {
+          "$ref": "#/$defs/Meta"
+        },
+        "links": {
+          "type": "object",
+          "properties": {
+            "self": {
+              "type": "string"
+            },
+            "root": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "self",
+            "root"
+          ],
+          "additionalProperties": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      },
+      "required": [
+        "data",
+        "meta",
+        "links"
+      ],
+      "additionalProperties": false
+    },
+    "unit": {
+      "type": "object",
+      "properties": {
+        "data": {
+          "$ref": "#/$defs/Unit"
+        },
+        "meta": {
+          "$ref": "#/$defs/Meta"
+        },
+        "links": {
+          "type": "object",
+          "properties": {
+            "self": {
+              "type": "string"
+            },
+            "root": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "self",
+            "root"
+          ],
+          "additionalProperties": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      },
+      "required": [
+        "data",
+        "meta",
+        "links"
+      ],
+      "additionalProperties": false
+    },
+    "mappings": {
+      "type": "object",
+      "properties": {
+        "data": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Mapping"
+          }
+        },
+        "meta": {
+          "$ref": "#/$defs/Meta"
+        },
+        "links": {
+          "type": "object",
+          "properties": {
+            "self": {
+              "type": "string"
+            },
+            "root": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "self",
+            "root"
+          ],
+          "additionalProperties": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      },
+      "required": [
+        "data",
+        "meta",
+        "links"
+      ],
+      "additionalProperties": false
+    },
+    "passages": {
+      "type": "object",
+      "properties": {
+        "data": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Part"
+          }
+        },
+        "meta": {
+          "type": "object",
+          "properties": {
+            "apiVersion": {
+              "const": "3.0.0-preview.1"
+            },
+            "release": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "checksum": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                }
+              },
+              "required": [
+                "id",
+                "checksum"
+              ],
+              "additionalProperties": false
+            },
+            "selection": {
+              "type": "object",
+              "additionalProperties": true
+            },
+            "offsetUnit": {
+              "const": "utf16-code-unit"
+            },
+            "normalization": {
+              "const": "none"
+            },
+            "resolution": {
+              "type": "object",
+              "properties": {
+                "state": {
+                  "enum": [
+                    "unmapped",
+                    "omitted",
+                    "partial",
+                    "split",
+                    "present"
+                  ]
+                },
+                "parts": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "mappedReferences": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "requestedReferences": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              },
+              "required": [
+                "state",
+                "parts",
+                "mappedReferences",
+                "requestedReferences"
+              ],
+              "additionalProperties": false
+            },
+            "coverage": {
+              "enum": [
+                "mapped-descendants",
+                "selected-reference"
+              ]
+            },
+            "searchProfile": {
+              "const": "unicode-literal-substring-v1"
+            },
+            "sources": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "revisionId": {
+                    "type": "string"
+                  },
+                  "url": {
+                    "type": "string"
+                  },
+                  "attribution": {
+                    "type": "string"
+                  },
+                  "notices": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "required": [
+                  "revisionId"
+                ],
+                "additionalProperties": true
+              }
+            }
+          },
+          "required": [
+            "apiVersion",
+            "release",
+            "selection",
+            "offsetUnit",
+            "normalization",
+            "resolution",
+            "coverage"
+          ],
+          "additionalProperties": false
+        },
+        "links": {
+          "type": "object",
+          "properties": {
+            "self": {
+              "type": "string"
+            },
+            "root": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "self",
+            "root"
+          ],
+          "additionalProperties": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      },
+      "required": [
+        "data",
+        "meta",
+        "links"
+      ],
+      "additionalProperties": false
+    },
+    "search": {
+      "type": "object",
+      "properties": {
+        "data": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Unit"
+          }
+        },
+        "meta": {
+          "type": "object",
+          "properties": {
+            "apiVersion": {
+              "const": "3.0.0-preview.1"
+            },
+            "release": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "checksum": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                }
+              },
+              "required": [
+                "id",
+                "checksum"
+              ],
+              "additionalProperties": false
+            },
+            "selection": {
+              "type": "object",
+              "additionalProperties": true
+            },
+            "offsetUnit": {
+              "const": "utf16-code-unit"
+            },
+            "normalization": {
+              "const": "none"
+            },
+            "resolution": {
+              "type": "object",
+              "properties": {
+                "state": {
+                  "enum": [
+                    "unmapped",
+                    "omitted",
+                    "partial",
+                    "split",
+                    "present"
+                  ]
+                },
+                "parts": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "mappedReferences": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "requestedReferences": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              },
+              "required": [
+                "state",
+                "parts",
+                "mappedReferences",
+                "requestedReferences"
+              ],
+              "additionalProperties": false
+            },
+            "coverage": {
+              "enum": [
+                "mapped-descendants",
+                "selected-reference"
+              ]
+            },
+            "searchProfile": {
+              "const": "unicode-literal-substring-v1"
+            },
+            "sources": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "revisionId": {
+                    "type": "string"
+                  },
+                  "url": {
+                    "type": "string"
+                  },
+                  "attribution": {
+                    "type": "string"
+                  },
+                  "notices": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "required": [
+                  "revisionId"
+                ],
+                "additionalProperties": true
+              }
+            }
+          },
+          "required": [
+            "apiVersion",
+            "release",
+            "selection",
+            "offsetUnit",
+            "normalization",
+            "searchProfile"
+          ],
+          "additionalProperties": false
+        },
+        "links": {
+          "type": "object",
+          "properties": {
+            "self": {
+              "type": "string"
+            },
+            "root": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "self",
+            "root"
+          ],
+          "additionalProperties": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      },
+      "required": [
+        "data",
+        "meta",
+        "links"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

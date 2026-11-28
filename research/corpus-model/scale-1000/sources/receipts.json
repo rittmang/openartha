@@ -1,0 +1,120 @@
+{
+  "workers-limits": {
+    "url": "https://developers.cloudflare.com/workers/platform/limits/index.md",
+    "finalUrl": "https://developers.cloudflare.com/workers/platform/limits/index.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 27969,
+    "sha256": "a3f3c28bd4471a614714e935d46b3d07d4438d6941fc3c35a94da733daa16f73",
+    "retrievedAt": "2026-11-16T07:25:39.626465+00:00"
+  },
+  "workers-pricing": {
+    "url": "https://developers.cloudflare.com/workers/platform/pricing/index.md",
+    "finalUrl": "https://developers.cloudflare.com/workers/platform/pricing/index.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 37153,
+    "sha256": "5e90f6161e66ee6bbd6a163413f0e404622f0d24d72dc8af3a6b3bb748fb038b",
+    "retrievedAt": "2026-11-16T07:25:39.614942+00:00"
+  },
+  "static-assets": {
+    "url": "https://developers.cloudflare.com/workers/static-assets/billing-and-limitations/index.md",
+    "finalUrl": "https://developers.cloudflare.com/workers/static-assets/billing-and-limitations/index.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 4769,
+    "sha256": "dda85f39887e2a4cc377c972a868cfe1ed4397def238591645dfde9f8a018569",
+    "retrievedAt": "2026-11-16T07:25:39.996818+00:00"
+  },
+  "r2-pricing": {
+    "url": "https://developers.cloudflare.com/r2/pricing/index.md",
+    "finalUrl": "https://developers.cloudflare.com/r2/pricing/index.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 12016,
+    "sha256": "99c1d53a90f368ffeefc89c1f01d33582ab7bf61e3ea24f49eaf74e206f506ca",
+    "retrievedAt": "2026-11-16T07:25:39.630515+00:00"
+  },
+  "kv-limits": {
+    "url": "https://developers.cloudflare.com/kv/platform/limits/index.md",
+    "finalUrl": "https://developers.cloudflare.com/kv/platform/limits/index.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 4881,
+    "sha256": "33824ee50af76ec18db4d94b1eb56afa8fb0c07a4c51590baa24055edceaa8e5",
+    "retrievedAt": "2026-11-16T07:25:39.674451+00:00"
+  },
+  "kv-pricing": {
+    "url": "https://developers.cloudflare.com/kv/platform/pricing/index.md",
+    "finalUrl": "https://developers.cloudflare.com/kv/platform/pricing/index.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 4803,
+    "sha256": "667171da1e2a634bf240102e1427f6fef73907a49f1b27f3ae19afdf380460ac",
+    "retrievedAt": "2026-11-16T07:25:39.672556+00:00"
+  },
+  "pages-limits": {
+    "url": "https://developers.cloudflare.com/pages/platform/limits/index.md",
+    "finalUrl": "https://developers.cloudflare.com/pages/platform/limits/index.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 7360,
+    "sha256": "77e09b369ce18a373420038b357e2d023518e2c8875292ac8291036c5f68dd2a",
+    "retrievedAt": "2026-11-16T07:25:39.627918+00:00"
+  },
+  "planetscale-pricing": {
+    "url": "https://planetscale.com/pricing.md",
+    "finalUrl": "https://planetscale.com/pricing.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 41702,
+    "sha256": "dec033a1cb9c6e52b6e3f3a0acc6172b0e4cea2b08cea708d443013e7417b3c7",
+    "retrievedAt": "2026-11-16T07:25:39.681826+00:00",
+    "localSnapshot": {
+      "sanitized": true,
+      "reason": "Omit public example connection parameters; pricing facts unchanged",
+      "bytes": 41755,
+      "sha256": "be90cca6ab5b31f9cda400a24e76d3dd923f99ec9e3c4717dc302585165bbffa"
+    }
+  },
+  "static-routing": {
+    "url": "https://developers.cloudflare.com/workers/static-assets/routing/index.md",
+    "finalUrl": "https://developers.cloudflare.com/workers/static-assets/routing/index.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 2992,
+    "sha256": "4bad523be66f438478278f15154f83358e8713e2c6e5054044267a0be1e50bca",
+    "retrievedAt": "2026-11-16T07:36:33.250150+00:00"
+  },
+  "static-spa": {
+    "url": "https://developers.cloudflare.com/workers/static-assets/routing/single-page-application/index.md",
+    "finalUrl": "https://developers.cloudflare.com/workers/static-assets/routing/single-page-application/index.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 14427,
+    "sha256": "dd4ea64626c03b64cc85cc713d90a54b891255d1de967fdf42c81c36887e75ed",
+    "retrievedAt": "2026-11-16T07:46:12.442267+00:00"
+  },
+  "r2-limits": {
+    "url": "https://developers.cloudflare.com/r2/platform/limits/index.md",
+    "finalUrl": "https://developers.cloudflare.com/r2/platform/limits/index.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 6097,
+    "sha256": "6dfff22542047078062e5e39881b5e99e44b5f62a804c6966b0b1286ef1d2c0e",
+    "retrievedAt": "2026-11-16T07:36:33.258550+00:00"
+  },
+  "r2-public-buckets": {
+    "url": "https://developers.cloudflare.com/r2/buckets/public-buckets/index.md",
+    "finalUrl": "https://developers.cloudflare.com/r2/buckets/public-buckets/index.md",
+    "status": 200,
+    "contentType": "text/markdown; charset=utf-8",
+    "bytes": 10903,
+    "sha256": "028483d42157f24fa1d08c5232fcf0b541d9ac4f9061673bf0ff80b04c4d55c7",
+    "retrievedAt": "2026-11-16T07:36:33.250567+00:00"
+  },
+  "cache-limits": {
+    "url": "https://developers.cloudflare.com/cache/platform/limits/index.md",
+    "error": "HTTP Error 404: Not Found"
+  }
+}

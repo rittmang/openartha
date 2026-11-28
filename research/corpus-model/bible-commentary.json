@@ -1,0 +1,234 @@
+{
+  "status": "passed",
+  "commentaryReferences": 30995,
+  "commentarySourcePassages": 4047,
+  "commentaryIndexReferences": 31102,
+  "commentaryVerifiedHeaders": 1255,
+  "commentaryChapterOverviews": 119,
+  "commentaryExplicitVerseHeaders": 3928,
+  "commentaryIndexHeaderDiscrepancies": [
+    {
+      "chapter": [
+        "1SA",
+        "25"
+      ],
+      "indexPaths": [
+        [
+          "1SA",
+          "25",
+          "32"
+        ],
+        [
+          "1SA",
+          "25",
+          "33"
+        ],
+        [
+          "1SA",
+          "25",
+          "34"
+        ],
+        [
+          "1SA",
+          "25",
+          "35"
+        ],
+        [
+          "1SA",
+          "25",
+          "36"
+        ],
+        [
+          "1SA",
+          "25",
+          "37"
+        ],
+        [
+          "1SA",
+          "25",
+          "38"
+        ],
+        [
+          "1SA",
+          "25",
+          "39"
+        ],
+        [
+          "1SA",
+          "25",
+          "40"
+        ],
+        [
+          "1SA",
+          "25",
+          "41"
+        ],
+        [
+          "1SA",
+          "25",
+          "42"
+        ],
+        [
+          "1SA",
+          "25",
+          "43"
+        ],
+        [
+          "1SA",
+          "25",
+          "44"
+        ]
+      ],
+      "declaredHeaderPaths": [
+        [
+          "1SA",
+          "25",
+          "32"
+        ],
+        [
+          "1SA",
+          "25",
+          "33"
+        ],
+        [
+          "1SA",
+          "25",
+          "34"
+        ],
+        [
+          "1SA",
+          "25",
+          "35"
+        ],
+        [
+          "1SA",
+          "25",
+          "36"
+        ],
+        [
+          "1SA",
+          "25",
+          "37"
+        ],
+        [
+          "1SA",
+          "25",
+          "38"
+        ],
+        [
+          "1SA",
+          "25",
+          "39"
+        ]
+      ],
+      "policy": "Use the explicit textual heading for commentary scope; retain original index relations as evidence only."
+    },
+    {
+      "chapter": [
+        "PSA",
+        "95"
+      ],
+      "indexPaths": [
+        [
+          "PSA",
+          "95",
+          "1"
+        ],
+        [
+          "PSA",
+          "95",
+          "2"
+        ],
+        [
+          "PSA",
+          "95",
+          "3"
+        ],
+        [
+          "PSA",
+          "95",
+          "4"
+        ],
+        [
+          "PSA",
+          "95",
+          "5"
+        ],
+        [
+          "PSA",
+          "95",
+          "6"
+        ],
+        [
+          "PSA",
+          "95",
+          "7"
+        ],
+        [
+          "PSA",
+          "95",
+          "8"
+        ],
+        [
+          "PSA",
+          "95",
+          "9"
+        ],
+        [
+          "PSA",
+          "95",
+          "10"
+        ],
+        [
+          "PSA",
+          "95",
+          "11"
+        ]
+      ],
+      "declaredHeaderPaths": [
+        [
+          "PSA",
+          "95",
+          "1"
+        ],
+        [
+          "PSA",
+          "95",
+          "2"
+        ],
+        [
+          "PSA",
+          "95",
+          "3"
+        ],
+        [
+          "PSA",
+          "95",
+          "4"
+        ],
+        [
+          "PSA",
+          "95",
+          "5"
+        ],
+        [
+          "PSA",
+          "95",
+          "6"
+        ],
+        [
+          "PSA",
+          "95",
+          "7"
+        ]
+      ],
+      "policy": "Use the explicit textual heading for commentary scope; retain original index relations as evidence only."
+    }
+  ],
+  "allSourceXmlTextPreservedModuloWhitespace": true,
+  "sourceArchiveSha256": "5599108faf01753864d51136a87f120d022e70867cc9df70206a0af3c3a5ef7d",
+  "artifactSha256": "bdb5718f58e17ad69d1dfd7ef6d1f69f4b81a3308329e80e373680354e28947a",
+  "sourceRights": "Public Domain",
+  "baseCorpusChanged": false,
+  "sharedPassagesStoredOnce": true
+}

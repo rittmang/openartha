@@ -1,0 +1,700 @@
+{
+  "status": "passed",
+  "startedAt": "2026-11-16T07:39:04.860280+00:00",
+  "method": "Disposable socket-only PostgreSQL; actual full Bible import, original-schema indexed citation lookup at increasing work counts",
+  "productionDatabaseAccess": false,
+  "d1Access": false,
+  "stages": [
+    {
+      "works": 1,
+      "rows": 37671,
+      "buildSeconds": 0.159,
+      "tableAndIndexBytes": 11231232,
+      "queries": [
+        {
+          "work": 0,
+          "path": [
+            "1CH",
+            "1",
+            "1"
+          ],
+          "nodes": [
+            "Index Scan"
+          ],
+          "rows": 1,
+          "executionMs": 0.083,
+          "planningMs": 0.306
+        },
+        {
+          "work": 0,
+          "path": [
+            "ISA",
+            "38",
+            "19"
+          ],
+          "nodes": [
+            "Index Scan"
+          ],
+          "rows": 1,
+          "executionMs": 0.098,
+          "planningMs": 0.26
+        },
+        {
+          "work": 0,
+          "path": [
+            "ZEP",
+            "3",
+            "9"
+          ],
+          "nodes": [
+            "Index Scan"
+          ],
+          "rows": 1,
+          "executionMs": 0.081,
+          "planningMs": 0.303
+        },
+        {
+          "work": 1,
+          "path": [
+            "1CH",
+            "1",
+            "1"
+          ],
+          "nodes": [
+            "Index Scan"
+          ],
+          "rows": 0,
+          "executionMs": 0.018,
+          "planningMs": 0.245
+        },
+        {
+          "work": 1,
+          "path": [
+            "ISA",
+            "38",
+            "19"
+          ],
+          "nodes": [
+            "Index Scan"
+          ],
+          "rows": 0,
+          "executionMs": 0.018,
+          "planningMs": 0.24
+        },
+        {
+          "work": 1,
+          "path": [
+            "ZEP",
+            "3",
+            "9"
+          ],
+          "nodes": [
+            "Index Scan"
+          ],
+          "rows": 0,
+          "executionMs": 0.024,
+          "planningMs": 0.32
+        }
+      ],
+      "executionMsMedian": 0.052500000000000005,
+      "executionMsMax": 0.098,
+      "allLookupsIndexed": true
+    },
+    {
+      "works": 10,
+      "rows": 376710,
+      "buildSeconds": 1.498,
+      "tableAndIndexBytes": 111525888,
+      "queries": [
+        {
+          "work": 0,
+          "path": [
+            "1CH",
+            "1",
+            "1"
+          ],
+          "nodes": [
+            "Index Scan"
+          ],
+          "rows": 1,
+          "executionMs": 0.038,
+          "planningMs": 0.294
+        },
+        {
+          "work": 0,
+          "path": [
+            "ISA",
+            "38",
+            "19"
+          ],
+          "nodes": [
+            "Index Scan"
+          ],
+          "rows": 1,
+          "executionMs": 0.037,
+          "planningMs": 0.305
+        },
+        {
+          "work": 0,
+          "path": [
+            "ZEP",
+            "3",
+            "9"
+          ],
+          "nodes": [
+            "Index Scan"
+          ],
+          "rows": 1,
+          "executionMs": 0.034,
+          "planningMs": 0.283
+        },
+        {
+          "work": 5,
+          "path": [
+            "1CH",
+            "1",
+            "1"
+          ],
+          "nodes": [
+            "Index Scan"
+          ],
+          "rows": 1,
+          "executionMs": 0.03,
+          "planningMs": 0.254
+        },
+        {
+          "work": 5,
+          "path": [
+            "ISA",
+            "38",
+            "19"
+          ],
+          "nodes": [
+            "Index Scan"
+          ],
+          "rows": 1,
+          "executionMs": 0.037,
+          "planningMs": 0.273
+        },
+        {
+          "work": 5,
+          "path": [
+            "ZEP",
+            "3",
+            "9"
+          ],
+          "nodes": [
+            "Index Scan"
+          ],
+          "rows": 1,
+          "executionMs": 0.036,
+          "planningMs": 0.323
+        },
+        {
+          "work": 9,
+          "path": [
+            "1CH",
+            "1",
+            "1"
+          ],
+          "nodes": [
+            "Index Scan"
+          ],
+          "rows": 1,
+          "executionMs": 0.027,
+          "planningMs": 0.247
+        },
+        {
+          "work": 9,
+          "path": [
+            "ISA",
+            "38",
+            "19"
+          ],
+          "nodes": [
+            "Index Scan"
+          ],
+          "rows": 1,
+          "executionMs": 0.04,
+          "planningMs": 0.299
+        },
+        {
+          "work": 9,
+          "path": [
+            "ZEP",
+            "3",
+            "9"
+          ],
+          "nodes": [
+            "Index Scan"
+          ],
+          "rows": 1,
+          "executionMs": 0.039,
+          "planningMs": 0.356
+        },
+        {
+          "work": 10,
+          "path": [
+            "1CH",
+            "1",
+            "1"
+          ],
+          "nodes": [
+            "Index Scan"
+          ],
+          "rows": 0,
+          "executionMs": 0.027,
+          "planningMs": 0.3
+        },
+        {
+          "work": 10,
+          "path": [
+            "ISA",
+            "38",
+            "19"
+          ],
+          "nodes": [
+            "Index Scan"
+          ],
+          "rows": 0,
+          "executionMs": 0.024,
+          "planningMs": 0.341
+        },
+        {
+          "work": 10,
+          "path": [
+            "ZEP",
+            "3",
+            "9"
+          ],
+          "nodes": [
+            "Index Scan"
+          ],
+          "rows": 0,
+          "executionMs": 0.023,
+          "planningMs": 0.318
+        }
+      ],
+      "executionMsMedian": 0.035,
+      "executionMsMax": 0.04,
+      "allLookupsIndexed": true
+    },
+    {
+      "works": 100,
+      "rows": 3767100,
+      "buildSeconds": 22.327,
+      "tableAndIndexBytes": 1114734592,
+      "queries": [
+        {
+          "work": 0,
+          "path": [
+            "1CH",
+            "1",
+            "1"
+          ],
+          "nodes": [
+            "Index Scan"
+          ],
+          "rows": 1,
+          "executionMs": 0.164,
+          "planningMs": 1.05
+        },
+        {
+          "work": 0,
+          "path": [
+            "ISA",
+            "38",
+            "19"
+          ],
+          "nodes": [
+            "Index Scan"
+          ],
+          "rows": 1,
+          "executionMs": 0.303,
+          "planningMs": 0.349
+        },
+        {
+          "work": 0,
+          "path": [
+            "ZEP",
+            "3",
+            "9"
+          ],
+          "nodes": [
+            "Index Scan"
+          ],
+          "rows": 1,
+          "executionMs": 0.364,
+          "planningMs": 0.321
+        },
+        {
+          "work": 50,
+          "path": [
+            "1CH",
+            "1",
+            "1"
+          ],
+          "nodes": [
+            "Index Scan"
+          ],
+          "rows": 1,
+          "executionMs": 0.048,
+          "planningMs": 0.407
+        },
+        {
+          "work": 50,
+          "path": [
+            "ISA",
+            "38",
+            "19"
+          ],
+          "nodes": [
+            "Index Scan"
+          ],
+          "rows": 1,
+          "executionMs": 0.043,
+          "planningMs": 0.321
+        },
+        {
+          "work": 50,
+          "path": [
+            "ZEP",
+            "3",
+            "9"
+          ],
+          "nodes": [
+            "Index Scan"
+          ],
+          "rows": 1,
+          "executionMs": 0.039,
+          "planningMs": 0.307
+        },
+        {
+          "work": 99,
+          "path": [
+            "1CH",
+            "1",
+            "1"
+          ],
+          "nodes": [
+            "Index Scan"
+          ],
+          "rows": 1,
+          "executionMs": 0.035,
+          "planningMs": 0.267
+        },
+        {
+          "work": 99,
+          "path": [
+            "ISA",
+            "38",
+            "19"
+          ],
+          "nodes": [
+            "Index Scan"
+          ],
+          "rows": 1,
+          "executionMs": 0.054,
+          "planningMs": 0.32
+        },
+        {
+          "work": 99,
+          "path": [
+            "ZEP",
+            "3",
+            "9"
+          ],
+          "nodes": [
+            "Index Scan"
+          ],
+          "rows": 1,
+          "executionMs": 0.072,
+          "planningMs": 0.315
+        },
+        {
+          "work": 100,
+          "path": [
+            "1CH",
+            "1",
+            "1"
+          ],
+          "nodes": [
+            "Index Scan"
+          ],
+          "rows": 0,
+          "executionMs": 0.031,
+          "planningMs": 0.264
+        },
+        {
+          "work": 100,
+          "path": [
+            "ISA",
+            "38",
+            "19"
+          ],
+          "nodes": [
+            "Index Scan"
+          ],
+          "rows": 0,
+          "executionMs": 0.025,
+          "planningMs": 0.281
+        },
+        {
+          "work": 100,
+          "path": [
+            "ZEP",
+            "3",
+            "9"
+          ],
+          "nodes": [
+            "Index Scan"
+          ],
+          "rows": 0,
+          "executionMs": 0.023,
+          "planningMs": 0.254
+        }
+      ],
+      "executionMsMedian": 0.0455,
+      "executionMsMax": 0.364,
+      "allLookupsIndexed": true
+    },
+    {
+      "works": 1000,
+      "rows": 37671000,
+      "buildSeconds": 305.777,
+      "tableAndIndexBytes": 11146690560,
+      "queries": [
+        {
+          "work": 0,
+          "path": [
+            "1CH",
+            "1",
+            "1"
+          ],
+          "nodes": [
+            "Index Scan"
+          ],
+          "rows": 1,
+          "executionMs": 0.619,
+          "planningMs": 1.933
+        },
+        {
+          "work": 0,
+          "path": [
+            "ISA",
+            "38",
+            "19"
+          ],
+          "nodes": [
+            "Index Scan"
+          ],
+          "rows": 1,
+          "executionMs": 0.251,
+          "planningMs": 0.547
+        },
+        {
+          "work": 0,
+          "path": [
+            "ZEP",
+            "3",
+            "9"
+          ],
+          "nodes": [
+            "Index Scan"
+          ],
+          "rows": 1,
+          "executionMs": 0.267,
+          "planningMs": 0.485
+        },
+        {
+          "work": 500,
+          "path": [
+            "1CH",
+            "1",
+            "1"
+          ],
+          "nodes": [
+            "Index Scan"
+          ],
+          "rows": 1,
+          "executionMs": 0.669,
+          "planningMs": 0.549
+        },
+        {
+          "work": 500,
+          "path": [
+            "ISA",
+            "38",
+            "19"
+          ],
+          "nodes": [
+            "Index Scan"
+          ],
+          "rows": 1,
+          "executionMs": 0.344,
+          "planningMs": 0.426
+        },
+        {
+          "work": 500,
+          "path": [
+            "ZEP",
+            "3",
+            "9"
+          ],
+          "nodes": [
+            "Index Scan"
+          ],
+          "rows": 1,
+          "executionMs": 0.314,
+          "planningMs": 0.505
+        },
+        {
+          "work": 999,
+          "path": [
+            "1CH",
+            "1",
+            "1"
+          ],
+          "nodes": [
+            "Index Scan"
+          ],
+          "rows": 1,
+          "executionMs": 0.619,
+          "planningMs": 0.571
+        },
+        {
+          "work": 999,
+          "path": [
+            "ISA",
+            "38",
+            "19"
+          ],
+          "nodes": [
+            "Index Scan"
+          ],
+          "rows": 1,
+          "executionMs": 0.419,
+          "planningMs": 0.425
+        },
+        {
+          "work": 999,
+          "path": [
+            "ZEP",
+            "3",
+            "9"
+          ],
+          "nodes": [
+            "Index Scan"
+          ],
+          "rows": 1,
+          "executionMs": 0.358,
+          "planningMs": 0.439
+        },
+        {
+          "work": 1000,
+          "path": [
+            "1CH",
+            "1",
+            "1"
+          ],
+          "nodes": [
+            "Index Scan"
+          ],
+          "rows": 0,
+          "executionMs": 0.019,
+          "planningMs": 0.436
+        },
+        {
+          "work": 1000,
+          "path": [
+            "ISA",
+            "38",
+            "19"
+          ],
+          "nodes": [
+            "Index Scan"
+          ],
+          "rows": 0,
+          "executionMs": 0.02,
+          "planningMs": 0.518
+        },
+        {
+          "work": 1000,
+          "path": [
+            "ZEP",
+            "3",
+            "9"
+          ],
+          "nodes": [
+            "Index Scan"
+          ],
+          "rows": 0,
+          "executionMs": 0.019,
+          "planningMs": 0.43
+        }
+      ],
+      "executionMsMedian": 0.32899999999999996,
+      "executionMsMax": 0.669,
+      "allLookupsIndexed": true
+    }
+  ],
+  "limits": [
+    "Not a production PlanetScale PS-5 benchmark or 1,000 complete body imports",
+    "Citation benchmark has full unique paths and SHA-256-width IDs, but does not replicate units, relations or full-text indexes",
+    "Local machine has 16 GiB RAM and OS cache; shared_buffers=64MB is not a 512 MiB host simulation",
+    "Fresh query sessions do not imply cold physical disk caches",
+    "No concurrent traffic, export throughput or global search service-level claim"
+  ],
+  "actualBibleImportSeconds": 11.189,
+  "actualBibleTables": [
+    {
+      "table": "works",
+      "heapBytes": 16384,
+      "indexBytes": 16384,
+      "totalBytes": 32768
+    },
+    {
+      "table": "revisions",
+      "heapBytes": 106496,
+      "indexBytes": 49152,
+      "totalBytes": 155648
+    },
+    {
+      "table": "units",
+      "heapBytes": 156590080,
+      "indexBytes": 133308416,
+      "totalBytes": 289898496
+    },
+    {
+      "table": "reference_entries",
+      "heapBytes": 10166272,
+      "indexBytes": 13541376,
+      "totalBytes": 23707648
+    },
+    {
+      "table": "realizations",
+      "heapBytes": 43655168,
+      "indexBytes": 34029568,
+      "totalBytes": 77684736
+    },
+    {
+      "table": "relations",
+      "heapBytes": 67772416,
+      "indexBytes": 63381504,
+      "totalBytes": 131153920
+    }
+  ],
+  "actualBibleTotalBytes": 522633216,
+  "actualBibleCounts": {
+    "works": 1,
+    "revisions": 26,
+    "units": 188691,
+    "reference_entries": 73050,
+    "realizations": 117351,
+    "relations": 159383
+  },
+  "projected1000BibleBytesBeforeHeadroom": 522633216000,
+  "projected1000BibleRows": 538502000,
+  "finishedAt": "2026-11-16T07:44:47.164283+00:00",
+  "disposableClusterRemoved": true
+}

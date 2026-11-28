@@ -1,0 +1,48 @@
+{
+  "status": "passed",
+  "publication": "reading-62e7ee080cfe44ff25252ddc",
+  "browserUsed": false,
+  "focusedRequests": 9,
+  "results": [
+    {
+      "path": "/bible/GEN/1/1",
+      "status": 200
+    },
+    {
+      "path": "/bible/ACT/8/37",
+      "status": 200
+    },
+    {
+      "path": "/bible/PSA/3/1",
+      "status": 200
+    },
+    {
+      "path": "/bible/2ES/7/36",
+      "status": 200
+    },
+    {
+      "path": "/quran/112/1",
+      "status": 200
+    },
+    {
+      "path": "/quran/112",
+      "status": 200
+    },
+    {
+      "path": "/bible?q=heaven",
+      "status": 200
+    },
+    {
+      "path": "/bible/edition",
+      "status": 200
+    }
+  ],
+  "tablet": "http://100.103.235.35:5177/bible/GEN/1/1",
+  "notes": [
+    "clean main text and closed source details",
+    "KJV primary and clearly attributed WEB fallback",
+    "omitted WEB does not hide KJV",
+    "Psalm heading and opening basmala",
+    "dynamic WEB source order/search"
+  ]
+}

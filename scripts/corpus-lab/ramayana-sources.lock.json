@@ -1,0 +1,82 @@
+[
+  {
+    "file": "valmiki-gretil.xml",
+    "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_rAmAyaNa.xml",
+    "sha256": "a569551e8a972935d540bc53e57effa919868367234ab3b5334d07a1e7f84901",
+    "bytes": 4244751,
+    "revision": "GRETIL TEI dated2020-04-16; pinned bytes",
+    "rights": "GRETIL CC BY-NC-SA4.0; local research only"
+  },
+  {
+    "file": "README.md",
+    "url": "https://raw.githubusercontent.com/WirelessAlien/Ramcharitmanas/a8734282b3f95648032a53447f08ad77acb2ecd4/README.md",
+    "sha256": "92d83153fdfadd1f37b3d10a710dba7499e88e32eeba6041c0d63828f62e4c9a",
+    "bytes": 988,
+    "revision": "a8734282b3f95648032a53447f08ad77acb2ecd4",
+    "rights": "Repository declares Unlicense and credits IIT Kanpur; underlying text provenance/rights not independently cleared; local research only"
+  },
+  {
+    "file": "LICENSE",
+    "url": "https://raw.githubusercontent.com/WirelessAlien/Ramcharitmanas/a8734282b3f95648032a53447f08ad77acb2ecd4/LICENSE",
+    "sha256": "6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e",
+    "bytes": 1211,
+    "revision": "a8734282b3f95648032a53447f08ad77acb2ecd4",
+    "rights": "Repository declares Unlicense and credits IIT Kanpur; underlying text provenance/rights not independently cleared; local research only"
+  },
+  {
+    "file": "balkanda.json",
+    "url": "https://raw.githubusercontent.com/WirelessAlien/Ramcharitmanas/a8734282b3f95648032a53447f08ad77acb2ecd4/main/data/verses/balkanda.json",
+    "sha256": "0e1253afa6816501bc5f0433b9d6ccad68513d27a84c7462fdf8974a250ec768",
+    "bytes": 545898,
+    "revision": "a8734282b3f95648032a53447f08ad77acb2ecd4",
+    "rights": "Repository declares Unlicense and credits IIT Kanpur; underlying text provenance/rights not independently cleared; local research only"
+  },
+  {
+    "file": "ayodhyakanda.json",
+    "url": "https://raw.githubusercontent.com/WirelessAlien/Ramcharitmanas/a8734282b3f95648032a53447f08ad77acb2ecd4/main/data/verses/ayodhyakanda.json",
+    "sha256": "67bddebb204ab0e7039634e8f517f9fec7bb8da3076a0404400f63c7968c28f8",
+    "bytes": 478009,
+    "revision": "a8734282b3f95648032a53447f08ad77acb2ecd4",
+    "rights": "Repository declares Unlicense and credits IIT Kanpur; underlying text provenance/rights not independently cleared; local research only"
+  },
+  {
+    "file": "aranyakanda.json",
+    "url": "https://raw.githubusercontent.com/WirelessAlien/Ramcharitmanas/a8734282b3f95648032a53447f08ad77acb2ecd4/main/data/verses/aranyakanda.json",
+    "sha256": "ece69b631cea2d842285156f144c8e1b545df2fc494f70c92dafc8ce0686d702",
+    "bytes": 94808,
+    "revision": "a8734282b3f95648032a53447f08ad77acb2ecd4",
+    "rights": "Repository declares Unlicense and credits IIT Kanpur; underlying text provenance/rights not independently cleared; local research only"
+  },
+  {
+    "file": "kishkindhakanda.json",
+    "url": "https://raw.githubusercontent.com/WirelessAlien/Ramcharitmanas/a8734282b3f95648032a53447f08ad77acb2ecd4/main/data/verses/kishkindhakanda.json",
+    "sha256": "f407d99b6d621f68abb5a6d7677793ffeede4fcb5a0dd06cf021057ec9ad77c9",
+    "bytes": 53280,
+    "revision": "a8734282b3f95648032a53447f08ad77acb2ecd4",
+    "rights": "Repository declares Unlicense and credits IIT Kanpur; underlying text provenance/rights not independently cleared; local research only"
+  },
+  {
+    "file": "sundarkanda.json",
+    "url": "https://raw.githubusercontent.com/WirelessAlien/Ramcharitmanas/a8734282b3f95648032a53447f08ad77acb2ecd4/main/data/verses/sundarkanda.json",
+    "sha256": "ec64dd5359fd1e070c0d203398db30916e12af7821d5c04957dfda61c0320cdb",
+    "bytes": 98311,
+    "revision": "a8734282b3f95648032a53447f08ad77acb2ecd4",
+    "rights": "Repository declares Unlicense and credits IIT Kanpur; underlying text provenance/rights not independently cleared; local research only"
+  },
+  {
+    "file": "lankakanda.json",
+    "url": "https://raw.githubusercontent.com/WirelessAlien/Ramcharitmanas/a8734282b3f95648032a53447f08ad77acb2ecd4/main/data/verses/lankakanda.json",
+    "sha256": "ba38b97a7d036d120f8272fc9885c5e6de79019cacbbc0299d61b6547a61de65",
+    "bytes": 202491,
+    "revision": "a8734282b3f95648032a53447f08ad77acb2ecd4",
+    "rights": "Repository declares Unlicense and credits IIT Kanpur; underlying text provenance/rights not independently cleared; local research only"
+  },
+  {
+    "file": "uttarakanda.json",
+    "url": "https://raw.githubusercontent.com/WirelessAlien/Ramcharitmanas/a8734282b3f95648032a53447f08ad77acb2ecd4/main/data/verses/uttarakanda.json",
+    "sha256": "454baae0153780ba735f2a2291dfe71962ed092ce7b6aabd31e561dc6d044fa7",
+    "bytes": 198969,
+    "revision": "a8734282b3f95648032a53447f08ad77acb2ecd4",
+    "rights": "Repository declares Unlicense and credits IIT Kanpur; underlying text provenance/rights not independently cleared; local research only"
+  }
+]

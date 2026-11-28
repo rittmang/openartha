@@ -3,7 +3,6 @@ import { notFound } from 'next/navigation';
 import { chapterTitles, corpus, getChapter } from '@/app/lib/corpus';
 import { Breadcrumbs } from '@/components/breadcrumbs';
 import { PassageCard } from '@/components/passage-card';
-
 type Props = { params: Promise<{ chapter: string }> };
 
 export function generateStaticParams() {
@@ -18,15 +17,15 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: `Chapter ${chapter}: ${title[0]}`,
     description: `${title[1]}. Read all ${corpus.chapterCounts[chapter - 1]} verses in Sanskrit, transliteration, and the Telang English translation.`,
     alternates: { canonical: `/gita/${chapter}` },
-    openGraph: { title: `Bhagavad Gita ${chapter} — ${title[0]}`, description: title[1], images: [] },
-    twitter: { title: `Bhagavad Gita ${chapter} — ${title[0]}`, description: title[1], images: [] },
+    openGraph: { title: `Bhagavad Gita ${chapter} — ${title[0]}`, description: title[1], images: ['/og.png'] },
+    twitter: { title: `Bhagavad Gita ${chapter} — ${title[0]}`, description: title[1], images: ['/og.png'] },
   };
 }
 
 export default async function ChapterPage({ params }: Props) {
   const chapter = Number((await params).chapter);
   if (!Number.isInteger(chapter) || chapter < 1 || chapter > 18) notFound();
-  const passages = getChapter(chapter);
+  const passages = await getChapter(chapter);
   const [sanskritTitle, englishTitle] = chapterTitles[chapter - 1];
   return (
     <main className="shell page-shell">

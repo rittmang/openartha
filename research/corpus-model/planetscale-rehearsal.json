@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "server": "local PostgreSQL 16.6; TCP disabled",
+  "counts": {
+    "works": 1,
+    "revisions": 110,
+    "units": 79676,
+    "reference_entries": 5712,
+    "realizations": 99863,
+    "relations": 76362
+  },
+  "atomicRollback": true,
+  "exactRoundTripBeforeCommit": true,
+  "idempotentReadOnlyRerun": true,
+  "alteredConstraintRefused": true,
+  "corruptedExistingRefused": true,
+  "schemaCollisionRefused": true,
+  "unrelatedCatalogAndDataUnchanged": true,
+  "artifacts": "work/corpus-postgres/rehearsal-vhob2tcj"
+}

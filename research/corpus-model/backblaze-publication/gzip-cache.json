@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "coldRequests": 1,
+  "warmRequests": 2,
+  "originReads": 1,
+  "decodedBytes": 80227,
+  "browserUsed": false
+}

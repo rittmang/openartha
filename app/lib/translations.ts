@@ -1,7 +1,7 @@
-import arnoldTranslation from '@/corpus/gita-translations/edwin-arnold/translation.json';
+import summaries from '@/corpus/publication/translations.json';
 
-export type TranslationCorpus = typeof arnoldTranslation;
-export const translations: TranslationCorpus[] = [arnoldTranslation];
+export type TranslationCorpus = (typeof summaries)[number];
+export const translations: TranslationCorpus[] = summaries;
 export const translationAuthors = translations.map((translation) => ({
   id: translation.id,
   sourceKey: translation.source.id,
@@ -15,19 +15,10 @@ export const translationAuthors = translations.map((translation) => ({
   corpusVersion: translation.corpusVersion,
 }));
 
-export const readingMetadataById = new Map(translations.flatMap((translation) => translation.verses.map((record) => {
-  const { id, canonicalRef, editionId, checksum, corpusVersion, alignmentStatus, sourceCommit, sourceChecksum, alignment, firstReview } = record;
-  return [id, { id, canonicalRef, editionId, checksum, corpusVersion, alignmentStatus, sourceCommit, sourceChecksum, alignment, firstReview }] as const;
-})));
-
 export function translationSummary(translation: TranslationCorpus) {
-  const { chapters, notes, verses, paratext, ...metadata } = translation;
+  const metadata = translation;
   return {
     ...metadata,
-    chapterCount: chapters.length,
-    translatorNoteCount: notes.length,
-    canonicalPassages: verses.length,
-    paratextCount: paratext.length,
     route: `/gita/commentaries/${translation.id}`,
     apiRoot: `/api/v2/commentaries/authors/${translation.id}`,
     downloadUrl: `/data/${translation.corpusVersion}/translation.json`,

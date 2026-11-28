@@ -1,0 +1,143 @@
+{
+  "status": "passed",
+  "release": "release_9d563cafda69cc40c094a17f7ff5665522266d3edc669748af4b2852f267b752",
+  "removedWorkIds": [
+    "hebrew-bible",
+    "ashtavakragita"
+  ],
+  "oldGitaReleaseWorksUnchanged": true,
+  "requests": [
+    {
+      "path": "/api/v3/works",
+      "status": 200,
+      "bytes": 12899,
+      "sha256": "773ef74753592455040890129db8998acc2103020a58ea088e4a2116ee5b60fe"
+    },
+    {
+      "path": "/api/v3/works/hebrew-bible",
+      "status": 404,
+      "bytes": 308,
+      "sha256": "0b855fc70494c53b5deb444f23a33200788ff2dd09bc59686144d4ea52e90745"
+    },
+    {
+      "path": "/api/v3/works/hebrew-bible/versions",
+      "status": 404,
+      "bytes": 317,
+      "sha256": "0505bbf9e0eb6608b2195c912aa6ae97da318f73feef1aee0ba83c7b7152923f"
+    },
+    {
+      "path": "/api/v3/works/hebrew-bible/reference-systems",
+      "status": 404,
+      "bytes": 326,
+      "sha256": "7f0d2608c6d8053f6c3e47494e1b8037fed656312885d27c1cee1d23a901e806"
+    },
+    {
+      "path": "/api/v3/works/ashtavakragita",
+      "status": 404,
+      "bytes": 310,
+      "sha256": "5ea4eacff8aca05fae5ba732b473f733d861ffd7b6cfbbb5c67a2e514f5aff8e"
+    },
+    {
+      "path": "/api/v3/works/ashtavakragita/versions",
+      "status": 404,
+      "bytes": 319,
+      "sha256": "44aea604a3cdc1e5091106bc8e342fdef96857caaf540e4eae7ab9e0a11ee692"
+    },
+    {
+      "path": "/api/v3/works/ashtavakragita/reference-systems",
+      "status": 404,
+      "bytes": 328,
+      "sha256": "8adbd7576dfecce6743bfa270c16d8420188bec3e3d1737f113fa5f4b77595bc"
+    },
+    {
+      "path": "/api/v3/works/hebrew-bible?release=release_9d563cafda69cc40c094a17f7ff5665522266d3edc669748af4b2852f267b752",
+      "status": 404,
+      "bytes": 308,
+      "sha256": "0b855fc70494c53b5deb444f23a33200788ff2dd09bc59686144d4ea52e90745"
+    },
+    {
+      "path": "/api/v3/works/hebrew-bible/versions?release=release_9d563cafda69cc40c094a17f7ff5665522266d3edc669748af4b2852f267b752",
+      "status": 404,
+      "bytes": 317,
+      "sha256": "0505bbf9e0eb6608b2195c912aa6ae97da318f73feef1aee0ba83c7b7152923f"
+    },
+    {
+      "path": "/api/v3/works/hebrew-bible/reference-systems?release=release_9d563cafda69cc40c094a17f7ff5665522266d3edc669748af4b2852f267b752",
+      "status": 404,
+      "bytes": 326,
+      "sha256": "7f0d2608c6d8053f6c3e47494e1b8037fed656312885d27c1cee1d23a901e806"
+    },
+    {
+      "path": "/api/v3/works/ashtavakragita?release=release_9d563cafda69cc40c094a17f7ff5665522266d3edc669748af4b2852f267b752",
+      "status": 404,
+      "bytes": 310,
+      "sha256": "5ea4eacff8aca05fae5ba732b473f733d861ffd7b6cfbbb5c67a2e514f5aff8e"
+    },
+    {
+      "path": "/api/v3/works/ashtavakragita/versions?release=release_9d563cafda69cc40c094a17f7ff5665522266d3edc669748af4b2852f267b752",
+      "status": 404,
+      "bytes": 319,
+      "sha256": "44aea604a3cdc1e5091106bc8e342fdef96857caaf540e4eae7ab9e0a11ee692"
+    },
+    {
+      "path": "/api/v3/works/ashtavakragita/reference-systems?release=release_9d563cafda69cc40c094a17f7ff5665522266d3edc669748af4b2852f267b752",
+      "status": 404,
+      "bytes": 328,
+      "sha256": "8adbd7576dfecce6743bfa270c16d8420188bec3e3d1737f113fa5f4b77595bc"
+    },
+    {
+      "path": "/api/v3/works/hebrew-bible?release=release_c011b22330af97a6d9b1489612a5a14f974dbd28abb6558062a58c3d950f6d28",
+      "status": 404,
+      "bytes": 308,
+      "sha256": "c72b071fa5569d6e4be0a80141d680562f2617e510c9d2445f36ea0da7c4ddd1"
+    },
+    {
+      "path": "/api/v3/works/hebrew-bible/versions?release=release_c011b22330af97a6d9b1489612a5a14f974dbd28abb6558062a58c3d950f6d28",
+      "status": 404,
+      "bytes": 317,
+      "sha256": "5c1c7eaf0ceb06517ee43c03c9271f2ae4183ec15b0e3d97d7c36b817838c5cd"
+    },
+    {
+      "path": "/api/v3/works/hebrew-bible/reference-systems?release=release_c011b22330af97a6d9b1489612a5a14f974dbd28abb6558062a58c3d950f6d28",
+      "status": 404,
+      "bytes": 326,
+      "sha256": "8efa066bea2e37ba25c51d112fee68d2c3ed632ba59bc420ee90fc866e236b50"
+    },
+    {
+      "path": "/api/v3/works/ashtavakragita?release=release_c011b22330af97a6d9b1489612a5a14f974dbd28abb6558062a58c3d950f6d28",
+      "status": 404,
+      "bytes": 310,
+      "sha256": "8f8a4ea1d5433a6b2d11ef1fa87482504faf96e398e01b223495af45cbe29197"
+    },
+    {
+      "path": "/api/v3/works/ashtavakragita/versions?release=release_c011b22330af97a6d9b1489612a5a14f974dbd28abb6558062a58c3d950f6d28",
+      "status": 404,
+      "bytes": 319,
+      "sha256": "1b2f7762e747adab82262e71071c5154f445a8913fc8900754e5d8163e587fa8"
+    },
+    {
+      "path": "/api/v3/works/ashtavakragita/reference-systems?release=release_c011b22330af97a6d9b1489612a5a14f974dbd28abb6558062a58c3d950f6d28",
+      "status": 404,
+      "bytes": 328,
+      "sha256": "d0f23a618280c29fe18b653662a41954c3572fadbca0a00a0a232fbaa8160e6b"
+    },
+    {
+      "path": "/api/v3/works/bible/versions/bible-web-usfx/passages?path=%5B%22RUT%22%2C%221%22%2C%221%22%5D",
+      "status": 200,
+      "bytes": 4091,
+      "sha256": "5c974dd51a7bfe7aff83a58df8bffd0a88dc6529d63eeda5d062b270b69b0fec"
+    },
+    {
+      "path": "/api/v3/works/quran/versions/quran-tanzil-uthmani/passages?path=%5B%221%22%2C%221%22%5D",
+      "status": 200,
+      "bytes": 4888,
+      "sha256": "ff0851765cde59bab6bce6e57c611d1cd703637301e94337c439607ca6a78237"
+    },
+    {
+      "path": "/api/v3/works/gita/versions/gita-devanagari/passages?path=%5B%221%22%2C%221%22%5D",
+      "status": 200,
+      "bytes": 4071,
+      "sha256": "fc79e7d8c42b3f0623236f5267391f98968aa58c7f8327a285eae09dbaa3cba8"
+    }
+  ]
+}

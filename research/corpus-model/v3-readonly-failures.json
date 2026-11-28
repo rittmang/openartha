@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "readOnly": true,
+  "isolation": "repeatable read",
+  "selectOnlyRole": true,
+  "unrelatedSentinelUnchanged": true,
+  "rejectedWritePersisted": false,
+  "results": [
+    {
+      "name": "connection-refused",
+      "status": 503,
+      "code": "CORPUS_UNAVAILABLE",
+      "milliseconds": 17
+    },
+    {
+      "name": "SQL-timeout",
+      "status": 503,
+      "code": "CORPUS_UNAVAILABLE",
+      "milliseconds": 4012
+    },
+    {
+      "name": "missing-revision",
+      "status": 503,
+      "code": "CORPUS_INTEGRITY",
+      "milliseconds": 9
+    }
+  ],
+  "remoteDatabaseAccessed": false
+}

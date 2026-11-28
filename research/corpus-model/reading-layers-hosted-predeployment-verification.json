@@ -1,0 +1,132 @@
+{
+  "status": "passed",
+  "phase": "before-worker-deployment",
+  "readOnly": true,
+  "browserUsed": false,
+  "release": "release_9d563cafda69cc40c094a17f7ff5665522266d3edc669748af4b2852f267b752",
+  "targetFingerprint": "4935a4a8d6b2eb69e5ff04886c148c6f49759a758504e741397f79a72c6f0d4b",
+  "cases": [
+    {
+      "work": "bible",
+      "path": [
+        "GEN",
+        "1",
+        "1"
+      ],
+      "original": "he",
+      "roman": true,
+      "english": true,
+      "interpretations": 3
+    },
+    {
+      "work": "bible",
+      "path": [
+        "GEN",
+        "31",
+        "47"
+      ],
+      "original": "he",
+      "roman": true,
+      "english": true,
+      "interpretations": 3
+    },
+    {
+      "work": "bible",
+      "path": [
+        "MAT",
+        "6",
+        "13"
+      ],
+      "original": "grc",
+      "roman": true,
+      "english": true,
+      "interpretations": 3
+    },
+    {
+      "work": "bible",
+      "path": [
+        "JHN",
+        "5",
+        "4"
+      ],
+      "original": "grc",
+      "roman": true,
+      "english": true,
+      "interpretations": 3
+    },
+    {
+      "work": "bible",
+      "path": [
+        "NEH",
+        "7",
+        "68"
+      ],
+      "original": "la",
+      "roman": true,
+      "english": true,
+      "interpretations": 3
+    },
+    {
+      "work": "bible",
+      "path": [
+        "2ES",
+        "7",
+        "36"
+      ],
+      "original": "la",
+      "roman": true,
+      "english": true,
+      "interpretations": 2
+    },
+    {
+      "work": "bible",
+      "path": [
+        "PSA",
+        "3",
+        "1"
+      ],
+      "original": "he",
+      "roman": true,
+      "english": true,
+      "interpretations": 3
+    },
+    {
+      "work": "quran",
+      "path": [
+        "1",
+        "1"
+      ],
+      "original": "ar",
+      "roman": true,
+      "english": true,
+      "interpretations": 4
+    },
+    {
+      "work": "quran",
+      "path": [
+        "2",
+        "255"
+      ],
+      "original": "ar",
+      "roman": true,
+      "english": true,
+      "interpretations": 5
+    },
+    {
+      "work": "bible",
+      "path": [
+        "GEN",
+        "1"
+      ],
+      "cards": 31
+    },
+    {
+      "work": "quran",
+      "path": [
+        "2"
+      ],
+      "cards": 51
+    }
+  ],
+  "gitaApi": true
+}

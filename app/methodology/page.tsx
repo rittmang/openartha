@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-
 export const metadata: Metadata = {
   title: 'How OpenArtha checks each text',
   description: 'See how OpenArtha structures, aligns, validates, versions, and reviews primary texts while keeping uncertainty visible.',

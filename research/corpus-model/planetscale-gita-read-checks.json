@@ -1,0 +1,58 @@
+{
+  "status": "passed",
+  "outsideCatalogSha256": "4dff368b1a64d4028d5d5efcca3d36bf37c95e866d47c8958367a00f86ad06f7",
+  "outsideCatalogUnchangedSinceBeforeConsole": true,
+  "outsideCatalogObjectCount": 57,
+  "examples": {
+    "passage": {
+      "sourceKey": "gita.1.1",
+      "nextSourceKey": "gita.1.2"
+    },
+    "relatedReadings": {
+      "count": 31,
+      "examples": [
+        {
+          "edition_id": "abhinavagupta-et-gita-commentaries-0.2.1",
+          "predicate": "translation_of",
+          "source_key": "abhinavagupta-et:source:1.1",
+          "kind": "text"
+        },
+        {
+          "edition_id": "abhinavagupta-sc-gita-commentaries-0.2.1",
+          "predicate": "commentary_on",
+          "source_key": "abhinavagupta-sc:source:1.1",
+          "kind": "text"
+        },
+        {
+          "edition_id": "anandagiri-sc-gita-commentaries-0.2.1",
+          "predicate": "commentary_on",
+          "source_key": "anandagiri-sc:source:1.1",
+          "kind": "text"
+        },
+        {
+          "edition_id": "dhanapati-sc-gita-commentaries-0.2.1",
+          "predicate": "commentary_on",
+          "source_key": "dhanapati-sc:source:1.1",
+          "kind": "text"
+        },
+        {
+          "edition_id": "edwin-arnold-et-gita-edwin-arnold-1.0.0",
+          "predicate": "translation_of",
+          "source_key": "edwin-arnold-et:gita.1.1",
+          "kind": "text"
+        }
+      ]
+    },
+    "arnoldExplicitOmissions": 16
+  },
+  "revisions": {
+    "total": 110,
+    "currentReadingEditions": 33
+  },
+  "tlsMode": "verify-full",
+  "appCutover": false,
+  "d1Accessed": false,
+  "limits": [
+    "Outside-schema checks cover catalogue structure, ownership and ACLs, not live Unspammed row contents."
+  ]
+}

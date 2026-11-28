@@ -1,0 +1,390 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "date": "2026-11-15",
+  "artifactSha256": "1d1c05a43a0940fa84fb89c01d732cc1949cc0a3a97a024050ac5fa5127f6e18",
+  "scope": "Second independent source-to-WEB semantic review of 59 new adjacent boundary repairs; independently reparsed source ZIP compared to every 5,582 LXX reading range; source conservation and overlap audit.",
+  "reviewedBoundaryShifts": [
+    {
+      "previous": "JDT/1/1",
+      "following": "JDT/1/2",
+      "sourceReference": "JDT/1/2",
+      "splitAnchor": "καὶ ᾠκοδόμησεν"
+    },
+    {
+      "previous": "JDT/1/9",
+      "following": "JDT/1/10",
+      "sourceReference": "JDT/1/10",
+      "splitAnchor": "ἕως τοῦ ἐλθεῖν"
+    },
+    {
+      "previous": "ESG/9/7",
+      "following": "ESG/9/8",
+      "sourceReference": "ESG/9/7",
+      "splitAnchor": "καὶ Φαραδαθὰ"
+    },
+    {
+      "previous": "ESG/9/10",
+      "following": "ESG/9/11",
+      "sourceReference": "ESG/9/11",
+      "splitAnchor": "ἐπεδόθη"
+    },
+    {
+      "previous": "TOB/1/16",
+      "following": "TOB/1/17",
+      "sourceReference": "TOB/1/17",
+      "splitAnchor": "καὶ ἱμάτια τοῖς γυμνοῖς"
+    },
+    {
+      "previous": "TOB/2/11",
+      "following": "TOB/2/12",
+      "sourceReference": "TOB/2/11",
+      "splitAnchor": "καὶ ἀπέστελλε"
+    },
+    {
+      "previous": "TOB/3/1",
+      "following": "TOB/3/2",
+      "sourceReference": "TOB/3/1",
+      "splitAnchor": "Δίκαιος εἶ Κύριε"
+    },
+    {
+      "previous": "TOB/6/16",
+      "following": "TOB/6/17",
+      "sourceReference": "TOB/6/17",
+      "splitAnchor": "καὶ ὀσφρανθήσεται"
+    },
+    {
+      "previous": "TOB/6/17",
+      "following": "TOB/7/1",
+      "sourceReference": "TOB/6/17",
+      "splitAnchor": "καὶ ἦλθεν εἰς Ἐκβάτανα"
+    },
+    {
+      "previous": "TOB/7/9",
+      "following": "TOB/7/10",
+      "sourceReference": "TOB/7/10",
+      "splitAnchor": "σοὶ γὰρ καθήκει"
+    },
+    {
+      "previous": "TOB/8/8",
+      "following": "TOB/8/9",
+      "sourceReference": "TOB/8/9",
+      "splitAnchor": "καὶ ἀναστὰς Ῥαγουὴλ"
+    },
+    {
+      "previous": "TOB/14/1",
+      "following": "TOB/14/2",
+      "sourceReference": "TOB/14/1",
+      "splitAnchor": "Καὶ ἦν ἐτῶν"
+    },
+    {
+      "previous": "WIS/2/21",
+      "following": "WIS/2/22",
+      "sourceReference": "WIS/2/21",
+      "splitAnchor": "καὶ οὐκ ἔγνωσαν μυστήρια"
+    },
+    {
+      "previous": "WIS/3/2",
+      "following": "WIS/3/3",
+      "sourceReference": "WIS/3/3",
+      "splitAnchor": "καὶ ἡ ἀφʼ ἡμῶν"
+    },
+    {
+      "previous": "WIS/10/13",
+      "following": "WIS/10/14",
+      "sourceReference": "WIS/10/14",
+      "splitAnchor": "καὶ ἐν δεσμοῖς"
+    },
+    {
+      "previous": "WIS/14/16",
+      "following": "WIS/14/17",
+      "sourceReference": "WIS/14/17",
+      "splitAnchor": "οὓς ἐν ὄψει"
+    },
+    {
+      "previous": "WIS/17/18",
+      "following": "WIS/17/19",
+      "sourceReference": "WIS/17/18",
+      "splitAnchor": "ἢ κτύπος"
+    },
+    {
+      "previous": "WIS/18/15",
+      "following": "WIS/18/16",
+      "sourceReference": "WIS/18/15",
+      "splitAnchor": "ξίφος ὀξὺ"
+    },
+    {
+      "previous": "SIR/34/16",
+      "following": "SIR/34/17",
+      "sourceReference": "SIR/31/16",
+      "splitAnchor": "ἀνυψῶν ψυχὴν"
+    },
+    {
+      "previous": "SIR/36/6",
+      "following": "SIR/36/7",
+      "sourceReference": "SIR/33/7",
+      "splitAnchor": "ἔγειρον θυμὸν"
+    },
+    {
+      "previous": "SIR/38/34",
+      "following": "SIR/39/1",
+      "sourceReference": "SIR/38/34",
+      "splitAnchor": "Πλὴν τοῦ ἐπιδόντος"
+    },
+    {
+      "previous": "SIR/41/18",
+      "following": "SIR/41/19",
+      "sourceReference": "SIR/41/18",
+      "splitAnchor": "καὶ ἀπὸ τόπου"
+    },
+    {
+      "previous": "BEL/1/20",
+      "following": "BEL/1/21",
+      "sourceReference": "BEL/1/20",
+      "splitAnchor": "συνέλαβε τοὺς ἱερεῖς"
+    },
+    {
+      "previous": "1MA/8/11",
+      "following": "1MA/8/12",
+      "sourceReference": "1MA/8/11",
+      "splitAnchor": "μετὰ δὲ τῶν φίλων"
+    },
+    {
+      "previous": "1MA/9/12",
+      "following": "1MA/9/13",
+      "sourceReference": "1MA/9/12",
+      "splitAnchor": "Καὶ ἐσάλπισαν οἱ παρὰ Ἰούδα"
+    },
+    {
+      "previous": "1MA/9/66",
+      "following": "1MA/9/67",
+      "sourceReference": "1MA/9/66",
+      "splitAnchor": "καὶ ἐξήρξατο τύπτειν"
+    },
+    {
+      "previous": "1MA/10/75",
+      "following": "1MA/10/76",
+      "sourceReference": "1MA/10/75",
+      "splitAnchor": "καὶ ἐπολέμησαν αὐτήν"
+    },
+    {
+      "previous": "2MA/4/27",
+      "following": "2MA/4/28",
+      "sourceReference": "2MA/4/28",
+      "splitAnchor": "πρὸς τοῦτον"
+    },
+    {
+      "previous": "2MA/7/8",
+      "following": "2MA/7/9",
+      "sourceReference": "2MA/7/9",
+      "splitAnchor": "Ἐν ἐσχάτῇ"
+    },
+    {
+      "previous": "2MA/13/7",
+      "following": "2MA/13/8",
+      "sourceReference": "2MA/13/8",
+      "splitAnchor": "Ἐπεὶ γὰρ"
+    },
+    {
+      "previous": "1ES/1/10",
+      "following": "1ES/1/11",
+      "sourceReference": "1ES/1/11",
+      "splitAnchor": "καὶ κατὰ τὰς μεριδαρχίας"
+    },
+    {
+      "previous": "1ES/1/12",
+      "following": "1ES/1/13",
+      "sourceReference": "1ES/1/12",
+      "splitAnchor": "καὶ ἀπήνεγκαν"
+    },
+    {
+      "previous": "1ES/1/51",
+      "following": "1ES/1/52",
+      "sourceReference": "1ES/1/52",
+      "splitAnchor": "ἕως οὗ"
+    },
+    {
+      "previous": "1ES/3/17",
+      "following": "1ES/3/18",
+      "sourceReference": "1ES/3/18",
+      "splitAnchor": "καὶ ἔφη οὕτως"
+    },
+    {
+      "previous": "1ES/3/18",
+      "following": "1ES/3/19",
+      "sourceReference": "1ES/3/19",
+      "splitAnchor": "τὴν διάνοιαν τοῦ τε βασιλέως"
+    },
+    {
+      "previous": "1ES/5/59",
+      "following": "1ES/5/60",
+      "sourceReference": "1ES/5/60",
+      "splitAnchor": "ὑμνοῦντες"
+    },
+    {
+      "previous": "1ES/6/7",
+      "following": "1ES/6/8",
+      "sourceReference": "1ES/6/7",
+      "splitAnchor": "βασιλεῖ Δαρείῳ χαίρειν"
+    },
+    {
+      "previous": "1ES/6/8",
+      "following": "1ES/6/9",
+      "sourceReference": "1ES/6/8",
+      "splitAnchor": "οἰκοδομοῦντας οἶκον"
+    },
+    {
+      "previous": "1ES/8/19",
+      "following": "1ES/8/20",
+      "sourceReference": "1ES/8/19",
+      "splitAnchor": "ἕως ἀργυρίου ταλάντων"
+    },
+    {
+      "previous": "1ES/8/43",
+      "following": "1ES/8/44",
+      "sourceReference": "1ES/8/43",
+      "splitAnchor": "καὶ Ἀλναθὰν"
+    },
+    {
+      "previous": "MAN/1/7",
+      "following": "MAN/1/8",
+      "sourceReference": "MAN/1/7",
+      "splitAnchor": "Σὺ, Κύριε,"
+    },
+    {
+      "previous": "MAN/1/11",
+      "following": "MAN/1/12",
+      "sourceReference": "MAN/1/11",
+      "splitAnchor": "ἡμάρτηκα,"
+    },
+    {
+      "previous": "MAN/1/12",
+      "following": "MAN/1/13",
+      "sourceReference": "MAN/1/12",
+      "splitAnchor": "Ἀλλʼ αἰτοῦμαι"
+    },
+    {
+      "previous": "3MA/1/9",
+      "following": "3MA/1/10",
+      "sourceReference": "3MA/1/9",
+      "splitAnchor": "καὶ τῇ σπουδαιότητι"
+    },
+    {
+      "previous": "3MA/4/13",
+      "following": "3MA/4/14",
+      "sourceReference": "3MA/4/13",
+      "splitAnchor": "Ἀπογραφῆναι δὲ"
+    },
+    {
+      "previous": "3MA/4/17",
+      "following": "3MA/4/18",
+      "sourceReference": "3MA/4/17",
+      "splitAnchor": "καί περ ὄντων"
+    },
+    {
+      "previous": "4MA/3/17",
+      "following": "4MA/3/18",
+      "sourceReference": "4MA/3/17",
+      "splitAnchor": "καὶ τὰς τῶν σωμάτων"
+    },
+    {
+      "previous": "4MA/4/16",
+      "following": "4MA/4/17",
+      "sourceReference": "4MA/4/17",
+      "splitAnchor": "συνθέμενον δώσειν"
+    },
+    {
+      "previous": "4MA/5/1",
+      "following": "4MA/5/2",
+      "sourceReference": "4MA/5/2",
+      "splitAnchor": "παρεκέλευεν"
+    },
+    {
+      "previous": "4MA/5/10",
+      "following": "4MA/5/11",
+      "sourceReference": "4MA/5/10",
+      "splitAnchor": "οὐκ ἐξυπνώσεις"
+    },
+    {
+      "previous": "4MA/6/12",
+      "following": "4MA/6/13",
+      "sourceReference": "4MA/6/12",
+      "splitAnchor": "τὰ δὲ ἐν συμπαθείᾳ"
+    },
+    {
+      "previous": "4MA/6/20",
+      "following": "4MA/6/21",
+      "sourceReference": "4MA/6/21",
+      "splitAnchor": "καὶ ὑπὸ μὲν τοῦ τυράννου"
+    },
+    {
+      "previous": "4MA/6/26",
+      "following": "4MA/6/27",
+      "sourceReference": "4MA/6/26",
+      "splitAnchor": "σὺ οἶσθα, Θεὲ,"
+    },
+    {
+      "previous": "4MA/8/12",
+      "following": "4MA/8/13",
+      "sourceReference": "4MA/8/12",
+      "splitAnchor": "μειράκια φοβήθητε"
+    },
+    {
+      "previous": "4MA/10/9",
+      "following": "4MA/10/10",
+      "sourceReference": "4MA/10/10",
+      "splitAnchor": "ἡμεῖς μὲν"
+    },
+    {
+      "previous": "4MA/11/11",
+      "following": "4MA/11/12",
+      "sourceReference": "4MA/11/11",
+      "splitAnchor": "καλὰς,"
+    },
+    {
+      "previous": "4MA/12/2",
+      "following": "4MA/12/3",
+      "sourceReference": "4MA/12/2",
+      "splitAnchor": "ὁρῶν ἤση"
+    },
+    {
+      "previous": "4MA/16/11",
+      "following": "4MA/16/12",
+      "sourceReference": "4MA/16/12",
+      "splitAnchor": "Οὐδʼ ἵνα"
+    },
+    {
+      "previous": "4MA/17/13",
+      "following": "4MA/17/14",
+      "sourceReference": "4MA/17/14",
+      "splitAnchor": "ὁ τύραννος"
+    }
+  ],
+  "reviewedSupplementalMappings": [
+    "SIR/20/2 joins source20/2+20/3",
+    "BAR/4/17–20 repartitions source17–20 without duplicate assignment"
+  ],
+  "verifiedGreekReadingBodies": 5582,
+  "sourceRangeProjectionFailures": 0,
+  "overlappingSourceNonspaceCharacters": 0,
+  "unassignedPartsOfUsedVerses": [
+    {
+      "reference": "SIR/30/13b",
+      "unassignedSourceText": "ΠΕΡΙ ʼΥΓΙΕΙΑΣ."
+    }
+  ],
+  "parentheticalPlacementException": {
+    "reference": "4MA/11/12",
+    "detail": "The source embeds reporting verb ἔλεγεν inside the Greek quotation. WEB places he said at the end of verse 11. Source order is retained and the exact difference explicitly documented in the reading note."
+  },
+  "independentTests": {
+    "command": "python3 -m unittest discover -s scripts/reading-layers -p test_bible_lxx_independent.py -v",
+    "passed": 12
+  },
+  "limitations": [
+    "Semantic review checks the 59 specified repaired boundaries plus Baruch/Sirach exceptions, not professional linguistic certification of all 17 books.",
+    "Genuine edition differences, source omissions, included section titles and parenthetical Greek word placement remain explicitly attributed; no reconstruction or exact word-for-word WEB identity is asserted."
+  ],
+  "browserUsed": false,
+  "databaseWrites": false
+}

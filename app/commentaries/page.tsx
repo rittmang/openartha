@@ -1,7 +1,6 @@
 import type { Metadata } from 'next';
 import { commentaryAuthors, commentaryFieldLabels, commentarySource, publicCommentaryWitnessCount } from '@/app/lib/commentaries';
 import { StatusPill } from '@/components/status-pill';
-
 export const metadata: Metadata = {
   title: 'Translations and commentaries on the Bhagavad Gita',
   description: `Compare ${publicCommentaryWitnessCount} supplied translations and commentaries from ${commentaryAuthors.length} authors across Sanskrit, English, and Hindi, aligned verse by verse.`,

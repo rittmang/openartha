@@ -1,0 +1,14 @@
+2026-11-14 17:08:56.483 PST [58408] LOG:  starting PostgreSQL 16.6 (Postgres.app) on aarch64-apple-darwin21.6.0, compiled by Apple clang version 14.0.0 (clang-1400.0.29.102), 64-bit
+2026-11-14 17:08:56.484 PST [58408] LOG:  listening on Unix socket "/var/folders/_k/hv47xgfn701_0hlph0p_r1s40000gn/T/oa-pg-n93omndo/.s.PGSQL.65431"
+2026-11-14 17:08:56.486 PST [58411] LOG:  database system was shut down at 2026-11-14 17:08:56 PST
+2026-11-14 17:08:56.488 PST [58408] LOG:  database system is ready to accept connections
+2026-11-14 17:08:56.971 PST [58426] ERROR:  missing data for column "ordinal"
+2026-11-14 17:08:56.971 PST [58426] CONTEXT:  COPY units, line 1: "not	a	valid	row"
+2026-11-14 17:08:56.971 PST [58426] STATEMENT:  COPY  openartha.units ( extras_json,id,kind,metadata_json,ordinal,revision_id,source_key,text,text_checksum ) FROM STDIN WITH (FORMAT text)
+2026-11-14 17:09:52.921 PST [58408] LOG:  received fast shutdown request
+2026-11-14 17:09:52.921 PST [58408] LOG:  aborting any active transactions
+2026-11-14 17:09:52.922 PST [58408] LOG:  background worker "logical replication launcher" (PID 58414) exited with exit code 1
+2026-11-14 17:09:52.923 PST [58409] LOG:  shutting down
+2026-11-14 17:09:52.923 PST [58409] LOG:  checkpoint starting: shutdown immediate
+2026-11-14 17:09:52.934 PST [58409] LOG:  checkpoint complete: wrote 40 buffers (0.5%); 0 WAL file(s) added, 0 removed, 21 recycled; write=0.002 s, sync=0.004 s, total=0.012 s; sync files=118, longest=0.001 s, average=0.001 s; distance=341518 kB, estimate=341518 kB; lsn=0/16293260, redo lsn=0/16293260
+2026-11-14 17:09:52.936 PST [58408] LOG:  database system is shut down

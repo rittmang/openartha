@@ -1,0 +1,70 @@
+{
+  "format": "openartha-batched-reading-import/1",
+  "status": "committed-and-verified",
+  "manifest": "reading-layers-a700bf362891e483384ec96e",
+  "manifestSha256": "25bb96d29bdea6b486f4fd04381161697a8e2c250cbaee53596dbeb20122c6d8",
+  "targetFingerprint": "4935a4a8d6b2eb69e5ff04886c148c6f49759a758504e741397f79a72c6f0d4b",
+  "localFixture": false,
+  "clientTLS": {
+    "encrypted": true,
+    "authorized": true,
+    "protocol": "TLSv1.3",
+    "cipher": "TLS_CHACHA20_POLY1305_SHA256",
+    "verificationMode": "verify-full"
+  },
+  "packageCounts": {
+    "revisions": 31,
+    "units": 154486,
+    "relations": 185718
+  },
+  "insertedCounts": {
+    "revisions": 0,
+    "units": 117880,
+    "relations": 185718
+  },
+  "verifiedBatches": 97,
+  "transactionScope": "one verified source batch; application release gated on final whole-package verification",
+  "sourceBytesPerBatch": 2097152,
+  "everyImportedFieldEqualBeforeEachCommit": true,
+  "previousCorpusUnchanged": true,
+  "retainedRows": [
+    {
+      "table": "works",
+      "count": 8,
+      "sha256": "d2ae5230e8123b311c12c851fe0d28c3f3e2686c2a95f5538bfa9635b3a7cc38"
+    },
+    {
+      "table": "revisions",
+      "count": 124,
+      "sha256": "afcfa61f8c07f6f634ef2c09e4171c2b221f9ecb7cbe4dc11a87280d8ea6af26"
+    },
+    {
+      "table": "units",
+      "count": 167162,
+      "sha256": "8d98aac1b51bd71780c757fafeec6fd7ac556fb7899d9a57ad5aed408ee47593"
+    },
+    {
+      "table": "reference_entries",
+      "count": 158282,
+      "sha256": "589305193c25de581036cdedd0cf86f7f80cdc17b9fdf2b26bf875af86ee9345"
+    },
+    {
+      "table": "realizations",
+      "count": 334306,
+      "sha256": "8dd40b616b6db404713b19b5e7fa7fa9da89b382181cf43cf0aa0c99c5d96683"
+    },
+    {
+      "table": "relations",
+      "count": 79352,
+      "sha256": "acae08eb26d08ef2706d5d63f74ae4e852dda9cc6b3e8e5b7ff53597291cdd5a"
+    }
+  ],
+  "schemaAndGrantsUnchanged": true,
+  "outsideCatalogUnchanged": true,
+  "databaseBytesBefore": 762926783,
+  "explicitStorageBudgetBytes": 2147483648,
+  "d1Accessed": false,
+  "unspammedMutated": false,
+  "billingChanged": false,
+  "seconds": 568.108
+}

@@ -1,0 +1,1778 @@
+{
+  "schemaVersion": 1,
+  "baseRelease": "release_9d563cafda69cc40c094a17f7ff5665522266d3edc669748af4b2852f267b752",
+  "works": {
+    "bible": {
+      "sources": [
+        {
+          "id": "oshb-wlc",
+          "title": "Open Scriptures Hebrew Bible / Westminster Leningrad Codex — ketiv",
+          "author": "Open Scriptures Hebrew Bible; Westminster Leningrad Codex",
+          "language": "he",
+          "kind": "original",
+          "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc",
+          "rights": "WLC text public domain. OSHB annotations CC BY 4.0. Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb.",
+          "rightsUrl": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/LICENSE.md",
+          "sha256": "d3f9b90323fa81f221884d0b55c50e97fdd9538d59be558307c5962e650785b2",
+          "review": "Source-backed machine alignment; human review pending.",
+          "notices": [
+            "The Hebrew/Aramaic companion is the OSHB/WLC ketiv textual witness, not a reconstruction of a unique original. Cantillation, pointing, source morpheme slashes and section markers are retained; explicitly attributed qere variants are supplied separately. English-to-Masoretic references require agreement with pinned SIL and OSHB mappings; partial or disputed boundaries are withheld.",
+            "Source SHA-256 identifies the ordered SHA-256 inventory of the 39 book XML files plus VerseMap.xml; individual bytes and hashes are pinned in bible-sources.lock.json."
+          ],
+          "revisionId": "rev_9c6a1ead7d9508514fb28e58a3ae0417405a1fd2a610cc8319d6d9208da76e56",
+          "checksum": "9c6a1ead7d9508514fb28e58a3ae0417405a1fd2a610cc8319d6d9208da76e56",
+          "recordCount": 23127
+        },
+        {
+          "id": "oshb-wlc-roman",
+          "title": "Hebrew / Aramaic — graphemic Roman reading aid",
+          "author": "OpenArtha deterministic transliteration from OSHB/WLC",
+          "language": "he-Latn",
+          "kind": "transliteration",
+          "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc",
+          "rights": "WLC text public domain. OSHB annotations CC BY 4.0. Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb.",
+          "rightsUrl": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/LICENSE.md",
+          "sha256": "8dc4a31350713f37f50a55cc59e08092455047abe6b67ef32ca5df545cf07571",
+          "review": "Source-backed machine alignment; human review pending.",
+          "notices": [
+            "Automatically generated graphemic Roman reading aid, not a phonetic transcription, recitation guide or human-reviewed pronunciation. Hebrew cantillation and morpheme slashes are omitted only in this derived aid; the source remains unchanged. YHWH preserves the divine name without claiming a pronunciation. Consonants and written vowels do not resolve silent sheva or all reading traditions.",
+            "The Hebrew/Aramaic companion is the OSHB/WLC ketiv textual witness, not a reconstruction of a unique original. Cantillation, pointing, source morpheme slashes and section markers are retained; explicitly attributed qere variants are supplied separately. English-to-Masoretic references require agreement with pinned SIL and OSHB mappings; partial or disputed boundaries are withheld."
+          ],
+          "revisionId": "rev_f5fcbb6d90007602eb6d8210ddea6c9afbbed0afe4876ce9d5ad4d1b47e9d875",
+          "checksum": "f5fcbb6d90007602eb6d8210ddea6c9afbbed0afe4876ce9d5ad4d1b47e9d875",
+          "recordCount": 23127
+        },
+        {
+          "id": "oshb-wlc-qere",
+          "title": "Open Scriptures Hebrew Bible / WLC — qere (read) witness",
+          "author": "Open Scriptures Hebrew Bible; Westminster Leningrad Codex",
+          "language": "he",
+          "kind": "original",
+          "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc",
+          "rights": "WLC text public domain. OSHB annotations CC BY 4.0. Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb.",
+          "rightsUrl": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/LICENSE.md",
+          "sha256": "d3f9b90323fa81f221884d0b55c50e97fdd9538d59be558307c5962e650785b2",
+          "review": "Source-backed machine alignment; human review pending.",
+          "notices": [
+            "A separately attributed OSHB/WLC qere (read) witness: only the source XML x-qere readings replace their associated catchWord, or insert a source word where no catchWord is given. Empty qere readings omit the indicated written word. The unchanged ketiv (written) witness remains available. Pointing and vowels come only from the source; no vowels are reconstructed. Projection uses the same declared word spacing as the ketiv witness, retaining source punctuation and morpheme slashes.",
+            "The Hebrew/Aramaic companion is the OSHB/WLC ketiv textual witness, not a reconstruction of a unique original. Cantillation, pointing, source morpheme slashes and section markers are retained; explicitly attributed qere variants are supplied separately. English-to-Masoretic references require agreement with pinned SIL and OSHB mappings; partial or disputed boundaries are withheld.",
+            "Source SHA-256 identifies the ordered SHA-256 inventory of the 39 book XML files plus VerseMap.xml; individual bytes and hashes are pinned in bible-sources.lock.json."
+          ],
+          "revisionId": "rev_e225c29b3a0238f3c7dba3ab785ffac337aa62e8c4327380bf15097d679920bc",
+          "checksum": "e225c29b3a0238f3c7dba3ab785ffac337aa62e8c4327380bf15097d679920bc",
+          "recordCount": 1106
+        },
+        {
+          "id": "oshb-wlc-qere-roman",
+          "title": "Hebrew / Aramaic qere — graphemic Roman reading aid",
+          "author": "OpenArtha deterministic transliteration from OSHB/WLC",
+          "language": "he-Latn",
+          "kind": "transliteration",
+          "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc",
+          "rights": "WLC text public domain. OSHB annotations CC BY 4.0. Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb.",
+          "rightsUrl": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/LICENSE.md",
+          "sha256": "8dc4a31350713f37f50a55cc59e08092455047abe6b67ef32ca5df545cf07571",
+          "review": "Source-backed machine alignment; human review pending.",
+          "notices": [
+            "Automatically generated graphemic Roman reading aid, not a phonetic transcription, recitation guide or human-reviewed pronunciation. Hebrew cantillation and morpheme slashes are omitted only in this derived aid; the source remains unchanged. YHWH preserves the divine name without claiming a pronunciation. Consonants and written vowels do not resolve silent sheva or all reading traditions.",
+            "A separately attributed OSHB/WLC qere (read) witness: only the source XML x-qere readings replace their associated catchWord, or insert a source word where no catchWord is given. Empty qere readings omit the indicated written word. The unchanged ketiv (written) witness remains available. Pointing and vowels come only from the source; no vowels are reconstructed. Projection uses the same declared word spacing as the ketiv witness, retaining source punctuation and morpheme slashes.",
+            "The Hebrew/Aramaic companion is the OSHB/WLC ketiv textual witness, not a reconstruction of a unique original. Cantillation, pointing, source morpheme slashes and section markers are retained; explicitly attributed qere variants are supplied separately. English-to-Masoretic references require agreement with pinned SIL and OSHB mappings; partial or disputed boundaries are withheld."
+          ],
+          "revisionId": "rev_393237597a5b8fac00aa7c0265c00f0b6d8db5fb16abf03b782db4b283712da5",
+          "checksum": "393237597a5b8fac00aa7c0265c00f0b6d8db5fb16abf03b782db4b283712da5",
+          "recordCount": 1106
+        },
+        {
+          "id": "sblgnt-2010",
+          "title": "SBL Greek New Testament",
+          "author": "Michael W. Holmes, general editor; Society of Biblical Literature and Logos Bible Software",
+          "language": "grc",
+          "kind": "original",
+          "url": "https://github.com/LogosBible/SBLGNT/tree/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/xml",
+          "rights": "Copyright 2010 Society of Biblical Literature and Logos Bible Software. Creative Commons Attribution 4.0 International (CC BY 4.0).",
+          "rightsUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sha256": "8bf3187330c0b5feb8637ba3df7b38f952e5439b4a4317b962ff7812926187e5",
+          "review": "Source-backed machine alignment; human review pending.",
+          "notices": [
+            "The SBL Greek New Testament (Michael W. Holmes, general editor) is a separate critically edited Greek witness. Copyright 2010 Society of Biblical Literature and Logos Bible Software; CC BY 4.0. It is not the exact source edition underlying WEB; parallel references do not claim an exact translation relationship. Source apparatus markers are retained; verse text is projected from XML words, prefixes and punctuation with declared spaces.",
+            "Source SHA-256 identifies the ordered SHA-256 inventory of the 27 book XML files; individual bytes and hashes are pinned in bible-sources.lock.json."
+          ],
+          "revisionId": "rev_7360eed166c3bb810e929303782eae04c0dccd330df96a0e0ae75e723dc62601",
+          "checksum": "7360eed166c3bb810e929303782eae04c0dccd330df96a0e0ae75e723dc62601",
+          "recordCount": 7934
+        },
+        {
+          "id": "sblgnt-2010-roman",
+          "title": "Greek — graphemic Roman reading aid",
+          "author": "OpenArtha deterministic transliteration from SBLGNT; adapted from Michael W. Holmes, Society of Biblical Literature and Logos Bible Software",
+          "language": "grc-Latn",
+          "kind": "transliteration",
+          "url": "https://github.com/LogosBible/SBLGNT/tree/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/xml",
+          "rights": "Copyright 2010 Society of Biblical Literature and Logos Bible Software. Creative Commons Attribution 4.0 International (CC BY 4.0).",
+          "rightsUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "sha256": "8dc4a31350713f37f50a55cc59e08092455047abe6b67ef32ca5df545cf07571",
+          "review": "Source-backed machine alignment; human review pending.",
+          "notices": [
+            "Automatically generated graphemic Roman reading aid, not a phonetic transcription, recitation guide or human-reviewed pronunciation. Greek accents are omitted in this derived aid; rough breathing and iota subscript are represented. The original accented Greek, punctuation and apparatus markers remain in the source layer.",
+            "The SBL Greek New Testament (Michael W. Holmes, general editor) is a separate critically edited Greek witness. Copyright 2010 Society of Biblical Literature and Logos Bible Software; CC BY 4.0. It is not the exact source edition underlying WEB; parallel references do not claim an exact translation relationship. Source apparatus markers are retained; verse text is projected from XML words, prefixes and punctuation with declared spaces."
+          ],
+          "revisionId": "rev_bfeb0e73110ea18ba95fb8bbedef50b1529b0a13f401d5744f822dd18fb0a822",
+          "checksum": "bfeb0e73110ea18ba95fb8bbedef50b1529b0a13f401d5744f822dd18fb0a822",
+          "recordCount": 7934
+        },
+        {
+          "id": "kjv-1769",
+          "title": "King James Version (1769)",
+          "author": "King James Version translators; source distributor: scrollmapper/bible_databases",
+          "language": "en",
+          "kind": "translation",
+          "url": "https://raw.githubusercontent.com/scrollmapper/bible_databases/59b18c5af5845728c275d5b7178ad0d024172b1f/sources/en/KJV/KJV.json",
+          "rights": "GPL (version unspecified by the source distributor); Authorized Version rights vary by jurisdiction.",
+          "rightsUrl": "https://raw.githubusercontent.com/scrollmapper/bible_databases/59b18c5af5845728c275d5b7178ad0d024172b1f/sources/en/KJV/README.md",
+          "sha256": "de476d306687f8b45978f45f3346dcd30c685b9532afb05197849522c6e93ec0",
+          "review": "Source-backed machine alignment; human review pending.",
+          "notices": [
+            "KJV is an additional historical English translation, not the translation of the displayed SBLGNT or OSHB witness. The source distributor labels this dataset GPL without a version. The Authorized Version has jurisdiction-specific rights, including Crown rights in the UK; retain the source rights notice."
+          ],
+          "revisionId": "rev_790997aac4ae7b0f9472cc8d0a4f6c65fc29093c66966ccbeff83e9150751716",
+          "checksum": "790997aac4ae7b0f9472cc8d0a4f6c65fc29093c66966ccbeff83e9150751716",
+          "recordCount": 31100
+        },
+        {
+          "review": "Source-backed parallel-reference alignment with explicit boundary ranges; human linguistic review pending.",
+          "kind": "original",
+          "id": "rp2018-byzantine",
+          "title": "Robinson–Pierpont Byzantine Greek New Testament (2018)",
+          "author": "Maurice A. Robinson and William G. Pierpont; official ByzTxt repository",
+          "language": "grc",
+          "url": "https://github.com/byztxt/byzantine-majority-text/tree/cd06053d36d7add3761b0c8ee0bba3a33582666f",
+          "rights": "Public Domain; official source text and code released under CC0 1.0 Universal.",
+          "rightsUrl": "https://raw.githubusercontent.com/byztxt/byzantine-majority-text/cd06053d36d7add3761b0c8ee0bba3a33582666f/LICENSE",
+          "sha256": "904ed125c20bc72116c3ae4f5ac7f5fc115b13f6cfdfd55188374a563d6b5fd6",
+          "notices": [
+            "Official RP2018 Byzantine witness, updated 20 July 2023. WEB declares a Majority Text basis; RP2018 is a closely related separate edition, not a claim to be the exact historical source of every WEB word.",
+            "Publisher paragraph marks are omitted from the derived reading body. Greek letters, accents, breathings, punctuation and word order remain unchanged.",
+            "SBLGNT is retained as a separate critical witness. WEB omissions remain omissions; the KJV Comma Johanneum is not added to 1 John 5:7–8."
+          ],
+          "revisionId": "rev_525feaf8da4cb656dbeabea709ee3b28a13ccb5ffb0f853b41abcef3249147cb",
+          "checksum": "525feaf8da4cb656dbeabea709ee3b28a13ccb5ffb0f853b41abcef3249147cb",
+          "recordCount": 7953
+        },
+        {
+          "review": "Source-backed parallel-reference alignment with explicit boundary ranges; human linguistic review pending.",
+          "kind": "original",
+          "id": "brenton-greek",
+          "title": "Brenton Greek Septuagint — surviving textual witness",
+          "author": "Greek Septuagint; compiled by Sir Lancelot C. L. Brenton; eBible.org transcription",
+          "language": "grc",
+          "url": "https://ebible.org/grcbrent/",
+          "rights": "Public Domain, as explicitly declared in the source archive copr.htm.",
+          "rightsUrl": "https://ebible.org/grcbrent/copyright.htm",
+          "sha256": "aea14a058c2142dc04c7ba0597e7550fbe8b61a85782c3ec65c4bf90d3485ab1",
+          "notices": [
+            "A surviving Greek Septuagint witness, not a reconstructed unique original. Books such as Tobit and Sirach had earlier Semitic forms; the complete Greek transmitted witness is displayed without calling it the lost original.",
+            "Brenton Greek and WEB are separate editions. Corresponding passages can differ in wording, numbers and phrase coverage. A matching reference is not a claim that WEB translates this exact Greek edition.",
+            "Mappings retain exact publisher references and character ranges. Esther additions, Tobit shifts, Sirach displaced sections and the embedded Daniel song are explicitly mapped; no original verse is copied into two English components wholesale.",
+            "USFX verse-body whitespace is normalized to single separators. Footnotes and headings outside verse markers are excluded. Headings included by the publisher inside a verse body remain in the exact source reading and are explicitly noted, including Psalm 151 and nine Sirach section titles; pinned archive bytes remain unchanged."
+          ],
+          "revisionId": "rev_dab4ad8d394c2ad0c4b48cfb5ac320b536af6573b75806e8c70123dc4d292ebd",
+          "checksum": "dab4ad8d394c2ad0c4b48cfb5ac320b536af6573b75806e8c70123dc4d292ebd",
+          "recordCount": 5582
+        },
+        {
+          "review": "Source-backed parallel-reference alignment with explicit boundary ranges; human linguistic review pending.",
+          "kind": "original",
+          "id": "clementine-iv-esdras",
+          "title": "Latin transmitted IV Esdras — Clementine Vulgate appendix",
+          "author": "Anonymous Latin transmission; Clementine Vulgate appendix; Latin Wikisource contributors",
+          "language": "la",
+          "url": "https://la.wikisource.org/w/index.php?title=Vulgata_Clementina/Liber_Quartus_Esdrae&oldid=148869",
+          "rights": "Historical Latin text Public Domain. Wikisource transcription and contributor adaptations available under CC BY-SA; attribution and share-alike retained.",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sha256": "1198ed6a7d9749ab5a35de121747e17cde957b135cdeef1da85bffa79ccd3f1d",
+          "notices": [
+            "Surviving Latin textual witness; original-language form does not survive. IV Esdras in this appendix corresponds to the WEB book called 2 Esdras, with explicit boundary and numbering differences.",
+            "This older Clementine witness lacks the restored passage WEB 7:36–105. No Latin is fabricated for those 70 references. The remainder resumes at source 7:36 = WEB 7:106.",
+            "This is a separate transmitted Latin edition with textual variants: for example source 14:44 reads 204 books, where WEB reads 94. It is not presented as the exact Latin underlying WEB.",
+            "Pinned Latin Wikisource revision 148869, dated 23 April 2021. Verse numbers and HTML superscripts are projection markers, not text; internal historical orthography and punctuation are retained."
+          ],
+          "revisionId": "rev_35a2b74a97d240fa16eb5bc5280a2733d0cb89e41732c199d50062ae368e0ee6",
+          "checksum": "35a2b74a97d240fa16eb5bc5280a2733d0cb89e41732c199d50062ae368e0ee6",
+          "recordCount": 874
+        },
+        {
+          "id": "oshb-wlc-boundaries",
+          "title": "OSHB/WLC — explicitly mapped Hebrew boundary readings",
+          "author": "Open Scriptures Hebrew Bible; Westminster Leningrad Codex",
+          "language": "he",
+          "kind": "original",
+          "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc",
+          "rights": "WLC text public domain. OSHB annotations CC BY 4.0. Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb.",
+          "rightsUrl": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/LICENSE.md",
+          "sha256": "d3f9b90323fa81f221884d0b55c50e97fdd9538d59be558307c5962e650785b2",
+          "review": "Source-backed machine alignment; human review pending.",
+          "notices": [
+            "The Hebrew/Aramaic companion is the OSHB/WLC ketiv textual witness, not a reconstruction of a unique original. Cantillation, pointing, source morpheme slashes and section markers are retained; explicitly attributed qere variants are supplied separately. English-to-Masoretic references require agreement with pinned SIL and OSHB mappings; partial or disputed boundaries are withheld.",
+            "Source SHA-256 identifies the ordered SHA-256 inventory of the 39 book XML files plus VerseMap.xml; individual bytes and hashes are pinned in bible-sources.lock.json.",
+            "These 17 readings use explicitly inspected source-reference character ranges. Psalm superscriptions stay separate; neighbouring source words are not silently copied into both target verses."
+          ],
+          "revisionId": "rev_df872d4b88173cf427cc553bda0872ab4f43bb2f4828cb4e13f4fe557fff47f5",
+          "checksum": "df872d4b88173cf427cc553bda0872ab4f43bb2f4828cb4e13f4fe557fff47f5",
+          "recordCount": 17
+        },
+        {
+          "review": "Source-backed parallel-reference alignment with explicit boundary ranges; human linguistic review pending.",
+          "kind": "transliteration",
+          "id": "rp2018-byzantine-roman",
+          "title": "Robinson–Pierpont Byzantine Greek New Testament (2018) — graphemic Roman aid",
+          "author": "OpenArtha deterministic derivation; underlying text: Maurice A. Robinson and William G. Pierpont; official ByzTxt repository",
+          "language": "grc-Latn",
+          "url": "https://github.com/byztxt/byzantine-majority-text/tree/cd06053d36d7add3761b0c8ee0bba3a33582666f",
+          "rights": "Public Domain; official source text and code released under CC0 1.0 Universal.",
+          "rightsUrl": "https://raw.githubusercontent.com/byztxt/byzantine-majority-text/cd06053d36d7add3761b0c8ee0bba3a33582666f/LICENSE",
+          "sha256": "e789b18e0e14547b373152ffb4bde00eeb1fafa2f7f7ad39099abbf2677b6f5f",
+          "notices": [
+            "Automatically generated graphemic Roman reading aid, not a phonetic transcription, recitation guide or human-reviewed pronunciation. Greek accents are omitted in this derived aid; rough breathing and iota subscript are represented. The original accented Greek, punctuation and apparatus markers remain in the source layer.",
+            "Official RP2018 Byzantine witness, updated 20 July 2023. WEB declares a Majority Text basis; RP2018 is a closely related separate edition, not a claim to be the exact historical source of every WEB word.",
+            "Publisher paragraph marks are omitted from the derived reading body. Greek letters, accents, breathings, punctuation and word order remain unchanged.",
+            "SBLGNT is retained as a separate critical witness. WEB omissions remain omissions; the KJV Comma Johanneum is not added to 1 John 5:7–8."
+          ],
+          "revisionId": "rev_8bb0d5b7b68788a70df76d7418eca47096a7a423198c0410336e871eb4b4f193",
+          "checksum": "8bb0d5b7b68788a70df76d7418eca47096a7a423198c0410336e871eb4b4f193",
+          "recordCount": 7953
+        },
+        {
+          "review": "Source-backed parallel-reference alignment with explicit boundary ranges; human linguistic review pending.",
+          "kind": "transliteration",
+          "id": "brenton-greek-roman",
+          "title": "Brenton Greek Septuagint — surviving textual witness — graphemic Roman aid",
+          "author": "OpenArtha deterministic derivation; underlying text: Greek Septuagint; compiled by Sir Lancelot C. L. Brenton; eBible.org transcription",
+          "language": "grc-Latn",
+          "url": "https://ebible.org/grcbrent/",
+          "rights": "Public Domain, as explicitly declared in the source archive copr.htm.",
+          "rightsUrl": "https://ebible.org/grcbrent/copyright.htm",
+          "sha256": "e789b18e0e14547b373152ffb4bde00eeb1fafa2f7f7ad39099abbf2677b6f5f",
+          "notices": [
+            "Automatically generated graphemic Roman reading aid, not a phonetic transcription, recitation guide or human-reviewed pronunciation. Greek accents are omitted in this derived aid; rough breathing and iota subscript are represented. The original accented Greek, punctuation and apparatus markers remain in the source layer.",
+            "A surviving Greek Septuagint witness, not a reconstructed unique original. Books such as Tobit and Sirach had earlier Semitic forms; the complete Greek transmitted witness is displayed without calling it the lost original.",
+            "Brenton Greek and WEB are separate editions. Corresponding passages can differ in wording, numbers and phrase coverage. A matching reference is not a claim that WEB translates this exact Greek edition.",
+            "Mappings retain exact publisher references and character ranges. Esther additions, Tobit shifts, Sirach displaced sections and the embedded Daniel song are explicitly mapped; no original verse is copied into two English components wholesale.",
+            "USFX verse-body whitespace is normalized to single separators. Footnotes and headings outside verse markers are excluded. Headings included by the publisher inside a verse body remain in the exact source reading and are explicitly noted, including Psalm 151 and nine Sirach section titles; pinned archive bytes remain unchanged."
+          ],
+          "revisionId": "rev_ab93b3a38c84e3e7058c6bc7b7dd035ce9fe36d03cea6e613e3f78336fc1c3d5",
+          "checksum": "ab93b3a38c84e3e7058c6bc7b7dd035ce9fe36d03cea6e613e3f78336fc1c3d5",
+          "recordCount": 5582
+        },
+        {
+          "review": "Source-backed parallel-reference alignment with explicit boundary ranges; human linguistic review pending.",
+          "kind": "transliteration",
+          "id": "clementine-iv-esdras-roman",
+          "title": "Latin — already in Roman characters",
+          "author": "OpenArtha deterministic derivation; underlying text: Anonymous Latin transmission; Clementine Vulgate appendix; Latin Wikisource contributors",
+          "language": "la-Latn",
+          "url": "https://la.wikisource.org/w/index.php?title=Vulgata_Clementina/Liber_Quartus_Esdrae&oldid=148869",
+          "rights": "Historical Latin text Public Domain. Wikisource transcription and contributor adaptations available under CC BY-SA; attribution and share-alike retained.",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sha256": "e789b18e0e14547b373152ffb4bde00eeb1fafa2f7f7ad39099abbf2677b6f5f",
+          "notices": [
+            "Latin already uses Roman characters; this layer preserves the same source text and does not invent a pronunciation.",
+            "Surviving Latin textual witness; original-language form does not survive. IV Esdras in this appendix corresponds to the WEB book called 2 Esdras, with explicit boundary and numbering differences.",
+            "This older Clementine witness lacks the restored passage WEB 7:36–105. No Latin is fabricated for those 70 references. The remainder resumes at source 7:36 = WEB 7:106.",
+            "This is a separate transmitted Latin edition with textual variants: for example source 14:44 reads 204 books, where WEB reads 94. It is not presented as the exact Latin underlying WEB.",
+            "Pinned Latin Wikisource revision 148869, dated 23 April 2021. Verse numbers and HTML superscripts are projection markers, not text; internal historical orthography and punctuation are retained."
+          ],
+          "revisionId": "rev_88fe2070d2170d337f545c92e390da930930f6b25f6bcb74e2385563d71d0174",
+          "checksum": "88fe2070d2170d337f545c92e390da930930f6b25f6bcb74e2385563d71d0174",
+          "recordCount": 874
+        },
+        {
+          "id": "oshb-wlc-boundaries-roman",
+          "title": "OSHB/WLC — explicitly mapped Hebrew boundary readings — graphemic Roman aid",
+          "author": "OpenArtha deterministic derivation; underlying text: Open Scriptures Hebrew Bible; Westminster Leningrad Codex",
+          "language": "he-Latn",
+          "kind": "transliteration",
+          "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc",
+          "rights": "WLC text public domain. OSHB annotations CC BY 4.0. Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb.",
+          "rightsUrl": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/LICENSE.md",
+          "sha256": "e789b18e0e14547b373152ffb4bde00eeb1fafa2f7f7ad39099abbf2677b6f5f",
+          "review": "Source-backed machine alignment; human review pending.",
+          "notices": [
+            "Automatically generated graphemic Roman reading aid, not a phonetic transcription, recitation guide or human-reviewed pronunciation. Hebrew cantillation and morpheme slashes are omitted only in this derived aid; the source remains unchanged. YHWH preserves the divine name without claiming a pronunciation. Consonants and written vowels do not resolve silent sheva or all reading traditions.",
+            "The Hebrew/Aramaic companion is the OSHB/WLC ketiv textual witness, not a reconstruction of a unique original. Cantillation, pointing, source morpheme slashes and section markers are retained; explicitly attributed qere variants are supplied separately. English-to-Masoretic references require agreement with pinned SIL and OSHB mappings; partial or disputed boundaries are withheld.",
+            "Source SHA-256 identifies the ordered SHA-256 inventory of the 39 book XML files plus VerseMap.xml; individual bytes and hashes are pinned in bible-sources.lock.json.",
+            "These 17 readings use explicitly inspected source-reference character ranges. Psalm superscriptions stay separate; neighbouring source words are not silently copied into both target verses."
+          ],
+          "revisionId": "rev_80dfea19e526ebf603cf2c661f82e397aad0e250e450f5131453068ec4daa656",
+          "checksum": "80dfea19e526ebf603cf2c661f82e397aad0e250e450f5131453068ec4daa656",
+          "recordCount": 17
+        },
+        {
+          "id": "bensly-1875-iv-esdras-fragment",
+          "kind": "original",
+          "language": "la",
+          "title": "Latin transmitted IV Esdras — Bensly 1875 restored fragment",
+          "author": "Robert Lubbock Bensly (editor); Latin text of the Codex Ambianensis; OpenArtha scan transcription",
+          "url": "https://archive.org/details/missingfragmento00bensuoft/page/n64/mode/1up",
+          "rights": "Public Domain. Cambridge University Press, 1875; editor Robert Lubbock Bensly died 1893. OpenArtha source transcription released under CC0 1.0.",
+          "rightsUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sha256": "4334c26cd216a8dd33262f6f66221a012a8fb5606c5ce45f3cb272f8057054e4",
+          "review": "Every verse transcribed against the pinned 1875 printed-page scans and compared with WEB for clause boundaries. This is a source projection, not a reconstruction or an exact identity assertion between Latin and WEB.",
+          "notices": [
+            "Surviving Latin textual witness; original-language form does not survive. Latin IV Esdras corresponds to the WEB book called 2 Esdras.",
+            "Source: R. L. Bensly, The missing fragment of the Latin translation of the fourth book of Ezra (Cambridge, 1875), printed pages 55–73. This is the restored 7:36–105 fragment absent from the older Clementine Vulgate appendix.",
+            "A separate transmitted Latin witness, not an invented Hebrew or Greek original and not a claim to be the exact text underlying every WEB phrase. Genuine edition differences remain.",
+            "Verse body only: line-wrap hyphens and margin verse numerals are removed; line spaces are joined. Historical wordforms, punctuation, editorial square brackets and daggers remain. Apparatus and English notes stay outside the verse body.",
+            "At 7:87 the source prints honoribus with superscript (rr), and its apparatus explicitly records correction to horroribus. The readable body expands the printed correction to horroribus†; the pre-correction reading and source apparatus are retained in the reading metadata.",
+            "All 19 printed-page source images and the reviewed transcription are SHA-256 pinned. OCR is retained as source-discovery evidence only; it is not imported as trusted body text."
+          ],
+          "revisionId": "rev_960f0b1b910cea48daabd262b2970bf3901ae02f79cb8d5aadf5da59c8e4a297",
+          "checksum": "960f0b1b910cea48daabd262b2970bf3901ae02f79cb8d5aadf5da59c8e4a297",
+          "recordCount": 70
+        },
+        {
+          "id": "bensly-1875-iv-esdras-fragment-roman",
+          "kind": "transliteration",
+          "language": "la-Latn",
+          "title": "Latin — already in Roman characters (Bensly 1875 fragment)",
+          "author": "Robert Lubbock Bensly (editor); Latin text of the Codex Ambianensis; OpenArtha scan transcription",
+          "url": "https://archive.org/details/missingfragmento00bensuoft/page/n64/mode/1up",
+          "rights": "Public Domain. Cambridge University Press, 1875; editor Robert Lubbock Bensly died 1893. OpenArtha source transcription released under CC0 1.0.",
+          "rightsUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "sha256": "4334c26cd216a8dd33262f6f66221a012a8fb5606c5ce45f3cb272f8057054e4",
+          "review": "Every verse transcribed against the pinned 1875 printed-page scans and compared with WEB for clause boundaries. This is a source projection, not a reconstruction or an exact identity assertion between Latin and WEB.",
+          "notices": [
+            "Latin already uses Roman characters; this layer retains the exact same Latin body and does not invent a pronunciation.",
+            "Surviving Latin textual witness; original-language form does not survive. Latin IV Esdras corresponds to the WEB book called 2 Esdras.",
+            "Source: R. L. Bensly, The missing fragment of the Latin translation of the fourth book of Ezra (Cambridge, 1875), printed pages 55–73. This is the restored 7:36–105 fragment absent from the older Clementine Vulgate appendix.",
+            "A separate transmitted Latin witness, not an invented Hebrew or Greek original and not a claim to be the exact text underlying every WEB phrase. Genuine edition differences remain.",
+            "Verse body only: line-wrap hyphens and margin verse numerals are removed; line spaces are joined. Historical wordforms, punctuation, editorial square brackets and daggers remain. Apparatus and English notes stay outside the verse body.",
+            "At 7:87 the source prints honoribus with superscript (rr), and its apparatus explicitly records correction to horroribus. The readable body expands the printed correction to horroribus†; the pre-correction reading and source apparatus are retained in the reading metadata.",
+            "All 19 printed-page source images and the reviewed transcription are SHA-256 pinned. OCR is retained as source-discovery evidence only; it is not imported as trusted body text."
+          ],
+          "revisionId": "rev_608cb10fa59bb96b7778c38580a04343e5b3db92ce1761af7d402c44a5eaa076",
+          "checksum": "608cb10fa59bb96b7778c38580a04343e5b3db92ce1761af7d402c44a5eaa076",
+          "recordCount": 70
+        },
+        {
+          "id": "clementine-nehemiah-transmitted-latin",
+          "kind": "original",
+          "language": "la",
+          "title": "Latin transmitted Nehemiah 7:68 — Clementine Vulgate II Esdras",
+          "author": "Clementine Vulgate Latin transmission; Latin Wikisource contributors",
+          "url": "https://la.wikisource.org/w/index.php?title=Vulgata_Clementina/Liber_II_Esdrae&oldid=146839",
+          "rights": "Historical Latin text Public Domain. Wikisource transcription and contributor adaptations available under CC BY-SA; attribution and share-alike retained.",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sha256": "bfde6c29f2ecd43fe869aeed546e13b74a68da3b67a7bf3bd99c6a97d9077afb",
+          "review": "Pinned source marker and complete Latin horses/mules clause independently inspected against WEB Nehemiah 7:68.",
+          "notices": [
+            "A surviving Latin textual witness, explicitly displayed as Latin. The selected WLC Hebrew and Brenton Greek witnesses lack the horses-and-mules verse here. No Hebrew or Greek is invented or copied from the parallel in Ezra.",
+            "The source title II Esdras denotes Nehemiah; it is distinct from Latin IV Esdras, which WEB calls 2 Esdras.",
+            "Clementine II Esdras 7:68 explicitly reads 736 horses and 245 mules, matching this WEB reference. The following Latin 7:69 concerns camels/donkeys and is not substituted.",
+            "Pinned Latin Wikisource revision 146839, dated 2 March 2021. Source verse markers are omitted and source whitespace normalized; historical orthography and punctuation are retained."
+          ],
+          "revisionId": "rev_c41f09e3787f28039ad15e9e90c34b22175dba77832f396e203c5e19d0c5b045",
+          "checksum": "c41f09e3787f28039ad15e9e90c34b22175dba77832f396e203c5e19d0c5b045",
+          "recordCount": 1
+        },
+        {
+          "id": "clementine-nehemiah-transmitted-latin-roman",
+          "kind": "transliteration",
+          "language": "la-Latn",
+          "title": "Latin — already in Roman characters (Nehemiah 7:68)",
+          "author": "Clementine Vulgate Latin transmission; Latin Wikisource contributors",
+          "url": "https://la.wikisource.org/w/index.php?title=Vulgata_Clementina/Liber_II_Esdrae&oldid=146839",
+          "rights": "Historical Latin text Public Domain. Wikisource transcription and contributor adaptations available under CC BY-SA; attribution and share-alike retained.",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sha256": "bfde6c29f2ecd43fe869aeed546e13b74a68da3b67a7bf3bd99c6a97d9077afb",
+          "review": "Pinned source marker and complete Latin horses/mules clause independently inspected against WEB Nehemiah 7:68.",
+          "notices": [
+            "Latin already uses Roman characters; this layer retains the exact same Latin body and does not invent a pronunciation.",
+            "A surviving Latin textual witness, explicitly displayed as Latin. The selected WLC Hebrew and Brenton Greek witnesses lack the horses-and-mules verse here. No Hebrew or Greek is invented or copied from the parallel in Ezra.",
+            "The source title II Esdras denotes Nehemiah; it is distinct from Latin IV Esdras, which WEB calls 2 Esdras.",
+            "Clementine II Esdras 7:68 explicitly reads 736 horses and 245 mules, matching this WEB reference. The following Latin 7:69 concerns camels/donkeys and is not substituted.",
+            "Pinned Latin Wikisource revision 146839, dated 2 March 2021. Source verse markers are omitted and source whitespace normalized; historical orthography and punctuation are retained."
+          ],
+          "revisionId": "rev_fb996f5999e04602bb14ed9a7d7eb487234891ca1f414ff564563a1c7f400cdf",
+          "checksum": "fb996f5999e04602bb14ed9a7d7eb487234891ca1f414ff564563a1c7f400cdf",
+          "recordCount": 1
+        },
+        {
+          "id": "web-classic-2020-2es-current",
+          "kind": "translation",
+          "language": "en",
+          "title": "World English Bible Classic — current 2 Esdras (2020 stable edition)",
+          "author": "World English Bible contributors; eBible.org",
+          "url": "https://ebible.org/eng-web/2ES01.htm",
+          "rights": "Public Domain. World English Bible name is an eBible.org trademark; text is used unchanged as this explicitly identified source edition.",
+          "rightsUrl": "https://ebible.org/eng-web/copyright.htm",
+          "sha256": "a142222b375b647461f9bf3107596674ad21aaacaa6fa69605312b696a6f034b",
+          "review": "All 944 source verse bodies independently parsed from official USFX and USFM agree exactly modulo declared source whitespace normalization; canonical target inventory agrees with frozen WEB.",
+          "notices": [
+            "Official World English Bible Classic, 2020 stable text edition. Source files and generated export dated 13 November 2026; acquired 15 November 2026, SHA-256 pinned.",
+            "The complete 2 Esdras book is supplied as a separate English companion, preserving the older frozen WEB edition and its notes. No sentence is synthesized by mixing editions or translating a footnote into missing text.",
+            "The older pinned WEB export has a genuine incomplete source body at 2 Esdras 7:36, reading furnace of [footnote Latin Gehenna] shall be showed. This official complete edition reads The furnace of hell ... will be shown.",
+            "Source body words, order and punctuation remain unchanged; XML/USFM formatting and layout whitespace are projected to single word separators. All 90 footnotes and one cross-reference are retained separately in per-reading sourceNotes metadata and pinned source archives.",
+            "This newer official WEB edition also contains wording and style corrections throughout 2 Esdras. It is labelled separately and does not silently replace the stored frozen source."
+          ],
+          "revisionId": "rev_6c5527d91145618a3cd970854f9406a63925d253727a22bb394acbd263a94d48",
+          "checksum": "6c5527d91145618a3cd970854f9406a63925d253727a22bb394acbd263a94d48",
+          "recordCount": 944
+        },
+        {
+          "id": "oshb-wlc-heading",
+          "title": "Open Scriptures Hebrew Bible / Westminster Leningrad Codex — ketiv — Psalm superscriptions",
+          "author": "Open Scriptures Hebrew Bible; Westminster Leningrad Codex",
+          "language": "he",
+          "kind": "original",
+          "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc",
+          "rights": "WLC text public domain. OSHB annotations CC BY 4.0. Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb.",
+          "rightsUrl": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/LICENSE.md",
+          "sha256": "d3f9b90323fa81f221884d0b55c50e97fdd9538d59be558307c5962e650785b2",
+          "review": "Source-backed machine alignment; human review pending.",
+          "notices": [
+            "The Hebrew/Aramaic companion is the OSHB/WLC ketiv textual witness, not a reconstruction of a unique original. Cantillation, pointing, source morpheme slashes and section markers are retained; explicitly attributed qere variants are supplied separately. English-to-Masoretic references require agreement with pinned SIL and OSHB mappings; partial or disputed boundaries are withheld.",
+            "Source SHA-256 identifies the ordered SHA-256 inventory of the 39 book XML files plus VerseMap.xml; individual bytes and hashes are pinned in bible-sources.lock.json."
+          ],
+          "revisionId": "rev_792a3258f89e5f6a2af827410ef673e965ad777193d4ed8ca061cfc57617b86a",
+          "checksum": "792a3258f89e5f6a2af827410ef673e965ad777193d4ed8ca061cfc57617b86a",
+          "recordCount": 63
+        },
+        {
+          "id": "oshb-wlc-roman-heading",
+          "title": "Hebrew / Aramaic — graphemic Roman reading aid — Psalm superscriptions",
+          "author": "OpenArtha deterministic transliteration from OSHB/WLC",
+          "language": "he-Latn",
+          "kind": "transliteration",
+          "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc",
+          "rights": "WLC text public domain. OSHB annotations CC BY 4.0. Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb.",
+          "rightsUrl": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/LICENSE.md",
+          "sha256": "8dc4a31350713f37f50a55cc59e08092455047abe6b67ef32ca5df545cf07571",
+          "review": "Source-backed machine alignment; human review pending.",
+          "notices": [
+            "Automatically generated graphemic Roman reading aid, not a phonetic transcription, recitation guide or human-reviewed pronunciation. Hebrew cantillation and morpheme slashes are omitted only in this derived aid; the source remains unchanged. YHWH preserves the divine name without claiming a pronunciation. Consonants and written vowels do not resolve silent sheva or all reading traditions.",
+            "The Hebrew/Aramaic companion is the OSHB/WLC ketiv textual witness, not a reconstruction of a unique original. Cantillation, pointing, source morpheme slashes and section markers are retained; explicitly attributed qere variants are supplied separately. English-to-Masoretic references require agreement with pinned SIL and OSHB mappings; partial or disputed boundaries are withheld."
+          ],
+          "revisionId": "rev_167f1d238de89116349a77921c4848b3327b5003d88c8f3b123eea5866b7814c",
+          "checksum": "167f1d238de89116349a77921c4848b3327b5003d88c8f3b123eea5866b7814c",
+          "recordCount": 63
+        },
+        {
+          "id": "oshb-wlc-qere-heading",
+          "title": "Open Scriptures Hebrew Bible / WLC — qere (read) witness — Psalm superscriptions",
+          "author": "Open Scriptures Hebrew Bible; Westminster Leningrad Codex",
+          "language": "he",
+          "kind": "original",
+          "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc",
+          "rights": "WLC text public domain. OSHB annotations CC BY 4.0. Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb.",
+          "rightsUrl": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/LICENSE.md",
+          "sha256": "d3f9b90323fa81f221884d0b55c50e97fdd9538d59be558307c5962e650785b2",
+          "review": "Source-backed machine alignment; human review pending.",
+          "notices": [
+            "A separately attributed OSHB/WLC qere (read) witness: only the source XML x-qere readings replace their associated catchWord, or insert a source word where no catchWord is given. Empty qere readings omit the indicated written word. The unchanged ketiv (written) witness remains available. Pointing and vowels come only from the source; no vowels are reconstructed. Projection uses the same declared word spacing as the ketiv witness, retaining source punctuation and morpheme slashes.",
+            "The Hebrew/Aramaic companion is the OSHB/WLC ketiv textual witness, not a reconstruction of a unique original. Cantillation, pointing, source morpheme slashes and section markers are retained; explicitly attributed qere variants are supplied separately. English-to-Masoretic references require agreement with pinned SIL and OSHB mappings; partial or disputed boundaries are withheld.",
+            "Source SHA-256 identifies the ordered SHA-256 inventory of the 39 book XML files plus VerseMap.xml; individual bytes and hashes are pinned in bible-sources.lock.json."
+          ],
+          "revisionId": "rev_99dfce5a7b9e2535137d40adbcb28ac75dee70d7d5f4eaed4fbe2d37ca6af5e6",
+          "checksum": "99dfce5a7b9e2535137d40adbcb28ac75dee70d7d5f4eaed4fbe2d37ca6af5e6",
+          "recordCount": 2
+        },
+        {
+          "id": "oshb-wlc-qere-roman-heading",
+          "title": "Hebrew / Aramaic qere — graphemic Roman reading aid — Psalm superscriptions",
+          "author": "OpenArtha deterministic transliteration from OSHB/WLC",
+          "language": "he-Latn",
+          "kind": "transliteration",
+          "url": "https://github.com/openscriptures/morphhb/tree/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc",
+          "rights": "WLC text public domain. OSHB annotations CC BY 4.0. Original work of the Open Scriptures Hebrew Bible available at https://github.com/openscriptures/morphhb.",
+          "rightsUrl": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/LICENSE.md",
+          "sha256": "8dc4a31350713f37f50a55cc59e08092455047abe6b67ef32ca5df545cf07571",
+          "review": "Source-backed machine alignment; human review pending.",
+          "notices": [
+            "Automatically generated graphemic Roman reading aid, not a phonetic transcription, recitation guide or human-reviewed pronunciation. Hebrew cantillation and morpheme slashes are omitted only in this derived aid; the source remains unchanged. YHWH preserves the divine name without claiming a pronunciation. Consonants and written vowels do not resolve silent sheva or all reading traditions.",
+            "A separately attributed OSHB/WLC qere (read) witness: only the source XML x-qere readings replace their associated catchWord, or insert a source word where no catchWord is given. Empty qere readings omit the indicated written word. The unchanged ketiv (written) witness remains available. Pointing and vowels come only from the source; no vowels are reconstructed. Projection uses the same declared word spacing as the ketiv witness, retaining source punctuation and morpheme slashes.",
+            "The Hebrew/Aramaic companion is the OSHB/WLC ketiv textual witness, not a reconstruction of a unique original. Cantillation, pointing, source morpheme slashes and section markers are retained; explicitly attributed qere variants are supplied separately. English-to-Masoretic references require agreement with pinned SIL and OSHB mappings; partial or disputed boundaries are withheld."
+          ],
+          "revisionId": "rev_2382997c227e43b220d7586635b6450cbdd28bc2f21daa75200f03b6059955a4",
+          "checksum": "2382997c227e43b220d7586635b6450cbdd28bc2f21daa75200f03b6059955a4",
+          "recordCount": 2
+        },
+        {
+          "id": "matthew-henry-concise-2",
+          "title": "Matthew Henry's Concise Commentary on the Whole Bible",
+          "author": "Matthew Henry; historical concise abridgment; CCEL / CrossWire SWORD module 2.0",
+          "language": "en",
+          "kind": "commentary",
+          "url": "https://ccel.org/ccel/henry/mhcc.html",
+          "rights": "Public Domain — Copy Freely. Public-domain status stated independently in the CCEL text and CrossWire module configuration.",
+          "rightsUrl": "https://ccel.org/ccel/h/henry/mhcc/cache/mhcc.txt",
+          "sha256": "5599108faf01753864d51136a87f120d022e70867cc9df70206a0af3c3a5ef7d",
+          "review": "Source-backed historical commentary; indexed source ranges and every book/chapter header verified locally.",
+          "notices": [
+            "A historical Protestant interpretation, not an ecumenical statement or a translation of the displayed original witness.",
+            "Covers the 66-book canon. No commentary is claimed for the eighteen additional books in this WEB edition.",
+            "Shared passages are stored once and explicitly linked to their source verse ranges. KJV verse numbering is stated beside each commentary.",
+            "OSIS markup is projected to plain text with paragraph boundaries; original markup and its checksum remain attached."
+          ],
+          "metadata": {
+            "moduleUrl": "https://www.crosswire.org/ftpmirror/pub/sword/packages/rawzip/MHCC.zip",
+            "moduleConfig": "## Sword module configuration file\n\n## Required elements\n# Module Unique Identifier.\n[MHCC]\n\n# Short description of the module.\nDescription=Matthew Henry's Concise Commentary on the Whole Bible\n\n# Path to the module data files relative to the SWORD module library root directory.\nDataPath=./modules/comments/zcom/mhcc/\n\n# Driver used for reading the module.\nModDrv=zCom\n\n## Required elements with defaults\n# Markup used in the module.\nSourceType=OSIS\n\n# How the text in the conf and in the module are encoded.\nEncoding=UTF-8\n\n# Compression algorithm.\nCompressType=ZIP\n\n# How much of the work is compressed into a block.\nBlockType=BOOK\n\n# Versification employed by a Bible module.\nVersification=KJV\n\n## Elements required for proper rendering\n# Filters.\nGlobalOptionFilter=OSISHeadings\nGlobalOptionFilter=OSISScripref\n\n# File in the module's DataPath that should be referenced for the renderer as CSS display controls.\nPreferredCSSXHTML=style.css\n\n## General informatic and installer elements\n# A lengthier description.\nAbout=Matthew Henry's Concise Commentary on the Whole Bible\\par Public Domain--Copy Freely.\\par This text matches the printed edition as published by Moody Press, 28th printing, no Copyright displayed. ISBN: 0-8024-5190-X. This text was created from an existing electronic copy, with roughly 1200 errors corrected. The current files can be found at:\\par\\par \tThe Bible Foundation,\\par \thttp://www.bf.org\\par\\par \tIf any errors are located, please notify me at the above BBS, or at:\\par\\par \tMark Fuller\\par \t1129 E. Loyola Dr.\\par \tTempe, Az. 85282\\par \t(602) 829-8542\n\n# Indicates the date that the module was changed.\nSwordVersionDate=2021-02-14\n\n# Module's revision.\nVersion=2.0\n\n# Indicates what has changed between different versions.\nHistory_1.1=Swapped with complete edition\nHistory_2.0=(2021-02-14) New source from https://ccel.org. Solves MOD-381 and MOD-248\n\n# The minimum version of the SWORD library required for this module.\nMinimumVersion=1.5.9\n\n# This is used by installers to further categorize the modules.\nCategory=Commentaries\n\n# Library of Congress Subject Heading.\nLCSH=Commentary .English\n\n# Language code of the module.\nLang=en\n\n## Copyright and Licensing related elements\nDistributionLicense=Public Domain\nTextSource=https://ccel.org/ccel/h/henry/mhcc/cache/mhcc.txt\n\n# Total byte size of the module on disk.\nInstallSize=612036\n",
+            "ccelSourceUrl": "https://ccel.org/ccel/h/henry/mhcc/cache/mhcc.txt",
+            "ccelSourceSha256": "7af7f0feef2a8522263d48825a170125f4c421d14250212d83db6aef6d4f5269"
+          },
+          "revisionId": "rev_1138e205d8d6423ee84a2103646a45fe5e50d25dd93bcb433aa8b05cfbb39fad",
+          "checksum": "1138e205d8d6423ee84a2103646a45fe5e50d25dd93bcb433aa8b05cfbb39fad",
+          "recordCount": 4047
+        }
+      ],
+      "coverage": {
+        "canonicalReferences": 37654,
+        "pairedSurvivingWitnessReferences": 37624,
+        "withoutOriginal": 30,
+        "remainingWithoutWitness": 30,
+        "genuineWebOmissions": 30,
+        "independentCommentaryReferences": 30995,
+        "withheldMappings": {
+          "SIR/1/5": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+          "SIR/1/7": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+          "SIR/1/21": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+          "SIR/3/19": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+          "SIR/3/25": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+          "SIR/10/21": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+          "SIR/11/15-16": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+          "SIR/13/14": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+          "SIR/16/15-16": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+          "SIR/17/5": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+          "SIR/17/9": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+          "SIR/17/16": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+          "SIR/17/18": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+          "SIR/17/21": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+          "SIR/18/3": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+          "SIR/19/18-19": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+          "SIR/19/21": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+          "SIR/20/3": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+          "SIR/20/32": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+          "SIR/22/9-10": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+          "SIR/23/28": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+          "SIR/24/18": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+          "SIR/24/24": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+          "SIR/25/12": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+          "SIR/26/19-27": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+          "LUK/17/36": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+          "ACT/8/37": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+          "ACT/15/34": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+          "ACT/24/7": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+          "ROM/16/25": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body."
+        },
+        "policy": "All non-omitted WEB references have attributed surviving witnesses. Latin transmission is explicitly identified where the earlier-language form is unavailable. Independent editions can differ; no text is invented to match WEB.",
+        "sourceReview": "Pinned source fidelity, reviewed boundary mappings and independent regression checks; no blanket scholarly certification."
+      },
+      "readingCount": 37654,
+      "slotCounts": {
+        "original": 46729,
+        "roman": 46729,
+        "interpretation": 62095,
+        "english": 944
+      },
+      "inputs": {
+        "bible.json": "fb2cd881e013d34ce86e20e4c5f28ddb725820a4747eaa12e27afc601a3d6ae2",
+        "bible-witnesses.json": "1d1c05a43a0940fa84fb89c01d732cc1949cc0a3a97a024050ac5fa5127f6e18",
+        "bible-witness-recovery.json": "de09338446c310d3e96b282f4ea29f2c60f6120e58bb8312d123e517d93ae4a0",
+        "bible-web-recovery.json": "7e4ac4bc9690d549a3cf1639b00281c10c09f714ef43773f6a08cc6632f45ded",
+        "bible-headings.json": "800c97c67ef2fa57e28561821f1203e47d16e684a7529914906c6fd9db74d005",
+        "bible-commentary.json": "bdb5718f58e17ad69d1dfd7ef6d1f69f4b81a3308329e80e373680354e28947a"
+      },
+      "inputCoverage": {
+        "bible.json": {
+          "hebrewOriginals": 23127,
+          "kjvTranslations": 31100,
+          "qereVariants": 1106,
+          "qereSourceNotes": 1258,
+          "renumberedOriginals": 1961,
+          "withoutOriginal": 6593,
+          "aramaicOriginals": 267,
+          "greekOriginals": 7934,
+          "canonicalReferences": 37654,
+          "sourceHebrewVerses": 23213,
+          "sourceGreekVerses": 7939,
+          "sourceKjvVerses": 31102,
+          "sourceQereInventory": {
+            "qereNotes": 1260,
+            "substitutions": 1245,
+            "additions": 9,
+            "omissions": 6
+          },
+          "withheldMappings": {
+            "NUM/26/1": "The source marks a partial verse boundary. Original-language alignment awaits review.",
+            "1KI/18/33": "The source marks a partial verse boundary. Original-language alignment awaits review.",
+            "1KI/18/34": "The source marks a partial verse boundary. Original-language alignment awaits review.",
+            "1KI/20/2": "The source marks a partial verse boundary. Original-language alignment awaits review.",
+            "1KI/20/3": "The source marks a partial verse boundary. Original-language alignment awaits review.",
+            "1KI/22/21": "The source marks a partial verse boundary. Original-language alignment awaits review.",
+            "1KI/22/22": "The source marks a partial verse boundary. Original-language alignment awaits review.",
+            "1KI/22/43": "The source marks a partial verse boundary. Original-language alignment awaits review.",
+            "PSA/13/5": "The source marks a partial verse boundary. Original-language alignment awaits review.",
+            "PSA/13/6": "The source marks a partial verse boundary. Original-language alignment awaits review.",
+            "PSA/51/1": "Pinned versification witnesses disagree or contain overlapping source mappings. Original-language alignment awaits review.",
+            "PSA/52/1": "Pinned versification witnesses disagree or contain overlapping source mappings. Original-language alignment awaits review.",
+            "PSA/54/1": "Pinned versification witnesses disagree or contain overlapping source mappings. Original-language alignment awaits review.",
+            "PSA/60/1": "Pinned versification witnesses disagree or contain overlapping source mappings. Original-language alignment awaits review.",
+            "ISA/63/19": "The source marks a partial verse boundary. Original-language alignment awaits review.",
+            "ISA/64/1": "The source marks a partial verse boundary. Original-language alignment awaits review.",
+            "NEH/7/68": "The mapping overlaps another English verse. Original-language alignment awaits review.",
+            "NEH/7/69": "The mapping overlaps another English verse. Original-language alignment awaits review.",
+            "2CO/13/12": "The SBL Greek and WEB English editions use different combined-verse boundaries here. Whole-verse original/Roman alignment awaits review.",
+            "2CO/13/13": "The SBL Greek and WEB English editions use different combined-verse boundaries here. Whole-verse original/Roman alignment awaits review.",
+            "2CO/13/14": "The SBL Greek and WEB English editions use different combined-verse boundaries here. Whole-verse original/Roman alignment awaits review.",
+            "ACT/19/40": "The SBL Greek and WEB English editions use different combined-verse boundaries here. Whole-verse original/Roman alignment awaits review.",
+            "ACT/19/41": "The SBL Greek and WEB English editions use different combined-verse boundaries here. Whole-verse original/Roman alignment awaits review."
+          },
+          "policy": "No original or Roman text is fabricated. Deuterocanonical originals and unsupported verse mappings are explicitly unavailable. No imported commentary is represented as available.",
+          "sourceReview": "Source-backed machine alignment; human review pending."
+        },
+        "bible-witnesses.json": {
+          "canonicalReferences": 37654,
+          "importedWitnessPairs": 14426,
+          "witnessPairsBySource": {
+            "rp2018-byzantine": 7953,
+            "brenton-greek": 5582,
+            "clementine-iv-esdras": 874,
+            "oshb-wlc-boundaries": 17
+          },
+          "remainingWithoutWitness": 101,
+          "genuineWebOmissions": 30,
+          "unacquiredRestoredLatinReferences": 70,
+          "selectedHebrewWitnessOmissions": 1,
+          "withheldMappings": {
+            "NEH/7/68": "The selected WLC Hebrew witness has no horses-and-mules verse here. Its Nehemiah 7:68 is WEB 7:69 (camels/donkeys). No Hebrew is copied from the parallel Ezra passage to fabricate this witness.",
+            "SIR/1/5": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+            "SIR/1/7": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+            "SIR/1/21": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+            "SIR/3/19": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+            "SIR/3/25": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+            "SIR/10/21": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+            "SIR/11/15-16": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+            "SIR/13/14": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+            "SIR/16/15-16": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+            "SIR/17/5": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+            "SIR/17/9": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+            "SIR/17/16": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+            "SIR/17/18": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+            "SIR/17/21": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+            "SIR/18/3": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+            "SIR/19/18-19": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+            "SIR/19/21": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+            "SIR/20/3": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+            "SIR/20/32": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+            "SIR/22/9-10": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+            "SIR/23/28": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+            "SIR/24/18": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+            "SIR/24/24": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+            "SIR/25/12": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+            "SIR/26/19-27": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+            "2ES/7/36": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/37": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/38": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/39": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/40": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/41": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/42": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/43": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/44": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/45": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/46": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/47": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/48": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/49": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/50": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/51": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/52": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/53": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/54": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/55": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/56": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/57": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/58": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/59": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/60": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/61": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/62": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/63": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/64": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/65": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/66": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/67": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/68": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/69": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/70": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/71": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/72": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/73": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/74": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/75": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/76": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/77": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/78": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/79": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/80": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/81": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/82": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/83": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/84": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/85": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/86": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/87": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/88": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/89": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/90": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/91": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/92": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/93": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/94": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/95": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/96": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/97": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/98": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/99": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/100": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/101": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/102": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/103": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/104": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "2ES/7/105": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+            "LUK/17/36": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+            "ACT/8/37": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+            "ACT/15/34": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+            "ACT/24/7": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+            "ROM/16/25": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body."
+          },
+          "policy": "Separate attributed transmitted witnesses, no reconstructed lost originals; exact source ranges and edition variants retained. Pinned inputs and semantic boundary sentinels verified; human linguistic review remains pending."
+        },
+        "bible-witness-recovery.json": {
+          "restoredLatinReferences": 70,
+          "additionalLatinNehemiahReferences": 1,
+          "pairedRomanReadings": 71,
+          "range": "WEB 2 Esdras 7:36–105 and Nehemiah 7:68",
+          "originalLanguageReconstruction": false,
+          "criticalEditionProjection": true,
+          "pinnedPrintedPages": 19,
+          "databaseWrites": false,
+          "review": "Every source-page main text scanned visually and all clause boundaries compared with WEB; independent spot review requested."
+        },
+        "bible-web-recovery.json": {
+          "preferredEnglishReferences": 944,
+          "book": "2ES",
+          "chapters": 16,
+          "currentUsfxUsfmExactBodyAgreement": true,
+          "newFootnotesRetained": 90,
+          "newCrossReferencesRetained": 1,
+          "changedVersusFrozenBodies": 919,
+          "frozenSourceMutated": false,
+          "databaseWrites": false
+        },
+        "bible-headings.json": {
+          "preservedEnglishHeadings": 138,
+          "englishSuperscriptions": 116,
+          "hebrewSuperscriptions": 63,
+          "singleVerseHebrewSuperscriptions": 59,
+          "qereHeadingVariants": 2,
+          "twoVerseHebrewSuperscriptions": 4,
+          "englishAlphabeticHeadings": 22,
+          "embeddedHebrewTitleSplitsWithheld": [
+            {
+              "sourceKey": "PSA:record:17531",
+              "referencePath": [
+                "PSA",
+                "11",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:17584",
+              "referencePath": [
+                "PSA",
+                "14",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:17605",
+              "referencePath": [
+                "PSA",
+                "15",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:17619",
+              "referencePath": [
+                "PSA",
+                "16",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:17644",
+              "referencePath": [
+                "PSA",
+                "17",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:17954",
+              "referencePath": [
+                "PSA",
+                "23",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:17971",
+              "referencePath": [
+                "PSA",
+                "24",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:17996",
+              "referencePath": [
+                "PSA",
+                "25",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:18045",
+              "referencePath": [
+                "PSA",
+                "26",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:18070",
+              "referencePath": [
+                "PSA",
+                "27",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:18112",
+              "referencePath": [
+                "PSA",
+                "28",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:18140",
+              "referencePath": [
+                "PSA",
+                "29",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:18254",
+              "referencePath": [
+                "PSA",
+                "32",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:18368",
+              "referencePath": [
+                "PSA",
+                "35",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:18457",
+              "referencePath": [
+                "PSA",
+                "37",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:18986",
+              "referencePath": [
+                "PSA",
+                "50",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:19495",
+              "referencePath": [
+                "PSA",
+                "66",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:19791",
+              "referencePath": [
+                "PSA",
+                "72",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:19838",
+              "referencePath": [
+                "PSA",
+                "73",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:19902",
+              "referencePath": [
+                "PSA",
+                "74",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:20048",
+              "referencePath": [
+                "PSA",
+                "78",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:20208",
+              "referencePath": [
+                "PSA",
+                "79",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:20319",
+              "referencePath": [
+                "PSA",
+                "82",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:20430",
+              "referencePath": [
+                "PSA",
+                "86",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:20470",
+              "referencePath": [
+                "PSA",
+                "87",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:20646",
+              "referencePath": [
+                "PSA",
+                "90",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:20905",
+              "referencePath": [
+                "PSA",
+                "98",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:20952",
+              "referencePath": [
+                "PSA",
+                "100",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:20965",
+              "referencePath": [
+                "PSA",
+                "101",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:21047",
+              "referencePath": [
+                "PSA",
+                "103",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:21497",
+              "referencePath": [
+                "PSA",
+                "109",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:21564",
+              "referencePath": [
+                "PSA",
+                "110",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:22184",
+              "referencePath": [
+                "PSA",
+                "120",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:22199",
+              "referencePath": [
+                "PSA",
+                "121",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:22216",
+              "referencePath": [
+                "PSA",
+                "122",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:22234",
+              "referencePath": [
+                "PSA",
+                "123",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:22245",
+              "referencePath": [
+                "PSA",
+                "124",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:22261",
+              "referencePath": [
+                "PSA",
+                "125",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:22273",
+              "referencePath": [
+                "PSA",
+                "126",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:22287",
+              "referencePath": [
+                "PSA",
+                "127",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:22302",
+              "referencePath": [
+                "PSA",
+                "128",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:22316",
+              "referencePath": [
+                "PSA",
+                "129",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:22334",
+              "referencePath": [
+                "PSA",
+                "130",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:22351",
+              "referencePath": [
+                "PSA",
+                "131",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:22360",
+              "referencePath": [
+                "PSA",
+                "132",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:22398",
+              "referencePath": [
+                "PSA",
+                "133",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:22409",
+              "referencePath": [
+                "PSA",
+                "134",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:22535",
+              "referencePath": [
+                "PSA",
+                "138",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:22557",
+              "referencePath": [
+                "PSA",
+                "139",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:22644",
+              "referencePath": [
+                "PSA",
+                "141",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:22695",
+              "referencePath": [
+                "PSA",
+                "143",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:22730",
+              "referencePath": [
+                "PSA",
+                "144",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            },
+            {
+              "sourceKey": "PSA:record:22767",
+              "referencePath": [
+                "PSA",
+                "145",
+                "1"
+              ],
+              "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+            }
+          ],
+          "policy": "Every English heading remains preserved. Hebrew companions use complete standalone source verses only; no inferred prefixes or alphabetic headings are fabricated."
+        },
+        "bible-commentary.json": {
+          "commentaryReferences": 30995,
+          "commentarySourcePassages": 4047,
+          "commentaryIndexReferences": 31102,
+          "commentaryVerifiedHeaders": 1255,
+          "commentaryChapterOverviews": 119,
+          "commentaryExplicitVerseHeaders": 3928,
+          "commentaryIndexHeaderDiscrepancies": [
+            {
+              "chapter": [
+                "1SA",
+                "25"
+              ],
+              "indexPaths": [
+                [
+                  "1SA",
+                  "25",
+                  "32"
+                ],
+                [
+                  "1SA",
+                  "25",
+                  "33"
+                ],
+                [
+                  "1SA",
+                  "25",
+                  "34"
+                ],
+                [
+                  "1SA",
+                  "25",
+                  "35"
+                ],
+                [
+                  "1SA",
+                  "25",
+                  "36"
+                ],
+                [
+                  "1SA",
+                  "25",
+                  "37"
+                ],
+                [
+                  "1SA",
+                  "25",
+                  "38"
+                ],
+                [
+                  "1SA",
+                  "25",
+                  "39"
+                ],
+                [
+                  "1SA",
+                  "25",
+                  "40"
+                ],
+                [
+                  "1SA",
+                  "25",
+                  "41"
+                ],
+                [
+                  "1SA",
+                  "25",
+                  "42"
+                ],
+                [
+                  "1SA",
+                  "25",
+                  "43"
+                ],
+                [
+                  "1SA",
+                  "25",
+                  "44"
+                ]
+              ],
+              "declaredHeaderPaths": [
+                [
+                  "1SA",
+                  "25",
+                  "32"
+                ],
+                [
+                  "1SA",
+                  "25",
+                  "33"
+                ],
+                [
+                  "1SA",
+                  "25",
+                  "34"
+                ],
+                [
+                  "1SA",
+                  "25",
+                  "35"
+                ],
+                [
+                  "1SA",
+                  "25",
+                  "36"
+                ],
+                [
+                  "1SA",
+                  "25",
+                  "37"
+                ],
+                [
+                  "1SA",
+                  "25",
+                  "38"
+                ],
+                [
+                  "1SA",
+                  "25",
+                  "39"
+                ]
+              ],
+              "policy": "Use the explicit textual heading for commentary scope; retain original index relations as evidence only."
+            },
+            {
+              "chapter": [
+                "PSA",
+                "95"
+              ],
+              "indexPaths": [
+                [
+                  "PSA",
+                  "95",
+                  "1"
+                ],
+                [
+                  "PSA",
+                  "95",
+                  "2"
+                ],
+                [
+                  "PSA",
+                  "95",
+                  "3"
+                ],
+                [
+                  "PSA",
+                  "95",
+                  "4"
+                ],
+                [
+                  "PSA",
+                  "95",
+                  "5"
+                ],
+                [
+                  "PSA",
+                  "95",
+                  "6"
+                ],
+                [
+                  "PSA",
+                  "95",
+                  "7"
+                ],
+                [
+                  "PSA",
+                  "95",
+                  "8"
+                ],
+                [
+                  "PSA",
+                  "95",
+                  "9"
+                ],
+                [
+                  "PSA",
+                  "95",
+                  "10"
+                ],
+                [
+                  "PSA",
+                  "95",
+                  "11"
+                ]
+              ],
+              "declaredHeaderPaths": [
+                [
+                  "PSA",
+                  "95",
+                  "1"
+                ],
+                [
+                  "PSA",
+                  "95",
+                  "2"
+                ],
+                [
+                  "PSA",
+                  "95",
+                  "3"
+                ],
+                [
+                  "PSA",
+                  "95",
+                  "4"
+                ],
+                [
+                  "PSA",
+                  "95",
+                  "5"
+                ],
+                [
+                  "PSA",
+                  "95",
+                  "6"
+                ],
+                [
+                  "PSA",
+                  "95",
+                  "7"
+                ]
+              ],
+              "policy": "Use the explicit textual heading for commentary scope; retain original index relations as evidence only."
+            }
+          ],
+          "allSourceXmlTextPreservedModuloWhitespace": true
+        }
+      },
+      "inputSha256": "19f853583c1dc70a93814a8e2434c2f83253caf99f04d4ef94d7fb35e5432130"
+    },
+    "quran": {
+      "sources": [
+        {
+          "id": "quran-json-roman-en",
+          "title": "Roman reading aid — English transliteration with diacritics",
+          "author": "quran-json (generated from the Kemenag Arabic text)",
+          "language": "ar-Latn",
+          "kind": "transliteration",
+          "url": "https://quran-json.risanb.com/transliteration/en/quran.json",
+          "rights": "CC BY-SA 4.0, the licence of this repository. Generated from the Arabic text of the Mushaf Standar Indonesia (Indonesian Ministry of Religious Affairs, Kemenag), which carries no copyright (PMA 44/2016, Pasal 8(1)); the romanisation is machine-generated.",
+          "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "sha256": "aaf3b88d3ca542a7ced6e31db395aafc267c6d8b3b02ef56814326a4a7baa3c8",
+          "review": "machine-generated; not yet reviewed by a qualified reader",
+          "notices": [
+            "quran-json by Risan Bagja. Roman text reproduced without modification; CC BY-SA 4.0 applies to this reading aid.",
+            "Machine-generated reading aid; not yet reviewed by a qualified reader. It is not a pronunciation or recitation guarantee.",
+            "Rule-based: Hafs connected-reading rules and pausal forms applied to the Arabic text, spelled with macrons, dots below, and the modifier letters ʿ (ayn) and ʾ (hamza)."
+          ],
+          "metadata": {
+            "edition": "transliteration_en",
+            "language": "en",
+            "name": "English transliteration (with diacritics)",
+            "reading": "hafs",
+            "verse_ids": "hafs",
+            "author": "quran-json (generated from the Kemenag Arabic text)",
+            "source": "https://quran.kemenag.go.id/",
+            "method": "Rule-based: Hafs connected-reading rules and pausal forms applied to the Arabic text, spelled with macrons, dots below, and the modifier letters ʿ (ayn) and ʾ (hamza).",
+            "license": {
+              "status": "granted",
+              "text": "CC BY-SA 4.0, the licence of this repository. Generated from the Arabic text of the Mushaf Standar Indonesia (Indonesian Ministry of Religious Affairs, Kemenag), which carries no copyright (PMA 44/2016, Pasal 8(1)); the romanisation is machine-generated.",
+              "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+            },
+            "review": "machine-generated; not yet reviewed by a qualified reader",
+            "path": "/transliteration/en/",
+            "chapters": 114,
+            "files": {
+              "quran": "/transliteration/en/quran.json",
+              "chapters": "/transliteration/en/chapters/{1-114}.json"
+            }
+          },
+          "revisionId": "rev_a4b74566388a43c722b0b4463b2ef01bb44469789cfef51e8698239ba87a1698",
+          "checksum": "a4b74566388a43c722b0b4463b2ef01bb44469789cfef51e8698239ba87a1698",
+          "recordCount": 6348
+        },
+        {
+          "id": "quranenc-english-saheeh",
+          "title": "English translation — Noor International Center (v1.1.2-xml.1)",
+          "kind": "translation",
+          "author": "Noor International Center",
+          "language": "en",
+          "url": "https://quranenc.com/en/browse/english_saheeh",
+          "rights": "QuranEnc.com permits verbatim republication subject to its Terms and Policies. Retain attribution, transcript metadata, version and update links; preserve all translation text and notes.",
+          "rightsUrl": "https://quranenc.com/en/home/api#terms_modal",
+          "sha256": "5b1b366710c9dcc969450157181aa755e2057bb35bb2f3224138f02571c09744",
+          "review": "Publisher-provided English witness; source numbering verified locally against all 6,236 existing Arabic ayahs; no new theological review.",
+          "notices": [
+            "Published by Noor International Center; source QuranEnc.com. english_saheeh v1.1.2-xml.1.",
+            "Source updated: 2025-06-24 16:37:27 (v1.1.2-xml.1). Check updates: https://quranenc.com/check/english_saheeh/v1.1.2-xml.1",
+            "Translation and translator notes reproduced without changes. Notes are the translator's annotations, not a separate tafsir edition.",
+            "1. No modification, addition, or deletion of the content.",
+            "2. Clearly referring to the publisher and the source (QuranEnc.com).",
+            "3. Mentioning the version number when re-publishing the translation.",
+            "4. Keeping the transcript information inside the document.",
+            "5. Notifying the source (QuranEnc.com) of any note on the translation.",
+            "6. Updating the translation according to the latest version issued from the source (QuranEnc.com).",
+            "7. Inappropriate advertisements must not be included when displaying translations of the meanings of the Noble Quran."
+          ],
+          "metadata": {
+            "transcript": {
+              "title": "Translation of the meanings of the Noble Qur'an",
+              "language": "English",
+              "id": "english_saheeh",
+              "source": "https://quranenc.com",
+              "url": "https://quranenc.com/en/browse/english_saheeh",
+              "updated_at": "2025-06-24 16:37:27 (v1.1.2-xml.1)",
+              "check_updates": "https://quranenc.com/check/english_saheeh/v1.1.2-xml.1"
+            },
+            "downloadUrl": "https://quranenc.com/en/home/d/xml/english_saheeh",
+            "version": "v1.1.2-xml.1"
+          },
+          "revisionId": "rev_5e4f13bdf8b22965350f1ecf0d682d4b28b53aa26d1b4e141e4e533654ece42c",
+          "checksum": "5e4f13bdf8b22965350f1ecf0d682d4b28b53aa26d1b4e141e4e533654ece42c",
+          "recordCount": 6348
+        },
+        {
+          "id": "quranenc-english-saheeh-notes",
+          "title": "Translator notes — Noor International Center (v1.1.2-xml.1)",
+          "kind": "commentary",
+          "author": "Noor International Center",
+          "language": "en",
+          "url": "https://quranenc.com/en/browse/english_saheeh",
+          "rights": "QuranEnc.com permits verbatim republication subject to its Terms and Policies. Retain attribution, transcript metadata, version and update links; preserve all translation text and notes.",
+          "rightsUrl": "https://quranenc.com/en/home/api#terms_modal",
+          "sha256": "5b1b366710c9dcc969450157181aa755e2057bb35bb2f3224138f02571c09744",
+          "review": "Publisher-provided English witness; source numbering verified locally against all 6,236 existing Arabic ayahs; no new theological review.",
+          "notices": [
+            "Published by Noor International Center; source QuranEnc.com. english_saheeh v1.1.2-xml.1.",
+            "Source updated: 2025-06-24 16:37:27 (v1.1.2-xml.1). Check updates: https://quranenc.com/check/english_saheeh/v1.1.2-xml.1",
+            "Translation and translator notes reproduced without changes. Notes are the translator's annotations, not a separate tafsir edition.",
+            "1. No modification, addition, or deletion of the content.",
+            "2. Clearly referring to the publisher and the source (QuranEnc.com).",
+            "3. Mentioning the version number when re-publishing the translation.",
+            "4. Keeping the transcript information inside the document.",
+            "5. Notifying the source (QuranEnc.com) of any note on the translation.",
+            "6. Updating the translation according to the latest version issued from the source (QuranEnc.com).",
+            "7. Inappropriate advertisements must not be included when displaying translations of the meanings of the Noble Quran."
+          ],
+          "metadata": {
+            "transcript": {
+              "title": "Translation of the meanings of the Noble Qur'an",
+              "language": "English",
+              "id": "english_saheeh",
+              "source": "https://quranenc.com",
+              "url": "https://quranenc.com/en/browse/english_saheeh",
+              "updated_at": "2025-06-24 16:37:27 (v1.1.2-xml.1)",
+              "check_updates": "https://quranenc.com/check/english_saheeh/v1.1.2-xml.1"
+            },
+            "downloadUrl": "https://quranenc.com/en/home/d/xml/english_saheeh",
+            "version": "v1.1.2-xml.1"
+          },
+          "revisionId": "rev_3cb605a38d9d92f6120c8565dbfb33415a6e726eb5d67198ca1c3c9b496c3ce4",
+          "checksum": "3cb605a38d9d92f6120c8565dbfb33415a6e726eb5d67198ca1c3c9b496c3ce4",
+          "recordCount": 1725
+        },
+        {
+          "id": "quranenc-english-rowwad",
+          "title": "English translation — Rowwad Translation Center (v1.0.21-xml.1)",
+          "kind": "translation",
+          "author": "Rowwad Translation Center",
+          "language": "en",
+          "url": "https://quranenc.com/en/browse/english_rwwad",
+          "rights": "QuranEnc.com permits verbatim republication subject to its Terms and Policies. Retain attribution, transcript metadata, version and update links; preserve all translation text and notes.",
+          "rightsUrl": "https://quranenc.com/en/home/api#terms_modal",
+          "sha256": "0e8a990b056344e6d607f0622854d9ca3fb19875bbc2b9b63a058e69c22f3d5c",
+          "review": "Publisher-provided English witness; source numbering verified locally against all 6,236 existing Arabic ayahs; no new theological review.",
+          "notices": [
+            "Published by Rowwad Translation Center; source QuranEnc.com. english_rwwad v1.0.21-xml.1.",
+            "Source updated: 2026-11-09 11:35:56 (v1.0.21-xml.1). Check updates: https://quranenc.com/check/english_rwwad/v1.0.21-xml.1",
+            "Translation and translator notes reproduced without changes. Notes are the translator's annotations, not a separate tafsir edition.",
+            "1. No modification, addition, or deletion of the content.",
+            "2. Clearly referring to the publisher and the source (QuranEnc.com).",
+            "3. Mentioning the version number when re-publishing the translation.",
+            "4. Keeping the transcript information inside the document.",
+            "5. Notifying the source (QuranEnc.com) of any note on the translation.",
+            "6. Updating the translation according to the latest version issued from the source (QuranEnc.com).",
+            "7. Inappropriate advertisements must not be included when displaying translations of the meanings of the Noble Quran."
+          ],
+          "metadata": {
+            "transcript": {
+              "title": "Translation of the meanings of the Noble Qur'an",
+              "language": "English",
+              "id": "english_rwwad",
+              "source": "https://quranenc.com",
+              "url": "https://quranenc.com/en/browse/english_rwwad",
+              "updated_at": "2026-11-09 11:35:56 (v1.0.21-xml.1)",
+              "check_updates": "https://quranenc.com/check/english_rwwad/v1.0.21-xml.1"
+            },
+            "downloadUrl": "https://quranenc.com/en/home/d/xml/english_rwwad",
+            "version": "v1.0.21-xml.1"
+          },
+          "revisionId": "rev_762c9e7aa089b807ccb32d4cca9358b9207a45476834f99f63e14446301199a9",
+          "checksum": "762c9e7aa089b807ccb32d4cca9358b9207a45476834f99f63e14446301199a9",
+          "recordCount": 6348
+        },
+        {
+          "id": "quranenc-english-rowwad-notes",
+          "title": "Translator notes — Rowwad Translation Center (v1.0.21-xml.1)",
+          "kind": "commentary",
+          "author": "Rowwad Translation Center",
+          "language": "en",
+          "url": "https://quranenc.com/en/browse/english_rwwad",
+          "rights": "QuranEnc.com permits verbatim republication subject to its Terms and Policies. Retain attribution, transcript metadata, version and update links; preserve all translation text and notes.",
+          "rightsUrl": "https://quranenc.com/en/home/api#terms_modal",
+          "sha256": "0e8a990b056344e6d607f0622854d9ca3fb19875bbc2b9b63a058e69c22f3d5c",
+          "review": "Publisher-provided English witness; source numbering verified locally against all 6,236 existing Arabic ayahs; no new theological review.",
+          "notices": [
+            "Published by Rowwad Translation Center; source QuranEnc.com. english_rwwad v1.0.21-xml.1.",
+            "Source updated: 2026-11-09 11:35:56 (v1.0.21-xml.1). Check updates: https://quranenc.com/check/english_rwwad/v1.0.21-xml.1",
+            "Translation and translator notes reproduced without changes. Notes are the translator's annotations, not a separate tafsir edition.",
+            "1. No modification, addition, or deletion of the content.",
+            "2. Clearly referring to the publisher and the source (QuranEnc.com).",
+            "3. Mentioning the version number when re-publishing the translation.",
+            "4. Keeping the transcript information inside the document.",
+            "5. Notifying the source (QuranEnc.com) of any note on the translation.",
+            "6. Updating the translation according to the latest version issued from the source (QuranEnc.com).",
+            "7. Inappropriate advertisements must not be included when displaying translations of the meanings of the Noble Quran."
+          ],
+          "metadata": {
+            "transcript": {
+              "title": "Translation of the meanings of the Noble Qur'an",
+              "language": "English",
+              "id": "english_rwwad",
+              "source": "https://quranenc.com",
+              "url": "https://quranenc.com/en/browse/english_rwwad",
+              "updated_at": "2026-11-09 11:35:56 (v1.0.21-xml.1)",
+              "check_updates": "https://quranenc.com/check/english_rwwad/v1.0.21-xml.1"
+            },
+            "downloadUrl": "https://quranenc.com/en/home/d/xml/english_rwwad",
+            "version": "v1.0.21-xml.1"
+          },
+          "revisionId": "rev_dae102c8f34a56182e1d9a01d88f3142e31b60ac21d482e69e87773e08b97f64",
+          "checksum": "dae102c8f34a56182e1d9a01d88f3142e31b60ac21d482e69e87773e08b97f64",
+          "recordCount": 2216
+        },
+        {
+          "id": "tazkirul-quran-wahiduddin-khan-en",
+          "title": "Tazkirul Quran — Maulana Wahiduddin Khan (English: Prof. Farida Khanam)",
+          "author": "Maulana Wahiduddin Khan",
+          "translator": "Prof. Farida Khanam",
+          "language": "en",
+          "kind": "commentary",
+          "url": "https://www.cpsglobal.org/",
+          "rights": "This translation and commentary of the Quran is copyright free. Publisher's explicit grant on PDF page 5.",
+          "rightsUrl": "https://www.cpsglobal.org/sites/default/files/2025-01/Quran-Commentary.pdf",
+          "sha256": "4e7895fed9291ead4daa0377e715b8cbc52ff4f62fff25fa241a084209d3605a",
+          "review": "Independent published tafsir; all 6,236 numbered references and source group boundaries verified. No new theological review.",
+          "notices": [
+            "Translation and commentary by Maulana Wahiduddin Khan; English translation by Prof. Farida Khanam.",
+            "Goodword Books, first published 2011, reprinted 2024. ISBN 978-81-7898-746-0.",
+            "This translation and commentary of the Quran is copyright free — publisher's book, PDF page 5.",
+            "Digital transcript: Quran.com API, resource 817 (Tazkirul Quran). Its explicit verse groups are retained.",
+            "The plaintext display preserves source wording and paragraphs; original API HTML is retained with every group."
+          ],
+          "metadata": {
+            "publisher": "Goodword Books",
+            "firstPublished": 2011,
+            "publisherReprint": 2024,
+            "isbn": "978-81-7898-746-0",
+            "publisherPdfSha256": "e7a3c08bb0b4bac952f52fbfa6a553bd83b0ed2540b339c89da352147f3f6a71",
+            "publisherGrantPdfPage": 5,
+            "apiResourceId": 817,
+            "sourceLock": "scripts/reading-layers/quran-tafsir-sources.lock.json",
+            "sourceLockSha256": "4e7895fed9291ead4daa0377e715b8cbc52ff4f62fff25fa241a084209d3605a"
+          },
+          "revisionId": "rev_03b737e9eb4eaa1a4667df915863564c92be67d8fb16ff37c0c255c7119aaf88",
+          "checksum": "03b737e9eb4eaa1a4667df915863564c92be67d8fb16ff37c0c255c7119aaf88",
+          "recordCount": 1952
+        }
+      ],
+      "coverage": {
+        "numberedAyahs": 6236,
+        "coveredReferences": 6236,
+        "commentaryGroups": 1952,
+        "groupedPassages": 1477,
+        "maximumGroupReferences": 33,
+        "sourceHtmlPreserved": true,
+        "sourceGroupsExplicitlyMapped": true,
+        "sourceTags": [
+          "p",
+          "quran"
+        ],
+        "sourceGroupVerseListCap": 10,
+        "supplementalReferenceLookups": 284
+      },
+      "readingCount": 6236,
+      "slotCounts": {
+        "roman": 6348,
+        "english": 6348,
+        "interpretation": 16525
+      },
+      "inputs": {
+        "quran.json": "4acb5ff54c56a58452077a96bc1d6e2d7db2d2718ce655ed85733d2cc60de6d2",
+        "quran-tafsir.json": "8f453e1defc57bb2c228ac1e7494112fd8b7bc034e3619ef4c53009c4f55aa1f"
+      },
+      "inputCoverage": {
+        "quran.json": {},
+        "quran-tafsir.json": {
+          "numberedAyahs": 6236,
+          "coveredReferences": 6236,
+          "commentaryGroups": 1952,
+          "groupedPassages": 1477,
+          "maximumGroupReferences": 33,
+          "sourceHtmlPreserved": true,
+          "sourceGroupsExplicitlyMapped": true,
+          "sourceTags": [
+            "p",
+            "quran"
+          ],
+          "sourceGroupVerseListCap": 10,
+          "supplementalReferenceLookups": 284
+        }
+      },
+      "inputSha256": "05000f42bf415269a232eac29d8f9e8cfc2dd27365d3680a5f1d915c0203ed15"
+    }
+  },
+  "id": "reading-layers-a700bf362891e483384ec96e"
+}

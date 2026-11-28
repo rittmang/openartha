@@ -1,0 +1,1333 @@
+{
+  "schemaVersion": 1,
+  "status": "pass",
+  "verification": "Pinned inputs, all whole-verse bodies, deterministic transliteration and withheld mapping checks; not human linguistic review.",
+  "sources": [
+    {
+      "file": "wlc/1Chr.xml",
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc/1Chr.xml",
+      "sha256": "8b59992b6607c6ca0fc423813be8cc244f011c1da32bc8485c0c0f581a897ed4",
+      "bytes": 1014881
+    },
+    {
+      "file": "wlc/1Kgs.xml",
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc/1Kgs.xml",
+      "sha256": "832ba10f605dce34c4888ee0a795d91edc2b293391d6ae9c36c36c6350761a3e",
+      "bytes": 1189874
+    },
+    {
+      "file": "wlc/1Sam.xml",
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc/1Sam.xml",
+      "sha256": "960432732c22286b82d80b6b25af8d10dc5f2e82a4e5e48b2e3a1b1eea17f3cb",
+      "bytes": 1206608
+    },
+    {
+      "file": "wlc/2Chr.xml",
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc/2Chr.xml",
+      "sha256": "507294e8ca0fcf31ec25fe62fa24a7f2581f53116519bf08cfe96ff85e9c99fb",
+      "bytes": 1222694
+    },
+    {
+      "file": "wlc/2Kgs.xml",
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc/2Kgs.xml",
+      "sha256": "056db5393beaef0a1159d9bcaac7dfd865df9bab2eb240ea90e9fa3f0c0e7449",
+      "bytes": 1115537
+    },
+    {
+      "file": "wlc/2Sam.xml",
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc/2Sam.xml",
+      "sha256": "e7793e141ed94eadbd2dfb23936abbb4062e81a7dcd41114a6e36644f50b8333",
+      "bytes": 1013552
+    },
+    {
+      "file": "wlc/Amos.xml",
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc/Amos.xml",
+      "sha256": "6ad94c6a18076762f1a458720c62156d354e5111ee25719b7792b70792d0084d",
+      "bytes": 201588
+    },
+    {
+      "file": "wlc/Dan.xml",
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc/Dan.xml",
+      "sha256": "bc69d0fa9708dacb11ea6d587509250bf1bcc1b4343eac2d6e97f8b41518fc0d",
+      "bytes": 569236
+    },
+    {
+      "file": "wlc/Deut.xml",
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc/Deut.xml",
+      "sha256": "04f8087442a1e67a631cd70f2ac4e42fe0a780ae132edb165a3a29f3f290358f",
+      "bytes": 1315399
+    },
+    {
+      "file": "wlc/Eccl.xml",
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc/Eccl.xml",
+      "sha256": "2dfc858d19048f6479eca33b9fe781c2d7e9059e9ae3ab0b37b802d3afec02bb",
+      "bytes": 285122
+    },
+    {
+      "file": "wlc/Esth.xml",
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc/Esth.xml",
+      "sha256": "f9b5b8adaf504dcac409bb6a27c9328967f47eeb4e920070cd53ef5301299019",
+      "bytes": 292184
+    },
+    {
+      "file": "wlc/Exod.xml",
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc/Exod.xml",
+      "sha256": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+      "bytes": 1524391
+    },
+    {
+      "file": "wlc/Ezek.xml",
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc/Ezek.xml",
+      "sha256": "90bf8adfa66b2f6695c702263fe668755c99c6afc386202c12de4f704f5d4e46",
+      "bytes": 1724378
+    },
+    {
+      "file": "wlc/Ezra.xml",
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc/Ezra.xml",
+      "sha256": "fb28ff697d0ee17eba5b4db47fb7261ee1870cea0d5701bfc77c9e28d4138129",
+      "bytes": 369918
+    },
+    {
+      "file": "wlc/Gen.xml",
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc/Gen.xml",
+      "sha256": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+      "bytes": 1859928
+    },
+    {
+      "file": "wlc/Hab.xml",
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc/Hab.xml",
+      "sha256": "2592b212d816775adc8dac46bd0c46263982c308a186dde64dfb8239c57bd2d1",
+      "bytes": 79467
+    },
+    {
+      "file": "wlc/Hag.xml",
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc/Hag.xml",
+      "sha256": "26ebbae4fe491cf89ce70e1264cbcbf66a562b497cb214b677e67a9a43ad545c",
+      "bytes": 71754
+    },
+    {
+      "file": "wlc/Hos.xml",
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc/Hos.xml",
+      "sha256": "f38ae44a3a97d142768bd5f4d40e77b69265184f9a5aec9e6af1b9b226e8daae",
+      "bytes": 236712
+    },
+    {
+      "file": "wlc/Isa.xml",
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc/Isa.xml",
+      "sha256": "0807678de609bdef284bed5400b94ddab570d101b593c7f59ae1939015572fa2",
+      "bytes": 1548674
+    },
+    {
+      "file": "wlc/Jer.xml",
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc/Jer.xml",
+      "sha256": "1a7ad7bc26a2cae1d3964230e8eb73043bc1f32505cb86cd69a25261dc39f493",
+      "bytes": 1977728
+    },
+    {
+      "file": "wlc/Job.xml",
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc/Job.xml",
+      "sha256": "7db3311184122f37a8fd52f3c7c0c4a6d2da7b77ee82f4fdb26bcba9171d297f",
+      "bytes": 813715
+    },
+    {
+      "file": "wlc/Joel.xml",
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc/Joel.xml",
+      "sha256": "c0fefc6881afe949b023968106cdccc05a690734b8bb6e9aa48914d77e5369af",
+      "bytes": 105277
+    },
+    {
+      "file": "wlc/Jonah.xml",
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc/Jonah.xml",
+      "sha256": "1e1afcc3aaba1399d5c884ee106894c6bfca87c8c81fa57783ab75a923eee17d",
+      "bytes": 80534
+    },
+    {
+      "file": "wlc/Josh.xml",
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc/Josh.xml",
+      "sha256": "a066200ab2269c0a86a2e9ba119a3d0fce8c5f7ecc44bb53ec134b83dffc6006",
+      "bytes": 919916
+    },
+    {
+      "file": "wlc/Judg.xml",
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc/Judg.xml",
+      "sha256": "3b3a909f04041dbd52dc6b7293a96ce75d94db8a90fdeda878943db7b8fac57f",
+      "bytes": 904347
+    },
+    {
+      "file": "wlc/Lam.xml",
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc/Lam.xml",
+      "sha256": "be68fc6a913313367280c2596e28733ee8cf877c12a65227237733b40d0248c4",
+      "bytes": 167766
+    },
+    {
+      "file": "wlc/Lev.xml",
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc/Lev.xml",
+      "sha256": "e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191",
+      "bytes": 1085066
+    },
+    {
+      "file": "wlc/Mal.xml",
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc/Mal.xml",
+      "sha256": "1583e6a701406dce7b8c2bf85e3522ec31383756de130685fc7c2eb6df8964b2",
+      "bytes": 95722
+    },
+    {
+      "file": "wlc/Mic.xml",
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc/Mic.xml",
+      "sha256": "267e111adc1b941e32444816af07aa136ecde02cb315cd42597f78b393e67a01",
+      "bytes": 145482
+    },
+    {
+      "file": "wlc/Nah.xml",
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc/Nah.xml",
+      "sha256": "5993b28bdbee3c922e3e93002d343a655493e8bd45e3472f3b62d77beadcb62c",
+      "bytes": 69823
+    },
+    {
+      "file": "wlc/Neh.xml",
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc/Neh.xml",
+      "sha256": "be082e95c206469122455b9849d4dd08da50c817732d8198c1beece90402801a",
+      "bytes": 512876
+    },
+    {
+      "file": "wlc/Num.xml",
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc/Num.xml",
+      "sha256": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+      "bytes": 1496830
+    },
+    {
+      "file": "wlc/Obad.xml",
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc/Obad.xml",
+      "sha256": "1e893e552a7ed7e2e6d4048637ff5da8a2853a9e4432f4095cede80b959d850c",
+      "bytes": 44626
+    },
+    {
+      "file": "wlc/Prov.xml",
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc/Prov.xml",
+      "sha256": "964f99c00239b53b854c4686c99490c8d1ac7664784a30afdfc23781a3abb161",
+      "bytes": 678669
+    },
+    {
+      "file": "wlc/Ps.xml",
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc/Ps.xml",
+      "sha256": "f8ca52eb40aff5bbcc69f5d9a4e6a668d93a5756d616e233986fa6602abec334",
+      "bytes": 1925090
+    },
+    {
+      "file": "wlc/Ruth.xml",
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc/Ruth.xml",
+      "sha256": "fb6a2660383c7176941cb87b2be182ef634b66d49d057635869f4d9cb1f0a11e",
+      "bytes": 136188
+    },
+    {
+      "file": "wlc/Song.xml",
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc/Song.xml",
+      "sha256": "5cd6ae36d32c059aaf794af5a5eaed914ac643486db3e412eb0b969760db82ca",
+      "bytes": 138554
+    },
+    {
+      "file": "wlc/VerseMap.xml",
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc/VerseMap.xml",
+      "sha256": "6cd269ca3dccef2cb944b9d9dd8afc950f929dab53a534f1268d23affa983163",
+      "bytes": 106885
+    },
+    {
+      "file": "wlc/Zech.xml",
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc/Zech.xml",
+      "sha256": "2e287c8d0e0abd3bf601eb8ef9b4ee6ca3ae12cf36c0ed1612a7dcca54a2e777",
+      "bytes": 300202
+    },
+    {
+      "file": "wlc/Zeph.xml",
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/wlc/Zeph.xml",
+      "sha256": "eb5bd2a745fba1ffeed31dfafd834ce7c290929c992390be1a2b9451d22dea2e",
+      "bytes": 87313
+    },
+    {
+      "file": "KJV.json",
+      "url": "https://raw.githubusercontent.com/scrollmapper/bible_databases/59b18c5af5845728c275d5b7178ad0d024172b1f/sources/en/KJV/KJV.json",
+      "sha256": "de476d306687f8b45978f45f3346dcd30c685b9532afb05197849522c6e93ec0",
+      "bytes": 11415048
+    },
+    {
+      "file": "KJV-README.md",
+      "url": "https://raw.githubusercontent.com/scrollmapper/bible_databases/59b18c5af5845728c275d5b7178ad0d024172b1f/sources/en/KJV/README.md",
+      "sha256": "fe55a2dc41f8e3d40fe4594f6f9e1f0816f991e0a6dfb42d43f247f9cac65f51",
+      "bytes": 101
+    },
+    {
+      "file": "org.vrs.txt",
+      "url": "https://raw.githubusercontent.com/sillsdev/libpalaso/3a323161eaf996463ddec628d40163df6a5577a9/SIL.Scripture/Resources/org.vrs.txt",
+      "sha256": "1caee506dc4cc2947e45861c7d2ba5b5eeca9063ee263a37f2ca08f240e457ca",
+      "bytes": 11817
+    },
+    {
+      "file": "eng.vrs.txt",
+      "url": "https://raw.githubusercontent.com/sillsdev/libpalaso/3a323161eaf996463ddec628d40163df6a5577a9/SIL.Scripture/Resources/eng.vrs.txt",
+      "sha256": "003981c7f43c69b73b60d40a3f35f72e7ee017a686a6fb206f19a1b721157541",
+      "bytes": 18787
+    },
+    {
+      "file": "sillsdev-LICENSE",
+      "url": "https://raw.githubusercontent.com/sillsdev/libpalaso/3a323161eaf996463ddec628d40163df6a5577a9/LICENSE",
+      "sha256": "b716617149f3911ee0643cfff9facca242b9e6610a8731151b8c30683308367f",
+      "bytes": 1082
+    },
+    {
+      "file": "oshb-LICENSE.md",
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/LICENSE.md",
+      "sha256": "9bf4a2890c25372e4c1dc750d550bfb4eacfbfcb63c53123b0628159370d1878",
+      "bytes": 1476
+    },
+    {
+      "file": "oshb-README.md",
+      "url": "https://raw.githubusercontent.com/openscriptures/morphhb/db6c5c9b46b8f39346f10915ddb1a70dcd429901/README.md",
+      "sha256": "4a9e90f33e13d1330c9fcdbadf30f443611a250b77e9efb8651360610af0fa17",
+      "bytes": 5170
+    },
+    {
+      "file": "sblgnt.xml",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/xml/sblgnt.xml",
+      "sha256": "3386e5ce7f960318d99c10e2918a58c0eb8c7dd5f02c9d1ecd37834db5904603",
+      "bytes": 325
+    },
+    {
+      "file": "sblgnt-LICENSE",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/LICENSE",
+      "sha256": "7e7170e3cebf88a9f60c7b8421418323c09304da1af4d5e90f4da1dc1c8a2661",
+      "bytes": 18650
+    },
+    {
+      "file": "sblgnt-README.md",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/README.md",
+      "sha256": "ebf71e533322af33cdfeba2a2c75d80e06d6ad05d776b8e2c5ac4df2cc792877",
+      "bytes": 1136
+    },
+    {
+      "file": "sblgnt/Matt.xml",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/xml/Matt.xml",
+      "sha256": "98030ff7ddec7d1b89811c912b64e52a6c6a5806048e619abc708fe19a416424",
+      "bytes": 909675
+    },
+    {
+      "file": "sblgnt/Mark.xml",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/xml/Mark.xml",
+      "sha256": "5901ccefcd7d9aedfaf228b1f99c3a13f37b4509c1b38d16123a860247a59d76",
+      "bytes": 572329
+    },
+    {
+      "file": "sblgnt/Luke.xml",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/xml/Luke.xml",
+      "sha256": "960c0f7743f6ee68b7ee341991b76e14e83143eac4ba1f2df179327ec4bae8d5",
+      "bytes": 970739
+    },
+    {
+      "file": "sblgnt/John.xml",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/xml/John.xml",
+      "sha256": "11fa4ec61127f109f4582845737963dc66a532e33dca7d489875b9dd91da00e2",
+      "bytes": 762321
+    },
+    {
+      "file": "sblgnt/Acts.xml",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/xml/Acts.xml",
+      "sha256": "5040d5a8570ce8f391209f228707c560e83fccc439f364d0a8baf89666025ea3",
+      "bytes": 921255
+    },
+    {
+      "file": "sblgnt/Rom.xml",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/xml/Rom.xml",
+      "sha256": "99f8cced61efe841d146bd1e0c67333d7a4cca78a55e14da8c9390166e0a6209",
+      "bytes": 347059
+    },
+    {
+      "file": "sblgnt/1Cor.xml",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/xml/1Cor.xml",
+      "sha256": "5a12d44dd6a9c7c236da21dc85a1d60915c54c988c59ba456f27bf528da1812b",
+      "bytes": 342330
+    },
+    {
+      "file": "sblgnt/2Cor.xml",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/xml/2Cor.xml",
+      "sha256": "897a92f3f010f796b8549e643c0ae96957827020a890808a689c6ba389085a43",
+      "bytes": 222992
+    },
+    {
+      "file": "sblgnt/Gal.xml",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/xml/Gal.xml",
+      "sha256": "02188ec87b20a983424693971f2710b7b77c53ae0a7d6c4bd95a7fc293f2f17a",
+      "bytes": 111663
+    },
+    {
+      "file": "sblgnt/Eph.xml",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/xml/Eph.xml",
+      "sha256": "9edf592842f0a94d35790ad999ed51049a19510178bd2b858c3f29849d44df45",
+      "bytes": 120457
+    },
+    {
+      "file": "sblgnt/Phil.xml",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/xml/Phil.xml",
+      "sha256": "2f8933cdf0f8f459a6e192ad99c8aa07cb06e94d400875f88e64290bf489ed54",
+      "bytes": 80931
+    },
+    {
+      "file": "sblgnt/Col.xml",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/xml/Col.xml",
+      "sha256": "87079753db107d3034b8af8a91ccb0495da393389a02df4588cff3a4de4cd837",
+      "bytes": 79114
+    },
+    {
+      "file": "sblgnt/1Thess.xml",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/xml/1Thess.xml",
+      "sha256": "22a5dcf8e0cc80d06fcb8fcd01aef72860058cfab4b7b42cfa94dd229e2c7065",
+      "bytes": 73887
+    },
+    {
+      "file": "sblgnt/2Thess.xml",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/xml/2Thess.xml",
+      "sha256": "3b7fbae3d238039f11bb599e1b99139a2d2a8626f293ccefc601d1a50a03d433",
+      "bytes": 40902
+    },
+    {
+      "file": "sblgnt/1Tim.xml",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/xml/1Tim.xml",
+      "sha256": "7078cf18cf4325e4fb093785da774b48cc8306fd24dd2aa00041335c1bc88efc",
+      "bytes": 81717
+    },
+    {
+      "file": "sblgnt/2Tim.xml",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/xml/2Tim.xml",
+      "sha256": "6d3add4060e870089d71e4621bcec5cc12759ebb4689fe6864368ae56c76b6fc",
+      "bytes": 62532
+    },
+    {
+      "file": "sblgnt/Titus.xml",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/xml/Titus.xml",
+      "sha256": "4c66c26c8ce316056d0423018d3497501e1a9ef033a1fc1ebd5829ba2d177fd9",
+      "bytes": 33932
+    },
+    {
+      "file": "sblgnt/Phlm.xml",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/xml/Phlm.xml",
+      "sha256": "5e055c7dbe6b8326b559f6d7d135a39e6da0b499271f1eec6eae87fd93590ef3",
+      "bytes": 16865
+    },
+    {
+      "file": "sblgnt/Heb.xml",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/xml/Heb.xml",
+      "sha256": "50ee82c41b032b4b786ca7790eb3ce412865bd80e823d9cfdc22a812a1d6a865",
+      "bytes": 247580
+    },
+    {
+      "file": "sblgnt/Jas.xml",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/xml/Jas.xml",
+      "sha256": "5cb6fdeefb734ef842e102938f0f10791415276ae09cbd33215a359e1025f7e5",
+      "bytes": 87475
+    },
+    {
+      "file": "sblgnt/1Pet.xml",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/xml/1Pet.xml",
+      "sha256": "82693ac93851f9f415fa126508f6e893dfb4b2f8131ee953c822a342eb78d5fa",
+      "bytes": 85461
+    },
+    {
+      "file": "sblgnt/2Pet.xml",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/xml/2Pet.xml",
+      "sha256": "59612036f3847ddd1e6f5435b62458a9c1aa7eff4c6fc6107659e980346275b2",
+      "bytes": 55525
+    },
+    {
+      "file": "sblgnt/1John.xml",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/xml/1John.xml",
+      "sha256": "3786d543f13a83d0e5f3cc1fd645c3b9e240a4c14fd412e0b2fa304d27d4a66b",
+      "bytes": 102101
+    },
+    {
+      "file": "sblgnt/2John.xml",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/xml/2John.xml",
+      "sha256": "132d3e497afb40247097175b9de4a8791de14366a0c5a923ed59f05a7c0d9586",
+      "bytes": 12074
+    },
+    {
+      "file": "sblgnt/3John.xml",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/xml/3John.xml",
+      "sha256": "389c6751dc8e5de45c9173fdd3b499aa8574d425345055723ff2a46b2d8d173f",
+      "bytes": 11161
+    },
+    {
+      "file": "sblgnt/Jude.xml",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/xml/Jude.xml",
+      "sha256": "b83680c0d23b032273ec0e0c858f3c24ba684114b78ebddb2475dd78aac7165b",
+      "bytes": 23202
+    },
+    {
+      "file": "sblgnt/Rev.xml",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/xml/Rev.xml",
+      "sha256": "f6ba340dfd9010436aac55a17246ed45ef24c6b8e4510dc4bcb62c0a9ac4bc83",
+      "bytes": 474728
+    },
+    {
+      "file": "sblgnt-verify/Matt.txt",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/text/Matt.txt",
+      "sha256": "4fa718540cbc6330591b233c99c68bbf52b85afc90016e4188efe5cd9719eeb0",
+      "bytes": 235067
+    },
+    {
+      "file": "sblgnt-verify/Mark.txt",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/text/Mark.txt",
+      "sha256": "fe1b5a4c15db71e7e30f33fb67966ca93baffae377085ece0b88f66316729638",
+      "bytes": 148655
+    },
+    {
+      "file": "sblgnt-verify/Luke.txt",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/text/Luke.txt",
+      "sha256": "102d65ec7a91271777115d1a605688776adfda6a1188680ccf593e27e3e876d6",
+      "bytes": 251219
+    },
+    {
+      "file": "sblgnt-verify/John.txt",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/text/John.txt",
+      "sha256": "ada9643154a990ae2725ab847c6cfb576ce2c3bcd4945d47606e8a90c8d065f5",
+      "bytes": 189793
+    },
+    {
+      "file": "sblgnt-verify/Acts.txt",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/text/Acts.txt",
+      "sha256": "199867a92d9a1ef73abe85986e4489d4799bb187bdd22845f3c168c93cafa9c8",
+      "bytes": 244952
+    },
+    {
+      "file": "sblgnt-verify/Rom.txt",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/text/Rom.txt",
+      "sha256": "a919e44983ec633d541ec1084da79cfba1c1aa7f0eac6470c1ac7ec66cf774e8",
+      "bytes": 88508
+    },
+    {
+      "file": "sblgnt-verify/1Cor.txt",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/text/1Cor.txt",
+      "sha256": "2a706bac29f1e34568bf6862cbc1616471511e9b915d7292adba3e93fb72c946",
+      "bytes": 86178
+    },
+    {
+      "file": "sblgnt-verify/2Cor.txt",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/text/2Cor.txt",
+      "sha256": "af6a60d5f851762c7ee22be6f15975e706a55cf24bd0b890d6ee9ab2ad74bd18",
+      "bytes": 57684
+    },
+    {
+      "file": "sblgnt-verify/Gal.txt",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/text/Gal.txt",
+      "sha256": "cea30996850efb7a24d5be03d5d1ea052f2200e292f8bdd190c57298bd8c2fb1",
+      "bytes": 28701
+    },
+    {
+      "file": "sblgnt-verify/Eph.txt",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/text/Eph.txt",
+      "sha256": "c15837d245dc849384a0be9f6c76de65590ffd496474f48c16822696ca024f6a",
+      "bytes": 30904
+    },
+    {
+      "file": "sblgnt-verify/Phil.txt",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/text/Phil.txt",
+      "sha256": "c99e25ea7856fd7a3edb1055716869117c4cba4c15f07567ea22c0269e211b85",
+      "bytes": 20729
+    },
+    {
+      "file": "sblgnt-verify/Col.txt",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/text/Col.txt",
+      "sha256": "665ef40dbc19bacf2b2642aa0bfc265e3cfab3f37b5757ea1ff69bdaf968bd08",
+      "bytes": 20334
+    },
+    {
+      "file": "sblgnt-verify/1Thess.txt",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/text/1Thess.txt",
+      "sha256": "58b57d9b87ee994757a6bd425cfb8a12cecee9b3c7d0206286fdf2b089b44ccf",
+      "bytes": 19334
+    },
+    {
+      "file": "sblgnt-verify/2Thess.txt",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/text/2Thess.txt",
+      "sha256": "c2a6922591a0282f5c07fe9fa47b8f38cd1aaf15b56eb9364aac91f5546f5822",
+      "bytes": 10591
+    },
+    {
+      "file": "sblgnt-verify/1Tim.txt",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/text/1Tim.txt",
+      "sha256": "e4813e23b26b8b4763771b252cb41982d3af66abeead62f014e5f5f0a5323dcb",
+      "bytes": 22409
+    },
+    {
+      "file": "sblgnt-verify/2Tim.txt",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/text/2Tim.txt",
+      "sha256": "eecea7f17f3493bb3e0d2d5922acf2ab10dae876156e0cbc395355c05f66d2bf",
+      "bytes": 16684
+    },
+    {
+      "file": "sblgnt-verify/Titus.txt",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/text/Titus.txt",
+      "sha256": "8a7ff3511b7cbaaba481fe92b9aa716b8fd2abcc9d54829939c2fa3f836a2267",
+      "bytes": 9470
+    },
+    {
+      "file": "sblgnt-verify/Phlm.txt",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/text/Phlm.txt",
+      "sha256": "0b74d129888819be274cdcf239672f4688691ebab77c627521b5fcb185bea011",
+      "bytes": 4181
+    },
+    {
+      "file": "sblgnt-verify/Heb.txt",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/text/Heb.txt",
+      "sha256": "a89fa2a3a8f04e8bf6a9c71404a9c45fa0e32cff5b6942043e663d8c1f40cc93",
+      "bytes": 66518
+    },
+    {
+      "file": "sblgnt-verify/Jas.txt",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/text/Jas.txt",
+      "sha256": "1343ea4125c64585c738a2f8bf54a077947d0a6229b2642b39a1ad845f40e153",
+      "bytes": 22732
+    },
+    {
+      "file": "sblgnt-verify/1Pet.txt",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/text/1Pet.txt",
+      "sha256": "9c847143fbecfb2c5d0fc35820f973efb749c04a9badae99eb8d9ac0cf3d2a6d",
+      "bytes": 23064
+    },
+    {
+      "file": "sblgnt-verify/2Pet.txt",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/text/2Pet.txt",
+      "sha256": "7afd9df2ea451cc6b3d55984d12fcf8d8d159b5f3d40489b4ebd375dbac8aea0",
+      "bytes": 15288
+    },
+    {
+      "file": "sblgnt-verify/1John.txt",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/text/1John.txt",
+      "sha256": "074201796600c23d79c0abd26621ed0046290d5f227f4aaea67ac425784094c5",
+      "bytes": 25135
+    },
+    {
+      "file": "sblgnt-verify/2John.txt",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/text/2John.txt",
+      "sha256": "b2daf832c6f88d67ae0bdf2ecfbbb42309e330dc161f5b127c8939d5cb448bc7",
+      "bytes": 3014
+    },
+    {
+      "file": "sblgnt-verify/3John.txt",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/text/3John.txt",
+      "sha256": "db0bfc024dfbafa4bf0c978d6f53186c35e6eb771058672ff4f1c31708db6c16",
+      "bytes": 2917
+    },
+    {
+      "file": "sblgnt-verify/Jude.txt",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/text/Jude.txt",
+      "sha256": "9d80e8332848395a7af425ebf30edd21c9c43f0f446489f648b65c652630b734",
+      "bytes": 6475
+    },
+    {
+      "file": "sblgnt-verify/Rev.txt",
+      "url": "https://raw.githubusercontent.com/LogosBible/SBLGNT/d7f35adca9ec410e1d1499c63b4dd989d76c8d4d/data/sblgnt/text/Rev.txt",
+      "sha256": "61419de7970661f8c481975c35b50e7c1df0422db0c6400d1ce2c6ade35da9f0",
+      "bytes": 118255
+    }
+  ],
+  "bible": {
+    "hebrewOriginals": 23127,
+    "kjvTranslations": 31100,
+    "qereVariants": 1106,
+    "qereSourceNotes": 1258,
+    "renumberedOriginals": 1961,
+    "withoutOriginal": 6593,
+    "aramaicOriginals": 267,
+    "greekOriginals": 7934,
+    "canonicalReferences": 37654,
+    "sourceHebrewVerses": 23213,
+    "sourceGreekVerses": 7939,
+    "sourceKjvVerses": 31102,
+    "sourceQereInventory": {
+      "qereNotes": 1260,
+      "substitutions": 1245,
+      "additions": 9,
+      "omissions": 6
+    },
+    "withheldMappings": {
+      "NUM/26/1": "The source marks a partial verse boundary. Original-language alignment awaits review.",
+      "1KI/18/33": "The source marks a partial verse boundary. Original-language alignment awaits review.",
+      "1KI/18/34": "The source marks a partial verse boundary. Original-language alignment awaits review.",
+      "1KI/20/2": "The source marks a partial verse boundary. Original-language alignment awaits review.",
+      "1KI/20/3": "The source marks a partial verse boundary. Original-language alignment awaits review.",
+      "1KI/22/21": "The source marks a partial verse boundary. Original-language alignment awaits review.",
+      "1KI/22/22": "The source marks a partial verse boundary. Original-language alignment awaits review.",
+      "1KI/22/43": "The source marks a partial verse boundary. Original-language alignment awaits review.",
+      "PSA/13/5": "The source marks a partial verse boundary. Original-language alignment awaits review.",
+      "PSA/13/6": "The source marks a partial verse boundary. Original-language alignment awaits review.",
+      "PSA/51/1": "Pinned versification witnesses disagree or contain overlapping source mappings. Original-language alignment awaits review.",
+      "PSA/52/1": "Pinned versification witnesses disagree or contain overlapping source mappings. Original-language alignment awaits review.",
+      "PSA/54/1": "Pinned versification witnesses disagree or contain overlapping source mappings. Original-language alignment awaits review.",
+      "PSA/60/1": "Pinned versification witnesses disagree or contain overlapping source mappings. Original-language alignment awaits review.",
+      "ISA/63/19": "The source marks a partial verse boundary. Original-language alignment awaits review.",
+      "ISA/64/1": "The source marks a partial verse boundary. Original-language alignment awaits review.",
+      "NEH/7/68": "The mapping overlaps another English verse. Original-language alignment awaits review.",
+      "NEH/7/69": "The mapping overlaps another English verse. Original-language alignment awaits review.",
+      "2CO/13/12": "The SBL Greek and WEB English editions use different combined-verse boundaries here. Whole-verse original/Roman alignment awaits review.",
+      "2CO/13/13": "The SBL Greek and WEB English editions use different combined-verse boundaries here. Whole-verse original/Roman alignment awaits review.",
+      "2CO/13/14": "The SBL Greek and WEB English editions use different combined-verse boundaries here. Whole-verse original/Roman alignment awaits review.",
+      "ACT/19/40": "The SBL Greek and WEB English editions use different combined-verse boundaries here. Whole-verse original/Roman alignment awaits review.",
+      "ACT/19/41": "The SBL Greek and WEB English editions use different combined-verse boundaries here. Whole-verse original/Roman alignment awaits review."
+    },
+    "policy": "No original or Roman text is fabricated. Deuterocanonical originals and unsupported verse mappings are explicitly unavailable. No imported commentary is represented as available.",
+    "sourceReview": "Source-backed machine alignment; human review pending."
+  },
+  "bibleHeadings": {
+    "preservedEnglishHeadings": 138,
+    "englishSuperscriptions": 116,
+    "hebrewSuperscriptions": 63,
+    "singleVerseHebrewSuperscriptions": 59,
+    "qereHeadingVariants": 2,
+    "twoVerseHebrewSuperscriptions": 4,
+    "englishAlphabeticHeadings": 22,
+    "embeddedHebrewTitleSplitsWithheld": [
+      {
+        "sourceKey": "PSA:record:17531",
+        "referencePath": [
+          "PSA",
+          "11",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:17584",
+        "referencePath": [
+          "PSA",
+          "14",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:17605",
+        "referencePath": [
+          "PSA",
+          "15",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:17619",
+        "referencePath": [
+          "PSA",
+          "16",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:17644",
+        "referencePath": [
+          "PSA",
+          "17",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:17954",
+        "referencePath": [
+          "PSA",
+          "23",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:17971",
+        "referencePath": [
+          "PSA",
+          "24",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:17996",
+        "referencePath": [
+          "PSA",
+          "25",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:18045",
+        "referencePath": [
+          "PSA",
+          "26",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:18070",
+        "referencePath": [
+          "PSA",
+          "27",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:18112",
+        "referencePath": [
+          "PSA",
+          "28",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:18140",
+        "referencePath": [
+          "PSA",
+          "29",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:18254",
+        "referencePath": [
+          "PSA",
+          "32",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:18368",
+        "referencePath": [
+          "PSA",
+          "35",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:18457",
+        "referencePath": [
+          "PSA",
+          "37",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:18986",
+        "referencePath": [
+          "PSA",
+          "50",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:19495",
+        "referencePath": [
+          "PSA",
+          "66",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:19791",
+        "referencePath": [
+          "PSA",
+          "72",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:19838",
+        "referencePath": [
+          "PSA",
+          "73",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:19902",
+        "referencePath": [
+          "PSA",
+          "74",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:20048",
+        "referencePath": [
+          "PSA",
+          "78",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:20208",
+        "referencePath": [
+          "PSA",
+          "79",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:20319",
+        "referencePath": [
+          "PSA",
+          "82",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:20430",
+        "referencePath": [
+          "PSA",
+          "86",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:20470",
+        "referencePath": [
+          "PSA",
+          "87",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:20646",
+        "referencePath": [
+          "PSA",
+          "90",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:20905",
+        "referencePath": [
+          "PSA",
+          "98",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:20952",
+        "referencePath": [
+          "PSA",
+          "100",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:20965",
+        "referencePath": [
+          "PSA",
+          "101",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:21047",
+        "referencePath": [
+          "PSA",
+          "103",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:21497",
+        "referencePath": [
+          "PSA",
+          "109",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:21564",
+        "referencePath": [
+          "PSA",
+          "110",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:22184",
+        "referencePath": [
+          "PSA",
+          "120",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:22199",
+        "referencePath": [
+          "PSA",
+          "121",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:22216",
+        "referencePath": [
+          "PSA",
+          "122",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:22234",
+        "referencePath": [
+          "PSA",
+          "123",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:22245",
+        "referencePath": [
+          "PSA",
+          "124",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:22261",
+        "referencePath": [
+          "PSA",
+          "125",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:22273",
+        "referencePath": [
+          "PSA",
+          "126",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:22287",
+        "referencePath": [
+          "PSA",
+          "127",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:22302",
+        "referencePath": [
+          "PSA",
+          "128",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:22316",
+        "referencePath": [
+          "PSA",
+          "129",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:22334",
+        "referencePath": [
+          "PSA",
+          "130",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:22351",
+        "referencePath": [
+          "PSA",
+          "131",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:22360",
+        "referencePath": [
+          "PSA",
+          "132",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:22398",
+        "referencePath": [
+          "PSA",
+          "133",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:22409",
+        "referencePath": [
+          "PSA",
+          "134",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:22535",
+        "referencePath": [
+          "PSA",
+          "138",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:22557",
+        "referencePath": [
+          "PSA",
+          "139",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:22644",
+        "referencePath": [
+          "PSA",
+          "141",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:22695",
+        "referencePath": [
+          "PSA",
+          "143",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:22730",
+        "referencePath": [
+          "PSA",
+          "144",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      },
+      {
+        "sourceKey": "PSA:record:22767",
+        "referencePath": [
+          "PSA",
+          "145",
+          "1"
+        ],
+        "reason": "The Hebrew superscription is embedded inside WLC verse 1; no independently reviewed prefix split is asserted."
+      }
+    ],
+    "policy": "Every English heading remains preserved. Hebrew companions use complete standalone source verses only; no inferred prefixes or alphabetic headings are fabricated."
+  },
+  "artifacts": {
+    "bible.json": {
+      "sha256": "fb2cd881e013d34ce86e20e4c5f28ddb725820a4747eaa12e27afc601a3d6ae2",
+      "bytes": 28781775
+    },
+    "bible-headings.json": {
+      "sha256": "800c97c67ef2fa57e28561821f1203e47d16e684a7529914906c6fd9db74d005",
+      "bytes": 78048
+    }
+  },
+  "checks": {
+    "all104InputHashes": true,
+    "all7939GreekVersesAgainstPublisherPlainText": true,
+    "allOriginalAndRomanPairsAgainstPinnedInputs": 31061,
+    "all31100KjvParallelsAgainstPinnedInputs": true,
+    "unsafePartialMappingsWithheld": true,
+    "hebrewAndGreekNoUntransliteratedScriptInRoman": true,
+    "allQereVariantsTraceableToSourceCatchwordsAndReadings": 1106,
+    "consonantalWawWithHolamHaserRetained": true,
+    "initialGreekDiphthongBreathingPrecedesWholeDiphthong": true
+  },
+  "sentinels": {
+    "GEN/1/1": {
+      "interpretations": [
+        {
+          "text": "In the beginning God created the heaven and the earth.",
+          "sourceId": "kjv-1769",
+          "language": "en",
+          "kind": "translation"
+        }
+      ],
+      "original": {
+        "text": "בְּ/רֵאשִׁ֖ית בָּרָ֣א אֱלֹהִ֑ים אֵ֥ת הַ/שָּׁמַ֖יִם וְ/אֵ֥ת הָ/אָֽרֶץ׃",
+        "sourceId": "oshb-wlc",
+        "language": "he"
+      },
+      "roman": {
+        "text": "bərēʾšîṯ bārāʾ ʾĕlōhîm ʾēṯ hašāmayim wəʾēṯ hāʾāreṣ.",
+        "sourceId": "oshb-wlc-roman",
+        "language": "he-Latn"
+      },
+      "note": "Masoretic source reference: GEN/1/1. Whole-verse machine alignment; human review pending."
+    },
+    "GEN/31/55": {
+      "interpretations": [
+        {
+          "text": "And early in the morning Laban rose up, and kissed his sons and his daughters, and blessed them: and Laban departed, and returned unto his place.",
+          "sourceId": "kjv-1769",
+          "language": "en",
+          "kind": "translation"
+        }
+      ],
+      "original": {
+        "text": "וַ/יַּשְׁכֵּ֨ם לָבָ֜ן בַּ/בֹּ֗קֶר וַ/יְנַשֵּׁ֧ק לְ/בָנָ֛י/ו וְ/לִ/בְנוֹתָ֖י/ו וַ/יְבָ֣רֶךְ אֶתְ/הֶ֑ם וַ/יֵּ֛לֶךְ וַ/יָּ֥שָׁב לָבָ֖ן לִ/מְקֹמֽ/וֹ׃",
+        "sourceId": "oshb-wlc",
+        "language": "he"
+      },
+      "roman": {
+        "text": "wayašəkēm lāḇān babōqer wayənašēq ləḇānāyw wəliḇənōṯāyw wayəḇāreḵə ʾeṯəhem wayēleḵə wayāšāḇ lāḇān liməqōmō.",
+        "sourceId": "oshb-wlc-roman",
+        "language": "he-Latn"
+      },
+      "note": "Masoretic source reference: GEN/32/1. Whole-verse machine alignment; human review pending."
+    },
+    "PSA/3/1": {
+      "interpretations": [
+        {
+          "text": "A Psalm of David, when he fled from Absalom his son. Lord, how are they increased that trouble me! many are they that rise up against me.",
+          "sourceId": "kjv-1769",
+          "language": "en",
+          "kind": "translation"
+        }
+      ],
+      "original": {
+        "text": "יְ֭הוָה מָֽה־רַבּ֣וּ צָרָ֑/י רַ֝בִּ֗ים קָמִ֥ים עָלָֽ/י׃",
+        "sourceId": "oshb-wlc",
+        "language": "he"
+      },
+      "roman": {
+        "text": "YHWH māh-rabû ṣārāy rabîm qāmîm ʿālāy.",
+        "sourceId": "oshb-wlc-roman",
+        "language": "he-Latn"
+      },
+      "note": "Masoretic source reference: PSA/3/2. Whole-verse machine alignment; human review pending."
+    },
+    "DAN/2/5": {
+      "interpretations": [
+        {
+          "text": "The king answered and said to the Chaldeans, The thing is gone from me: if ye will not make known unto me the dream, with the interpretation thereof, ye shall be cut in pieces, and your houses shall be made a dunghill.",
+          "sourceId": "kjv-1769",
+          "language": "en",
+          "kind": "translation"
+        }
+      ],
+      "original": {
+        "text": "עָנֵ֤ה מַלְכָּ/א֙ וְ/אָמַ֣ר ל/כשדי/א מִלְּתָ֖/א מִנִּ֣/י אַזְדָּ֑א הֵ֣ן לָ֤א תְהֽוֹדְעוּנַּ֨/נִי֙ חֶלְמָ֣/א וּ/פִשְׁרֵ֔/הּ הַדָּמִין֙ תִּתְעַבְד֔וּן וּ/בָתֵּי/כ֖וֹן נְוָלִ֥י יִתְּשָׂמֽוּן׃",
+        "sourceId": "oshb-wlc",
+        "language": "arc"
+      },
+      "roman": {
+        "text": "ʿānēh maləkāʾ wəʾāmar lḵšḏyʾ miləṯāʾ minî ʾazədāʾ hēn lāʾ ṯəhōḏəʿûnanî ḥeləmāʾ ûp̄išərēh hadāmîn tiṯəʿaḇəḏûn ûḇātêḵōn nəwālî yitəśāmûn.",
+        "sourceId": "oshb-wlc-roman",
+        "language": "arc-Latn"
+      },
+      "note": "Masoretic source reference: DAN/2/5. Whole-verse machine alignment; human review pending.",
+      "variants": [
+        {
+          "kind": "qere",
+          "label": "Qere — source-backed read witness",
+          "sourceReference": "DAN/2/5",
+          "note": "A separately attributed OSHB/WLC qere (read) witness: only the source XML x-qere readings replace their associated catchWord, or insert a source word where no catchWord is given. Empty qere readings omit the indicated written word. The unchanged ketiv (written) witness remains available. Pointing and vowels come only from the source; no vowels are reconstructed. Projection uses the same declared word spacing as the ketiv witness, retaining source punctuation and morpheme slashes.",
+          "substitutions": [
+            {
+              "kind": "substitution",
+              "catchWord": "ל/כשדי/א",
+              "ketiv": "ל/כשדי/א",
+              "qere": "לְ/כַשְׂדָּאֵ֔/י",
+              "ketivWordIds": [
+                "27MEz"
+              ],
+              "qereWordIds": [
+                "27Q2u"
+              ],
+              "sourceLeafStart": 3,
+              "sourceLeafCount": 1
+            }
+          ],
+          "original": {
+            "text": "עָנֵ֤ה מַלְכָּ/א֙ וְ/אָמַ֣ר לְ/כַשְׂדָּאֵ֔/י מִלְּתָ֖/א מִנִּ֣/י אַזְדָּ֑א הֵ֣ן לָ֤א תְהֽוֹדְעוּנַּ֨/נִי֙ חֶלְמָ֣/א וּ/פִשְׁרֵ֔/הּ הַדָּמִין֙ תִּתְעַבְד֔וּן וּ/בָתֵּי/כ֖וֹן נְוָלִ֥י יִתְּשָׂמֽוּן׃",
+            "sourceId": "oshb-wlc-qere",
+            "language": "arc"
+          },
+          "roman": {
+            "text": "ʿānēh maləkāʾ wəʾāmar ləḵaśədāʾê miləṯāʾ minî ʾazədāʾ hēn lāʾ ṯəhōḏəʿûnanî ḥeləmāʾ ûp̄išərēh hadāmîn tiṯəʿaḇəḏûn ûḇātêḵōn nəwālî yitəśāmûn.",
+            "sourceId": "oshb-wlc-qere-roman",
+            "language": "arc-Latn"
+          }
+        }
+      ]
+    },
+    "JHN/1/1": {
+      "interpretations": [
+        {
+          "text": "In the beginning was the Word, and the Word was with God, and the Word was God.",
+          "sourceId": "kjv-1769",
+          "language": "en",
+          "kind": "translation"
+        }
+      ],
+      "original": {
+        "text": "Ἐν ἀρχῇ ἦν ὁ λόγος, καὶ ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος. ",
+        "sourceId": "sblgnt-2010",
+        "language": "grc"
+      },
+      "roman": {
+        "text": "en archēi ēn ho logos, kai ho logos ēn pros ton theon, kai theos ēn ho logos. ",
+        "sourceId": "sblgnt-2010-roman",
+        "language": "grc-Latn"
+      },
+      "note": "SBLGNT is a separate Greek witness; the WEB English text is retained from its own edition."
+    },
+    "SIR/11/15-16": {
+      "interpretations": [],
+      "note": "Original-language and Roman layers have not been imported and aligned for this reference. The WEB English reading remains available."
+    }
+  }
+}

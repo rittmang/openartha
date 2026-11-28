@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "fontSha256": "93caef921360788dc3b0e32136bb26f16bc57717ec482d48fc7fd43820617165",
+  "hebrewCodepoints": 79,
+  "shapedReadings": 24315,
+  "shapedLines": 24319,
+  "missingGlyphs": 0,
+  "holamHaserForVavCovered": true,
+  "engine": "HarfBuzz 15.0.0",
+  "browserUsed": false
+}

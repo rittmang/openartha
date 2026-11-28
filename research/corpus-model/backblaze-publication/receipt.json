@@ -1,0 +1,59 @@
+{
+  "status": "deployed-and-verified",
+  "recordedAt": "2026-11-17T04:28:28.921895+00:00",
+  "bucket": "openartha",
+  "account": "same as ror-php (credentials omitted)",
+  "pin": {
+    "release": "reading-972254d26834a904d37869cb",
+    "workReleases": {
+      "gita": "reading-972254d26834a904d37869cb",
+      "bible": "reading-9a0174a548719120aa139a1c",
+      "quran": "reading-9a0174a548719120aa139a1c"
+    },
+    "origin": "https://f000.backblazeb2.com/file/openartha",
+    "maxObjectBytes": 8388608
+  },
+  "checks": {
+    "tests": 85,
+    "testsFailed": 0,
+    "typecheck": "passed",
+    "lintErrors": 0,
+    "existingLintWarnings": 1,
+    "build": "passed",
+    "browserUsed": false,
+    "localWorkerColdAndWarmHttp": "passed",
+    "remoteInventory": "passed",
+    "productionFirstAndRepeatedHttp": "passed",
+    "publicationHeaders": "passed",
+    "v3Catalog": "passed",
+    "boundedDynamicSearch": "passed"
+  },
+  "build": {
+    "sha256": "4dbcf7c26d82e18315bc08a6f33c3378b85e6113d9bd193722734474b62fa62d",
+    "files": 124,
+    "clientAssetFiles": 20,
+    "serverBytes": 1946476,
+    "clientBytes": 1721396
+  },
+  "deploymentPerformed": true,
+  "productionPointerChanged": true,
+  "hostedDatabaseWrites": false,
+  "d1Changed": false,
+  "otherBucketsChanged": false,
+  "billingChanged": false,
+  "reviewUrl": "http://100.103.235.35:5178",
+  "activationGate": "Satisfied by local user review and explicit deployment/HTTP-verification authorization.",
+  "deployment": {
+    "versionId": "d71d650b-82ba-4bd4-b9e9-251318b0edd9",
+    "url": "https://openartha.rittmang.xyz",
+    "receipt": "deployment.json"
+  },
+  "cleanup": {
+    "report": "cleanup.json",
+    "removedFiles": 119362,
+    "removedFileBytes": 15421385595,
+    "removedAllocatedFileBytes": 15681912832,
+    "temporaryPreviewStopped": true,
+    "configuredLocalDevelopmentDatabaseRetained": true
+  }
+}

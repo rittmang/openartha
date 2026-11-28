@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "coverage": {
+    "restoredLatinReferences": 70,
+    "additionalLatinNehemiahReferences": 1,
+    "pairedRomanReadings": 71,
+    "range": "WEB 2 Esdras 7:36–105 and Nehemiah 7:68",
+    "originalLanguageReconstruction": false,
+    "criticalEditionProjection": true,
+    "pinnedPrintedPages": 19,
+    "databaseWrites": false,
+    "review": "Every source-page main text scanned visually and all clause boundaries compared with WEB; independent spot review requested."
+  },
+  "artifactSha256": "de09338446c310d3e96b282f4ea29f2c60f6120e58bb8312d123e517d93ae4a0",
+  "sourceLockSha256": "a4e0f4fbc95f9af91454469517e72883c00bddef68279da270130341e3ed3eec",
+  "transcription": {
+    "file": "research/corpus-model/sources/bensly-1875-fragment.tsv",
+    "sha256": "4334c26cd216a8dd33262f6f66221a012a8fb5606c5ce45f3cb272f8057054e4",
+    "method": "Main text manually transcribed and reviewed against all 19 page scans; margin verse numerals interpreted at actual clause starts, not line beginnings. Printed correction honoribus with superscript rr expands to horroribus as the source apparatus confirms; original state retained in metadata. WEB comparison verifies passage boundaries, never fabricates Latin."
+  },
+  "semanticBoundarySentinels": {
+    "2ES/7/36": [
+      "Et apparebit lacus tormenti",
+      "iocunditatis paradisus."
+    ],
+    "2ES/7/39": [
+      "Hic talis",
+      "neque stellas,"
+    ],
+    "2ES/7/42": [
+      "Neque meridiem",
+      "anteposita sunt."
+    ],
+    "2ES/7/52": [
+      "Lapides electos",
+      "fictile abundat."
+    ],
+    "2ES/7/60": [
+      "Sic et a me repromissa creatura",
+      "nominatum est;"
+    ],
+    "2ES/7/69": [
+      "Et si non essemus",
+      "melius fortassis nobis uenisset."
+    ],
+    "2ES/7/87": [
+      "Septima uia",
+      "temporibus iudicari."
+    ],
+    "2ES/7/88": [
+      "Nam eorum",
+      "uaso corruptibili."
+    ],
+    "2ES/7/98": [
+      "Septimus ordo",
+      "gloriosi mercedem recipere."
+    ],
+    "2ES/7/99": [
+      "Hic ordo",
+      "qui neglexerint."
+    ],
+    "2ES/7/104": [
+      "[Et respondit",
+      "aut curetur;"
+    ],
+    "2ES/7/105": [
+      "Sic numquam nemo",
+      "iniustitias suas aut iustitias."
+    ]
+  },
+  "limitations": [
+    "A transmitted Latin critical edition, with original-language form lost.",
+    "Latin and WEB preserve genuine differences; filling a reading layer does not assert word-for-word edition identity.",
+    "This is a scan-based source projection with recorded editorial marks; not blanket scholarly certification."
+  ]
+}

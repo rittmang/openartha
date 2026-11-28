@@ -1,0 +1,10 @@
+{
+  "status": "build-ready",
+  "recordedAt": "2026-11-17T07:55:13.320Z",
+  "publication": "reading-62e7ee080cfe44ff25252ddc",
+  "buildSha256": "83f7b01ebb5cb69898ed104ad0b6a9e52291e1ef9673b1efdd33b5f5f0339936",
+  "files": 124,
+  "clientAssets": 20,
+  "secretFilesExcluded": true,
+  "browserUsed": false
+}

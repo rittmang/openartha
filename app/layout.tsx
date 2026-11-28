@@ -8,7 +8,7 @@ export const metadata: Metadata = {
     template: '%s · OpenArtha',
   },
   description:
-    'OpenArtha is an open, source-aware library for reading primary texts alongside translations, commentaries, and evidence. Begin with the Bhagavad Gita.',
+    'Read the Bhagavad Gita, World English Bible, Qur’an and more in a source-aware library of primary texts, translations, commentaries and evidence.',
   openGraph: {
     type: 'website',
     title: 'OpenArtha',
@@ -43,7 +43,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
               <span className="brand-name">OpenArtha</span>
             </a>
             <nav aria-label="Primary navigation">
-              <a href="/gita">Read the Gita</a>
+              <a href="/texts">Library</a>
               <a href="/gita/commentaries">Commentaries</a>
               <a href="/data">Open data</a>
               <a href="/sources">Sources</a>

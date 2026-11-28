@@ -1,0 +1,47 @@
+2026-11-14 17:04:23.497 PST [57063] LOG:  starting PostgreSQL 16.6 (Postgres.app) on aarch64-apple-darwin21.6.0, compiled by Apple clang version 14.0.0 (clang-1400.0.29.102), 64-bit
+2026-11-14 17:04:23.498 PST [57063] LOG:  listening on Unix socket "/var/folders/_k/hv47xgfn701_0hlph0p_r1s40000gn/T/oa-pg-uub1666v/.s.PGSQL.65431"
+2026-11-14 17:04:23.500 PST [57066] LOG:  database system was shut down at 2026-11-14 17:04:23 PST
+2026-11-14 17:04:23.502 PST [57063] LOG:  database system is ready to accept connections
+2026-11-14 17:04:23.998 PST [57084] ERROR:  missing data for column "ordinal"
+2026-11-14 17:04:23.998 PST [57084] CONTEXT:  COPY units, line 1: "not	a	valid	row"
+2026-11-14 17:04:23.998 PST [57084] STATEMENT:  COPY  openartha.units ( extras_json,id,kind,metadata_json,ordinal,revision_id,source_key,text,text_checksum ) FROM STDIN WITH (FORMAT text)
+2026-11-14 17:04:25.150 PST [57098] LOG:  incomplete message from client
+2026-11-14 17:04:25.150 PST [57098] CONTEXT:  COPY units, line 16749
+2026-11-14 17:04:25.150 PST [57098] STATEMENT:  COPY  openartha.units ( extras_json,id,kind,metadata_json,ordinal,revision_id,source_key,text,text_checksum ) FROM STDIN WITH (FORMAT text)
+2026-11-14 17:04:25.150 PST [57098] ERROR:  unexpected EOF on client connection with an open transaction
+2026-11-14 17:04:25.150 PST [57098] CONTEXT:  COPY units, line 16749
+2026-11-14 17:04:25.150 PST [57098] STATEMENT:  COPY  openartha.units ( extras_json,id,kind,metadata_json,ordinal,revision_id,source_key,text,text_checksum ) FROM STDIN WITH (FORMAT text)
+2026-11-14 17:04:25.150 PST [57098] LOG:  could not send data to client: Broken pipe
+2026-11-14 17:04:25.150 PST [57098] STATEMENT:  COPY  openartha.units ( extras_json,id,kind,metadata_json,ordinal,revision_id,source_key,text,text_checksum ) FROM STDIN WITH (FORMAT text)
+2026-11-14 17:04:25.163 PST [57098] FATAL:  terminating connection because protocol synchronization was lost
+2026-11-14 17:06:20.548 PST [57063] LOG:  received fast shutdown request
+2026-11-14 17:06:20.549 PST [57063] LOG:  aborting any active transactions
+2026-11-14 17:06:20.550 PST [57063] LOG:  background worker "logical replication launcher" (PID 57069) exited with exit code 1
+2026-11-14 17:06:20.550 PST [57064] LOG:  shutting down
+2026-11-14 17:06:20.550 PST [57064] LOG:  checkpoint starting: shutdown immediate
+2026-11-14 17:06:20.566 PST [57064] LOG:  checkpoint complete: wrote 151 buffers (1.8%); 0 WAL file(s) added, 0 removed, 2 recycled; write=0.010 s, sync=0.004 s, total=0.016 s; sync files=124, longest=0.001 s, average=0.001 s; distance=40224 kB, estimate=40224 kB; lsn=0/3C57BB0, redo lsn=0/3C57BB0
+2026-11-14 17:06:20.568 PST [57063] LOG:  database system is shut down
+2026-11-14 17:07:09.127 PST [57914] LOG:  starting PostgreSQL 16.6 (Postgres.app) on aarch64-apple-darwin21.6.0, compiled by Apple clang version 14.0.0 (clang-1400.0.29.102), 64-bit
+2026-11-14 17:07:09.129 PST [57914] LOG:  listening on IPv6 address "::1", port 5432
+2026-11-14 17:07:09.129 PST [57914] LOG:  listening on IPv4 address "127.0.0.1", port 5432
+2026-11-14 17:07:09.129 PST [57914] LOG:  listening on Unix socket "/tmp/.s.PGSQL.5432"
+2026-11-14 17:07:09.131 PST [57918] LOG:  database system was shut down at 2026-11-14 17:06:20 PST
+2026-11-14 17:07:09.135 PST [57914] LOG:  database system is ready to accept connections
+2026-11-14 17:07:09.310 PST [57914] LOG:  received fast shutdown request
+2026-11-14 17:07:09.311 PST [57914] LOG:  aborting any active transactions
+2026-11-14 17:07:09.312 PST [57914] LOG:  background worker "logical replication launcher" (PID 57921) exited with exit code 1
+2026-11-14 17:07:09.312 PST [57916] LOG:  shutting down
+2026-11-14 17:07:09.312 PST [57916] LOG:  checkpoint starting: shutdown immediate
+2026-11-14 17:07:09.313 PST [57916] LOG:  checkpoint complete: wrote 3 buffers (0.0%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.001 s, sync=0.001 s, total=0.002 s; sync files=2, longest=0.001 s, average=0.001 s; distance=0 kB, estimate=0 kB; lsn=0/3C57C60, redo lsn=0/3C57C60
+2026-11-14 17:07:09.315 PST [57914] LOG:  database system is shut down
+2026-11-14 17:07:27.340 PST [57981] LOG:  starting PostgreSQL 16.6 (Postgres.app) on aarch64-apple-darwin21.6.0, compiled by Apple clang version 14.0.0 (clang-1400.0.29.102), 64-bit
+2026-11-14 17:07:27.340 PST [57981] LOG:  listening on Unix socket "/var/folders/_k/hv47xgfn701_0hlph0p_r1s40000gn/T/oa-pg-uub1666v/.s.PGSQL.65431"
+2026-11-14 17:07:27.343 PST [57988] LOG:  database system was shut down at 2026-11-14 17:07:09 PST
+2026-11-14 17:07:27.345 PST [57981] LOG:  database system is ready to accept connections
+2026-11-14 17:07:27.538 PST [57981] LOG:  received fast shutdown request
+2026-11-14 17:07:27.539 PST [57981] LOG:  aborting any active transactions
+2026-11-14 17:07:27.540 PST [57981] LOG:  background worker "logical replication launcher" (PID 57991) exited with exit code 1
+2026-11-14 17:07:27.540 PST [57986] LOG:  shutting down
+2026-11-14 17:07:27.540 PST [57986] LOG:  checkpoint starting: shutdown immediate
+2026-11-14 17:07:27.543 PST [57986] LOG:  checkpoint complete: wrote 60 buffers (0.4%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.002 s, sync=0.002 s, total=0.004 s; sync files=67, longest=0.001 s, average=0.001 s; distance=326 kB, estimate=326 kB; lsn=0/3CA9608, redo lsn=0/3CA9608
+2026-11-14 17:07:27.545 PST [57981] LOG:  database system is shut down

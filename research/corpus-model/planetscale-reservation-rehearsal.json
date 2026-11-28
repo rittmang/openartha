@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "databaseCreatePrivilege": false,
+  "reservedSchemaImport": "imported-verified",
+  "rerun": "already-imported-verified",
+  "rollbackLeavesEmptyReservation": true,
+  "unrelatedCatalogAndDataUnchanged": true,
+  "counts": {
+    "works": 1,
+    "revisions": 110,
+    "units": 79676,
+    "reference_entries": 5712,
+    "realizations": 99863,
+    "relations": 76362
+  },
+  "artifacts": "work/corpus-postgres/rehearsal-065147ac"
+}

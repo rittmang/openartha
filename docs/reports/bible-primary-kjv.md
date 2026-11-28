@@ -1,0 +1,38 @@
+# KJV primary Bible translation
+
+November 16–17, 2026. **Deployed after local user review**, confirmed by “ok deploy.” Active publication: `reading-62e7ee080cfe44ff25252ddc`, including the clean-presentation follow-up. Cloudflare version: `73f0e542-17e0-4d68-adc6-41f92e96e56d` at `https://openartha.rittmang.xyz`. The initial KJV-only proposal, `reading-fabd2c76cbe6ee3c3f07b2b6`, remains preserved as earlier evidence.
+
+The Bible reader now selects the existing King James Version (1769) English witness before WEB on verse and chapter pages. KJV appears once in the comparison section, followed by WEB and the available interpretations. Preferred complete current WEB and frozen WEB remain separate where both were supplied. Original-language witnesses, paired Roman aids, Psalm headings, notes, commentary bodies, rights, source identities and checksums remain unchanged.
+
+The reference catalogue remains the existing 84-book WEB catalogue. Additional books and WEB-only references use explicitly labelled WEB fallback; genuine omission state belongs to WEB and cannot suppress a present KJV reading. The primary translation and reference-edition checksums are labelled independently. Search and source-order views explicitly identify their WEB content. The displayed Hebrew/Greek witnesses are not claimed to be KJV's exact underlying text.
+
+The local source has 31,102 KJV records, of which 31,100 have existing catalogue coordinates. KJV Romans 16:26–27 are outside this catalogue; WEB prints the doxology at 14:24–26. This change does not silently remap those coordinates or claim a complete KJV reference edition. Psalm superscriptions embedded in the KJV source remain intact and are distinguished from the separate WEB-aligned heading.
+
+## Clean reading presentation
+
+Following local review, the shared Bible/Quran reader now presents the original text, Roman transliteration and English translation with concise labels and source links. Long alignment/edition explanations, transliteration guidance, review statements and rights notices are available under closed “Sources and reading notes.” Interpretation cards retain their full readings and edition notes, with review/provenance/checksums under closed “Source details.” Chapter source footers and heading/opening explanations also use closed details. No text is truncated or discarded; Gita and CSS are unchanged.
+
+The current proposal contains 91,261 objects, including 45,678 HTML pages. The exhaustive presentation audit checks all 43,907 Bible/Quran detail routes, 131,721 primary sections and 123,200 closed comparison metadata panels. All 45,582 reading JSON objects have unchanged decoded hashes against the previous Bible/Quran publications. The independent output audit verifies 589,201 text checksums, 112 opening basmalas and 276 Psalm heading occurrences; the full KJV primary/comparison audit passes again. Source explanation placement changes only presentation.
+
+Current evidence is in [the clean-reading directory](../../research/corpus-model/bible-primary-kjv/clean-reading/). The generated-byte layout/data audit is reproducible with `scripts/publication/verify-clean-reading.mjs`; output and primary audits remain separately reproducible. Non-browser local HTTP checks cover the reviewed output, styles, reading APIs, conditional responses, dynamic WEB source/search views and tablet IP. The full test suite (87), TypeScript, lint and production build pass; the unrelated scale-prototype warning remains. The subsequent approved activation updates only the publication/app deployment; hosted database and D1 remain unchanged.
+
+## Initial KJV verification
+
+- All 87 Node tests, TypeScript, production build and ESLint pass. ESLint retains one unrelated pre-existing warning in `scripts/scale/stream-reader-worker.mjs`.
+- Read-only six-table fingerprints match the hosted master. No hosted database or D1 writes occurred.
+- The independent primary-translation audit checked all 37,671 detail routes, including 17 numeric aliases, and 1,485 chapter-page URLs. All 31,100 primary KJV bodies match the checksum-pinned source in detail and chapter HTML: 62,200 KJV appearances. All imported comparisons were retained; KJV is never duplicated in a comparison list. There are 6,529 explicitly labelled WEB fallback references.
+- Five genuine WEB omissions show their present KJV translation: Luke 17:36, Acts 8:37, 15:34, 24:7 and Romans 16:25. Twenty-five omitted Sirach readings remain explicit, with 17 preserved numeric aliases. No original-language text or Roman aid was invented for an omitted witness.
+- Independent decoded-byte verification passed for 78,409 objects, including 39,252 HTML pages and 39,156 reading JSON objects, and verified 505,255 text checksums. All 138 Psalm headings appear in both chapter and detail output. Maximum ordinary decoded object size remains below 1 MiB.
+- Twenty-nine local HTTP checks passed: KJV details, omitted-WEB/KJV-present cases, complete WEB fallback, chapter/library/source pages, unchanged Gita/Quran publication pins, dynamic WEB search/source order, the tablet IP, stylesheets, HEAD and ETag conditionals. No browser was used.
+
+HTTP preflight exposed an existing Bible search query reaching its four-second SQL timeout. Replacing the per-verse correlated note lookup with an equivalent matching-reference set preserves the literal WEB search profile and all notes. Six full match inventories, plus first/second-page bodies and cursors, match the old query. A preliminary measurement fell from 3,612 to 442 ms; all additional measured rewritten queries completed below 1.3 seconds locally. These timings are local measurements, not deployed CPU guarantees. No timeout, schema or billing limit was raised.
+
+Machine-readable evidence is in [the verification directory](../../research/corpus-model/bible-primary-kjv/), including the proposed pin, master fingerprints, primary/output audits, search parity and local HTTP receipt. The reproducible output checker is `scripts/publication/verify-bible-primary.mjs`.
+
+## Review and activation
+
+Review [Genesis 1:1 on the tablet](http://100.103.235.35:5177/bible/GEN/1/1) or [locally](http://localhost:5177/bible/GEN/1/1). The local artifact server serves the current generated Bible/Quran/shared pages; Gita reuses its pinned immutable B2 objects. Dynamic views use the built local Worker and verified loopback PostgreSQL. Preview transport decodes stored gzip consistently and supports this incremental release without treating absent unchanged-work objects as missing readings.
+
+The user confirmed local review with “ok deploy.” All 91,261 immutable B2 objects passed complete inventory, compressed length, SHA-256 metadata and MIME verification before deployment. The rebuilt local Worker passed reading/style/API checks against the staged B2 publication, plus explicit approved-pin and clean-layout checks. Its SHA-256 digest remained `83f7b01ebb5cb69898ed104ad0b6a9e52291e1ef9673b1efdd33b5f5f0339936` before `pnpm exec vinext-cloudflare deploy --skip-build`.
+
+The deployment command succeeded as version `73f0e542-17e0-4d68-adc6-41f92e96e56d`. Bible/Quran/site use `reading-62e7ee080cfe44ff25252ddc`; Gita keeps `reading-972254d26834a904d37869cb`. The previous Cloudflare version and immutable B2 releases remain available for rollback. No browser or post-deployment checks were performed, following [AGENTS.md](../../AGENTS.md). Approval, previous pin, build, B2 inventory, staged Worker and deployment receipts are preserved in the clean-reading evidence. No hosted database write, D1 write, remote deletion, unrelated-bucket change or billing change occurred.

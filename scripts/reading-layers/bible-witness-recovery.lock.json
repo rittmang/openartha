@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "title": "R. L. Bensly 1875 restored Latin IV Esdras fragment, printed pp. 55\u201373",
+  "identifier": "missingfragmento00bensuoft",
+  "sources": [
+    {
+      "file": "bensly/page-64.jpg",
+      "url": "https://archive.org/download/missingfragmento00bensuoft/page/n64.jpg",
+      "sha256": "163f22283e1dfc23bb0b42081106f88e8808d6790eb7d3d206246e715f8ce327",
+      "printedPage": 55,
+      "imageLeaf": 64
+    },
+    {
+      "file": "bensly/page-65.jpg",
+      "url": "https://archive.org/download/missingfragmento00bensuoft/page/n65.jpg",
+      "sha256": "ed8c2e865d7ed92b52c78f93285102d394593d3d62082e06779683d7f3150dcf",
+      "printedPage": 56,
+      "imageLeaf": 65
+    },
+    {
+      "file": "bensly/page-66.jpg",
+      "url": "https://archive.org/download/missingfragmento00bensuoft/page/n66.jpg",
+      "sha256": "b51a0fcea87c600d0415c36b5d0b44d02b8a6aaf50362bdb157fbd4bbc73301a",
+      "printedPage": 57,
+      "imageLeaf": 66
+    },
+    {
+      "file": "bensly/page-67.jpg",
+      "url": "https://archive.org/download/missingfragmento00bensuoft/page/n67.jpg",
+      "sha256": "cdf847af104a21aabbc8eb3da56aeaf451257a2b2e0171532eb54a9a64947ee2",
+      "printedPage": 58,
+      "imageLeaf": 67
+    },
+    {
+      "file": "bensly/page-68.jpg",
+      "url": "https://archive.org/download/missingfragmento00bensuoft/page/n68.jpg",
+      "sha256": "32f2f89e7b533213f53cb800d719ed65dd9fe0f3e896d568effb86975df14664",
+      "printedPage": 59,
+      "imageLeaf": 68
+    },
+    {
+      "file": "bensly/page-69.jpg",
+      "url": "https://archive.org/download/missingfragmento00bensuoft/page/n69.jpg",
+      "sha256": "c449b6fcc37ac9d71d1e65599cb4383bf7eedee30e4010386a68ebb39a2ed3a7",
+      "printedPage": 60,
+      "imageLeaf": 69
+    },
+    {
+      "file": "bensly/page-70.jpg",
+      "url": "https://archive.org/download/missingfragmento00bensuoft/page/n70.jpg",
+      "sha256": "619d4efe6412b159bd1839ca0f5052351511e8682be6ba85be2663ddf8ec17af",
+      "printedPage": 61,
+      "imageLeaf": 70
+    },
+    {
+      "file": "bensly/page-71.jpg",
+      "url": "https://archive.org/download/missingfragmento00bensuoft/page/n71.jpg",
+      "sha256": "feb35d1b5eba3f99de34be2bfb4e744d4cb83540c9330502334cfda2843d621b",
+      "printedPage": 62,
+      "imageLeaf": 71
+    },
+    {
+      "file": "bensly/page-72.jpg",
+      "url": "https://archive.org/download/missingfragmento00bensuoft/page/n72.jpg",
+      "sha256": "1e2bb8204d3e874a3cc9f4140ee1a169c3de73e35ab612f0b683ce001f2856f7",
+      "printedPage": 63,
+      "imageLeaf": 72
+    },
+    {
+      "file": "bensly/page-73.jpg",
+      "url": "https://archive.org/download/missingfragmento00bensuoft/page/n73.jpg",
+      "sha256": "3bb19a008a547f8919b10150dc478793873d4d6397cf793893e88c8e91271d15",
+      "printedPage": 64,
+      "imageLeaf": 73
+    },
+    {
+      "file": "bensly/page-74.jpg",
+      "url": "https://archive.org/download/missingfragmento00bensuoft/page/n74.jpg",
+      "sha256": "dda47b74f0800d8d5f95d238123545cf5594bb3f6026f61c89a3d969c17e028b",
+      "printedPage": 65,
+      "imageLeaf": 74
+    },
+    {
+      "file": "bensly/page-75.jpg",
+      "url": "https://archive.org/download/missingfragmento00bensuoft/page/n75.jpg",
+      "sha256": "46fa4720d06cfb5a6e290896cf3bc04b9122b9e0bc7df9fe9306612c5ee1af95",
+      "printedPage": 66,
+      "imageLeaf": 75
+    },
+    {
+      "file": "bensly/page-76.jpg",
+      "url": "https://archive.org/download/missingfragmento00bensuoft/page/n76.jpg",
+      "sha256": "3767753f4a0b7126dfc2f2de234be4fa7bc0ee31e2485bf3209ba03fa09e74bc",
+      "printedPage": 67,
+      "imageLeaf": 76
+    },
+    {
+      "file": "bensly/page-77.jpg",
+      "url": "https://archive.org/download/missingfragmento00bensuoft/page/n77.jpg",
+      "sha256": "870b3e7b4075a1e8cbae8906174b768cf888dc61f9cf1dd5fb2c2c596de5a74c",
+      "printedPage": 68,
+      "imageLeaf": 77
+    },
+    {
+      "file": "bensly/page-78.jpg",
+      "url": "https://archive.org/download/missingfragmento00bensuoft/page/n78.jpg",
+      "sha256": "e9e21218239a53113289a11f4ffe2622d89d69e53b0ed3bfde65af127a00d4c9",
+      "printedPage": 69,
+      "imageLeaf": 78
+    },
+    {
+      "file": "bensly/page-79.jpg",
+      "url": "https://archive.org/download/missingfragmento00bensuoft/page/n79.jpg",
+      "sha256": "c84a1165eec2909c16ec9760fc1c161d8a371877bcf6e1fff01bcc639a8f5e1f",
+      "printedPage": 70,
+      "imageLeaf": 79
+    },
+    {
+      "file": "bensly/page-80.jpg",
+      "url": "https://archive.org/download/missingfragmento00bensuoft/page/n80.jpg",
+      "sha256": "6459b1a94528749c9ddff15b53be2e9007ea7b879d459377f36fd29656cb9fb9",
+      "printedPage": 71,
+      "imageLeaf": 80
+    },
+    {
+      "file": "bensly/page-81.jpg",
+      "url": "https://archive.org/download/missingfragmento00bensuoft/page/n81.jpg",
+      "sha256": "55b8db9fa8c03ba805ddd7ad08138fda21bf42f92cb54a3917f8d6bf88ee0b50",
+      "printedPage": 72,
+      "imageLeaf": 81
+    },
+    {
+      "file": "bensly/page-82.jpg",
+      "url": "https://archive.org/download/missingfragmento00bensuoft/page/n82.jpg",
+      "sha256": "03d8fb24682fff22a49815f6b66602710e689938080ef78a5a18d4440b80f27d",
+      "printedPage": 73,
+      "imageLeaf": 82
+    },
+    {
+      "file": "missingfragmento00bensuoft.txt",
+      "url": "https://archive.org/download/missingfragmento00bensuoft/missingfragmento00bensuoft_djvu.txt",
+      "sha256": "a626ff7fc2f085c21c0e3dddbe726136e5a3823003c34448316049bb28643a94",
+      "role": "scan/OCR discovery and page-index evidence; OCR never imported as trusted text"
+    },
+    {
+      "file": "missingfragmento00bensuoft_djvu.xml",
+      "url": "https://archive.org/download/missingfragmento00bensuoft/missingfragmento00bensuoft_djvu.xml",
+      "sha256": "030a7ece681d916f1b7ab8b022f7e8805aef8ea48c8987d34119da7375ce07f2",
+      "role": "scan/OCR discovery and page-index evidence; OCR never imported as trusted text"
+    },
+    {
+      "file": "missingfragmento00bensuoft_scandata.xml",
+      "url": "https://archive.org/download/missingfragmento00bensuoft/missingfragmento00bensuoft_scandata.xml",
+      "sha256": "6e537e2d4e9ac157759a7bfe0f26522209f2cc9c44263736051581173418a4c6",
+      "role": "scan/OCR discovery and page-index evidence; OCR never imported as trusted text"
+    },
+    {
+      "file": "clementine-nehemiah-wikisource.json",
+      "url": "https://la.wikisource.org/w/api.php?action=query&revids=146839&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&format=json",
+      "sha256": "bfde6c29f2ecd43fe869aeed546e13b74a68da3b67a7bf3bd99c6a97d9077afb",
+      "role": "Surviving Latin Clementine Nehemiah 7:68 horses/mules witness; selected Hebrew/Greek omit it"
+    }
+  ],
+  "transcription": {
+    "file": "research/corpus-model/sources/bensly-1875-fragment.tsv",
+    "sha256": "4334c26cd216a8dd33262f6f66221a012a8fb5606c5ce45f3cb272f8057054e4",
+    "method": "Main text manually transcribed and reviewed against all 19 page scans; margin verse numerals interpreted at actual clause starts, not line beginnings. Printed correction honoribus with superscript rr expands to horroribus as the source apparatus confirms; original state retained in metadata. WEB comparison verifies passage boundaries, never fabricates Latin."
+  }
+}

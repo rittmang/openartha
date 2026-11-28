@@ -1,0 +1,16 @@
+2026-11-14 17:10:49.220 PST [58831] LOG:  starting PostgreSQL 16.6 (Postgres.app) on aarch64-apple-darwin21.6.0, compiled by Apple clang version 14.0.0 (clang-1400.0.29.102), 64-bit
+2026-11-14 17:10:49.221 PST [58831] LOG:  listening on Unix socket "/var/folders/_k/hv47xgfn701_0hlph0p_r1s40000gn/T/oa-pg-p51a5z2f/.s.PGSQL.65431"
+2026-11-14 17:10:49.224 PST [58834] LOG:  database system was shut down at 2026-11-14 17:10:49 PST
+2026-11-14 17:10:49.226 PST [58831] LOG:  database system is ready to accept connections
+2026-11-14 17:10:49.740 PST [58851] ERROR:  missing data for column "ordinal"
+2026-11-14 17:10:49.740 PST [58851] CONTEXT:  COPY units, line 1: "not	a	valid	row"
+2026-11-14 17:10:49.740 PST [58851] STATEMENT:  COPY  openartha.units ( extras_json,id,kind,metadata_json,ordinal,revision_id,source_key,text,text_checksum ) FROM STDIN WITH (FORMAT text)
+2026-11-14 17:11:43.147 PST [59028] ERROR:  permission denied for schema unrelated at character 21
+2026-11-14 17:11:43.147 PST [59028] STATEMENT:  SELECT payload FROM unrelated.sentinel
+2026-11-14 17:11:43.153 PST [58831] LOG:  received fast shutdown request
+2026-11-14 17:11:43.153 PST [58831] LOG:  aborting any active transactions
+2026-11-14 17:11:43.154 PST [58831] LOG:  background worker "logical replication launcher" (PID 58837) exited with exit code 1
+2026-11-14 17:11:43.155 PST [58832] LOG:  shutting down
+2026-11-14 17:11:43.155 PST [58832] LOG:  checkpoint starting: shutdown immediate
+2026-11-14 17:11:43.177 PST [58832] LOG:  checkpoint complete: wrote 3032 buffers (37.0%); 0 WAL file(s) added, 0 removed, 21 recycled; write=0.013 s, sync=0.005 s, total=0.023 s; sync files=124, longest=0.002 s, average=0.001 s; distance=341458 kB, estimate=341458 kB; lsn=0/16284610, redo lsn=0/16284610
+2026-11-14 17:11:43.180 PST [58831] LOG:  database system is shut down

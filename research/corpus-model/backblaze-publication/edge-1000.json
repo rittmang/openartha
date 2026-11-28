@@ -1,0 +1,49 @@
+{
+  "status": "passed",
+  "method": "Actual local workerd; 1,111 cold streams across 1/10/100/1000 work URLs with a source-backed publication page",
+  "stages": [
+    {
+      "works": 1,
+      "requests": 1,
+      "originReads": 1,
+      "bodyBytes": 80227,
+      "wallMs": 83,
+      "workerBytes": 10903
+    },
+    {
+      "works": 10,
+      "requests": 10,
+      "originReads": 10,
+      "bodyBytes": 80227,
+      "wallMs": 39,
+      "workerBytes": 10903
+    },
+    {
+      "works": 100,
+      "requests": 100,
+      "originReads": 100,
+      "bodyBytes": 80227,
+      "wallMs": 308,
+      "workerBytes": 10903
+    },
+    {
+      "works": 1000,
+      "requests": 1000,
+      "originReads": 1000,
+      "bodyBytes": 80227,
+      "wallMs": 2914,
+      "workerBytes": 10903
+    }
+  ],
+  "workerBytes": 10903,
+  "workerGzipBytes": 4052,
+  "corpusBytesParsed": 0,
+  "databaseBindings": 0,
+  "browserUsed": false,
+  "productionRequests": 0,
+  "limits": [
+    "Wall time is not Cloudflare CPU time; this does not claim a measured deployed 10 ms CPU guarantee.",
+    "One real published page is used as the independent sentinel, not 1,000 different corpora.",
+    "Advanced dynamic API/search stays subject to its existing separate CPU and daily quota limits."
+  ]
+}

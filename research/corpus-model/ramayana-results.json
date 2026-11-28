@@ -1,0 +1,433 @@
+{
+  "status": "passed",
+  "checkedAt": "2026-11-15T00:50:29.076Z",
+  "schemaChanged": false,
+  "counts": {
+    "works": 2,
+    "revisions": 8,
+    "units": 19835,
+    "reference_entries": 69918,
+    "realizations": 69918,
+    "relations": 0
+  },
+  "valmiki": {
+    "verseGroups": 18761,
+    "coverage": "Complete supplied GRETIL TEI body; one critical-edition source, not all recensions or a 24,000-verse vulgate",
+    "kandaGroups": {
+      "1": 1941,
+      "2": 3160,
+      "3": 2060,
+      "4": 1987,
+      "5": 2487,
+      "6": 4436,
+      "7": 2690
+    },
+    "sargas": 606
+  },
+  "ramcharitmanas": {
+    "providedBlocks": 1074,
+    "kandas": [
+      {
+        "id": "ramcharitmanas-balkanda-check",
+        "blocks": 361,
+        "coverage": "Every supplied source JSON block only; not an independently verified complete edition. Opening invocations and some structural labels are absent.",
+        "languages": [
+          "awa-Deva",
+          "sa-Deva"
+        ],
+        "languagePolicy": "Mixed-language source; individual source spans are not reliably language-tagged.",
+        "meters": {
+          "चौपाई": 358,
+          "दोहा/सोरठा": 322,
+          "छंद": 4
+        },
+        "repeatedNumericIds": 36,
+        "kanda": "1",
+        "labelPolicy": "Source combined doha/soratha labels remain combined; no inferred metrical classification or cross-edition equivalence."
+      },
+      {
+        "id": "ramcharitmanas-ayodhyakanda-check",
+        "blocks": 326,
+        "coverage": "Every supplied source JSON block only; not an independently verified complete edition. Opening invocations and some structural labels are absent.",
+        "languages": [
+          "awa-Deva",
+          "sa-Deva"
+        ],
+        "languagePolicy": "Mixed-language source; individual source spans are not reliably language-tagged.",
+        "meters": {
+          "चौपाई": 326,
+          "दोहा/सोरठा": 312,
+          "छंद": 1
+        },
+        "repeatedNumericIds": 32,
+        "kanda": "2",
+        "labelPolicy": "Source combined doha/soratha labels remain combined; no inferred metrical classification or cross-edition equivalence."
+      },
+      {
+        "id": "ramcharitmanas-aranyakanda-check",
+        "blocks": 46,
+        "coverage": "Every supplied source JSON block only; not an independently verified complete edition. Opening invocations and some structural labels are absent.",
+        "languages": [
+          "awa-Deva",
+          "sa-Deva"
+        ],
+        "languagePolicy": "Mixed-language source; individual source spans are not reliably language-tagged.",
+        "meters": {
+          "चौपाई": 44,
+          "दोहा/सोरठा": 38,
+          "छंद": 3
+        },
+        "repeatedNumericIds": 4,
+        "kanda": "3",
+        "labelPolicy": "Source combined doha/soratha labels remain combined; no inferred metrical classification or cross-edition equivalence."
+      },
+      {
+        "id": "ramcharitmanas-kishkindhakanda-check",
+        "blocks": 30,
+        "coverage": "Every supplied source JSON block only; not an independently verified complete edition. Opening invocations and some structural labels are absent.",
+        "languages": [
+          "awa-Deva",
+          "sa-Deva"
+        ],
+        "languagePolicy": "Mixed-language source; individual source spans are not reliably language-tagged.",
+        "meters": {
+          "चौपाई": 30,
+          "दोहा/सोरठा": 29,
+          "छंद": 1
+        },
+        "repeatedNumericIds": 3,
+        "kanda": "4",
+        "labelPolicy": "Source combined doha/soratha labels remain combined; no inferred metrical classification or cross-edition equivalence."
+      },
+      {
+        "id": "ramcharitmanas-sundarkanda-check",
+        "blocks": 60,
+        "coverage": "Every supplied source JSON block only; not an independently verified complete edition. Opening invocations and some structural labels are absent.",
+        "languages": [
+          "awa-Deva",
+          "sa-Deva"
+        ],
+        "languagePolicy": "Mixed-language source; individual source spans are not reliably language-tagged.",
+        "meters": {
+          "चौपाई": 60,
+          "दोहा/सोरठा": 60,
+          "छंद": 3
+        },
+        "repeatedNumericIds": 6,
+        "kanda": "5",
+        "labelPolicy": "Source combined doha/soratha labels remain combined; no inferred metrical classification or cross-edition equivalence."
+      },
+      {
+        "id": "ramcharitmanas-lankakanda-check",
+        "blocks": 121,
+        "coverage": "Every supplied source JSON block only; not an independently verified complete edition. Opening invocations and some structural labels are absent.",
+        "languages": [
+          "awa-Deva",
+          "sa-Deva"
+        ],
+        "languagePolicy": "Mixed-language source; individual source spans are not reliably language-tagged.",
+        "meters": {
+          "चौपाई": 116,
+          "दोहा/सोरठा": 76,
+          "छंद": 4
+        },
+        "repeatedNumericIds": 12,
+        "kanda": "6",
+        "labelPolicy": "Source combined doha/soratha labels remain combined; no inferred metrical classification or cross-edition equivalence."
+      },
+      {
+        "id": "ramcharitmanas-uttarakanda-check",
+        "blocks": 130,
+        "coverage": "Every supplied source JSON block only; not an independently verified complete edition. Opening invocations and some structural labels are absent.",
+        "languages": [
+          "awa-Deva",
+          "sa-Deva"
+        ],
+        "languagePolicy": "Mixed-language source; individual source spans are not reliably language-tagged.",
+        "meters": {
+          "चौपाई": 125,
+          "छंद": 6,
+          "दोहा/सोरठा": 10,
+          "श्लोक": 3
+        },
+        "repeatedNumericIds": 13,
+        "kanda": "7",
+        "labelPolicy": "Source combined doha/soratha labels remain combined; no inferred metrical classification or cross-edition equivalence."
+      }
+    ],
+    "suffixChecks": [
+      {
+        "label": "3(क)",
+        "sourceKey": "balkanda:source-block:3",
+        "utf16Start": 652,
+        "utf16End": 741
+      },
+      {
+        "label": "3(ख)",
+        "sourceKey": "balkanda:source-block:3",
+        "utf16Start": 741,
+        "utf16End": 831
+      }
+    ],
+    "originalJsonReconstruction": "passed for all seven supplied files"
+  },
+  "datasets": [
+    {
+      "edition": "valmiki-ramayana-gretil-check",
+      "records": 18761,
+      "references": 56804,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.08820899999955145,
+        "p95": 0.10270799999943847,
+        "max": 8.498833999999988
+      },
+      "search": {
+        "query": "t",
+        "hitsReturned": 1000,
+        "limit": 1000,
+        "milliseconds": 1.5219159999996918,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 6492.3144170000005
+    },
+    {
+      "edition": "ramcharitmanas-balkanda-check",
+      "records": 361,
+      "references": 4354,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07049999999981083,
+        "p95": 0.08350000000064028,
+        "max": 3.6412919999984297
+      },
+      "search": {
+        "query": "च",
+        "hitsReturned": 361,
+        "limit": 1000,
+        "milliseconds": 2.5679999999993015,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 369.6455839999999
+    },
+    {
+      "edition": "ramcharitmanas-ayodhyakanda-check",
+      "records": 326,
+      "references": 3878,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.06920800000079907,
+        "p95": 0.08079200000065612,
+        "max": 8.729457999999795
+      },
+      "search": {
+        "query": "च",
+        "hitsReturned": 326,
+        "limit": 1000,
+        "milliseconds": 2.291584000000512,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 352.8787919999995
+    },
+    {
+      "edition": "ramcharitmanas-aranyakanda-check",
+      "records": 46,
+      "references": 692,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07316700000046694,
+        "p95": 0.08858300000065356,
+        "max": 0.21670799999992596
+      },
+      "search": {
+        "query": "च",
+        "hitsReturned": 46,
+        "limit": 1000,
+        "milliseconds": 0.4942080000000715,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 60.67158399999971
+    },
+    {
+      "edition": "ramcharitmanas-kishkindhakanda-check",
+      "records": 30,
+      "references": 422,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.0702499999988504,
+        "p95": 0.08316699999886623,
+        "max": 0.12083300000085728
+      },
+      "search": {
+        "query": "च",
+        "hitsReturned": 30,
+        "limit": 1000,
+        "milliseconds": 0.2977080000000569,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 35.61679099999856
+    },
+    {
+      "edition": "ramcharitmanas-sundarkanda-check",
+      "records": 60,
+      "references": 772,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.06983300000138115,
+        "p95": 0.08499999999912689,
+        "max": 11.905375000000276
+      },
+      "search": {
+        "query": "च",
+        "hitsReturned": 60,
+        "limit": 1000,
+        "milliseconds": 0.5741660000003321,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 76.45091700000012
+    },
+    {
+      "edition": "ramcharitmanas-lankakanda-check",
+      "records": 121,
+      "references": 1521,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.06741700000020501,
+        "p95": 0.07854100000076869,
+        "max": 0.2559160000000702
+      },
+      "search": {
+        "query": "च",
+        "hitsReturned": 121,
+        "limit": 1000,
+        "milliseconds": 0.951666999999361,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 124.94595800000025
+    },
+    {
+      "edition": "ramcharitmanas-uttarakanda-check",
+      "records": 130,
+      "references": 1475,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07062500000029104,
+        "p95": 0.08725000000049477,
+        "max": 0.3008750000008149
+      },
+      "search": {
+        "query": "च",
+        "hitsReturned": 130,
+        "limit": 1000,
+        "milliseconds": 1.0000830000008136,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 134.17220799999996
+    }
+  ],
+  "sources": [
+    {
+      "file": "valmiki-gretil.xml",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/sa_rAmAyaNa.xml",
+      "sha256": "a569551e8a972935d540bc53e57effa919868367234ab3b5334d07a1e7f84901",
+      "bytes": 4244751,
+      "revision": "GRETIL TEI dated2020-04-16; pinned bytes",
+      "rights": "GRETIL CC BY-NC-SA4.0; local research only"
+    },
+    {
+      "file": "README.md",
+      "url": "https://raw.githubusercontent.com/WirelessAlien/Ramcharitmanas/a8734282b3f95648032a53447f08ad77acb2ecd4/README.md",
+      "sha256": "92d83153fdfadd1f37b3d10a710dba7499e88e32eeba6041c0d63828f62e4c9a",
+      "bytes": 988,
+      "revision": "a8734282b3f95648032a53447f08ad77acb2ecd4",
+      "rights": "Repository declares Unlicense and credits IIT Kanpur; underlying text provenance/rights not independently cleared; local research only"
+    },
+    {
+      "file": "LICENSE",
+      "url": "https://raw.githubusercontent.com/WirelessAlien/Ramcharitmanas/a8734282b3f95648032a53447f08ad77acb2ecd4/LICENSE",
+      "sha256": "6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e",
+      "bytes": 1211,
+      "revision": "a8734282b3f95648032a53447f08ad77acb2ecd4",
+      "rights": "Repository declares Unlicense and credits IIT Kanpur; underlying text provenance/rights not independently cleared; local research only"
+    },
+    {
+      "file": "balkanda.json",
+      "url": "https://raw.githubusercontent.com/WirelessAlien/Ramcharitmanas/a8734282b3f95648032a53447f08ad77acb2ecd4/main/data/verses/balkanda.json",
+      "sha256": "0e1253afa6816501bc5f0433b9d6ccad68513d27a84c7462fdf8974a250ec768",
+      "bytes": 545898,
+      "revision": "a8734282b3f95648032a53447f08ad77acb2ecd4",
+      "rights": "Repository declares Unlicense and credits IIT Kanpur; underlying text provenance/rights not independently cleared; local research only"
+    },
+    {
+      "file": "ayodhyakanda.json",
+      "url": "https://raw.githubusercontent.com/WirelessAlien/Ramcharitmanas/a8734282b3f95648032a53447f08ad77acb2ecd4/main/data/verses/ayodhyakanda.json",
+      "sha256": "67bddebb204ab0e7039634e8f517f9fec7bb8da3076a0404400f63c7968c28f8",
+      "bytes": 478009,
+      "revision": "a8734282b3f95648032a53447f08ad77acb2ecd4",
+      "rights": "Repository declares Unlicense and credits IIT Kanpur; underlying text provenance/rights not independently cleared; local research only"
+    },
+    {
+      "file": "aranyakanda.json",
+      "url": "https://raw.githubusercontent.com/WirelessAlien/Ramcharitmanas/a8734282b3f95648032a53447f08ad77acb2ecd4/main/data/verses/aranyakanda.json",
+      "sha256": "ece69b631cea2d842285156f144c8e1b545df2fc494f70c92dafc8ce0686d702",
+      "bytes": 94808,
+      "revision": "a8734282b3f95648032a53447f08ad77acb2ecd4",
+      "rights": "Repository declares Unlicense and credits IIT Kanpur; underlying text provenance/rights not independently cleared; local research only"
+    },
+    {
+      "file": "kishkindhakanda.json",
+      "url": "https://raw.githubusercontent.com/WirelessAlien/Ramcharitmanas/a8734282b3f95648032a53447f08ad77acb2ecd4/main/data/verses/kishkindhakanda.json",
+      "sha256": "f407d99b6d621f68abb5a6d7677793ffeede4fcb5a0dd06cf021057ec9ad77c9",
+      "bytes": 53280,
+      "revision": "a8734282b3f95648032a53447f08ad77acb2ecd4",
+      "rights": "Repository declares Unlicense and credits IIT Kanpur; underlying text provenance/rights not independently cleared; local research only"
+    },
+    {
+      "file": "sundarkanda.json",
+      "url": "https://raw.githubusercontent.com/WirelessAlien/Ramcharitmanas/a8734282b3f95648032a53447f08ad77acb2ecd4/main/data/verses/sundarkanda.json",
+      "sha256": "ec64dd5359fd1e070c0d203398db30916e12af7821d5c04957dfda61c0320cdb",
+      "bytes": 98311,
+      "revision": "a8734282b3f95648032a53447f08ad77acb2ecd4",
+      "rights": "Repository declares Unlicense and credits IIT Kanpur; underlying text provenance/rights not independently cleared; local research only"
+    },
+    {
+      "file": "lankakanda.json",
+      "url": "https://raw.githubusercontent.com/WirelessAlien/Ramcharitmanas/a8734282b3f95648032a53447f08ad77acb2ecd4/main/data/verses/lankakanda.json",
+      "sha256": "ba38b97a7d036d120f8272fc9885c5e6de79019cacbbc0299d61b6547a61de65",
+      "bytes": 202491,
+      "revision": "a8734282b3f95648032a53447f08ad77acb2ecd4",
+      "rights": "Repository declares Unlicense and credits IIT Kanpur; underlying text provenance/rights not independently cleared; local research only"
+    },
+    {
+      "file": "uttarakanda.json",
+      "url": "https://raw.githubusercontent.com/WirelessAlien/Ramcharitmanas/a8734282b3f95648032a53447f08ad77acb2ecd4/main/data/verses/uttarakanda.json",
+      "sha256": "454baae0153780ba735f2a2291dfe71962ed092ce7b6aabd31e561dc6d044fa7",
+      "bytes": 198969,
+      "revision": "a8734282b3f95648032a53447f08ad77acb2ecd4",
+      "rights": "Repository declares Unlicense and credits IIT Kanpur; underlying text provenance/rights not independently cleared; local research only"
+    }
+  ],
+  "limitations": [
+    "Separate extension experiment; does not replace the original 118-dataset corpus report or assert that these editions were independently audited.",
+    "Valmiki import is the complete supplied GRETIL critical-edition body, not all recensions or a 24,000-verse vulgate.",
+    "Ramcharitmanas coverage is all supplied JSON records, not an independently verified complete text; source metadata/numbering has known defects.",
+    "No new Ramayana translation/commentary was imported; their storage uses the previously tested independent revision/relation mechanism.",
+    "Generic section selection remains a production reader feature; no app, live database, publication, or deployment changed."
+  ]
+}

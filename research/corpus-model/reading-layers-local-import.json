@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "target": "disposable-loopback-only",
+  "manifest": "reading-layers-a700bf362891e483384ec96e",
+  "counts": {
+    "revisions": 31,
+    "units": 154486,
+    "relations": 185718
+  },
+  "everyImportedFieldEqual": true,
+  "previousCorpusUnchanged": true,
+  "schemaUnchanged": true,
+  "unrelatedSentinelUnchanged": true,
+  "remoteAccess": false
+}

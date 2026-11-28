@@ -1,0 +1,70 @@
+{
+  "status": "passed",
+  "recordedAt": "2026-11-17T04:25:20.605Z",
+  "base": "https://openartha.rittmang.xyz",
+  "browserUsed": false,
+  "checks": [
+    {
+      "path": "/gita/1/1",
+      "status": 200,
+      "publication": "reading-972254d26834a904d37869cb",
+      "etag": null,
+      "cacheControl": "public, max-age=60, must-revalidate",
+      "bytes": 80227,
+      "cloudflareRay": "a5bbf8695b871422-SJC"
+    },
+    {
+      "path": "/bible/GEN/1/1",
+      "status": 200,
+      "publication": "reading-9a0174a548719120aa139a1c",
+      "etag": null,
+      "cacheControl": "public, max-age=60, must-revalidate",
+      "bytes": 18170,
+      "cloudflareRay": "a5bbf86a0c571422-SJC"
+    },
+    {
+      "path": "/quran/2/255",
+      "status": 200,
+      "publication": "reading-9a0174a548719120aa139a1c",
+      "etag": null,
+      "cacheControl": "public, max-age=60, must-revalidate",
+      "bytes": 27150,
+      "cloudflareRay": "a5bbf86a7cfa1422-SJC"
+    },
+    {
+      "path": "/api/reader/bible/GEN/1",
+      "status": 200,
+      "publication": "reading-9a0174a548719120aa139a1c",
+      "etag": "W/\"2132cd5f68a2378896029e0fe219a8657da26dfa5827ec1b17f4669c0a882922\"",
+      "cacheControl": "public, max-age=60, must-revalidate",
+      "bytes": 400182,
+      "cloudflareRay": "a5bbf86b1dae1422-SJC"
+    },
+    {
+      "path": "/api/reader/quran/2",
+      "status": 200,
+      "publication": "reading-9a0174a548719120aa139a1c",
+      "etag": "W/\"ce2d393bcbc2e83e4f7385a31ea3cce9608a731c66ecadea69d7f83e25ac5a12\"",
+      "cacheControl": "public, max-age=60, must-revalidate",
+      "bytes": 798117,
+      "cloudflareRay": "a5bbf86e7a6c1422-SJC"
+    },
+    {
+      "path": "/api/v3/works",
+      "status": 200,
+      "bytes": 12899,
+      "cloudflareRay": "a5bbf8722f7c1422-SJC"
+    },
+    {
+      "path": "/api/v2/search?q=fruit&limit=5",
+      "status": 200,
+      "bytes": 11436,
+      "cloudflareRay": "a5bbf872881f1422-SJC"
+    },
+    {
+      "path": "/api/reader/quran/2/255",
+      "method": "OPTIONS",
+      "status": 204
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "format": "openartha-hosted-reading-layers/1",
+  "status": "verified-and-rolled-back",
+  "manifest": "reading-layers-a700bf362891e483384ec96e",
+  "manifestSha256": "25bb96d29bdea6b486f4fd04381161697a8e2c250cbaee53596dbeb20122c6d8",
+  "targetFingerprint": "18de5efd5279b870d76e4dcd1db34bd438c5b058947e9e3279566a039301371e",
+  "localFixture": true,
+  "driver": "psycopg",
+  "stagingTransport": "parameter-bound-sql-batches",
+  "clientTLS": {
+    "encrypted": false,
+    "protocol": null,
+    "protocolNote": "This driver exposes SSL usage but not negotiated protocol metadata.",
+    "verificationMode": "disable"
+  },
+  "countsBefore": {
+    "works": 8,
+    "revisions": 189,
+    "units": 568086,
+    "reference_entries": 158282,
+    "realizations": 334306,
+    "relations": 538465
+  },
+  "packageCounts": {
+    "revisions": 31,
+    "units": 154486,
+    "relations": 185718
+  },
+  "insertedCounts": {
+    "revisions": 0,
+    "units": 0,
+    "relations": 0
+  },
+  "countsAfter": {
+    "works": 8,
+    "revisions": 189,
+    "units": 568086,
+    "reference_entries": 158282,
+    "realizations": 334306,
+    "relations": 538465
+  },
+  "everyImportedFieldEqualBeforeCommit": true,
+  "retainedRowsUnchangedBeforeCommit": true,
+  "retainedRows": [
+    {
+      "table": "works",
+      "count": 8,
+      "sha256": "d2ae5230e8123b311c12c851fe0d28c3f3e2686c2a95f5538bfa9635b3a7cc38"
+    },
+    {
+      "table": "revisions",
+      "count": 158,
+      "sha256": "32f29abe2921d0b3556dff01ad05f94efb56b4f2ccf23da81f430edb608a7028"
+    },
+    {
+      "table": "units",
+      "count": 413600,
+      "sha256": "da7c807b11fa4ed1c72d42bd075b23c9b2e329a10815efb9a52cf495f15a3638"
+    },
+    {
+      "table": "reference_entries",
+      "count": 158282,
+      "sha256": "589305193c25de581036cdedd0cf86f7f80cdc17b9fdf2b26bf875af86ee9345"
+    },
+    {
+      "table": "realizations",
+      "count": 334306,
+      "sha256": "8dd40b616b6db404713b19b5e7fa7fa9da89b382181cf43cf0aa0c99c5d96683"
+    },
+    {
+      "table": "relations",
+      "count": 352747,
+      "sha256": "c960b0c508c06c84d3904fb5206e4014124d75f956bdb7368122b9b720bfc845"
+    }
+  ],
+  "schemaAndGrantsUnchanged": true,
+  "outsideCatalogUnchanged": true,
+  "ownCatalogSha256": "cdc5af87ffd3335820b2201b966eefe7bf0b5d2e2343106d677d7864cada313d",
+  "outsideCatalogSha256": "462ff3a33b29d7bbaf4be2e498863b629ba8306e842ec614e8a7c5584df6546a",
+  "databaseBytesBefore": 1891701219,
+  "estimatedBytes": 2955163627,
+  "explicitStorageBudgetBytes": 2147483648,
+  "d1Accessed": false,
+  "unspammedMutated": false,
+  "billingChanged": false,
+  "seconds": 43.513
+}

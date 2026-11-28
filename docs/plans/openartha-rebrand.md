@@ -2,7 +2,7 @@
 
 Status: complete
 
-Last updated: 2026-08-27
+Last updated: 2026-11-13
 
 ## Goal
 
@@ -54,3 +54,28 @@ Future texts add a work registry entry and the same scoped route family; they do
 ## Out of scope
 
 No additional religious texts, curator AI, MCP interface, model calls, or cross-work search are introduced by this rebrand.
+
+## Remaining infrastructure names (2026-11-13)
+
+Status: local naming complete; remote database rename remains blocked on a staged migration within free quotas. The user requested renaming the local folder and remaining D1 name to OpenArtha.
+
+- D1 is still required for commentary and additional translation passage/chapter retrieval and full-text search. The root Gita corpus is bundled separately.
+- The existing database is `24054012-b616-4d15-af0b-51e3ff061df7`, bound as `DB`. Its current size is 108,314,624 bytes; Wrangler reported 129 read queries and no write queries in the last 24 hours.
+- [x] Confirm whether Cloudflare accepts an in-place database rename while preserving the UUID and data: it does not. `PATCH /accounts/:account/d1/database/:uuid` with `{ "name": "openartha" }` returned HTTP 400, code 7400, `Invalid input: Unrecognized key(s) in object: 'name'`.
+- [x] Rename the local checkout to `/Users/ritomgupta/Desktop/Others/openartha` and update the registered T3 project title to `OpenArtha` and workspace root to the new path. The old checkout path no longer exists; the GitHub remote was already `rittmang/openartha`.
+- [x] Update migration commands to use the stable `DB` binding instead of hard-coding the historical database name; correct README terminology and document the database limitation.
+- [x] Verify local tooling and record any remaining platform limitation. From the renamed checkout, all 41 tests passed, `wrangler d1 migrations list DB --local` resolved the existing local database with no pending migrations, and `git diff --check` passed. Existing uncommitted changes were retained.
+
+Keep the existing Workers Free account and data intact. A database name change does not authorize billing changes, deleting the active database, or an unreviewed production cutover. No browser verification, push, or deployment is part of this follow-up.
+
+### Database migration blocker
+
+Cloudflare's [partial-update API](https://developers.cloudflare.com/api/resources/d1/subresources/database/methods/edit/) only accepts read-replication configuration, and the live API explicitly rejected a name change. [Time Travel](https://developers.cloudflare.com/d1/reference/time-travel/) does not support cloning or forking a database either.
+
+The current database contains 21,537 commentary units, 21,675 content chunks, and all 46 applied migrations. Copying just the units and chunks, including their existing indexes, would already exceed the account's 100,000 free rows-written/day allowance; FTS and other tables add further writes. [Index writes count toward D1's allowance](https://developers.cloudflare.com/d1/platform/pricing/). Do not consume the shared production quota with an unbounded one-shot import or change the account plan.
+
+Remaining database rename work requires a replacement named `openartha`, a resumable copy spread over available free quota windows, data/index/migration verification, and local user review before deploying the new `database_id`. Preserve the existing database for rollback through cutover. No replacement database was created, and no production binding or stored content was changed during this naming follow-up.
+
+## Superseding infrastructure decision — November 16, 2026
+
+The subsequent PostgreSQL master and Backblaze `openartha` publication architecture cancels the proposed D1 rename/copy. Keep the original D1 unchanged for rollback; no replacement D1 is needed. Its legacy name is no longer an open rebrand migration task. See `docs/architecture.md` for current setup.

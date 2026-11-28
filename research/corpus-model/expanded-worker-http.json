@@ -1,0 +1,147 @@
+{
+  "status": "passed",
+  "base": "http://localhost:5175",
+  "release": "release_f73556effb0546f8dd7e4be56d6ca7301e44b26a69475b482931e22a7cc68d53",
+  "runtime": "Built Cloudflare Worker preview over disposable local PostgreSQL",
+  "requests": 28,
+  "newEditions": 6,
+  "privateWorksDenied": true,
+  "previousReleaseRetained": true,
+  "calls": [
+    {
+      "path": "/api/v3/works/bible/versions/bible-web-usfx/units?limit=1",
+      "status": 200,
+      "milliseconds": 85
+    },
+    {
+      "path": "/api/v3/works/bible/references?limit=2",
+      "status": 200,
+      "milliseconds": 215
+    },
+    {
+      "path": "/api/v3/works/bible/versions/bible-web-usfx/passages?system=bible-web&path=%5B%22GEN%22%2C%221%22%2C%221%22%5D&limit=2",
+      "status": 200,
+      "milliseconds": 300
+    },
+    {
+      "path": "/api/v3/works/bible/versions/bible-web-usfx/search?q=Prefac&limit=1",
+      "status": 200,
+      "milliseconds": 13
+    },
+    {
+      "path": "/api/v3/works/quran/versions/quran-tanzil-uthmani/units?limit=1",
+      "status": 200,
+      "milliseconds": 12
+    },
+    {
+      "path": "/api/v3/works/quran/references?limit=2",
+      "status": 200,
+      "milliseconds": 508
+    },
+    {
+      "path": "/api/v3/works/quran/versions/quran-tanzil-uthmani/passages?system=quran-kufan&path=%5B%221%22%2C%221%22%5D&limit=2",
+      "status": 200,
+      "milliseconds": 199
+    },
+    {
+      "path": "/api/v3/works/quran/versions/quran-tanzil-uthmani/search?q=%D8%A8%D9%90%D8%B3%D9%92%D9%85%D9%90&limit=1",
+      "status": 200,
+      "milliseconds": 18
+    },
+    {
+      "path": "/api/v3/works/hebrew-bible/versions/hebrew-oshb-ruth/units?limit=1",
+      "status": 200,
+      "milliseconds": 15
+    },
+    {
+      "path": "/api/v3/works/hebrew-bible/references?limit=2",
+      "status": 200,
+      "milliseconds": 21
+    },
+    {
+      "path": "/api/v3/works/hebrew-bible/versions/hebrew-oshb-ruth/passages?system=bible-mt&path=%5B%22Ruth%22%2C%221%22%2C%221%22%5D&limit=2",
+      "status": 200,
+      "milliseconds": 31
+    },
+    {
+      "path": "/api/v3/works/hebrew-bible/versions/hebrew-oshb-ruth/search?q=%D7%95%D6%B7%2F%D7%99%D6%B0%D7%94&limit=1",
+      "status": 200,
+      "milliseconds": 16
+    },
+    {
+      "path": "/api/v3/works/ashtavakragita/versions/ashtavakragita-sarit/units?limit=1",
+      "status": 200,
+      "milliseconds": 18
+    },
+    {
+      "path": "/api/v3/works/ashtavakragita/references?limit=2",
+      "status": 200,
+      "milliseconds": 58
+    },
+    {
+      "path": "/api/v3/works/ashtavakragita/versions/ashtavakragita-sarit/passages?system=ashtavakragita-chapter-verse&path=%5B%221%22%2C%221%22%5D&limit=2",
+      "status": 200,
+      "milliseconds": 38
+    },
+    {
+      "path": "/api/v3/works/ashtavakragita/versions/ashtavakragita-sarit/search?q=Prakar&limit=1",
+      "status": 200,
+      "milliseconds": 14
+    },
+    {
+      "path": "/api/v3/works/iliad/versions/iliad-perseus-book1/units?limit=1",
+      "status": 200,
+      "milliseconds": 14
+    },
+    {
+      "path": "/api/v3/works/iliad/references?limit=2",
+      "status": 200,
+      "milliseconds": 60
+    },
+    {
+      "path": "/api/v3/works/iliad/versions/iliad-perseus-book1/passages?system=iliad-book-line&path=%5B%221%22%2C%221%22%5D&limit=2",
+      "status": 200,
+      "milliseconds": 38
+    },
+    {
+      "path": "/api/v3/works/iliad/versions/iliad-perseus-book1/search?q=%CE%BC%E1%BF%86%CE%BD%CE%B9%CE%BD%20&limit=1",
+      "status": 200,
+      "milliseconds": 13
+    },
+    {
+      "path": "/api/v3/works/aeneid/versions/aeneid-perseus-book1/units?limit=1",
+      "status": 200,
+      "milliseconds": 12
+    },
+    {
+      "path": "/api/v3/works/aeneid/references?limit=2",
+      "status": 200,
+      "milliseconds": 48
+    },
+    {
+      "path": "/api/v3/works/aeneid/versions/aeneid-perseus-book1/passages?system=aeneid-book-line&path=%5B%221%22%2C%221%22%5D&limit=2",
+      "status": 200,
+      "milliseconds": 46
+    },
+    {
+      "path": "/api/v3/works/aeneid/versions/aeneid-perseus-book1/search?q=Arma%20v&limit=1",
+      "status": 200,
+      "milliseconds": 14
+    },
+    {
+      "path": "/api/v3/works/diamond-sutra-kumarajiva",
+      "status": 404,
+      "milliseconds": 5
+    },
+    {
+      "path": "/api/v3/works/valmiki-ramayana",
+      "status": 404,
+      "milliseconds": 5
+    },
+    {
+      "path": "/api/v3/works/ramcharitmanas",
+      "status": 404,
+      "milliseconds": 5
+    }
+  ]
+}

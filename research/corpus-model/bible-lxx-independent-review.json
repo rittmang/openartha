@@ -1,0 +1,398 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "scope": "Independent raw-USFX range conservation plus reviewed Greek-versus-WEB clause boundary repair; not blanket certification of translation equivalence",
+  "artifactSha256": "1d1c05a43a0940fa84fb89c01d732cc1949cc0a3a97a024050ac5fa5127f6e18",
+  "separateGreekBookCount": 17,
+  "greekWitnessPairs": 5582,
+  "reviewedAdjacentBoundaryShifts": 59,
+  "changedReadingTargets": 119,
+  "reviewedBoundaries": [
+    {
+      "previous": "JDT/1/1",
+      "following": "JDT/1/2",
+      "sourceReference": "JDT/1/2",
+      "followingBeginsAt": "καὶ ᾠκοδόμησεν"
+    },
+    {
+      "previous": "JDT/1/9",
+      "following": "JDT/1/10",
+      "sourceReference": "JDT/1/10",
+      "followingBeginsAt": "ἕως τοῦ ἐλθεῖν"
+    },
+    {
+      "previous": "ESG/9/7",
+      "following": "ESG/9/8",
+      "sourceReference": "ESG/9/7",
+      "followingBeginsAt": "καὶ Φαραδαθὰ"
+    },
+    {
+      "previous": "ESG/9/10",
+      "following": "ESG/9/11",
+      "sourceReference": "ESG/9/11",
+      "followingBeginsAt": "ἐπεδόθη"
+    },
+    {
+      "previous": "TOB/1/16",
+      "following": "TOB/1/17",
+      "sourceReference": "TOB/1/17",
+      "followingBeginsAt": "καὶ ἱμάτια τοῖς γυμνοῖς"
+    },
+    {
+      "previous": "TOB/2/11",
+      "following": "TOB/2/12",
+      "sourceReference": "TOB/2/11",
+      "followingBeginsAt": "καὶ ἀπέστελλε"
+    },
+    {
+      "previous": "TOB/3/1",
+      "following": "TOB/3/2",
+      "sourceReference": "TOB/3/1",
+      "followingBeginsAt": "Δίκαιος εἶ Κύριε"
+    },
+    {
+      "previous": "TOB/6/16",
+      "following": "TOB/6/17",
+      "sourceReference": "TOB/6/17",
+      "followingBeginsAt": "καὶ ὀσφρανθήσεται"
+    },
+    {
+      "previous": "TOB/6/17",
+      "following": "TOB/7/1",
+      "sourceReference": "TOB/6/17",
+      "followingBeginsAt": "καὶ ἦλθεν εἰς Ἐκβάτανα"
+    },
+    {
+      "previous": "TOB/7/9",
+      "following": "TOB/7/10",
+      "sourceReference": "TOB/7/10",
+      "followingBeginsAt": "σοὶ γὰρ καθήκει"
+    },
+    {
+      "previous": "TOB/8/8",
+      "following": "TOB/8/9",
+      "sourceReference": "TOB/8/9",
+      "followingBeginsAt": "καὶ ἀναστὰς Ῥαγουὴλ"
+    },
+    {
+      "previous": "TOB/14/1",
+      "following": "TOB/14/2",
+      "sourceReference": "TOB/14/1",
+      "followingBeginsAt": "Καὶ ἦν ἐτῶν"
+    },
+    {
+      "previous": "WIS/2/21",
+      "following": "WIS/2/22",
+      "sourceReference": "WIS/2/21",
+      "followingBeginsAt": "καὶ οὐκ ἔγνωσαν μυστήρια"
+    },
+    {
+      "previous": "WIS/3/2",
+      "following": "WIS/3/3",
+      "sourceReference": "WIS/3/3",
+      "followingBeginsAt": "καὶ ἡ ἀφʼ ἡμῶν"
+    },
+    {
+      "previous": "WIS/10/13",
+      "following": "WIS/10/14",
+      "sourceReference": "WIS/10/14",
+      "followingBeginsAt": "καὶ ἐν δεσμοῖς"
+    },
+    {
+      "previous": "WIS/14/16",
+      "following": "WIS/14/17",
+      "sourceReference": "WIS/14/17",
+      "followingBeginsAt": "οὓς ἐν ὄψει"
+    },
+    {
+      "previous": "WIS/17/18",
+      "following": "WIS/17/19",
+      "sourceReference": "WIS/17/18",
+      "followingBeginsAt": "ἢ κτύπος"
+    },
+    {
+      "previous": "WIS/18/15",
+      "following": "WIS/18/16",
+      "sourceReference": "WIS/18/15",
+      "followingBeginsAt": "ξίφος ὀξὺ"
+    },
+    {
+      "previous": "SIR/34/16",
+      "following": "SIR/34/17",
+      "sourceReference": "SIR/31/16",
+      "followingBeginsAt": "ἀνυψῶν ψυχὴν"
+    },
+    {
+      "previous": "SIR/36/6",
+      "following": "SIR/36/7",
+      "sourceReference": "SIR/33/7",
+      "followingBeginsAt": "ἔγειρον θυμὸν"
+    },
+    {
+      "previous": "SIR/38/34",
+      "following": "SIR/39/1",
+      "sourceReference": "SIR/38/34",
+      "followingBeginsAt": "Πλὴν τοῦ ἐπιδόντος"
+    },
+    {
+      "previous": "SIR/41/18",
+      "following": "SIR/41/19",
+      "sourceReference": "SIR/41/18",
+      "followingBeginsAt": "καὶ ἀπὸ τόπου"
+    },
+    {
+      "previous": "BEL/1/20",
+      "following": "BEL/1/21",
+      "sourceReference": "BEL/1/20",
+      "followingBeginsAt": "συνέλαβε τοὺς ἱερεῖς"
+    },
+    {
+      "previous": "1MA/8/11",
+      "following": "1MA/8/12",
+      "sourceReference": "1MA/8/11",
+      "followingBeginsAt": "μετὰ δὲ τῶν φίλων"
+    },
+    {
+      "previous": "1MA/9/12",
+      "following": "1MA/9/13",
+      "sourceReference": "1MA/9/12",
+      "followingBeginsAt": "Καὶ ἐσάλπισαν οἱ παρὰ Ἰούδα"
+    },
+    {
+      "previous": "1MA/9/66",
+      "following": "1MA/9/67",
+      "sourceReference": "1MA/9/66",
+      "followingBeginsAt": "καὶ ἐξήρξατο τύπτειν"
+    },
+    {
+      "previous": "1MA/10/75",
+      "following": "1MA/10/76",
+      "sourceReference": "1MA/10/75",
+      "followingBeginsAt": "καὶ ἐπολέμησαν αὐτήν"
+    },
+    {
+      "previous": "2MA/4/27",
+      "following": "2MA/4/28",
+      "sourceReference": "2MA/4/28",
+      "followingBeginsAt": "πρὸς τοῦτον"
+    },
+    {
+      "previous": "2MA/7/8",
+      "following": "2MA/7/9",
+      "sourceReference": "2MA/7/9",
+      "followingBeginsAt": "Ἐν ἐσχάτῇ"
+    },
+    {
+      "previous": "2MA/13/7",
+      "following": "2MA/13/8",
+      "sourceReference": "2MA/13/8",
+      "followingBeginsAt": "Ἐπεὶ γὰρ"
+    },
+    {
+      "previous": "1ES/1/10",
+      "following": "1ES/1/11",
+      "sourceReference": "1ES/1/11",
+      "followingBeginsAt": "καὶ κατὰ τὰς μεριδαρχίας"
+    },
+    {
+      "previous": "1ES/1/12",
+      "following": "1ES/1/13",
+      "sourceReference": "1ES/1/12",
+      "followingBeginsAt": "καὶ ἀπήνεγκαν"
+    },
+    {
+      "previous": "1ES/1/51",
+      "following": "1ES/1/52",
+      "sourceReference": "1ES/1/52",
+      "followingBeginsAt": "ἕως οὗ"
+    },
+    {
+      "previous": "1ES/3/17",
+      "following": "1ES/3/18",
+      "sourceReference": "1ES/3/18",
+      "followingBeginsAt": "καὶ ἔφη οὕτως"
+    },
+    {
+      "previous": "1ES/3/18",
+      "following": "1ES/3/19",
+      "sourceReference": "1ES/3/19",
+      "followingBeginsAt": "τὴν διάνοιαν τοῦ τε βασιλέως"
+    },
+    {
+      "previous": "1ES/5/59",
+      "following": "1ES/5/60",
+      "sourceReference": "1ES/5/60",
+      "followingBeginsAt": "ὑμνοῦντες"
+    },
+    {
+      "previous": "1ES/6/7",
+      "following": "1ES/6/8",
+      "sourceReference": "1ES/6/7",
+      "followingBeginsAt": "βασιλεῖ Δαρείῳ χαίρειν"
+    },
+    {
+      "previous": "1ES/6/8",
+      "following": "1ES/6/9",
+      "sourceReference": "1ES/6/8",
+      "followingBeginsAt": "οἰκοδομοῦντας οἶκον"
+    },
+    {
+      "previous": "1ES/8/19",
+      "following": "1ES/8/20",
+      "sourceReference": "1ES/8/19",
+      "followingBeginsAt": "ἕως ἀργυρίου ταλάντων"
+    },
+    {
+      "previous": "1ES/8/43",
+      "following": "1ES/8/44",
+      "sourceReference": "1ES/8/43",
+      "followingBeginsAt": "καὶ Ἀλναθὰν"
+    },
+    {
+      "previous": "MAN/1/7",
+      "following": "MAN/1/8",
+      "sourceReference": "MAN/1/7",
+      "followingBeginsAt": "Σὺ, Κύριε,"
+    },
+    {
+      "previous": "MAN/1/11",
+      "following": "MAN/1/12",
+      "sourceReference": "MAN/1/11",
+      "followingBeginsAt": "ἡμάρτηκα,"
+    },
+    {
+      "previous": "MAN/1/12",
+      "following": "MAN/1/13",
+      "sourceReference": "MAN/1/12",
+      "followingBeginsAt": "Ἀλλʼ αἰτοῦμαι"
+    },
+    {
+      "previous": "3MA/1/9",
+      "following": "3MA/1/10",
+      "sourceReference": "3MA/1/9",
+      "followingBeginsAt": "καὶ τῇ σπουδαιότητι"
+    },
+    {
+      "previous": "3MA/4/13",
+      "following": "3MA/4/14",
+      "sourceReference": "3MA/4/13",
+      "followingBeginsAt": "Ἀπογραφῆναι δὲ"
+    },
+    {
+      "previous": "3MA/4/17",
+      "following": "3MA/4/18",
+      "sourceReference": "3MA/4/17",
+      "followingBeginsAt": "καί περ ὄντων"
+    },
+    {
+      "previous": "4MA/3/17",
+      "following": "4MA/3/18",
+      "sourceReference": "4MA/3/17",
+      "followingBeginsAt": "καὶ τὰς τῶν σωμάτων"
+    },
+    {
+      "previous": "4MA/4/16",
+      "following": "4MA/4/17",
+      "sourceReference": "4MA/4/17",
+      "followingBeginsAt": "συνθέμενον δώσειν"
+    },
+    {
+      "previous": "4MA/5/1",
+      "following": "4MA/5/2",
+      "sourceReference": "4MA/5/2",
+      "followingBeginsAt": "παρεκέλευεν"
+    },
+    {
+      "previous": "4MA/5/10",
+      "following": "4MA/5/11",
+      "sourceReference": "4MA/5/10",
+      "followingBeginsAt": "οὐκ ἐξυπνώσεις"
+    },
+    {
+      "previous": "4MA/6/12",
+      "following": "4MA/6/13",
+      "sourceReference": "4MA/6/12",
+      "followingBeginsAt": "τὰ δὲ ἐν συμπαθείᾳ"
+    },
+    {
+      "previous": "4MA/6/20",
+      "following": "4MA/6/21",
+      "sourceReference": "4MA/6/21",
+      "followingBeginsAt": "καὶ ὑπὸ μὲν τοῦ τυράννου"
+    },
+    {
+      "previous": "4MA/6/26",
+      "following": "4MA/6/27",
+      "sourceReference": "4MA/6/26",
+      "followingBeginsAt": "σὺ οἶσθα, Θεὲ,"
+    },
+    {
+      "previous": "4MA/8/12",
+      "following": "4MA/8/13",
+      "sourceReference": "4MA/8/12",
+      "followingBeginsAt": "μειράκια φοβήθητε"
+    },
+    {
+      "previous": "4MA/10/9",
+      "following": "4MA/10/10",
+      "sourceReference": "4MA/10/10",
+      "followingBeginsAt": "ἡμεῖς μὲν"
+    },
+    {
+      "previous": "4MA/11/11",
+      "following": "4MA/11/12",
+      "sourceReference": "4MA/11/11",
+      "followingBeginsAt": "καλὰς,"
+    },
+    {
+      "previous": "4MA/12/2",
+      "following": "4MA/12/3",
+      "sourceReference": "4MA/12/2",
+      "followingBeginsAt": "ὁρῶν ἤση"
+    },
+    {
+      "previous": "4MA/16/11",
+      "following": "4MA/16/12",
+      "sourceReference": "4MA/16/12",
+      "followingBeginsAt": "Οὐδʼ ἵνα"
+    },
+    {
+      "previous": "4MA/17/13",
+      "following": "4MA/17/14",
+      "sourceReference": "4MA/17/14",
+      "followingBeginsAt": "ὁ τύραννος"
+    }
+  ],
+  "additionalReviewedMappings": {
+    "SIR/20/2": [
+      "SIR/20/2",
+      "SIR/20/3"
+    ],
+    "BAR/4/17": [
+      "BAR/4/17 prefix"
+    ],
+    "BAR/4/18": [
+      "BAR/4/17 suffix"
+    ],
+    "BAR/4/19": [
+      "BAR/4/18"
+    ],
+    "BAR/4/20": [
+      "BAR/4/19",
+      "BAR/4/20"
+    ]
+  },
+  "independentReview": "repair_bible_witnesses independently read all59source splits against frozen WEB and raw Greek; embedded narrative wording at4MA11:12 disclosed",
+  "sourceConservation": {
+    "allUsedSourceNonspaceCharactersAssignedOnce": true,
+    "overlappingSourceCharacters": 0,
+    "exception": {
+      "sourceReference": "SIR/30/13b",
+      "title": "ΠΕΡΙ ʼΥΓΙΕΙΑΣ.",
+      "retainedAsNoteAt": "SIR/30/14"
+    }
+  },
+  "editionDifferencePolicy": "Missing Greek phrases remain absent and explicitly attributed; no reconstructed or back-translated Greek",
+  "databaseWrites": false,
+  "browserUsage": false
+}

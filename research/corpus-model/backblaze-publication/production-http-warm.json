@@ -1,0 +1,106 @@
+{
+  "status": "passed",
+  "base": "https://openartha.rittmang.xyz",
+  "browserUsed": false,
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "styles": 200
+    },
+    {
+      "path": "/texts",
+      "status": 200,
+      "styles": 200
+    },
+    {
+      "path": "/gita",
+      "status": 200,
+      "styles": 200
+    },
+    {
+      "path": "/gita/1",
+      "status": 200,
+      "styles": 200
+    },
+    {
+      "path": "/gita/1/1",
+      "status": 200,
+      "styles": 200
+    },
+    {
+      "path": "/gita/13/1",
+      "status": 200,
+      "styles": 200
+    },
+    {
+      "path": "/gita/commentaries/edwin-arnold/1",
+      "status": 200,
+      "styles": 200
+    },
+    {
+      "path": "/bible",
+      "status": 200,
+      "styles": 200
+    },
+    {
+      "path": "/bible/GEN/1",
+      "status": 200,
+      "styles": 200
+    },
+    {
+      "path": "/bible/GEN/1/1",
+      "status": 200,
+      "styles": 200
+    },
+    {
+      "path": "/bible/PSA/3",
+      "status": 200,
+      "styles": 200
+    },
+    {
+      "path": "/bible/NEH/7/68",
+      "status": 200,
+      "styles": 200
+    },
+    {
+      "path": "/bible/2ES/7/36",
+      "status": 200,
+      "styles": 200
+    },
+    {
+      "path": "/quran/2",
+      "status": 200,
+      "styles": 200
+    },
+    {
+      "path": "/quran/2/255",
+      "status": 200,
+      "styles": 200
+    },
+    {
+      "path": "/api/v1/passages/gita/1/1",
+      "status": 200
+    },
+    {
+      "path": "/api/v2/passages/gita/1/1",
+      "status": 200
+    },
+    {
+      "path": "/api/v2/works/gita/passages/1/1",
+      "status": 200
+    },
+    {
+      "path": "/api/v2/commentaries/authors/edwin-arnold/chapters/1",
+      "status": 200
+    },
+    {
+      "path": "/api/reader/bible/GEN/1/1",
+      "status": 200
+    },
+    {
+      "path": "/api/reader/quran/2/255",
+      "status": 200
+    }
+  ]
+}

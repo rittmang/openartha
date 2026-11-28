@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "bucket": "openartha",
+  "publication": "reading-972254d26834a904d37869cb",
+  "objectsVerified": 5641,
+  "storedBytes": 117871942,
+  "checks": [
+    "complete object inventory",
+    "compressed byte lengths",
+    "SHA-256 metadata",
+    "MIME types",
+    "server-validated SHA-1 per upload"
+  ],
+  "activeReleaseChanged": false
+}

@@ -1,0 +1,50 @@
+{
+  "status": "deployed",
+  "recordedAt": "2026-11-17T08:03:00.022Z",
+  "versionId": "73f0e542-17e0-4d68-adc6-41f92e96e56d",
+  "url": "https://openartha.rittmang.xyz",
+  "legacyAlias": "https://gita.rittmang.xyz",
+  "command": "pnpm exec vinext-cloudflare deploy --skip-build",
+  "userAuthorization": "ok deploy",
+  "publicationPin": {
+    "release": "reading-62e7ee080cfe44ff25252ddc",
+    "workReleases": {
+      "gita": "reading-972254d26834a904d37869cb",
+      "bible": "reading-62e7ee080cfe44ff25252ddc",
+      "quran": "reading-62e7ee080cfe44ff25252ddc"
+    },
+    "origin": "https://f000.backblazeb2.com/file/openartha",
+    "maxObjectBytes": 8388608
+  },
+  "previousPublicationPin": {
+    "release": "reading-972254d26834a904d37869cb",
+    "workReleases": {
+      "gita": "reading-972254d26834a904d37869cb",
+      "bible": "reading-9a0174a548719120aa139a1c",
+      "quran": "reading-9a0174a548719120aa139a1c"
+    },
+    "origin": "https://f000.backblazeb2.com/file/openartha",
+    "maxObjectBytes": 8388608
+  },
+  "buildSha256": "83f7b01ebb5cb69898ed104ad0b6a9e52291e1ef9673b1efdd33b5f5f0339936",
+  "buildDigestMatchedBeforeDeploy": true,
+  "preDeploymentChecks": {
+    "localTests": 87,
+    "typecheck": "passed",
+    "lint": "passed with one pre-existing unrelated warning",
+    "build": "passed",
+    "completeB2Inventory": 91261,
+    "stagedWorkerHttp": "passed",
+    "allDetailLayouts": 43907,
+    "readingJsonObjectsUnchanged": 45582
+  },
+  "postDeploymentChecksPerformed": false,
+  "postDeploymentCheckPolicy": "AGENTS.md excludes post-deployment checks; this request authorized deployment only.",
+  "browserUsed": false,
+  "hostedDatabaseWritesPerformed": false,
+  "d1WritesPerformed": false,
+  "remoteObjectsDeleted": false,
+  "otherBucketsChanged": false,
+  "billingChangesPerformed": false,
+  "rollback": "Previous Cloudflare version d71d650b-82ba-4bd4-b9e9-251318b0edd9 and previous immutable B2 work prefixes retained."
+}

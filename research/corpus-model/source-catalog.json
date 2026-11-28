@@ -1,0 +1,2169 @@
+[
+  {
+    "id": "gita-devanagari-gita-1.0.0-rc.1",
+    "workId": "gita",
+    "title": "Gita canonical Sanskrit",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "root",
+    "source": {
+      "localPath": "corpus/gita/gita.json",
+      "revision": "gita-1.0.0-rc.1",
+      "rights": "Mixed witnesses: exact original source rights and attribution are preserved in metadata.sources and corpus/gita/rights.json.",
+      "rightsUrl": "corpus/gita/rights.json",
+      "sha256": "2b2de936c6e739c29e198f719f27bbec43c1c55837b8b08dfb3bcea9d2e53886",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 700,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "gita-iast-gita-1.0.0-rc.1",
+    "workId": "gita",
+    "title": "Gita canonical IAST",
+    "tradition": "Hindu/Indic",
+    "language": "sa-Latn",
+    "kind": "root",
+    "source": {
+      "localPath": "corpus/gita/gita.json",
+      "revision": "gita-1.0.0-rc.1",
+      "rights": "Mixed witnesses: exact original source rights and attribution are preserved in metadata.sources and corpus/gita/rights.json.",
+      "rightsUrl": "corpus/gita/rights.json",
+      "sha256": "2b2de936c6e739c29e198f719f27bbec43c1c55837b8b08dfb3bcea9d2e53886",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 700,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "gita-english-gita-1.0.0-rc.1",
+    "workId": "gita",
+    "title": "Gita Telang 1882 translation",
+    "tradition": "Hindu/Indic",
+    "language": "en",
+    "kind": "translation",
+    "source": {
+      "localPath": "corpus/gita/gita.json",
+      "revision": "gita-1.0.0-rc.1",
+      "rights": "Mixed witnesses: exact original source rights and attribution are preserved in metadata.sources and corpus/gita/rights.json.",
+      "rightsUrl": "corpus/gita/rights.json",
+      "sha256": "2b2de936c6e739c29e198f719f27bbec43c1c55837b8b08dfb3bcea9d2e53886",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 700,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "gita-variants-gita-1.0.0-rc.1",
+    "workId": "gita",
+    "title": "Gita preserved recensional variants",
+    "tradition": "Hindu/Indic",
+    "language": "mul",
+    "kind": "root",
+    "source": {
+      "localPath": "corpus/gita/gita.json",
+      "revision": "gita-1.0.0-rc.1",
+      "rights": "Mixed witnesses: exact original source rights and attribution are preserved in metadata.sources and corpus/gita/rights.json.",
+      "rightsUrl": "corpus/gita/rights.json",
+      "sha256": "2b2de936c6e739c29e198f719f27bbec43c1c55837b8b08dfb3bcea9d2e53886",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 2,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "gita-vedic-source-slok-43dfc8db815d01e15a347ea294b089334cf2aa17",
+    "workId": "gita",
+    "title": "Gita raw source slok",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "root",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "gita-vedic-source-transliteration-43dfc8db815d01e15a347ea294b089334cf2aa17",
+    "workId": "gita",
+    "title": "Gita raw source transliteration",
+    "tradition": "Hindu/Indic",
+    "language": "sa-Latn",
+    "kind": "root",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "gita-vedic-raw-swami-tejomayananda-ht-43dfc8db815d01e15a347ea294b089334cf2aa17",
+    "workId": "gita",
+    "title": "Swami Tejomayananda ht: exact raw source",
+    "tradition": "Hindu/Indic",
+    "language": "hi",
+    "kind": "translation",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "gita-vedic-raw-swami-sivananda-et-43dfc8db815d01e15a347ea294b089334cf2aa17",
+    "workId": "gita",
+    "title": "Swami Sivananda et: exact raw source",
+    "tradition": "Hindu/Indic",
+    "language": "en",
+    "kind": "translation",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "gita-vedic-raw-swami-sivananda-ec-43dfc8db815d01e15a347ea294b089334cf2aa17",
+    "workId": "gita",
+    "title": "Swami Sivananda ec: exact raw source",
+    "tradition": "Hindu/Indic",
+    "language": "en",
+    "kind": "commentary",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "gita-vedic-raw-purohit-swami-et-43dfc8db815d01e15a347ea294b089334cf2aa17",
+    "workId": "gita",
+    "title": "Shri Purohit Swami et: exact raw source",
+    "tradition": "Hindu/Indic",
+    "language": "en",
+    "kind": "translation",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "gita-vedic-raw-swami-chinmayananda-hc-43dfc8db815d01e15a347ea294b089334cf2aa17",
+    "workId": "gita",
+    "title": "Swami Chinmayananda hc: exact raw source",
+    "tradition": "Hindu/Indic",
+    "language": "hi",
+    "kind": "commentary",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "gita-vedic-raw-s-sankaranarayan-et-43dfc8db815d01e15a347ea294b089334cf2aa17",
+    "workId": "gita",
+    "title": "Dr. S. S. Sankaranarayan et: exact raw source",
+    "tradition": "Hindu/Indic",
+    "language": "en",
+    "kind": "translation",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "gita-vedic-raw-swami-adidevananda-et-43dfc8db815d01e15a347ea294b089334cf2aa17",
+    "workId": "gita",
+    "title": "Swami Adidevananda et: exact raw source",
+    "tradition": "Hindu/Indic",
+    "language": "en",
+    "kind": "translation",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "gita-vedic-raw-swami-gambirananda-et-43dfc8db815d01e15a347ea294b089334cf2aa17",
+    "workId": "gita",
+    "title": "Swami Gambirananda et: exact raw source",
+    "tradition": "Hindu/Indic",
+    "language": "en",
+    "kind": "translation",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "gita-vedic-raw-madhvacharya-sc-43dfc8db815d01e15a347ea294b089334cf2aa17",
+    "workId": "gita",
+    "title": "Madhvācārya sc: exact raw source",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "gita-vedic-raw-anandagiri-sc-43dfc8db815d01e15a347ea294b089334cf2aa17",
+    "workId": "gita",
+    "title": "Ānandagiri sc: exact raw source",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "gita-vedic-raw-swami-ramsukhdas-ht-43dfc8db815d01e15a347ea294b089334cf2aa17",
+    "workId": "gita",
+    "title": "Swami Ramsukhdas ht: exact raw source",
+    "tradition": "Hindu/Indic",
+    "language": "hi",
+    "kind": "translation",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "gita-vedic-raw-swami-ramsukhdas-hc-43dfc8db815d01e15a347ea294b089334cf2aa17",
+    "workId": "gita",
+    "title": "Swami Ramsukhdas hc: exact raw source",
+    "tradition": "Hindu/Indic",
+    "language": "hi",
+    "kind": "commentary",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "gita-vedic-raw-ramanuja-sc-43dfc8db815d01e15a347ea294b089334cf2aa17",
+    "workId": "gita",
+    "title": "Rāmānuja sc: exact raw source",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "gita-vedic-raw-ramanuja-et-43dfc8db815d01e15a347ea294b089334cf2aa17",
+    "workId": "gita",
+    "title": "Rāmānuja et: exact raw source",
+    "tradition": "Hindu/Indic",
+    "language": "en",
+    "kind": "translation",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "gita-vedic-raw-abhinavagupta-sc-43dfc8db815d01e15a347ea294b089334cf2aa17",
+    "workId": "gita",
+    "title": "Abhinavagupta sc: exact raw source",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "gita-vedic-raw-abhinavagupta-et-43dfc8db815d01e15a347ea294b089334cf2aa17",
+    "workId": "gita",
+    "title": "Abhinavagupta et: exact raw source",
+    "tradition": "Hindu/Indic",
+    "language": "en",
+    "kind": "translation",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "gita-vedic-raw-shankaracharya-ht-43dfc8db815d01e15a347ea294b089334cf2aa17",
+    "workId": "gita",
+    "title": "Śaṅkarācārya ht: exact raw source",
+    "tradition": "Hindu/Indic",
+    "language": "hi",
+    "kind": "translation",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "gita-vedic-raw-shankaracharya-sc-43dfc8db815d01e15a347ea294b089334cf2aa17",
+    "workId": "gita",
+    "title": "Śaṅkarācārya sc: exact raw source",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "gita-vedic-raw-shankaracharya-et-43dfc8db815d01e15a347ea294b089334cf2aa17",
+    "workId": "gita",
+    "title": "Śaṅkarācārya et: exact raw source",
+    "tradition": "Hindu/Indic",
+    "language": "en",
+    "kind": "translation",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "gita-vedic-raw-jayatirtha-sc-43dfc8db815d01e15a347ea294b089334cf2aa17",
+    "workId": "gita",
+    "title": "Jayatīrtha sc: exact raw source",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "gita-vedic-raw-vallabhacharya-sc-43dfc8db815d01e15a347ea294b089334cf2aa17",
+    "workId": "gita",
+    "title": "Vallabhācārya sc: exact raw source",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "gita-vedic-raw-madhusudana-sarasvati-sc-43dfc8db815d01e15a347ea294b089334cf2aa17",
+    "workId": "gita",
+    "title": "Madhusūdana Sarasvatī sc: exact raw source",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "gita-vedic-raw-sridhara-svamin-sc-43dfc8db815d01e15a347ea294b089334cf2aa17",
+    "workId": "gita",
+    "title": "Śrīdhara Svāmin sc: exact raw source",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "gita-vedic-raw-dhanapati-sc-43dfc8db815d01e15a347ea294b089334cf2aa17",
+    "workId": "gita",
+    "title": "Dhanapati sc: exact raw source",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "gita-vedic-raw-vedanta-desika-sc-43dfc8db815d01e15a347ea294b089334cf2aa17",
+    "workId": "gita",
+    "title": "Vedānta Deśika Veṅkaṭanātha sc: exact raw source",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "gita-vedic-raw-purushottama-sc-43dfc8db815d01e15a347ea294b089334cf2aa17",
+    "workId": "gita",
+    "title": "Puruṣottamajī sc: exact raw source",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "gita-vedic-raw-nilakantha-sc-43dfc8db815d01e15a347ea294b089334cf2aa17",
+    "workId": "gita",
+    "title": "Nīlakaṇṭha sc: exact raw source",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "gita-vedic-raw-prabhupada-et-43dfc8db815d01e15a347ea294b089334cf2aa17",
+    "workId": "gita",
+    "title": "A. C. Bhaktivedanta Swami Prabhupada et: exact raw source",
+    "tradition": "Hindu/Indic",
+    "language": "en",
+    "kind": "translation",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 700,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "gita-vedic-raw-prabhupada-ec-43dfc8db815d01e15a347ea294b089334cf2aa17",
+    "workId": "gita",
+    "title": "A. C. Bhaktivedanta Swami Prabhupada ec: exact raw source",
+    "tradition": "Hindu/Indic",
+    "language": "en",
+    "kind": "commentary",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 700,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "swami-tejomayananda-ht-gita-commentaries-0.2.1",
+    "workId": "gita",
+    "title": "Swami Tejomayananda (ht)",
+    "tradition": "Hindu/Indic",
+    "language": "hi",
+    "kind": "translation",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "swami-sivananda-et-gita-commentaries-0.2.1",
+    "workId": "gita",
+    "title": "Swami Sivananda (et)",
+    "tradition": "Hindu/Indic",
+    "language": "en",
+    "kind": "translation",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "swami-sivananda-ec-gita-commentaries-0.2.1",
+    "workId": "gita",
+    "title": "Swami Sivananda (ec)",
+    "tradition": "Hindu/Indic",
+    "language": "en",
+    "kind": "commentary",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "purohit-swami-et-gita-commentaries-0.2.1",
+    "workId": "gita",
+    "title": "Shri Purohit Swami (et)",
+    "tradition": "Hindu/Indic",
+    "language": "en",
+    "kind": "translation",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "swami-chinmayananda-hc-gita-commentaries-0.2.1",
+    "workId": "gita",
+    "title": "Swami Chinmayananda (hc)",
+    "tradition": "Hindu/Indic",
+    "language": "hi",
+    "kind": "commentary",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "s-sankaranarayan-et-gita-commentaries-0.2.1",
+    "workId": "gita",
+    "title": "Dr. S. S. Sankaranarayan (et)",
+    "tradition": "Hindu/Indic",
+    "language": "en",
+    "kind": "translation",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "swami-adidevananda-et-gita-commentaries-0.2.1",
+    "workId": "gita",
+    "title": "Swami Adidevananda (et)",
+    "tradition": "Hindu/Indic",
+    "language": "en",
+    "kind": "translation",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "swami-gambirananda-et-gita-commentaries-0.2.1",
+    "workId": "gita",
+    "title": "Swami Gambirananda (et)",
+    "tradition": "Hindu/Indic",
+    "language": "en",
+    "kind": "translation",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "madhvacharya-sc-gita-commentaries-0.2.1",
+    "workId": "gita",
+    "title": "Madhvācārya (sc)",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "anandagiri-sc-gita-commentaries-0.2.1",
+    "workId": "gita",
+    "title": "Ānandagiri (sc)",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "swami-ramsukhdas-ht-gita-commentaries-0.2.1",
+    "workId": "gita",
+    "title": "Swami Ramsukhdas (ht)",
+    "tradition": "Hindu/Indic",
+    "language": "hi",
+    "kind": "translation",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "swami-ramsukhdas-hc-gita-commentaries-0.2.1",
+    "workId": "gita",
+    "title": "Swami Ramsukhdas (hc)",
+    "tradition": "Hindu/Indic",
+    "language": "hi",
+    "kind": "commentary",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "ramanuja-sc-gita-commentaries-0.2.1",
+    "workId": "gita",
+    "title": "Rāmānuja (sc)",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "ramanuja-et-gita-commentaries-0.2.1",
+    "workId": "gita",
+    "title": "Rāmānuja (et)",
+    "tradition": "Hindu/Indic",
+    "language": "en",
+    "kind": "translation",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "abhinavagupta-sc-gita-commentaries-0.2.1",
+    "workId": "gita",
+    "title": "Abhinavagupta (sc)",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "abhinavagupta-et-gita-commentaries-0.2.1",
+    "workId": "gita",
+    "title": "Abhinavagupta (et)",
+    "tradition": "Hindu/Indic",
+    "language": "en",
+    "kind": "translation",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "shankaracharya-ht-gita-commentaries-0.2.1",
+    "workId": "gita",
+    "title": "Śaṅkarācārya (ht)",
+    "tradition": "Hindu/Indic",
+    "language": "hi",
+    "kind": "translation",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "shankaracharya-sc-gita-commentaries-0.2.1",
+    "workId": "gita",
+    "title": "Śaṅkarācārya (sc)",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "shankaracharya-et-gita-commentaries-0.2.1",
+    "workId": "gita",
+    "title": "Śaṅkarācārya (et)",
+    "tradition": "Hindu/Indic",
+    "language": "en",
+    "kind": "translation",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "jayatirtha-sc-gita-commentaries-0.2.1",
+    "workId": "gita",
+    "title": "Jayatīrtha (sc)",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "vallabhacharya-sc-gita-commentaries-0.2.1",
+    "workId": "gita",
+    "title": "Vallabhācārya (sc)",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "madhusudana-sarasvati-sc-gita-commentaries-0.2.1",
+    "workId": "gita",
+    "title": "Madhusūdana Sarasvatī (sc)",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "sridhara-svamin-sc-gita-commentaries-0.2.1",
+    "workId": "gita",
+    "title": "Śrīdhara Svāmin (sc)",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "dhanapati-sc-gita-commentaries-0.2.1",
+    "workId": "gita",
+    "title": "Dhanapati (sc)",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "vedanta-desika-sc-gita-commentaries-0.2.1",
+    "workId": "gita",
+    "title": "Vedānta Deśika Veṅkaṭanātha (sc)",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "purushottama-sc-gita-commentaries-0.2.1",
+    "workId": "gita",
+    "title": "Puruṣottamajī (sc)",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "nilakantha-sc-gita-commentaries-0.2.1",
+    "workId": "gita",
+    "title": "Nīlakaṇṭha (sc)",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 719,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "prabhupada-et-gita-commentaries-0.2.1",
+    "workId": "gita",
+    "title": "A. C. Bhaktivedanta Swami Prabhupada (et)",
+    "tradition": "Hindu/Indic",
+    "language": "en",
+    "kind": "translation",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 701,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "prabhupada-ec-gita-commentaries-0.2.1",
+    "workId": "gita",
+    "title": "A. C. Bhaktivedanta Swami Prabhupada (ec)",
+    "tradition": "Hindu/Indic",
+    "language": "en",
+    "kind": "commentary",
+    "source": {
+      "localPath": "corpus/gita-commentaries/source.json",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 701,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "edwin-arnold-et-gita-edwin-arnold-1.0.0",
+    "workId": "gita",
+    "title": "Sir Edwin Arnold (et)",
+    "tradition": "Hindu/Indic",
+    "language": "en",
+    "kind": "translation",
+    "source": {
+      "localPath": "corpus/gita-translations/edwin-arnold/source/pg2388.txt",
+      "revision": "85b22401a9d256179f9a2e407215eb516da9b8213f23c32e03d66709d839a9e0",
+      "rights": "Public domain in the USA",
+      "rightsUrl": "https://www.gutenberg.org/policy/license.html",
+      "sha256": "85b22401a9d256179f9a2e407215eb516da9b8213f23c32e03d66709d839a9e0",
+      "url": "https://www.gutenberg.org/cache/epub/2388/pg2388.txt"
+    },
+    "records": 722,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "gita-arnold-source-structure-gita-edwin-arnold-1.0.0",
+    "workId": "gita",
+    "title": "Arnold source chapters, headings, notes and paratext",
+    "tradition": "Hindu/Indic",
+    "language": "en",
+    "kind": "translation",
+    "source": {
+      "localPath": "corpus/gita-translations/edwin-arnold/source/pg2388.txt",
+      "revision": "85b22401a9d256179f9a2e407215eb516da9b8213f23c32e03d66709d839a9e0",
+      "rights": "Public domain in the USA",
+      "rightsUrl": "https://www.gutenberg.org/policy/license.html",
+      "sha256": "85b22401a9d256179f9a2e407215eb516da9b8213f23c32e03d66709d839a9e0",
+      "url": "https://www.gutenberg.org/cache/epub/2388/pg2388.txt"
+    },
+    "records": 114,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "madhvacharya-sc-gita-commentaries-0.1.0",
+    "workId": "gita",
+    "title": "Madhvācārya historical gita-commentaries-0.1.0",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "public/data/gita-commentaries-0.1.0/commentaries.jsonl",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "d70f52f8566fd1d27632bbddd7b8b58ac1075a4cb6c42a06c9d971f737b09b6c",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 700,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "anandagiri-sc-gita-commentaries-0.1.0",
+    "workId": "gita",
+    "title": "Ānandagiri historical gita-commentaries-0.1.0",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "public/data/gita-commentaries-0.1.0/commentaries.jsonl",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "d70f52f8566fd1d27632bbddd7b8b58ac1075a4cb6c42a06c9d971f737b09b6c",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 700,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "ramanuja-sc-gita-commentaries-0.1.0",
+    "workId": "gita",
+    "title": "Rāmānuja historical gita-commentaries-0.1.0",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "public/data/gita-commentaries-0.1.0/commentaries.jsonl",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "d70f52f8566fd1d27632bbddd7b8b58ac1075a4cb6c42a06c9d971f737b09b6c",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 700,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "abhinavagupta-sc-gita-commentaries-0.1.0",
+    "workId": "gita",
+    "title": "Abhinavagupta historical gita-commentaries-0.1.0",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "public/data/gita-commentaries-0.1.0/commentaries.jsonl",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "d70f52f8566fd1d27632bbddd7b8b58ac1075a4cb6c42a06c9d971f737b09b6c",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 700,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "shankaracharya-sc-gita-commentaries-0.1.0",
+    "workId": "gita",
+    "title": "Śaṅkarācārya historical gita-commentaries-0.1.0",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "public/data/gita-commentaries-0.1.0/commentaries.jsonl",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "d70f52f8566fd1d27632bbddd7b8b58ac1075a4cb6c42a06c9d971f737b09b6c",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 700,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "jayatirtha-sc-gita-commentaries-0.1.0",
+    "workId": "gita",
+    "title": "Jayatīrtha historical gita-commentaries-0.1.0",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "public/data/gita-commentaries-0.1.0/commentaries.jsonl",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "d70f52f8566fd1d27632bbddd7b8b58ac1075a4cb6c42a06c9d971f737b09b6c",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 700,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "vallabhacharya-sc-gita-commentaries-0.1.0",
+    "workId": "gita",
+    "title": "Vallabhācārya historical gita-commentaries-0.1.0",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "public/data/gita-commentaries-0.1.0/commentaries.jsonl",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "d70f52f8566fd1d27632bbddd7b8b58ac1075a4cb6c42a06c9d971f737b09b6c",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 700,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "madhusudana-sarasvati-sc-gita-commentaries-0.1.0",
+    "workId": "gita",
+    "title": "Madhusūdana Sarasvatī historical gita-commentaries-0.1.0",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "public/data/gita-commentaries-0.1.0/commentaries.jsonl",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "d70f52f8566fd1d27632bbddd7b8b58ac1075a4cb6c42a06c9d971f737b09b6c",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 700,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "sridhara-svamin-sc-gita-commentaries-0.1.0",
+    "workId": "gita",
+    "title": "Śrīdhara Svāmin historical gita-commentaries-0.1.0",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "public/data/gita-commentaries-0.1.0/commentaries.jsonl",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "d70f52f8566fd1d27632bbddd7b8b58ac1075a4cb6c42a06c9d971f737b09b6c",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 700,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "dhanapati-sc-gita-commentaries-0.1.0",
+    "workId": "gita",
+    "title": "Dhanapati historical gita-commentaries-0.1.0",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "public/data/gita-commentaries-0.1.0/commentaries.jsonl",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "d70f52f8566fd1d27632bbddd7b8b58ac1075a4cb6c42a06c9d971f737b09b6c",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 700,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "vedanta-desika-sc-gita-commentaries-0.1.0",
+    "workId": "gita",
+    "title": "Vedānta Deśika Veṅkaṭanātha historical gita-commentaries-0.1.0",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "public/data/gita-commentaries-0.1.0/commentaries.jsonl",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "d70f52f8566fd1d27632bbddd7b8b58ac1075a4cb6c42a06c9d971f737b09b6c",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 700,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "purushottama-sc-gita-commentaries-0.1.0",
+    "workId": "gita",
+    "title": "Puruṣottamajī historical gita-commentaries-0.1.0",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "public/data/gita-commentaries-0.1.0/commentaries.jsonl",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "d70f52f8566fd1d27632bbddd7b8b58ac1075a4cb6c42a06c9d971f737b09b6c",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 700,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "nilakantha-sc-gita-commentaries-0.1.0",
+    "workId": "gita",
+    "title": "Nīlakaṇṭha historical gita-commentaries-0.1.0",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "public/data/gita-commentaries-0.1.0/commentaries.jsonl",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "d70f52f8566fd1d27632bbddd7b8b58ac1075a4cb6c42a06c9d971f737b09b6c",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 700,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "swami-sivananda-et-gita-commentaries-0.2.0",
+    "workId": "gita",
+    "title": "Swami Sivananda historical gita-commentaries-0.2.0",
+    "tradition": "Hindu/Indic",
+    "language": "en",
+    "kind": "translation",
+    "source": {
+      "localPath": "public/data/gita-commentaries-0.2.0/commentaries-en.jsonl",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "689ef8821dfbadab331bf683dbf9409fc4d9c9da69a897674f3ec9e927c37243",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 700,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "swami-sivananda-ec-gita-commentaries-0.2.0",
+    "workId": "gita",
+    "title": "Swami Sivananda historical gita-commentaries-0.2.0",
+    "tradition": "Hindu/Indic",
+    "language": "en",
+    "kind": "commentary",
+    "source": {
+      "localPath": "public/data/gita-commentaries-0.2.0/commentaries-en.jsonl",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "689ef8821dfbadab331bf683dbf9409fc4d9c9da69a897674f3ec9e927c37243",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 700,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "purohit-swami-et-gita-commentaries-0.2.0",
+    "workId": "gita",
+    "title": "Shri Purohit Swami historical gita-commentaries-0.2.0",
+    "tradition": "Hindu/Indic",
+    "language": "en",
+    "kind": "translation",
+    "source": {
+      "localPath": "public/data/gita-commentaries-0.2.0/commentaries-en.jsonl",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "689ef8821dfbadab331bf683dbf9409fc4d9c9da69a897674f3ec9e927c37243",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 700,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "s-sankaranarayan-et-gita-commentaries-0.2.0",
+    "workId": "gita",
+    "title": "Dr. S. S. Sankaranarayan historical gita-commentaries-0.2.0",
+    "tradition": "Hindu/Indic",
+    "language": "en",
+    "kind": "translation",
+    "source": {
+      "localPath": "public/data/gita-commentaries-0.2.0/commentaries-en.jsonl",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "689ef8821dfbadab331bf683dbf9409fc4d9c9da69a897674f3ec9e927c37243",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 700,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "swami-adidevananda-et-gita-commentaries-0.2.0",
+    "workId": "gita",
+    "title": "Swami Adidevananda historical gita-commentaries-0.2.0",
+    "tradition": "Hindu/Indic",
+    "language": "en",
+    "kind": "translation",
+    "source": {
+      "localPath": "public/data/gita-commentaries-0.2.0/commentaries-en.jsonl",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "689ef8821dfbadab331bf683dbf9409fc4d9c9da69a897674f3ec9e927c37243",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 700,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "swami-gambirananda-et-gita-commentaries-0.2.0",
+    "workId": "gita",
+    "title": "Swami Gambirananda historical gita-commentaries-0.2.0",
+    "tradition": "Hindu/Indic",
+    "language": "en",
+    "kind": "translation",
+    "source": {
+      "localPath": "public/data/gita-commentaries-0.2.0/commentaries-en.jsonl",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "689ef8821dfbadab331bf683dbf9409fc4d9c9da69a897674f3ec9e927c37243",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 700,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "ramanuja-et-gita-commentaries-0.2.0",
+    "workId": "gita",
+    "title": "Rāmānuja historical gita-commentaries-0.2.0",
+    "tradition": "Hindu/Indic",
+    "language": "en",
+    "kind": "translation",
+    "source": {
+      "localPath": "public/data/gita-commentaries-0.2.0/commentaries-en.jsonl",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "689ef8821dfbadab331bf683dbf9409fc4d9c9da69a897674f3ec9e927c37243",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 700,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "abhinavagupta-et-gita-commentaries-0.2.0",
+    "workId": "gita",
+    "title": "Abhinavagupta historical gita-commentaries-0.2.0",
+    "tradition": "Hindu/Indic",
+    "language": "en",
+    "kind": "translation",
+    "source": {
+      "localPath": "public/data/gita-commentaries-0.2.0/commentaries-en.jsonl",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "689ef8821dfbadab331bf683dbf9409fc4d9c9da69a897674f3ec9e927c37243",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 700,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "shankaracharya-et-gita-commentaries-0.2.0",
+    "workId": "gita",
+    "title": "Śaṅkarācārya historical gita-commentaries-0.2.0",
+    "tradition": "Hindu/Indic",
+    "language": "en",
+    "kind": "translation",
+    "source": {
+      "localPath": "public/data/gita-commentaries-0.2.0/commentaries-en.jsonl",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "689ef8821dfbadab331bf683dbf9409fc4d9c9da69a897674f3ec9e927c37243",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 700,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "prabhupada-et-gita-commentaries-0.2.0",
+    "workId": "gita",
+    "title": "A. C. Bhaktivedanta Swami Prabhupada historical gita-commentaries-0.2.0",
+    "tradition": "Hindu/Indic",
+    "language": "en",
+    "kind": "translation",
+    "source": {
+      "localPath": "public/data/gita-commentaries-0.2.0/commentaries-en.jsonl",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "689ef8821dfbadab331bf683dbf9409fc4d9c9da69a897674f3ec9e927c37243",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 700,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "prabhupada-ec-gita-commentaries-0.2.0",
+    "workId": "gita",
+    "title": "A. C. Bhaktivedanta Swami Prabhupada historical gita-commentaries-0.2.0",
+    "tradition": "Hindu/Indic",
+    "language": "en",
+    "kind": "commentary",
+    "source": {
+      "localPath": "public/data/gita-commentaries-0.2.0/commentaries-en.jsonl",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "689ef8821dfbadab331bf683dbf9409fc4d9c9da69a897674f3ec9e927c37243",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 700,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "swami-tejomayananda-ht-gita-commentaries-0.2.0",
+    "workId": "gita",
+    "title": "Swami Tejomayananda historical gita-commentaries-0.2.0",
+    "tradition": "Hindu/Indic",
+    "language": "hi",
+    "kind": "translation",
+    "source": {
+      "localPath": "public/data/gita-commentaries-0.2.0/commentaries-hi.jsonl",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "2240e10490b1d8eb8e15d5bd3c4da48786e607d5f98a73a0dbc4552ed1410c60",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 700,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "swami-chinmayananda-hc-gita-commentaries-0.2.0",
+    "workId": "gita",
+    "title": "Swami Chinmayananda historical gita-commentaries-0.2.0",
+    "tradition": "Hindu/Indic",
+    "language": "hi",
+    "kind": "commentary",
+    "source": {
+      "localPath": "public/data/gita-commentaries-0.2.0/commentaries-hi.jsonl",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "2240e10490b1d8eb8e15d5bd3c4da48786e607d5f98a73a0dbc4552ed1410c60",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 700,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "swami-ramsukhdas-ht-gita-commentaries-0.2.0",
+    "workId": "gita",
+    "title": "Swami Ramsukhdas historical gita-commentaries-0.2.0",
+    "tradition": "Hindu/Indic",
+    "language": "hi",
+    "kind": "translation",
+    "source": {
+      "localPath": "public/data/gita-commentaries-0.2.0/commentaries-hi.jsonl",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "2240e10490b1d8eb8e15d5bd3c4da48786e607d5f98a73a0dbc4552ed1410c60",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 700,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "swami-ramsukhdas-hc-gita-commentaries-0.2.0",
+    "workId": "gita",
+    "title": "Swami Ramsukhdas historical gita-commentaries-0.2.0",
+    "tradition": "Hindu/Indic",
+    "language": "hi",
+    "kind": "commentary",
+    "source": {
+      "localPath": "public/data/gita-commentaries-0.2.0/commentaries-hi.jsonl",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "2240e10490b1d8eb8e15d5bd3c4da48786e607d5f98a73a0dbc4552ed1410c60",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 700,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "shankaracharya-ht-gita-commentaries-0.2.0",
+    "workId": "gita",
+    "title": "Śaṅkarācārya historical gita-commentaries-0.2.0",
+    "tradition": "Hindu/Indic",
+    "language": "hi",
+    "kind": "translation",
+    "source": {
+      "localPath": "public/data/gita-commentaries-0.2.0/commentaries-hi.jsonl",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "2240e10490b1d8eb8e15d5bd3c4da48786e607d5f98a73a0dbc4552ed1410c60",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 700,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "madhvacharya-sc-gita-commentaries-0.2.0",
+    "workId": "gita",
+    "title": "Madhvācārya historical gita-commentaries-0.2.0",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "public/data/gita-commentaries-0.2.0/commentaries-sa.jsonl",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "7534023567792a3652dc3d6164272843e645ab53ef9bdf665bdd4709bafa076d",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 700,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "anandagiri-sc-gita-commentaries-0.2.0",
+    "workId": "gita",
+    "title": "Ānandagiri historical gita-commentaries-0.2.0",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "public/data/gita-commentaries-0.2.0/commentaries-sa.jsonl",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "7534023567792a3652dc3d6164272843e645ab53ef9bdf665bdd4709bafa076d",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 700,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "ramanuja-sc-gita-commentaries-0.2.0",
+    "workId": "gita",
+    "title": "Rāmānuja historical gita-commentaries-0.2.0",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "public/data/gita-commentaries-0.2.0/commentaries-sa.jsonl",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "7534023567792a3652dc3d6164272843e645ab53ef9bdf665bdd4709bafa076d",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 700,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "abhinavagupta-sc-gita-commentaries-0.2.0",
+    "workId": "gita",
+    "title": "Abhinavagupta historical gita-commentaries-0.2.0",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "public/data/gita-commentaries-0.2.0/commentaries-sa.jsonl",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "7534023567792a3652dc3d6164272843e645ab53ef9bdf665bdd4709bafa076d",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 700,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "shankaracharya-sc-gita-commentaries-0.2.0",
+    "workId": "gita",
+    "title": "Śaṅkarācārya historical gita-commentaries-0.2.0",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "public/data/gita-commentaries-0.2.0/commentaries-sa.jsonl",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "7534023567792a3652dc3d6164272843e645ab53ef9bdf665bdd4709bafa076d",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 700,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "jayatirtha-sc-gita-commentaries-0.2.0",
+    "workId": "gita",
+    "title": "Jayatīrtha historical gita-commentaries-0.2.0",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "public/data/gita-commentaries-0.2.0/commentaries-sa.jsonl",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "7534023567792a3652dc3d6164272843e645ab53ef9bdf665bdd4709bafa076d",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 700,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "vallabhacharya-sc-gita-commentaries-0.2.0",
+    "workId": "gita",
+    "title": "Vallabhācārya historical gita-commentaries-0.2.0",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "public/data/gita-commentaries-0.2.0/commentaries-sa.jsonl",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "7534023567792a3652dc3d6164272843e645ab53ef9bdf665bdd4709bafa076d",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 700,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "madhusudana-sarasvati-sc-gita-commentaries-0.2.0",
+    "workId": "gita",
+    "title": "Madhusūdana Sarasvatī historical gita-commentaries-0.2.0",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "public/data/gita-commentaries-0.2.0/commentaries-sa.jsonl",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "7534023567792a3652dc3d6164272843e645ab53ef9bdf665bdd4709bafa076d",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 700,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "sridhara-svamin-sc-gita-commentaries-0.2.0",
+    "workId": "gita",
+    "title": "Śrīdhara Svāmin historical gita-commentaries-0.2.0",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "public/data/gita-commentaries-0.2.0/commentaries-sa.jsonl",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "7534023567792a3652dc3d6164272843e645ab53ef9bdf665bdd4709bafa076d",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 700,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "dhanapati-sc-gita-commentaries-0.2.0",
+    "workId": "gita",
+    "title": "Dhanapati historical gita-commentaries-0.2.0",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "public/data/gita-commentaries-0.2.0/commentaries-sa.jsonl",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "7534023567792a3652dc3d6164272843e645ab53ef9bdf665bdd4709bafa076d",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 700,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "vedanta-desika-sc-gita-commentaries-0.2.0",
+    "workId": "gita",
+    "title": "Vedānta Deśika Veṅkaṭanātha historical gita-commentaries-0.2.0",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "public/data/gita-commentaries-0.2.0/commentaries-sa.jsonl",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "7534023567792a3652dc3d6164272843e645ab53ef9bdf665bdd4709bafa076d",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 700,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "purushottama-sc-gita-commentaries-0.2.0",
+    "workId": "gita",
+    "title": "Puruṣottamajī historical gita-commentaries-0.2.0",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "public/data/gita-commentaries-0.2.0/commentaries-sa.jsonl",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "7534023567792a3652dc3d6164272843e645ab53ef9bdf665bdd4709bafa076d",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 700,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "nilakantha-sc-gita-commentaries-0.2.0",
+    "workId": "gita",
+    "title": "Nīlakaṇṭha historical gita-commentaries-0.2.0",
+    "tradition": "Hindu/Indic",
+    "language": "sa",
+    "kind": "commentary",
+    "source": {
+      "localPath": "public/data/gita-commentaries-0.2.0/commentaries-sa.jsonl",
+      "revision": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "rights": "GPL-3.0 source dataset; existing source and edition rights metadata retained separately.",
+      "rightsUrl": "https://github.com/vedicscriptures/bhagavad-gita/blob/43dfc8db815d01e15a347ea294b089334cf2aa17/LICENSE",
+      "sha256": "7534023567792a3652dc3d6164272843e645ab53ef9bdf665bdd4709bafa076d",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 700,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "gita-search-projections-gita-1.0.0-rc.1",
+    "workId": "gita",
+    "title": "Existing Gita search projections",
+    "tradition": "Hindu/Indic",
+    "language": "mul",
+    "kind": "root",
+    "source": {
+      "localPath": "corpus/gita/gita.json",
+      "revision": "gita-1.0.0-rc.1",
+      "rights": "Mixed witnesses: exact original source rights and attribution are preserved in metadata.sources and corpus/gita/rights.json.",
+      "rightsUrl": "corpus/gita/rights.json",
+      "sha256": "2b2de936c6e739c29e198f719f27bbec43c1c55837b8b08dfb3bcea9d2e53886",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 3500,
+    "coverage": "Complete declared local source; no automatic Unicode normalization."
+  },
+  {
+    "id": "gita-preservation-catalog-v1",
+    "workId": "gita",
+    "title": "Gita source inventories and migration reconstruction maps",
+    "tradition": "Hindu/Indic",
+    "language": "mul",
+    "kind": "root",
+    "source": {
+      "localPath": "corpus/gita/gita.json",
+      "revision": "gita-1.0.0-rc.1",
+      "rights": "Mixed witnesses: exact original source rights and attribution are preserved in metadata.sources and corpus/gita/rights.json.",
+      "rightsUrl": "corpus/gita/rights.json",
+      "sha256": "2b2de936c6e739c29e198f719f27bbec43c1c55837b8b08dfb3bcea9d2e53886",
+      "url": "https://github.com/vedicscriptures/bhagavad-gita"
+    },
+    "records": 772,
+    "coverage": "Every corpus and public/data file, every checked-in SQL migration, and the pinned 719-file upstream source cache. JSON/JSONL and logical SQLite tables reconstruct semantically; all source artifact bytes are independently archived and hashed. XML/CSV exports are byte-retained, not generalized TEI/XML markup imports."
+  },
+  {
+    "id": "bible-web-usfx",
+    "workId": "bible",
+    "title": "World English Bible (complete pinned 84-book USFX edition)",
+    "tradition": "christian-bible",
+    "language": "en",
+    "kind": "translation",
+    "source": {
+      "localPath": "work/corpus-model/sources/abrahamic/web.usfx.xml",
+      "revision": "8b330654ade69f7c96268c761da18dc83a1f49b7",
+      "rights": "World English Bible: public domain; retain source identity and distinguish this pinned edition from subsequent WEB editions.",
+      "rightsUrl": "https://raw.githubusercontent.com/seven1m/open-bibles/8b330654ade69f7c96268c761da18dc83a1f49b7/README.md",
+      "sha256": "5ffa2626f170a109a4a96afc90775c06f0821cb4ba81ed34e63663e085708d68",
+      "url": "https://raw.githubusercontent.com/seven1m/open-bibles/8b330654ade69f7c96268c761da18dc83a1f49b7/eng-web.usfx.xml"
+    },
+    "records": 59142,
+    "coverage": {
+      "chapters": 1391,
+      "crossReferenceNotes": 358,
+      "footnotes": 2514,
+      "includes": "Every source book including FRT preface and GLO glossary",
+      "joinedVerseLabels": 5,
+      "omissionMarkers": 30,
+      "psalmSuperscriptions": 139,
+      "scripturalBooks": 84,
+      "sourceBookContainers": 86,
+      "verseMarkers": 37654
+    }
+  },
+  {
+    "id": "quran-tanzil-uthmani",
+    "workId": "quran",
+    "title": "Qur’an — Tanzil Uthmani 1.1",
+    "tradition": "islamic-quran",
+    "language": "ar",
+    "kind": "root",
+    "source": {
+      "localPath": "work/corpus-model/sources/abrahamic/quran-uthmani.xml",
+      "revision": "Tanzil Uthmani 1.1; SHA-256 pinned snapshot (upstream has no commit-addressed endpoint)",
+      "rights": "Tanzil Project, https://tanzil.net. CC BY 3.0 with upstream verbatim-text and notice-preservation terms. Exact upstream notice is retained in dataset metadata; Arabic text is never normalized or changed.",
+      "rightsUrl": "https://tanzil.net/docs/text_license",
+      "sha256": "203f0f1bf3158b1e5be4ab9f8f6870e570aab6d9a626fe6192a70b75d4afe0fd",
+      "url": "https://tanzil.net/pub/download/index.php?quranType=uthmani&outType=xml&agree=true"
+    },
+    "records": 6348,
+    "coverage": {
+      "derivedHizbs": 60,
+      "hizbQuarters": 240,
+      "juzs": 30,
+      "madaniPages": 604,
+      "manzils": 7,
+      "numberedAyahs": 6236,
+      "rukus": 556,
+      "sajdaMarkers": 15,
+      "surahs": 114,
+      "unnumberedBasmalas": 112
+    }
+  },
+  {
+    "id": "iliad-perseus-book1",
+    "workId": "iliad",
+    "title": "Iliad — Perseus complete Book 1",
+    "tradition": "Ancient Greek",
+    "language": "grc",
+    "kind": "root",
+    "source": {
+      "localPath": "work/corpus-model/sources/diverse/iliad.xml",
+      "revision": "dacb04909e43dc47738828d33cc3d2b0635bc54c",
+      "rights": "Perseus XML header and repository license: CC BY-SA 4.0. Credit Perseus Digital Library, identify and link this edition/repository, and offer corrections to Perseus as requested by its header. This experiment imports complete Book 1 only, not all 24 books.",
+      "rightsUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/dacb04909e43dc47738828d33cc3d2b0635bc54c/license.md",
+      "sha256": "cd74db353d411844774d7a6b5d870084967e6f7b082a30ea5be86f9e164bd71b",
+      "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/dacb04909e43dc47738828d33cc3d2b0635bc54c/data/tlg0012/tlg001/tlg0012.tlg001.perseus-grc2.xml"
+    },
+    "records": 611,
+    "coverage": {
+      "book": "1",
+      "lines": 611,
+      "scope": "complete Book 1 only",
+      "sourceBookMarkupCounts": {
+        "div": 1,
+        "l": 611,
+        "milestone": 65,
+        "q": 36
+      },
+      "sourceBooks": 24,
+      "sourceTotalLines": 15687
+    }
+  },
+  {
+    "id": "aeneid-perseus-book1",
+    "workId": "aeneid",
+    "title": "Aeneid — Perseus complete Book 1",
+    "tradition": "Ancient Latin",
+    "language": "la",
+    "kind": "root",
+    "source": {
+      "localPath": "work/corpus-model/sources/diverse/aeneid.xml",
+      "revision": "192fef80a2fd785a389e6584ca2315fd1f80a94e",
+      "rights": "Perseus repository license: CC BY-SA 4.0; XML revision history describes the underlying 1881 Greenough text as public domain. Preserve edition/editor/Perseus attribution and repository share-alike conditions. This experiment imports complete Book 1 only, not all 12 books.",
+      "rightsUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/192fef80a2fd785a389e6584ca2315fd1f80a94e/license.md",
+      "sha256": "91a1882ad5c348c86120f5af374d38f2e35a18c044e077323ebb5aaa885dd09b",
+      "url": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/192fef80a2fd785a389e6584ca2315fd1f80a94e/data/phi0690/phi003/phi0690.phi003.perseus-lat2.xml"
+    },
+    "records": 756,
+    "coverage": {
+      "book": "1",
+      "lines": 756,
+      "scope": "complete Book 1 only",
+      "sourceBookMarkupCounts": {
+        "del": 2,
+        "div": 1,
+        "l": 756,
+        "milestone": 39,
+        "q": 336
+      },
+      "sourceBooks": 12,
+      "sourceTotalLines": 9897
+    }
+  },
+  {
+    "id": "diamond-cbeta-t235",
+    "workId": "diamond-sutra-kumarajiva",
+    "title": "Diamond Sutra — CBETA T08 no. 235, complete",
+    "tradition": "Buddhist/Chinese",
+    "language": "lzh-Hant",
+    "kind": "root",
+    "source": {
+      "localPath": "work/corpus-model/sources/diverse/diamond.xml",
+      "revision": "8ebac86d00719479db5777dc6cd77ba111c3067a",
+      "rights": "CBETA XML header: Available for non-commercial use when distributed with this header intact. Local research only; do not publish this cached text or generated text records as an unrestricted corpus. No broad open license is inferred.",
+      "rightsUrl": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T08/T08n0235.xml",
+      "sha256": "45c5103fa03a6f12338cb7c5680a7b9a82e034c661ea9687e4b9f99540adea55",
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T08/T08n0235.xml"
+    },
+    "records": 452,
+    "coverage": {
+      "apparatusEntries": 30,
+      "bilingualEntries": 5,
+      "bodyAnchors": 139,
+      "bodyParagraphs": 125,
+      "bodyPhysicalLines": 342,
+      "firstLine": "0748c15",
+      "gaijiDefinitions": 1,
+      "gaijiOccurrences": 4,
+      "juan": 1,
+      "lastLine": "0752c07",
+      "scope": "complete work T08n0235, including complete back apparatus",
+      "sourceBackMarkupCounts": {
+        "app": 30,
+        "back": 1,
+        "div": 6,
+        "foreign": 3,
+        "g": 4,
+        "head": 6,
+        "lb": 2,
+        "lem": 30,
+        "note": 75,
+        "p": 6,
+        "rdg": 30,
+        "space": 3,
+        "t": 10,
+        "tt": 5
+      },
+      "sourceNotesIncludingNested": 75
+    }
+  },
+  {
+    "id": "diamond-cbeta-t235-unpunctuated-derived",
+    "workId": "diamond-sutra-kumarajiva",
+    "title": "Diamond Sutra — derived unpunctuated body reading (not a historical witness)",
+    "tradition": "Buddhist/Chinese",
+    "language": "lzh-Hant",
+    "kind": "root",
+    "source": {
+      "localPath": "work/corpus-model/sources/diverse/diamond.xml",
+      "revision": "8ebac86d00719479db5777dc6cd77ba111c3067a",
+      "rights": "CBETA XML header: Available for non-commercial use when distributed with this header intact. Local research only; do not publish this cached text or generated text records as an unrestricted corpus. No broad open license is inferred.",
+      "rightsUrl": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T08/T08n0235.xml",
+      "sha256": "45c5103fa03a6f12338cb7c5680a7b9a82e034c661ea9687e4b9f99540adea55",
+      "url": "https://raw.githubusercontent.com/cbeta-org/xml-p5/8ebac86d00719479db5777dc6cd77ba111c3067a/T/T08/T08n0235.xml"
+    },
+    "records": 342,
+    "coverage": {
+      "bodyPhysicalLines": 342,
+      "scope": "complete 342-line body projection only; apparatus retained in source-punctuated edition"
+    }
+  }
+]

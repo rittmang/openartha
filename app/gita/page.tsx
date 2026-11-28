@@ -4,7 +4,6 @@ import { searchCommentaries, publicCommentaryWitnessCount, type CommentarySearch
 import { PassageCard } from '@/components/passage-card';
 import { CommentarySearchCard } from '@/components/commentary-search-card';
 import { StatusPill } from '@/components/status-pill';
-
 export const metadata: Metadata = {
   title: 'Read the Bhagavad Gita',
   description: `Read and search all 700 verses of the Bhagavad Gita across Sanskrit, transliteration, English translation, and ${publicCommentaryWitnessCount} supplied translations and commentaries.`,
@@ -28,7 +27,7 @@ function resultKey(item: UnifiedResult) {
 
 export default async function GitaIndex({ searchParams }: { searchParams: Promise<SearchParams> }) {
   const query = (await searchParams).q?.trim() ?? '';
-  const rootResults = query ? searchCorpusDetailed(query).results : [];
+  const rootResults = query ? (await searchCorpusDetailed(query)).results : [];
   const commentaryResults = query ? await searchCommentaries(query) : [];
   const results: UnifiedResult[] = [
     ...rootResults.map((result): UnifiedResult => ({ source: 'root', result })),

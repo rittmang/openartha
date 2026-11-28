@@ -1,0 +1,43 @@
+{
+  "status": "passed",
+  "server": "local PostgreSQL 16.6; TCP disabled",
+  "fullFrozenPackage": true,
+  "counts": {
+    "baseline": {
+      "works": 1,
+      "revisions": 110,
+      "units": 79676,
+      "reference_entries": 5712,
+      "realizations": 99863,
+      "relations": 76362
+    },
+    "delta": {
+      "works": 9,
+      "revisions": 16,
+      "units": 87958,
+      "reference_entries": 154603,
+      "realizations": 236477,
+      "relations": 3037
+    },
+    "union": {
+      "works": 10,
+      "revisions": 126,
+      "units": 167634,
+      "reference_entries": 160315,
+      "realizations": 336340,
+      "relations": 79399
+    }
+  },
+  "atomicRollback": true,
+  "secondaryUniqueCollisionRolledBack": true,
+  "changedBaselineRefused": true,
+  "changedTargetRefused": true,
+  "alteredConstraintRefused": true,
+  "wrongEndpointRefused": true,
+  "capacityGateRefused": true,
+  "exactStageUnionAndGitaBeforeCommit": true,
+  "defaultReadOnlyRerun": true,
+  "bootstrapMarkersAndSchemaUnchanged": true,
+  "unrelatedCatalogAndDataUnchanged": true,
+  "artifacts": "work/corpus-postgres/expanded-rehearsal-xgxee1rm"
+}

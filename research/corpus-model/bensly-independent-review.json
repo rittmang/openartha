@@ -1,0 +1,208 @@
+{
+  "status": "passed",
+  "reviewer": "primary integration worker, independent of source transcriber",
+  "method": "Direct non-browser inspection of all 19 pinned printed-page images against all 70 TSV verse bodies. Checked verse/clause starts across page breaks, editorial brackets, daggers, source correction apparatus and exclusion of footnotes.",
+  "transcriptionSha256": "4334c26cd216a8dd33262f6f66221a012a8fb5606c5ce45f3cb272f8057054e4",
+  "references": [
+    "2ES/7/36",
+    "2ES/7/37",
+    "2ES/7/38",
+    "2ES/7/39",
+    "2ES/7/40",
+    "2ES/7/41",
+    "2ES/7/42",
+    "2ES/7/43",
+    "2ES/7/44",
+    "2ES/7/45",
+    "2ES/7/46",
+    "2ES/7/47",
+    "2ES/7/48",
+    "2ES/7/49",
+    "2ES/7/50",
+    "2ES/7/51",
+    "2ES/7/52",
+    "2ES/7/53",
+    "2ES/7/54",
+    "2ES/7/55",
+    "2ES/7/56",
+    "2ES/7/57",
+    "2ES/7/58",
+    "2ES/7/59",
+    "2ES/7/60",
+    "2ES/7/61",
+    "2ES/7/62",
+    "2ES/7/63",
+    "2ES/7/64",
+    "2ES/7/65",
+    "2ES/7/66",
+    "2ES/7/67",
+    "2ES/7/68",
+    "2ES/7/69",
+    "2ES/7/70",
+    "2ES/7/71",
+    "2ES/7/72",
+    "2ES/7/73",
+    "2ES/7/74",
+    "2ES/7/75",
+    "2ES/7/76",
+    "2ES/7/77",
+    "2ES/7/78",
+    "2ES/7/79",
+    "2ES/7/80",
+    "2ES/7/81",
+    "2ES/7/82",
+    "2ES/7/83",
+    "2ES/7/84",
+    "2ES/7/85",
+    "2ES/7/86",
+    "2ES/7/87",
+    "2ES/7/88",
+    "2ES/7/89",
+    "2ES/7/90",
+    "2ES/7/91",
+    "2ES/7/92",
+    "2ES/7/93",
+    "2ES/7/94",
+    "2ES/7/95",
+    "2ES/7/96",
+    "2ES/7/97",
+    "2ES/7/98",
+    "2ES/7/99",
+    "2ES/7/100",
+    "2ES/7/101",
+    "2ES/7/102",
+    "2ES/7/103",
+    "2ES/7/104",
+    "2ES/7/105"
+  ],
+  "printedPages": [
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73
+  ],
+  "images": [
+    {
+      "printedPage": 55,
+      "sha256": "163f22283e1dfc23bb0b42081106f88e8808d6790eb7d3d206246e715f8ce327",
+      "file": "bensly/page-64.jpg"
+    },
+    {
+      "printedPage": 56,
+      "sha256": "ed8c2e865d7ed92b52c78f93285102d394593d3d62082e06779683d7f3150dcf",
+      "file": "bensly/page-65.jpg"
+    },
+    {
+      "printedPage": 57,
+      "sha256": "b51a0fcea87c600d0415c36b5d0b44d02b8a6aaf50362bdb157fbd4bbc73301a",
+      "file": "bensly/page-66.jpg"
+    },
+    {
+      "printedPage": 58,
+      "sha256": "cdf847af104a21aabbc8eb3da56aeaf451257a2b2e0171532eb54a9a64947ee2",
+      "file": "bensly/page-67.jpg"
+    },
+    {
+      "printedPage": 59,
+      "sha256": "32f2f89e7b533213f53cb800d719ed65dd9fe0f3e896d568effb86975df14664",
+      "file": "bensly/page-68.jpg"
+    },
+    {
+      "printedPage": 60,
+      "sha256": "c449b6fcc37ac9d71d1e65599cb4383bf7eedee30e4010386a68ebb39a2ed3a7",
+      "file": "bensly/page-69.jpg"
+    },
+    {
+      "printedPage": 61,
+      "sha256": "619d4efe6412b159bd1839ca0f5052351511e8682be6ba85be2663ddf8ec17af",
+      "file": "bensly/page-70.jpg"
+    },
+    {
+      "printedPage": 62,
+      "sha256": "feb35d1b5eba3f99de34be2bfb4e744d4cb83540c9330502334cfda2843d621b",
+      "file": "bensly/page-71.jpg"
+    },
+    {
+      "printedPage": 63,
+      "sha256": "1e2bb8204d3e874a3cc9f4140ee1a169c3de73e35ab612f0b683ce001f2856f7",
+      "file": "bensly/page-72.jpg"
+    },
+    {
+      "printedPage": 64,
+      "sha256": "3bb19a008a547f8919b10150dc478793873d4d6397cf793893e88c8e91271d15",
+      "file": "bensly/page-73.jpg"
+    },
+    {
+      "printedPage": 65,
+      "sha256": "dda47b74f0800d8d5f95d238123545cf5594bb3f6026f61c89a3d969c17e028b",
+      "file": "bensly/page-74.jpg"
+    },
+    {
+      "printedPage": 66,
+      "sha256": "46fa4720d06cfb5a6e290896cf3bc04b9122b9e0bc7df9fe9306612c5ee1af95",
+      "file": "bensly/page-75.jpg"
+    },
+    {
+      "printedPage": 67,
+      "sha256": "3767753f4a0b7126dfc2f2de234be4fa7bc0ee31e2485bf3209ba03fa09e74bc",
+      "file": "bensly/page-76.jpg"
+    },
+    {
+      "printedPage": 68,
+      "sha256": "870b3e7b4075a1e8cbae8906174b768cf888dc61f9cf1dd5fb2c2c596de5a74c",
+      "file": "bensly/page-77.jpg"
+    },
+    {
+      "printedPage": 69,
+      "sha256": "e9e21218239a53113289a11f4ffe2622d89d69e53b0ed3bfde65af127a00d4c9",
+      "file": "bensly/page-78.jpg"
+    },
+    {
+      "printedPage": 70,
+      "sha256": "c84a1165eec2909c16ec9760fc1c161d8a371877bcf6e1fff01bcc639a8f5e1f",
+      "file": "bensly/page-79.jpg"
+    },
+    {
+      "printedPage": 71,
+      "sha256": "6459b1a94528749c9ddff15b53be2e9007ea7b879d459377f36fd29656cb9fb9",
+      "file": "bensly/page-80.jpg"
+    },
+    {
+      "printedPage": 72,
+      "sha256": "55b8db9fa8c03ba805ddd7ad08138fda21bf42f92cb54a3917f8d6bf88ee0b50",
+      "file": "bensly/page-81.jpg"
+    },
+    {
+      "printedPage": 73,
+      "sha256": "03d8fb24682fff22a49815f6b66602710e689938080ef78a5a18d4440b80f27d",
+      "file": "bensly/page-82.jpg"
+    }
+  ],
+  "findings": [],
+  "explicitChecks": [
+    "7:36–37 and 7:104–106 margin numerals do not define line-based body boundaries",
+    "7:87 honoribus superscript rr and apparatus support horroribus†",
+    "7:95 two daggers; 7:96 editorial supplies and historical fruniscentes retained",
+    "7:104 opening bracket through seruum retained as printed editorial supply",
+    "7:80, 7:101, 7:105 genuine differences from WEB stated, not reconstructed"
+  ],
+  "browserUsed": false,
+  "limitations": [
+    "Source projection review, not a new critical edition or expert pronunciation certification."
+  ]
+}

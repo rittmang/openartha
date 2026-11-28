@@ -1,0 +1,1112 @@
+{
+  "status": "passed",
+  "verifiedAt": "2026-11-15T02:56:36.996272+00:00",
+  "target": "http://127.0.0.1:4317/api/v3",
+  "release": {
+    "id": "release_c011b22330af97a6d9b1489612a5a14f974dbd28abb6558062a58c3d950f6d28",
+    "checksum": "be8f3b24b0b7063c434366a7a9b2a512284632429ed083e29b5929037d205658"
+  },
+  "releaseManifestSha256": "3afbaa4393d8350129e827219b6ac365fd24f7ccddb558e36a570553b4d059ae",
+  "auditor": "scripts/v3/audit-source-http.py",
+  "auditorSha256": "47422c0e3e1988842694a39b6c55a50fb63b57c05170112aaade1fd33485a49f",
+  "method": "Independent real HTTP GETs with pinned pagination, compared directly to original JSON/JSONL and pinned upstream bytes. No API, repository or importer imports; no database access.",
+  "http": {
+    "successfulRequests": 1253,
+    "bytes": 219946279,
+    "largestResponseBytes": 955561,
+    "expectedErrors": [
+      {
+        "path": "/api/v3/works/gita/versions/gita-devanagari/units?revision=rev_a939c08b7be76c0af1baae7623d8cec6b45be85ee4f308551b48a5a136802e0a&limit=1",
+        "status": 404,
+        "code": "REVISION_NOT_FOUND"
+      },
+      {
+        "path": "/api/v3/works/gita/versions/gita-devanagari/units?revision=rev_b13163fac4a64f90668126e02859939c8f637c8573d54bce923e0a9b8ac1409f&limit=1",
+        "status": 404,
+        "code": "REVISION_NOT_FOUND"
+      },
+      {
+        "path": "/api/v3/works/gita/versions/gita-devanagari/units?revision=rev_06d107a547273d3f8158c013e5a593ed1d4bbacaf4e1dcd4a748fc7787235011&limit=1",
+        "status": 404,
+        "code": "REVISION_NOT_FOUND"
+      },
+      {
+        "path": "/api/v3/works/gita/versions/swami-ramsukhdas-hc/units?release=release_c011b22330af97a6d9b1489612a5a14f974dbd28abb6558062a58c3d950f6d28&revision=rev_a0295828c6db988147b4eefb0fa3102153f0f01eb77197888721fc126b6d90eb&limit=100&cursor=eyJ2IjoxLCJjb250ZXh0IjoiM2JjMjQ3Y2NmY2RkNzJkNGRjZTQyMTVhYTE2ZjFjZTgxNTE2M2I3MmI4NmI5NzQxYjk4MmU3OGY4OWU1ZmRiNyIsInBvc2l0aW9uIjpbOTldfQ",
+        "status": 413,
+        "code": "RESPONSE_TOO_LARGE"
+      },
+      {
+        "path": "/api/v3/works/gita/versions/swami-ramsukhdas-hc/units?release=release_c011b22330af97a6d9b1489612a5a14f974dbd28abb6558062a58c3d950f6d28&revision=rev_f184e3100ffe6b702a7df07954a9c06d3ecd5fe5db7b78694f9288af002806af&limit=100&cursor=eyJ2IjoxLCJjb250ZXh0IjoiOWFjMzU4ODg4NmU5MTkwZmNlZWYzMTUyZmNkN2IzMTY5ZWI4NmNhNDMxZmQzMzc3YjEzOWRmZGY0Nzk3ZDM1MSIsInBvc2l0aW9uIjpbOTldfQ",
+        "status": 413,
+        "code": "RESPONSE_TOO_LARGE"
+      }
+    ]
+  },
+  "elapsedSeconds": 12.635,
+  "currentVersions": 33,
+  "publicRevisions": 75,
+  "versionsCatalogPages": 5,
+  "revisionsVerified": 75,
+  "unitsVerified": 53037,
+  "results": [
+    {
+      "version": "abhinavagupta-et",
+      "dataset": "abhinavagupta-et-gita-commentaries-0.2.0",
+      "revision": "rev_b0813fcbba824225ec5611061273263192f3447ebe3e46a82929a9f3af354b66",
+      "current": false,
+      "units": 700,
+      "pages": 7,
+      "pageSize": 100,
+      "textBytes": 234071,
+      "originalSource": "public/data/gita-commentaries-0.2.0/commentaries-en.jsonl"
+    },
+    {
+      "version": "abhinavagupta-et",
+      "dataset": "abhinavagupta-et-gita-commentaries-0.2.1",
+      "revision": "rev_2122704ffcd956313e580d77deb5fdb617dfb5bb9dc563971ee38234f0f0f253",
+      "current": true,
+      "units": 719,
+      "pages": 8,
+      "pageSize": 100,
+      "textBytes": 235128,
+      "originalSource": "corpus/gita-commentaries/source.json"
+    },
+    {
+      "version": "abhinavagupta-sc",
+      "dataset": "abhinavagupta-sc-gita-commentaries-0.1.0",
+      "revision": "rev_99fd9255ed227890c7a8922eaf7e74dd6dffae340c0bba8823999fe07e9b2e41",
+      "current": false,
+      "units": 700,
+      "pages": 7,
+      "pageSize": 100,
+      "textBytes": 782060,
+      "originalSource": "public/data/gita-commentaries-0.1.0/commentaries.jsonl"
+    },
+    {
+      "version": "abhinavagupta-sc",
+      "dataset": "abhinavagupta-sc-gita-commentaries-0.2.0",
+      "revision": "rev_2322ae32c86af99e5f676c5d0ab0fe2ba9f5c06d2a70550717143b09ac130f75",
+      "current": false,
+      "units": 700,
+      "pages": 7,
+      "pageSize": 100,
+      "textBytes": 782060,
+      "originalSource": "public/data/gita-commentaries-0.2.0/commentaries-sa.jsonl"
+    },
+    {
+      "version": "abhinavagupta-sc",
+      "dataset": "abhinavagupta-sc-gita-commentaries-0.2.1",
+      "revision": "rev_e64f91cb4acf210977e85276233f1ba98fb8826b21c8785c8bf545bdc4bec9e0",
+      "current": true,
+      "units": 719,
+      "pages": 8,
+      "pageSize": 100,
+      "textBytes": 782918,
+      "originalSource": "corpus/gita-commentaries/source.json"
+    },
+    {
+      "version": "anandagiri-sc",
+      "dataset": "anandagiri-sc-gita-commentaries-0.1.0",
+      "revision": "rev_04524a3f4dabd6c546a3f88353f7eb4d58c160cf71424cfcd8a739c658bd0862",
+      "current": false,
+      "units": 700,
+      "pages": 7,
+      "pageSize": 100,
+      "textBytes": 1643927,
+      "originalSource": "public/data/gita-commentaries-0.1.0/commentaries.jsonl"
+    },
+    {
+      "version": "anandagiri-sc",
+      "dataset": "anandagiri-sc-gita-commentaries-0.2.0",
+      "revision": "rev_2448dbaa47b238daceab288e02fab8e66fe4d7b4e915d08887b26a22a9319bc2",
+      "current": false,
+      "units": 700,
+      "pages": 7,
+      "pageSize": 100,
+      "textBytes": 1643927,
+      "originalSource": "public/data/gita-commentaries-0.2.0/commentaries-sa.jsonl"
+    },
+    {
+      "version": "anandagiri-sc",
+      "dataset": "anandagiri-sc-gita-commentaries-0.2.1",
+      "revision": "rev_7efbdbae792a370ec07175a65753346155330d85865cf8543568c13fa898b92a",
+      "current": true,
+      "units": 719,
+      "pages": 8,
+      "pageSize": 100,
+      "textBytes": 1650075,
+      "originalSource": "corpus/gita-commentaries/source.json"
+    },
+    {
+      "version": "dhanapati-sc",
+      "dataset": "dhanapati-sc-gita-commentaries-0.1.0",
+      "revision": "rev_8ae8700886e09919fd8ca91801e02ae1cb96a9b910ada2d7f5655a3684765eea",
+      "current": false,
+      "units": 700,
+      "pages": 7,
+      "pageSize": 100,
+      "textBytes": 1859520,
+      "originalSource": "public/data/gita-commentaries-0.1.0/commentaries.jsonl"
+    },
+    {
+      "version": "dhanapati-sc",
+      "dataset": "dhanapati-sc-gita-commentaries-0.2.0",
+      "revision": "rev_6f67343b99ea08b4c406281fdde8e08b5fecd3119c771a17a189825b946b56d7",
+      "current": false,
+      "units": 700,
+      "pages": 7,
+      "pageSize": 100,
+      "textBytes": 1859520,
+      "originalSource": "public/data/gita-commentaries-0.2.0/commentaries-sa.jsonl"
+    },
+    {
+      "version": "dhanapati-sc",
+      "dataset": "dhanapati-sc-gita-commentaries-0.2.1",
+      "revision": "rev_96f36b1aa7ccaddcc50628f23a0e3d1e8b8c433513bf6bccc6fb35824e4fb594",
+      "current": true,
+      "units": 719,
+      "pages": 8,
+      "pageSize": 100,
+      "textBytes": 1860306,
+      "originalSource": "corpus/gita-commentaries/source.json"
+    },
+    {
+      "version": "edwin-arnold-et",
+      "dataset": "edwin-arnold-et-gita-edwin-arnold-1.0.0",
+      "revision": "rev_494527c44ae1a7db1f173ada083b88be776639b3d308a7f73c18c9e83a4e6369",
+      "current": true,
+      "units": 722,
+      "pages": 8,
+      "pageSize": 100,
+      "textBytes": 115691,
+      "originalSource": "corpus/gita-translations/edwin-arnold/source/pg2388.txt"
+    },
+    {
+      "version": "gita-devanagari",
+      "dataset": "gita-devanagari-gita-1.0.0-rc.1",
+      "revision": "rev_3f345056a17a2b3eb616d3be886688ac4c0919ebe8735ddcec03a91ccdb7e128",
+      "current": true,
+      "units": 700,
+      "pages": 7,
+      "pageSize": 100,
+      "textBytes": 168907,
+      "originalSource": "corpus/gita/gita.json"
+    },
+    {
+      "version": "gita-english",
+      "dataset": "gita-english-gita-1.0.0-rc.1",
+      "revision": "rev_f6e4167e31da6b675f43cf30f6cc8d38a12ade7ec28e67a017d8900ab7d1bcf1",
+      "current": true,
+      "units": 700,
+      "pages": 7,
+      "pageSize": 100,
+      "textBytes": 108426,
+      "originalSource": "corpus/gita/gita.json"
+    },
+    {
+      "version": "gita-iast",
+      "dataset": "gita-iast-gita-1.0.0-rc.1",
+      "revision": "rev_e51d9fa58f3556fa5530c90cfe8c0c0bfa5f64d99066b904e964e1bc49420599",
+      "current": true,
+      "units": 700,
+      "pages": 7,
+      "pageSize": 100,
+      "textBytes": 78641,
+      "originalSource": "corpus/gita/gita.json"
+    },
+    {
+      "version": "jayatirtha-sc",
+      "dataset": "jayatirtha-sc-gita-commentaries-0.1.0",
+      "revision": "rev_58881c5423aa1691da7a9aef615be6894f83229eb39010ae826afbebdccd3c50",
+      "current": false,
+      "units": 700,
+      "pages": 7,
+      "pageSize": 100,
+      "textBytes": 1225756,
+      "originalSource": "public/data/gita-commentaries-0.1.0/commentaries.jsonl"
+    },
+    {
+      "version": "jayatirtha-sc",
+      "dataset": "jayatirtha-sc-gita-commentaries-0.2.0",
+      "revision": "rev_7bfb57700693f9356e4bbed770ce6bb0eb0951246fdc2c8ac47a6045e3626806",
+      "current": false,
+      "units": 700,
+      "pages": 7,
+      "pageSize": 100,
+      "textBytes": 1225756,
+      "originalSource": "public/data/gita-commentaries-0.2.0/commentaries-sa.jsonl"
+    },
+    {
+      "version": "jayatirtha-sc",
+      "dataset": "jayatirtha-sc-gita-commentaries-0.2.1",
+      "revision": "rev_66d370563fe00dbc3b8257a6c743418683b0c7dad1a7cd105c622ef8c70e9afb",
+      "current": true,
+      "units": 719,
+      "pages": 8,
+      "pageSize": 100,
+      "textBytes": 1226609,
+      "originalSource": "corpus/gita-commentaries/source.json"
+    },
+    {
+      "version": "madhusudana-sarasvati-sc",
+      "dataset": "madhusudana-sarasvati-sc-gita-commentaries-0.1.0",
+      "revision": "rev_f98e98405c95e3f2d3bd835e4172a20736008805486015a1a773aaf538c3fd8c",
+      "current": false,
+      "units": 700,
+      "pages": 7,
+      "pageSize": 100,
+      "textBytes": 1998159,
+      "originalSource": "public/data/gita-commentaries-0.1.0/commentaries.jsonl"
+    },
+    {
+      "version": "madhusudana-sarasvati-sc",
+      "dataset": "madhusudana-sarasvati-sc-gita-commentaries-0.2.0",
+      "revision": "rev_9ff30a017ea0c192abfc8d6fed4215b2eefc5d49644f3a33e33343de8b6b2c9a",
+      "current": false,
+      "units": 700,
+      "pages": 7,
+      "pageSize": 100,
+      "textBytes": 1998159,
+      "originalSource": "public/data/gita-commentaries-0.2.0/commentaries-sa.jsonl"
+    },
+    {
+      "version": "madhusudana-sarasvati-sc",
+      "dataset": "madhusudana-sarasvati-sc-gita-commentaries-0.2.1",
+      "revision": "rev_df19e1a51549302ab74b7b4d5d8b91ed428885705e644a4399ad93abfc1036b4",
+      "current": true,
+      "units": 719,
+      "pages": 8,
+      "pageSize": 100,
+      "textBytes": 1999161,
+      "originalSource": "corpus/gita-commentaries/source.json"
+    },
+    {
+      "version": "madhvacharya-sc",
+      "dataset": "madhvacharya-sc-gita-commentaries-0.1.0",
+      "revision": "rev_31fc20f97364fbd89ec279df1b1a6cd5ae9f3156ee7b3423d0e1d7c80f9b268f",
+      "current": false,
+      "units": 700,
+      "pages": 7,
+      "pageSize": 100,
+      "textBytes": 393067,
+      "originalSource": "public/data/gita-commentaries-0.1.0/commentaries.jsonl"
+    },
+    {
+      "version": "madhvacharya-sc",
+      "dataset": "madhvacharya-sc-gita-commentaries-0.2.0",
+      "revision": "rev_37ef42694ffdfb29f6264997dcfbb7463fdf06f0e09e3b27c2b10b46b1351913",
+      "current": false,
+      "units": 700,
+      "pages": 7,
+      "pageSize": 100,
+      "textBytes": 393067,
+      "originalSource": "public/data/gita-commentaries-0.2.0/commentaries-sa.jsonl"
+    },
+    {
+      "version": "madhvacharya-sc",
+      "dataset": "madhvacharya-sc-gita-commentaries-0.2.1",
+      "revision": "rev_4c434ca1c78bf4d6ec0dfebde07cca3cdd3f901a2556626df9a156b7e036737a",
+      "current": true,
+      "units": 719,
+      "pages": 8,
+      "pageSize": 100,
+      "textBytes": 393976,
+      "originalSource": "corpus/gita-commentaries/source.json"
+    },
+    {
+      "version": "nilakantha-sc",
+      "dataset": "nilakantha-sc-gita-commentaries-0.1.0",
+      "revision": "rev_490a9851f081c34471aac5fcb956e734beb2f1f5f85a4ca3fa1bbeb241f484ea",
+      "current": false,
+      "units": 700,
+      "pages": 7,
+      "pageSize": 100,
+      "textBytes": 1004288,
+      "originalSource": "public/data/gita-commentaries-0.1.0/commentaries.jsonl"
+    },
+    {
+      "version": "nilakantha-sc",
+      "dataset": "nilakantha-sc-gita-commentaries-0.2.0",
+      "revision": "rev_2858e12daabc7613b72f356127060ec9ca5701b974f5b33a54847906b71dc4a2",
+      "current": false,
+      "units": 700,
+      "pages": 7,
+      "pageSize": 100,
+      "textBytes": 1004288,
+      "originalSource": "public/data/gita-commentaries-0.2.0/commentaries-sa.jsonl"
+    },
+    {
+      "version": "nilakantha-sc",
+      "dataset": "nilakantha-sc-gita-commentaries-0.2.1",
+      "revision": "rev_c5c16cab2f31a94ea87fa9565c82a3cd643b872d734cdac9f93bcef8e0e83cf9",
+      "current": true,
+      "units": 719,
+      "pages": 8,
+      "pageSize": 100,
+      "textBytes": 1005092,
+      "originalSource": "corpus/gita-commentaries/source.json"
+    },
+    {
+      "version": "prabhupada-ec",
+      "dataset": "prabhupada-ec-gita-commentaries-0.2.0",
+      "revision": "rev_219001997da62d9b21a9dbefe3fa413fe54c8c75927f1cbc427903a03a6a2168",
+      "current": false,
+      "units": 700,
+      "pages": 7,
+      "pageSize": 100,
+      "textBytes": 1254976,
+      "originalSource": "public/data/gita-commentaries-0.2.0/commentaries-en.jsonl"
+    },
+    {
+      "version": "prabhupada-ec",
+      "dataset": "prabhupada-ec-gita-commentaries-0.2.1",
+      "revision": "rev_8a35c1ff8482739b9bef39728ee07c13aa4b3e3ac32a7d458819c83b3632138b",
+      "current": true,
+      "units": 701,
+      "pages": 8,
+      "pageSize": 100,
+      "textBytes": 1258597,
+      "originalSource": "corpus/gita-commentaries/source.json"
+    },
+    {
+      "version": "prabhupada-et",
+      "dataset": "prabhupada-et-gita-commentaries-0.2.0",
+      "revision": "rev_0c4bbd88d5afde3c80f8c1bcc77d0f26f95425d3cad4437a789de9ce65bd4af0",
+      "current": false,
+      "units": 700,
+      "pages": 7,
+      "pageSize": 100,
+      "textBytes": 130040,
+      "originalSource": "public/data/gita-commentaries-0.2.0/commentaries-en.jsonl"
+    },
+    {
+      "version": "prabhupada-et",
+      "dataset": "prabhupada-et-gita-commentaries-0.2.1",
+      "revision": "rev_1d4aa39e24b2aa4fbead6cf8b4e67c3e5871a806ef12f2ed57d25fde279a0e63",
+      "current": true,
+      "units": 701,
+      "pages": 8,
+      "pageSize": 100,
+      "textBytes": 130229,
+      "originalSource": "corpus/gita-commentaries/source.json"
+    },
+    {
+      "version": "purohit-swami-et",
+      "dataset": "purohit-swami-et-gita-commentaries-0.2.0",
+      "revision": "rev_2d0465e2165247b0666219436a95ad9aae24dfdb3938a1de81e691f5ef0a4f3e",
+      "current": false,
+      "units": 700,
+      "pages": 7,
+      "pageSize": 100,
+      "textBytes": 105512,
+      "originalSource": "public/data/gita-commentaries-0.2.0/commentaries-en.jsonl"
+    },
+    {
+      "version": "purohit-swami-et",
+      "dataset": "purohit-swami-et-gita-commentaries-0.2.1",
+      "revision": "rev_f41c576b487edaeb68af944e429e2ad0b0e869e5806bde7681d229747677dd36",
+      "current": true,
+      "units": 719,
+      "pages": 8,
+      "pageSize": 100,
+      "textBytes": 106572,
+      "originalSource": "corpus/gita-commentaries/source.json"
+    },
+    {
+      "version": "purushottama-sc",
+      "dataset": "purushottama-sc-gita-commentaries-0.1.0",
+      "revision": "rev_cf90ac844b31cda9d46dd22eb72d6bdd611695f5d608468e7aadfd0a6648790c",
+      "current": false,
+      "units": 700,
+      "pages": 7,
+      "pageSize": 100,
+      "textBytes": 829394,
+      "originalSource": "public/data/gita-commentaries-0.1.0/commentaries.jsonl"
+    },
+    {
+      "version": "purushottama-sc",
+      "dataset": "purushottama-sc-gita-commentaries-0.2.0",
+      "revision": "rev_434d2da1903ff4fd28b8c2dbe30ffccd4d683651e9c82568784e8c8b0e3283b4",
+      "current": false,
+      "units": 700,
+      "pages": 7,
+      "pageSize": 100,
+      "textBytes": 829394,
+      "originalSource": "public/data/gita-commentaries-0.2.0/commentaries-sa.jsonl"
+    },
+    {
+      "version": "purushottama-sc",
+      "dataset": "purushottama-sc-gita-commentaries-0.2.1",
+      "revision": "rev_c85db5cf567b68e204f606ebeca56ccfbddf4ef4c1c1ac2b262f7e4366f46250",
+      "current": true,
+      "units": 719,
+      "pages": 8,
+      "pageSize": 100,
+      "textBytes": 831625,
+      "originalSource": "corpus/gita-commentaries/source.json"
+    },
+    {
+      "version": "ramanuja-et",
+      "dataset": "ramanuja-et-gita-commentaries-0.2.0",
+      "revision": "rev_80b8ffa420db26595f119f2cd36e8854e4e611234c76a277219ed9886c7bd135",
+      "current": false,
+      "units": 700,
+      "pages": 7,
+      "pageSize": 100,
+      "textBytes": 620054,
+      "originalSource": "public/data/gita-commentaries-0.2.0/commentaries-en.jsonl"
+    },
+    {
+      "version": "ramanuja-et",
+      "dataset": "ramanuja-et-gita-commentaries-0.2.1",
+      "revision": "rev_71fe27a035feae7f62a890239a969aa78044a1b82add4d54911f7ae397db8387",
+      "current": true,
+      "units": 719,
+      "pages": 8,
+      "pageSize": 100,
+      "textBytes": 620829,
+      "originalSource": "corpus/gita-commentaries/source.json"
+    },
+    {
+      "version": "ramanuja-sc",
+      "dataset": "ramanuja-sc-gita-commentaries-0.1.0",
+      "revision": "rev_034049a3b990f2c6a966ff726d380e51ef5c3a7496a37b137dc5af98c0b91aba",
+      "current": false,
+      "units": 700,
+      "pages": 7,
+      "pageSize": 100,
+      "textBytes": 878360,
+      "originalSource": "public/data/gita-commentaries-0.1.0/commentaries.jsonl"
+    },
+    {
+      "version": "ramanuja-sc",
+      "dataset": "ramanuja-sc-gita-commentaries-0.2.0",
+      "revision": "rev_f64306e9e8d8e4c7356276dc1f99c229d0792d4b64f358c2ee00fef29b6f7f2e",
+      "current": false,
+      "units": 700,
+      "pages": 7,
+      "pageSize": 100,
+      "textBytes": 878360,
+      "originalSource": "public/data/gita-commentaries-0.2.0/commentaries-sa.jsonl"
+    },
+    {
+      "version": "ramanuja-sc",
+      "dataset": "ramanuja-sc-gita-commentaries-0.2.1",
+      "revision": "rev_25477dfa55b1dbabb72a5be5b26e3adfff750f7c0a44a87293e47ea8e69ce255",
+      "current": true,
+      "units": 719,
+      "pages": 8,
+      "pageSize": 100,
+      "textBytes": 882143,
+      "originalSource": "corpus/gita-commentaries/source.json"
+    },
+    {
+      "version": "s-sankaranarayan-et",
+      "dataset": "s-sankaranarayan-et-gita-commentaries-0.2.0",
+      "revision": "rev_be39e4f4de4864c7fa8deb90f5dfbfea7c89c37dc4985d9a0fa5061ad255db4d",
+      "current": false,
+      "units": 700,
+      "pages": 7,
+      "pageSize": 100,
+      "textBytes": 125417,
+      "originalSource": "public/data/gita-commentaries-0.2.0/commentaries-en.jsonl"
+    },
+    {
+      "version": "s-sankaranarayan-et",
+      "dataset": "s-sankaranarayan-et-gita-commentaries-0.2.1",
+      "revision": "rev_193b191ba9aa81d40668f55aeb7c8105f0d84028a0f01063667063242573cbfe",
+      "current": true,
+      "units": 719,
+      "pages": 8,
+      "pageSize": 100,
+      "textBytes": 126353,
+      "originalSource": "corpus/gita-commentaries/source.json"
+    },
+    {
+      "version": "shankaracharya-et",
+      "dataset": "shankaracharya-et-gita-commentaries-0.2.0",
+      "revision": "rev_922d865a2a3c81ab9212b8b47b0378ea101e4a28e9362f48e81e18be0527c775",
+      "current": false,
+      "units": 700,
+      "pages": 7,
+      "pageSize": 100,
+      "textBytes": 761193,
+      "originalSource": "public/data/gita-commentaries-0.2.0/commentaries-en.jsonl"
+    },
+    {
+      "version": "shankaracharya-et",
+      "dataset": "shankaracharya-et-gita-commentaries-0.2.1",
+      "revision": "rev_34814a4e7ad69f742ac77c940e66dd8c9d5d2342aa754671f3206f0c9e5466c8",
+      "current": true,
+      "units": 719,
+      "pages": 8,
+      "pageSize": 100,
+      "textBytes": 762258,
+      "originalSource": "corpus/gita-commentaries/source.json"
+    },
+    {
+      "version": "shankaracharya-ht",
+      "dataset": "shankaracharya-ht-gita-commentaries-0.2.0",
+      "revision": "rev_6d2b8a65fe6a8381757191cfb98bc555b9d7dec83ad564d3d164a3ea8fed13e0",
+      "current": false,
+      "units": 700,
+      "pages": 7,
+      "pageSize": 100,
+      "textBytes": 1275934,
+      "originalSource": "public/data/gita-commentaries-0.2.0/commentaries-hi.jsonl"
+    },
+    {
+      "version": "shankaracharya-ht",
+      "dataset": "shankaracharya-ht-gita-commentaries-0.2.1",
+      "revision": "rev_43a1460642c68fce75f12500467f124b2b50546d8322283146601cfac7064285",
+      "current": true,
+      "units": 719,
+      "pages": 8,
+      "pageSize": 100,
+      "textBytes": 1276829,
+      "originalSource": "corpus/gita-commentaries/source.json"
+    },
+    {
+      "version": "shankaracharya-sc",
+      "dataset": "shankaracharya-sc-gita-commentaries-0.1.0",
+      "revision": "rev_ee7d59b45f1dabaf90a376ddca44638997d9a59ce88042838481d8cc51dcb654",
+      "current": false,
+      "units": 700,
+      "pages": 7,
+      "pageSize": 100,
+      "textBytes": 987286,
+      "originalSource": "public/data/gita-commentaries-0.1.0/commentaries.jsonl"
+    },
+    {
+      "version": "shankaracharya-sc",
+      "dataset": "shankaracharya-sc-gita-commentaries-0.2.0",
+      "revision": "rev_c1a245fe45631c5d71242ef1c5c7438d488687fdbc85f70a2def4fcb9e0a104f",
+      "current": false,
+      "units": 700,
+      "pages": 7,
+      "pageSize": 100,
+      "textBytes": 987286,
+      "originalSource": "public/data/gita-commentaries-0.2.0/commentaries-sa.jsonl"
+    },
+    {
+      "version": "shankaracharya-sc",
+      "dataset": "shankaracharya-sc-gita-commentaries-0.2.1",
+      "revision": "rev_19c5bb162b6d8a0892514fd3aeca07be733a76b9c71518e87fc95890a42547ae",
+      "current": true,
+      "units": 719,
+      "pages": 8,
+      "pageSize": 100,
+      "textBytes": 988183,
+      "originalSource": "corpus/gita-commentaries/source.json"
+    },
+    {
+      "version": "sridhara-svamin-sc",
+      "dataset": "sridhara-svamin-sc-gita-commentaries-0.1.0",
+      "revision": "rev_17884ddcdfb62bfaf589988a5894436d70b7410fa11865e6b2971e84a3b332e9",
+      "current": false,
+      "units": 700,
+      "pages": 7,
+      "pageSize": 100,
+      "textBytes": 638486,
+      "originalSource": "public/data/gita-commentaries-0.1.0/commentaries.jsonl"
+    },
+    {
+      "version": "sridhara-svamin-sc",
+      "dataset": "sridhara-svamin-sc-gita-commentaries-0.2.0",
+      "revision": "rev_619e2bf9ef5c419a891841d6ad156179d1654d15d1c5e2b9d19bd07025924e44",
+      "current": false,
+      "units": 700,
+      "pages": 7,
+      "pageSize": 100,
+      "textBytes": 638486,
+      "originalSource": "public/data/gita-commentaries-0.2.0/commentaries-sa.jsonl"
+    },
+    {
+      "version": "sridhara-svamin-sc",
+      "dataset": "sridhara-svamin-sc-gita-commentaries-0.2.1",
+      "revision": "rev_ea89721b9763bf42da47631be88c83df4a4e77e33c8f8422e0042dbfd78dd2ce",
+      "current": true,
+      "units": 719,
+      "pages": 8,
+      "pageSize": 100,
+      "textBytes": 639380,
+      "originalSource": "corpus/gita-commentaries/source.json"
+    },
+    {
+      "version": "swami-adidevananda-et",
+      "dataset": "swami-adidevananda-et-gita-commentaries-0.2.0",
+      "revision": "rev_4b9d735eb81cdc32933e4a3d81263944adf7cc3f8ae0eb1b0adfbcb05e5d1e7b",
+      "current": false,
+      "units": 700,
+      "pages": 7,
+      "pageSize": 100,
+      "textBytes": 138962,
+      "originalSource": "public/data/gita-commentaries-0.2.0/commentaries-en.jsonl"
+    },
+    {
+      "version": "swami-adidevananda-et",
+      "dataset": "swami-adidevananda-et-gita-commentaries-0.2.1",
+      "revision": "rev_e3000a9721a9cc37b1a177736fbb7d785480a35f703740bcd0a8da2f0dec6c84",
+      "current": true,
+      "units": 719,
+      "pages": 8,
+      "pageSize": 100,
+      "textBytes": 139875,
+      "originalSource": "corpus/gita-commentaries/source.json"
+    },
+    {
+      "version": "swami-chinmayananda-hc",
+      "dataset": "swami-chinmayananda-hc-gita-commentaries-0.2.0",
+      "revision": "rev_4069618ec537884617d48bebfe7006304e83c8dca90343ad30476ce6cc6b42b3",
+      "current": false,
+      "units": 700,
+      "pages": 7,
+      "pageSize": 100,
+      "textBytes": 3322343,
+      "originalSource": "public/data/gita-commentaries-0.2.0/commentaries-hi.jsonl"
+    },
+    {
+      "version": "swami-chinmayananda-hc",
+      "dataset": "swami-chinmayananda-hc-gita-commentaries-0.2.1",
+      "revision": "rev_c168541412398bad8cbcf46258d624cf921aa3f48e22cfac62a7c1e1df1212c3",
+      "current": true,
+      "units": 719,
+      "pages": 8,
+      "pageSize": 100,
+      "textBytes": 3325046,
+      "originalSource": "corpus/gita-commentaries/source.json"
+    },
+    {
+      "version": "swami-gambirananda-et",
+      "dataset": "swami-gambirananda-et-gita-commentaries-0.2.0",
+      "revision": "rev_71684e6cd91598084ddd42c9380ea1d21e25e0df8900c21a3ecf7f44f64ca7d4",
+      "current": false,
+      "units": 700,
+      "pages": 7,
+      "pageSize": 100,
+      "textBytes": 127592,
+      "originalSource": "public/data/gita-commentaries-0.2.0/commentaries-en.jsonl"
+    },
+    {
+      "version": "swami-gambirananda-et",
+      "dataset": "swami-gambirananda-et-gita-commentaries-0.2.1",
+      "revision": "rev_36d0b82de7d85c7760356602237a459c397d1c8f7c334a1abb366a4f6f7300da",
+      "current": true,
+      "units": 719,
+      "pages": 8,
+      "pageSize": 100,
+      "textBytes": 128697,
+      "originalSource": "corpus/gita-commentaries/source.json"
+    },
+    {
+      "version": "swami-ramsukhdas-hc",
+      "dataset": "swami-ramsukhdas-hc-gita-commentaries-0.2.0",
+      "revision": "rev_a0295828c6db988147b4eefb0fa3102153f0f01eb77197888721fc126b6d90eb",
+      "current": false,
+      "units": 700,
+      "pages": 140,
+      "pageSize": 5,
+      "textBytes": 8427322,
+      "originalSource": "public/data/gita-commentaries-0.2.0/commentaries-hi.jsonl"
+    },
+    {
+      "version": "swami-ramsukhdas-hc",
+      "dataset": "swami-ramsukhdas-hc-gita-commentaries-0.2.1",
+      "revision": "rev_f184e3100ffe6b702a7df07954a9c06d3ecd5fe5db7b78694f9288af002806af",
+      "current": true,
+      "units": 719,
+      "pages": 144,
+      "pageSize": 5,
+      "textBytes": 8453259,
+      "originalSource": "corpus/gita-commentaries/source.json"
+    },
+    {
+      "version": "swami-ramsukhdas-ht",
+      "dataset": "swami-ramsukhdas-ht-gita-commentaries-0.2.0",
+      "revision": "rev_527e37489045839087445bfe0ceaa56dcd60c888be10b2d354310589aa39976e",
+      "current": false,
+      "units": 700,
+      "pages": 7,
+      "pageSize": 100,
+      "textBytes": 323575,
+      "originalSource": "public/data/gita-commentaries-0.2.0/commentaries-hi.jsonl"
+    },
+    {
+      "version": "swami-ramsukhdas-ht",
+      "dataset": "swami-ramsukhdas-ht-gita-commentaries-0.2.1",
+      "revision": "rev_15e2aad1f063ee9683dceb416e60f220c6fc492e9c02c7540c9f7bcf84a27b24",
+      "current": true,
+      "units": 719,
+      "pages": 8,
+      "pageSize": 100,
+      "textBytes": 324840,
+      "originalSource": "corpus/gita-commentaries/source.json"
+    },
+    {
+      "version": "swami-sivananda-ec",
+      "dataset": "swami-sivananda-ec-gita-commentaries-0.2.0",
+      "revision": "rev_cdea29f911728dca0895f617775f327a92167518e5d7db9efa5e1441156733c4",
+      "current": false,
+      "units": 700,
+      "pages": 7,
+      "pageSize": 100,
+      "textBytes": 870951,
+      "originalSource": "public/data/gita-commentaries-0.2.0/commentaries-en.jsonl"
+    },
+    {
+      "version": "swami-sivananda-ec",
+      "dataset": "swami-sivananda-ec-gita-commentaries-0.2.1",
+      "revision": "rev_23da9b21de98023dbb2c9ab1ff1d519cff0eee965d367d1e0ad063a7fbe4d52b",
+      "current": true,
+      "units": 719,
+      "pages": 8,
+      "pageSize": 100,
+      "textBytes": 873985,
+      "originalSource": "corpus/gita-commentaries/source.json"
+    },
+    {
+      "version": "swami-sivananda-et",
+      "dataset": "swami-sivananda-et-gita-commentaries-0.2.0",
+      "revision": "rev_d1b932bc9c74c372285da819b4af6d75c3f265a9d14f2c4e21f147631c41b334",
+      "current": false,
+      "units": 700,
+      "pages": 7,
+      "pageSize": 100,
+      "textBytes": 108742,
+      "originalSource": "public/data/gita-commentaries-0.2.0/commentaries-en.jsonl"
+    },
+    {
+      "version": "swami-sivananda-et",
+      "dataset": "swami-sivananda-et-gita-commentaries-0.2.1",
+      "revision": "rev_9196a71d0122735373529f9f2f3c962c6a9e9768afb4a387ecceed1d1044f5e0",
+      "current": true,
+      "units": 719,
+      "pages": 8,
+      "pageSize": 100,
+      "textBytes": 109722,
+      "originalSource": "corpus/gita-commentaries/source.json"
+    },
+    {
+      "version": "swami-tejomayananda-ht",
+      "dataset": "swami-tejomayananda-ht-gita-commentaries-0.2.0",
+      "revision": "rev_b3d0ee3d1cdf08b03da569bdcc35a9a4ca0c241a1fc4bdaa882b5be517f86971",
+      "current": false,
+      "units": 700,
+      "pages": 7,
+      "pageSize": 100,
+      "textBytes": 264348,
+      "originalSource": "public/data/gita-commentaries-0.2.0/commentaries-hi.jsonl"
+    },
+    {
+      "version": "swami-tejomayananda-ht",
+      "dataset": "swami-tejomayananda-ht-gita-commentaries-0.2.1",
+      "revision": "rev_5440ecd800680da72d66cb38f7b9181498dbd2ae4e2d6591b38e31054d40f550",
+      "current": true,
+      "units": 719,
+      "pages": 8,
+      "pageSize": 100,
+      "textBytes": 265528,
+      "originalSource": "corpus/gita-commentaries/source.json"
+    },
+    {
+      "version": "vallabhacharya-sc",
+      "dataset": "vallabhacharya-sc-gita-commentaries-0.1.0",
+      "revision": "rev_5368d8ebfb1579ea90780895873fbb0c87141697ec15909e6dfc7b30b0c19896",
+      "current": false,
+      "units": 700,
+      "pages": 7,
+      "pageSize": 100,
+      "textBytes": 764180,
+      "originalSource": "public/data/gita-commentaries-0.1.0/commentaries.jsonl"
+    },
+    {
+      "version": "vallabhacharya-sc",
+      "dataset": "vallabhacharya-sc-gita-commentaries-0.2.0",
+      "revision": "rev_c92efe3a30c375c625325d242239621bac87d08c9d4cece5aca42d712450250c",
+      "current": false,
+      "units": 700,
+      "pages": 7,
+      "pageSize": 100,
+      "textBytes": 764180,
+      "originalSource": "public/data/gita-commentaries-0.2.0/commentaries-sa.jsonl"
+    },
+    {
+      "version": "vallabhacharya-sc",
+      "dataset": "vallabhacharya-sc-gita-commentaries-0.2.1",
+      "revision": "rev_00fc12deded80439137ef845d468a2cb2b4f4d6046a2889b14c5f3527adef25d",
+      "current": true,
+      "units": 719,
+      "pages": 8,
+      "pageSize": 100,
+      "textBytes": 765109,
+      "originalSource": "corpus/gita-commentaries/source.json"
+    },
+    {
+      "version": "vedanta-desika-sc",
+      "dataset": "vedanta-desika-sc-gita-commentaries-0.1.0",
+      "revision": "rev_b62888ced9aa6c741e163dd3137aecc25b78dd1684cbeeb48745ce8656d0f622",
+      "current": false,
+      "units": 700,
+      "pages": 7,
+      "pageSize": 100,
+      "textBytes": 3466768,
+      "originalSource": "public/data/gita-commentaries-0.1.0/commentaries.jsonl"
+    },
+    {
+      "version": "vedanta-desika-sc",
+      "dataset": "vedanta-desika-sc-gita-commentaries-0.2.0",
+      "revision": "rev_6485247acfa5bbe1199c29b7df5d843c75c44197ce3ae17bab66ea7b911c1846",
+      "current": false,
+      "units": 700,
+      "pages": 7,
+      "pageSize": 100,
+      "textBytes": 3466768,
+      "originalSource": "public/data/gita-commentaries-0.2.0/commentaries-sa.jsonl"
+    },
+    {
+      "version": "vedanta-desika-sc",
+      "dataset": "vedanta-desika-sc-gita-commentaries-0.2.1",
+      "revision": "rev_d99a7bcc026a39a3a21ce362b7ad27ba9350f225af1653e45c3093cf5fb109c4",
+      "current": true,
+      "units": 719,
+      "pages": 8,
+      "pageSize": 100,
+      "textBytes": 3467932,
+      "originalSource": "corpus/gita-commentaries/source.json"
+    }
+  ],
+  "canonicalChapterChecks": {
+    "chapters": [
+      1,
+      13
+    ],
+    "versions": 33,
+    "sections": 66,
+    "passageMappings": 2673
+  },
+  "sourceChapter13Checks": [
+    {
+      "version": "swami-tejomayananda-ht",
+      "sourceReferences": 36,
+      "canonicalReferences": 34
+    },
+    {
+      "version": "swami-sivananda-et",
+      "sourceReferences": 36,
+      "canonicalReferences": 34
+    },
+    {
+      "version": "swami-sivananda-ec",
+      "sourceReferences": 36,
+      "canonicalReferences": 34
+    },
+    {
+      "version": "purohit-swami-et",
+      "sourceReferences": 36,
+      "canonicalReferences": 34
+    },
+    {
+      "version": "swami-chinmayananda-hc",
+      "sourceReferences": 36,
+      "canonicalReferences": 34
+    },
+    {
+      "version": "s-sankaranarayan-et",
+      "sourceReferences": 36,
+      "canonicalReferences": 34
+    },
+    {
+      "version": "swami-adidevananda-et",
+      "sourceReferences": 36,
+      "canonicalReferences": 34
+    },
+    {
+      "version": "swami-gambirananda-et",
+      "sourceReferences": 36,
+      "canonicalReferences": 34
+    },
+    {
+      "version": "madhvacharya-sc",
+      "sourceReferences": 36,
+      "canonicalReferences": 34
+    },
+    {
+      "version": "anandagiri-sc",
+      "sourceReferences": 36,
+      "canonicalReferences": 34
+    },
+    {
+      "version": "swami-ramsukhdas-ht",
+      "sourceReferences": 36,
+      "canonicalReferences": 34
+    },
+    {
+      "version": "swami-ramsukhdas-hc",
+      "sourceReferences": 36,
+      "canonicalReferences": 34
+    },
+    {
+      "version": "ramanuja-sc",
+      "sourceReferences": 36,
+      "canonicalReferences": 34
+    },
+    {
+      "version": "ramanuja-et",
+      "sourceReferences": 36,
+      "canonicalReferences": 34
+    },
+    {
+      "version": "abhinavagupta-sc",
+      "sourceReferences": 36,
+      "canonicalReferences": 34
+    },
+    {
+      "version": "abhinavagupta-et",
+      "sourceReferences": 36,
+      "canonicalReferences": 34
+    },
+    {
+      "version": "shankaracharya-ht",
+      "sourceReferences": 36,
+      "canonicalReferences": 34
+    },
+    {
+      "version": "shankaracharya-sc",
+      "sourceReferences": 36,
+      "canonicalReferences": 34
+    },
+    {
+      "version": "shankaracharya-et",
+      "sourceReferences": 36,
+      "canonicalReferences": 34
+    },
+    {
+      "version": "jayatirtha-sc",
+      "sourceReferences": 36,
+      "canonicalReferences": 34
+    },
+    {
+      "version": "vallabhacharya-sc",
+      "sourceReferences": 36,
+      "canonicalReferences": 34
+    },
+    {
+      "version": "madhusudana-sarasvati-sc",
+      "sourceReferences": 36,
+      "canonicalReferences": 34
+    },
+    {
+      "version": "sridhara-svamin-sc",
+      "sourceReferences": 36,
+      "canonicalReferences": 34
+    },
+    {
+      "version": "dhanapati-sc",
+      "sourceReferences": 36,
+      "canonicalReferences": 34
+    },
+    {
+      "version": "vedanta-desika-sc",
+      "sourceReferences": 36,
+      "canonicalReferences": 34
+    },
+    {
+      "version": "purushottama-sc",
+      "sourceReferences": 36,
+      "canonicalReferences": 34
+    },
+    {
+      "version": "nilakantha-sc",
+      "sourceReferences": 36,
+      "canonicalReferences": 34
+    },
+    {
+      "version": "prabhupada-et",
+      "sourceReferences": 35,
+      "canonicalReferences": 34
+    },
+    {
+      "version": "prabhupada-ec",
+      "sourceReferences": 35,
+      "canonicalReferences": 34
+    }
+  ],
+  "arnoldEndpointChecks": {
+    "groupedUnits": 21,
+    "omissions": 16,
+    "allTargetsRetained": true,
+    "secondReviewPendingRetained": true
+  },
+  "referencePagination": [
+    {
+      "system": "gita-standard",
+      "references": 700,
+      "pages": 19
+    },
+    {
+      "system": "gita-vedic-source",
+      "references": 719,
+      "pages": 20
+    },
+    {
+      "system": "gita-arnold-canonical-alignment",
+      "references": 718,
+      "pages": 20
+    }
+  ],
+  "publicationDenials": [
+    {
+      "role": "derived-search-projections",
+      "status": 404
+    },
+    {
+      "role": "migration-preservation",
+      "status": 404
+    },
+    {
+      "role": "raw-source-representation",
+      "status": 404
+    }
+  ],
+  "examples": {
+    "telang13_1": {
+      "text": "O son of Kuntī ! is called Kṣetra",
+      "review": {
+        "firstHumanReview": "verified",
+        "firstReviewConfidence": 0.25,
+        "firstReviewDate": "2026-09-19",
+        "firstReviewNotes": "Severe truncation: reduced to \"O son of Kuntī ! is called Kṣetra\", missing the opening subject (\"This body,\") and losing the entire definition of the knower of the field to verse 13.2.",
+        "releaseEligible": false,
+        "reviewerModel": "google/gemini-3.8-flash",
+        "secondHumanReview": "pending",
+        "transcription": "machine-cross-checked"
+      }
+    }
+  },
+  "originalSourceEvidence": {
+    "rawSourceCommit": "43dfc8db815d01e15a347ea294b089334cf2aa17",
+    "rawSourceFiles": 719,
+    "rawSourceFilesSha256": "5e6beaafde250e47dafa3548c7cee916d4e6739f17566e96a6c8722d4afc871d",
+    "checkedInFilesSha256": {
+      "corpus/gita/gita.json": "2b2de936c6e739c29e198f719f27bbec43c1c55837b8b08dfb3bcea9d2e53886",
+      "corpus/gita-translations/edwin-arnold/translation.json": "74a2b632e4df2ade9c490b2e2498cb6522d3bafdccc44a4f90c92eb076cc7b5c",
+      "public/data/gita-commentaries-0.1.0/commentaries.jsonl": "d70f52f8566fd1d27632bbddd7b8b58ac1075a4cb6c42a06c9d971f737b09b6c",
+      "public/data/gita-commentaries-0.2.0/commentaries-en.jsonl": "689ef8821dfbadab331bf683dbf9409fc4d9c9da69a897674f3ec9e927c37243",
+      "public/data/gita-commentaries-0.2.0/commentaries-hi.jsonl": "2240e10490b1d8eb8e15d5bd3c4da48786e607d5f98a73a0dbc4552ed1410c60",
+      "public/data/gita-commentaries-0.2.0/commentaries-sa.jsonl": "7534023567792a3652dc3d6164272843e645ab53ef9bdf665bdd4709bafa076d"
+    }
+  },
+  "failures": [],
+  "boundedResponseChecks": "Large Ramsukhdas limit100 pages must return413; complete current/historical bodies are checked at page size5.",
+  "scope": {
+    "browser": false,
+    "production": false,
+    "credentials": false,
+    "d1": false,
+    "databaseAccess": false
+  },
+  "limitations": [
+    "Parity verifies preservation, not expert textual correctness or a new review.",
+    "Read endpoints only; no performance or load testing."
+  ]
+}

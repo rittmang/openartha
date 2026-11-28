@@ -1,0 +1,585 @@
+{
+  "status": "passed",
+  "verifiedAt": "2026-11-15T22:18:37.091704+00:00",
+  "method": "Loopback read-only HTTP SSR DOM parsing without scripts/browser; exact companion JSON and frozen SQLite Unicode/source slices",
+  "limits": "No browser layout/hydration test, source pronunciation/theological certification, remote database access, production check or deployment. Companion generation/source mapping requires its independent pinned-source audit. Gita HTTP may read only local emulated D1.",
+  "baseUrl": "http://localhost:5175",
+  "release": "release_9d563cafda69cc40c094a17f7ff5665522266d3edc669748af4b2852f267b752",
+  "manifest": "reading-layers-0a3cb5a7a3bc79846653a35b",
+  "assertions": 233178,
+  "requests": 75,
+  "counts": {
+    "detailPages": 20,
+    "exactRepresentations": 43,
+    "exactInterpretations": 41,
+    "sourceNotes": 5,
+    "chapterReadings": 660,
+    "chapterRepresentations": 1865,
+    "gitaChapterReadings": 47,
+    "sourceRecords": 8,
+    "searchReadings": 89
+  },
+  "elapsedSeconds": 12.25,
+  "suites": [
+    "all companion references/source attributions and frozen source unit checksums; exact UTF-16 source realizations",
+    "20 Bible/Quran verse detail pages: exact original/Roman/English/interpretations, notes, rights/review, ordering, direction, evidence and adjacent references; Aramaic label; explicit deuterocanonical/combined-Greek gaps and joined-verse aliases",
+    "Gita-style chapter headings/grids; exact original/Roman/English cards, omitted/gap states, footer source rights, adjacent chapters; complete Quran 2/Psalm 119 pagination, combined-reference deduplication and separate basmalas",
+    "English Quran source/translation/note search; deduplicated source-order verses across pagination; complete Solomon search",
+    "raw source unit boundary/inline-fragment/note/basmala pages retain exact stored text and checksums",
+    "Gita 1.1 bundled original/IAST/English exact continuity; local-only commentary binding required",
+    "all 47 Gita chapter 1 cards retain exact Sanskrit/IAST/English and share the chapter header/grid styles",
+    "Removed standalone works and hidden classical epics absent from website discovery and reading/source routes; retained Bible/Quran frozen storage artifacts verified"
+  ],
+  "implementationSha256": {
+    "components/layered-verse.tsx": "b8f2fdf3ab782695248881d1cb912790c8131817d41c7a703d151fdd950e80c3",
+    "components/text-reader.tsx": "ee28f546397935d2bc3d1b0e9dde741c5b56d59dc5687a9785b818a34cc807ea",
+    "components/text-passage-card.tsx": "862d448fc81855152d8f15f194c82d892b4a7f80724a3b9a59d13c9d9143389b",
+    "components/reading-sources.tsx": "3cf67ed5a3da046c06881eb1ef8d2acafbbc8517ab3acac010d018b31c705839",
+    "app/lib/reading-layers.ts": "e7133908f6d80d89618ce6de7363616afc01a99e7342b8055089fe5b251a615d",
+    "app/lib/text-navigation.ts": "3967d424260f525830bb843b355a98e079db962ca21d19d33fa848ff5260375a",
+    "app/lib/reader-data.ts": "7279479ce9972844e3b4c2d4f9f03e5eaad6158cf9439e0d655b7ff4f101f642",
+    "app/lib/verse-layers.ts": "b4854b15de8e7006a13bda375c5b13a2936ffe3806cfae570c49565df030c599",
+    "app/lib/text-catalog.ts": "6c79723edecf357a9a9188d03eb8a331ceae54cb3456682131a6e3e0331765b4",
+    "app/[text]/[...reference]/page.tsx": "cd87c8aa2ff19f585e55c820c798b281e012335629ecd327aede2b833dc66166",
+    "app/globals.css": "294bdd578f86209b26e371d9a509bed6cc15d15601a771842c4478c33e5fc4a9",
+    "scripts/reading-layers/prepare.py": "602710d4602cae3b7556007dca5837be755250e53a969b4767693b10f0d48791",
+    "scripts/reading-layers/import-local.py": "75d5fef8edb9d9d62f58f42f55f34a19998d683b2078bb6066b5c007e4bb0be3"
+  },
+  "inputSha256": {
+    "corpus/releases/expanded-public.json": "073f2e15af30c2d760c9648c49791264143ec824d8b16b24afafe669ac759692",
+    "corpus/reader-navigation.json": "e2ee48735c97bbba726a23029c3df7727eebb5b05c4ea71ec1ac2d1d0b940770",
+    "corpus/reading-layers/manifest.json": "4bdd4713852a89544d4327b6a3de3317e633c5eb1b113f41f5c9ad1bc2bb57ac",
+    "corpus/gita/gita.json": "2b2de936c6e739c29e198f719f27bbec43c1c55837b8b08dfb3bcea9d2e53886",
+    "corpus/reading-layers/bible.json": "934109530bbd123c5750a919d896a8067a07b983fbbde69851e1d1328769b96d",
+    "corpus/reading-layers/quran.json": "a824f064d1218736365f6f43405d249cd4fc87521e2c6086916e299037273710",
+    "frozenSQLite": "f0f57b9cc7628795664cbd39e82014e7c357cb0bf7beae043809db57371cdbe1",
+    "verifier": "db5ef76a932f3abab4d89d93016acbf9edbbd2d9ecfee644f086b34d73053297"
+  },
+  "http": [
+    {
+      "path": "/quran/1/1",
+      "status": 200,
+      "bytes": 60708,
+      "sha256": "46ffabe1d6ef07215629cac97f43ad0bf1354d9c0456be523c4fde12093d0775",
+      "elapsedMs": 1064
+    },
+    {
+      "path": "/quran/2/1",
+      "status": 200,
+      "bytes": 64979,
+      "sha256": "93596aa06642386da1209f1ae8b7539b9486f80d444e3948137600711d70f61f",
+      "elapsedMs": 201
+    },
+    {
+      "path": "/quran/2/255",
+      "status": 200,
+      "bytes": 72636,
+      "sha256": "dfcb125eebe7690694d636d9b408e24a093dffd473591e178f3080bead924c27",
+      "elapsedMs": 189
+    },
+    {
+      "path": "/quran/9/1",
+      "status": 200,
+      "bytes": 65536,
+      "sha256": "8d2ed8ea31134c2483fce22ac9c00843b40518e48e47c38f56e168c41b5e070a",
+      "elapsedMs": 201
+    },
+    {
+      "path": "/quran/27/30",
+      "status": 200,
+      "bytes": 51984,
+      "sha256": "317cc40fc661fc1788b415e1314f2dc82ab0e94938e27820b026a7d8bef5b901",
+      "elapsedMs": 205
+    },
+    {
+      "path": "/quran/114/6",
+      "status": 200,
+      "bytes": 64623,
+      "sha256": "d372cb85d870b285eaa1fb5a572f425ead1fed2743f2c2baf708b6794ca830d1",
+      "elapsedMs": 214
+    },
+    {
+      "path": "/bible/GEN/1/1",
+      "status": 200,
+      "bytes": 49435,
+      "sha256": "d917c2ed5cee7c8cbb04eac08d8b2c1d84653c09ce43758fd6c2552047cfbe99",
+      "elapsedMs": 261
+    },
+    {
+      "path": "/bible/PSA/3/1",
+      "status": 200,
+      "bytes": 48323,
+      "sha256": "cd3a0fa22e7115050679dfc53672f47fd823b6d46ba137155b2579c10ca37b19",
+      "elapsedMs": 264
+    },
+    {
+      "path": "/bible/PSA/119/1",
+      "status": 200,
+      "bytes": 48391,
+      "sha256": "00ae3b13e277c64ca704700f3cbadb2e53ecab968a6a595375d6e58c7c20a8de",
+      "elapsedMs": 296
+    },
+    {
+      "path": "/bible/MAL/4/1",
+      "status": 200,
+      "bytes": 49351,
+      "sha256": "f0c5b349eb76876377dbbc0ae78373a473498682aa31af8dddabb8ba956d2951",
+      "elapsedMs": 259
+    },
+    {
+      "path": "/bible/MAT/1/1",
+      "status": 200,
+      "bytes": 49224,
+      "sha256": "1909b704617d07abb1015695555a9582d814d748bf307aa2591b23e4a19c2fbf",
+      "elapsedMs": 270
+    },
+    {
+      "path": "/bible/JHN/1/1",
+      "status": 200,
+      "bytes": 47046,
+      "sha256": "d7985e77188a3ac274bd423e9c81365b0e2fe43a32c2a70e48abeb00b59564d9",
+      "elapsedMs": 264
+    },
+    {
+      "path": "/bible/TOB/1/1",
+      "status": 200,
+      "bytes": 30343,
+      "sha256": "6e8e079dbef58219d5036a3c922102daba79e2915137889546d27e4787bdb7e7",
+      "elapsedMs": 259
+    },
+    {
+      "path": "/bible/SIR/1/1",
+      "status": 200,
+      "bytes": 30443,
+      "sha256": "7d9c6ec515a7b82e3db7d005844bb761e9c884fe4ba098c933d475c2ac404e14",
+      "elapsedMs": 246
+    },
+    {
+      "path": "/bible/DAN/7/1",
+      "status": 200,
+      "bytes": 48488,
+      "sha256": "078a790a933e43f83ecd213615e499e1501202d5f6b4bffb89307b5e0f5df32a",
+      "elapsedMs": 256
+    },
+    {
+      "path": "/bible/ACT/19/40",
+      "status": 200,
+      "bytes": 36376,
+      "sha256": "d480c2e64ee0f3c51b1f39c0f76ca5349b3e5f1b53950c51b328bc00481c6638",
+      "elapsedMs": 258
+    },
+    {
+      "path": "/bible/ACT/19/41",
+      "status": 200,
+      "bytes": 36048,
+      "sha256": "2c7c56fbb99f4da2b51a443e56b4170c4641f9b2639c0ca1faf821af86afe587",
+      "elapsedMs": 254
+    },
+    {
+      "path": "/bible/SIR/11/15-16",
+      "status": 200,
+      "bytes": 29301,
+      "sha256": "2f95403824c23655592b68a136a81e9a77abcb2002505094f0cf56946ad66844",
+      "elapsedMs": 473
+    },
+    {
+      "path": "/bible/SIR/11/15",
+      "status": 200,
+      "bytes": 29816,
+      "sha256": "99cbedd4ac13c8d5bb3fb65afe48d94bf2c0844f77203cc87ac25e7c15cbedb7",
+      "elapsedMs": 400
+    },
+    {
+      "path": "/bible/SIR/11/16",
+      "status": 200,
+      "bytes": 29816,
+      "sha256": "61d6e61749d6df259bbe7cf8a50094ccb0ecda2f059448dceee5b11061ce6eb3",
+      "elapsedMs": 373
+    },
+    {
+      "path": "/quran/1",
+      "status": 200,
+      "bytes": 60603,
+      "sha256": "4792cc19ef93ff7b3010ab53de410f2b28ac51bcec67669c6d88293d823849e5",
+      "elapsedMs": 47
+    },
+    {
+      "path": "/quran/2",
+      "status": 200,
+      "bytes": 191377,
+      "sha256": "fe4cba5000ea3647ebc44bdb347b659fdabfc3ebb8ec51aefc99879ef65b1b36",
+      "elapsedMs": 82
+    },
+    {
+      "path": "/quran/2?cursor=eyJ2IjoxLCJjb250ZXh0IjoiMTQ4YTMwZTI2MjRiNTYyZWZlZjNkZmMwZTFjZmY4ODY3MTc0MmMwZWY2M2E2MTgxZGExZjU4YTk0MjQ4OThjYyIsInBvc2l0aW9uIjpbNTBdfQ",
+      "status": 200,
+      "bytes": 208156,
+      "sha256": "36ae7babcd31e7645c33dd067e24197354c55855322f585fd2029b9302e33ff9",
+      "elapsedMs": 62
+    },
+    {
+      "path": "/quran/2?cursor=eyJ2IjoxLCJjb250ZXh0IjoiMTQ4YTMwZTI2MjRiNTYyZWZlZjNkZmMwZTFjZmY4ODY3MTc0MmMwZWY2M2E2MTgxZGExZjU4YTk0MjQ4OThjYyIsInBvc2l0aW9uIjpbMTAwXX0",
+      "status": 200,
+      "bytes": 213434,
+      "sha256": "7a91629238d4639bca20e29cbbe6a5ed6082d35b65c410e9c56b3c78d3be7b33",
+      "elapsedMs": 71
+    },
+    {
+      "path": "/quran/2?cursor=eyJ2IjoxLCJjb250ZXh0IjoiMTQ4YTMwZTI2MjRiNTYyZWZlZjNkZmMwZTFjZmY4ODY3MTc0MmMwZWY2M2E2MTgxZGExZjU4YTk0MjQ4OThjYyIsInBvc2l0aW9uIjpbMTUwXX0",
+      "status": 200,
+      "bytes": 216458,
+      "sha256": "2157aae62c5c7665a01afc7a3bd35217d8cefa57b79f5b766bba421e328de688",
+      "elapsedMs": 62
+    },
+    {
+      "path": "/quran/2?cursor=eyJ2IjoxLCJjb250ZXh0IjoiMTQ4YTMwZTI2MjRiNTYyZWZlZjNkZmMwZTFjZmY4ODY3MTc0MmMwZWY2M2E2MTgxZGExZjU4YTk0MjQ4OThjYyIsInBvc2l0aW9uIjpbMjAwXX0",
+      "status": 200,
+      "bytes": 232325,
+      "sha256": "211e7c63f6b143f2ffa56c3073a986f2128d903f482f8b77d590e274180e7c53",
+      "elapsedMs": 62
+    },
+    {
+      "path": "/quran/2?cursor=eyJ2IjoxLCJjb250ZXh0IjoiMTQ4YTMwZTI2MjRiNTYyZWZlZjNkZmMwZTFjZmY4ODY3MTc0MmMwZWY2M2E2MTgxZGExZjU4YTk0MjQ4OThjYyIsInBvc2l0aW9uIjpbMjUwXX0",
+      "status": 200,
+      "bytes": 190149,
+      "sha256": "f572333df3825c6409ad1614bfae73c87768aaf24f44b074a6db2359ed0c9a4f",
+      "elapsedMs": 67
+    },
+    {
+      "path": "/quran/9",
+      "status": 200,
+      "bytes": 210828,
+      "sha256": "9a495b205d1292b2cbb7e4ff3f183a7c2355ad203e4af37fa3b1afea4c8ecb26",
+      "elapsedMs": 60
+    },
+    {
+      "path": "/quran/114",
+      "status": 200,
+      "bytes": 58269,
+      "sha256": "03a47d3ff57e51dc91bb1078deabd43a81239850044f68243ba7593b2a3f4865",
+      "elapsedMs": 29
+    },
+    {
+      "path": "/bible/GEN/1",
+      "status": 200,
+      "bytes": 120948,
+      "sha256": "2717c90005e0e3987b9d641cda0054fb0de063fbd61050564c324b27d05f4020",
+      "elapsedMs": 117
+    },
+    {
+      "path": "/bible/PSA/3",
+      "status": 200,
+      "bytes": 51099,
+      "sha256": "99a451eba90d69601016df190fe4eb6690525af8f77c8e3ee4f2a828feaee49c",
+      "elapsedMs": 107
+    },
+    {
+      "path": "/bible/PSA/119",
+      "status": 200,
+      "bytes": 152113,
+      "sha256": "c47969dff7c2acdb7bffb1a8f2ed7e0a223226e395fc33a2429338db7587540e",
+      "elapsedMs": 212
+    },
+    {
+      "path": "/bible/PSA/119?cursor=eyJ2IjoxLCJjb250ZXh0IjoiMThhZjU3OTg2MDNiMWExYzg4N2E4MmQyYTdhMGEwMmNhNWVjZjEyNzNhZDcwY2I5NmEyYmU0ODI4OWNhNWQ3OCIsInBvc2l0aW9uIjpbNTBdfQ",
+      "status": 200,
+      "bytes": 153582,
+      "sha256": "1b60bdf1ac5379d56d6ee223232b6ff50f44bf8ec4c1abb9ee617a30bb9fc620",
+      "elapsedMs": 220
+    },
+    {
+      "path": "/bible/PSA/119?cursor=eyJ2IjoxLCJjb250ZXh0IjoiMThhZjU3OTg2MDNiMWExYzg4N2E4MmQyYTdhMGEwMmNhNWVjZjEyNzNhZDcwY2I5NmEyYmU0ODI4OWNhNWQ3OCIsInBvc2l0aW9uIjpbMTAwXX0",
+      "status": 200,
+      "bytes": 153293,
+      "sha256": "5e50e9c5a7f78868d9a909214b029f233bedb886f09757d901abc62b78ed8413",
+      "elapsedMs": 226
+    },
+    {
+      "path": "/bible/PSA/119?cursor=eyJ2IjoxLCJjb250ZXh0IjoiMThhZjU3OTg2MDNiMWExYzg4N2E4MmQyYTdhMGEwMmNhNWVjZjEyNzNhZDcwY2I5NmEyYmU0ODI4OWNhNWQ3OCIsInBvc2l0aW9uIjpbMTUwXX0",
+      "status": 200,
+      "bytes": 95071,
+      "sha256": "555dcc2d5ec94d7602667a7e34a44bd5fc5a49040d3456c193d250a56c054642",
+      "elapsedMs": 201
+    },
+    {
+      "path": "/bible/ACT/19",
+      "status": 200,
+      "bytes": 148462,
+      "sha256": "24921b7a826c92d158558241d7d7ab9c943ebae107c7d2d04299f15f7a09a6e8",
+      "elapsedMs": 127
+    },
+    {
+      "path": "/bible/TOB/1",
+      "status": 200,
+      "bytes": 68310,
+      "sha256": "9fd2f0be3cb5e819d7250018b606f112e36eb5270b13cd50512fbcc3c3f77f1f",
+      "elapsedMs": 108
+    },
+    {
+      "path": "/bible/SIR/11",
+      "status": 200,
+      "bytes": 88910,
+      "sha256": "17b8913eef502a05f8c854a07b67aa823388587d9eb1d2aab2362169fc782682",
+      "elapsedMs": 116
+    },
+    {
+      "path": "/quran?q=Solomon",
+      "status": 200,
+      "bytes": 102288,
+      "sha256": "75328f4b6555207b5a8a3b55b427e6816de2ed8ee80fa6e940944a1eaaa43bd0",
+      "elapsedMs": 324
+    },
+    {
+      "path": "/quran?q=Solomon&cursor=eyJ2IjoxLCJjb250ZXh0IjoiOWY2ZTRmOWQyNDEwZTM3N2Y0M2M4Nzc0NTdiNjg2Yzc5NGUyMzJmN2NhZjJiNWYzMDlkMTI0NDJkNjQxM2ZlNCIsInBvc2l0aW9uIjpbMzIyMSwicmVmXzUyZjhhNzVhOGQ5NTBkZDYwNWEyYTY5MzRjZDgyMTRlODZkOTM0ODBhYTM3ZTZlZjRjZmQ3NGQ0NDg5ZDY1MzkiXX0",
+      "status": 200,
+      "bytes": 60770,
+      "sha256": "0a5442c4592b3dc85f6ede8409a9ce1b6bbd9964eb309a795a3493df054d8376",
+      "elapsedMs": 202
+    },
+    {
+      "path": "/quran?q=All%C4%81h",
+      "status": 200,
+      "bytes": 99231,
+      "sha256": "6aebccea6c98dd8e595753b9a91b71115ea3a2d217e3265c15f99e429b6b0d6f",
+      "elapsedMs": 188
+    },
+    {
+      "path": "/quran?q=All%C4%81h&cursor=eyJ2IjoxLCJjb250ZXh0IjoiMTIzN2M0YzIxYjgxMjM0YWRlOTU4N2JjYTZlNGJlNWFiOGFhYWNiZWM5NDkzMjkzMGQ3ZGE4ODQ4ZjIzMTJkYiIsInBvc2l0aW9uIjpbNDEsInJlZl82ZGVlZTc2YjMxYmVlMTAyZTBjMGQ4YzZmMDUzNmUxODFmZDY0NGIzOGIzYzkyNGZlYTFmOTI0YTZhMzczMjkzIl19",
+      "status": 200,
+      "bytes": 104900,
+      "sha256": "39ecfad31c62a682bfc0fea273890895c8dffecd99c3b8af6c39071cf4da287d",
+      "elapsedMs": 185
+    },
+    {
+      "path": "/quran?q=All%C4%81h&cursor=eyJ2IjoxLCJjb250ZXh0IjoiMTIzN2M0YzIxYjgxMjM0YWRlOTU4N2JjYTZlNGJlNWFiOGFhYWNiZWM5NDkzMjkzMGQ3ZGE4ODQ4ZjIzMTJkYiIsInBvc2l0aW9uIjpbODcsInJlZl9hYmJhZmY5YmZiM2RlNGRhODQxOTM0YTM4MjdjMWY1OGZmOTFiNDYzOTY1OWRiOTliYzc2ZTdmZWZjM2EwN2FkIl19",
+      "status": 200,
+      "bytes": 109888,
+      "sha256": "56b88917507006bdda3d48e2d2772d834fcc7c0d5a7d7f9f8c2d4e895043b4e2",
+      "elapsedMs": 225
+    },
+    {
+      "path": "/bible/source/unit_2f418435f9a24009538a8fc2d984f4c8493c08d182d49fbcefa0a8893e7326d4",
+      "status": 200,
+      "bytes": 24328,
+      "sha256": "246cd5769d6f1f499411f57cdc709549477aa379e3e46f137ec3619acb771cb5",
+      "elapsedMs": 31
+    },
+    {
+      "path": "/bible/source/unit_b82eda24df70d3a2bb0b42ba6437de1218bb435b3453500ecf2e4561b0d8f626",
+      "status": 200,
+      "bytes": 24648,
+      "sha256": "b8a29deefa114bce7595221eb7b875413b6a3df988070482104022217e135b16",
+      "elapsedMs": 17
+    },
+    {
+      "path": "/bible/source/unit_d61e2c264c19dbf1d97f3d5562336f4361d0bd0b6afcc94de931cf3387cffeb6",
+      "status": 200,
+      "bytes": 24497,
+      "sha256": "07e8a339a16266bfd1d867bb0f02eaa34921aad8a29905988922387b780d004a",
+      "elapsedMs": 17
+    },
+    {
+      "path": "/bible/source/unit_ef1ca61c3000f1cfc07a702749e1046c3b71c2356a66278fe9a9568a54b97027",
+      "status": 200,
+      "bytes": 24529,
+      "sha256": "60d339fd50e93064c0457fd912d155a872a45dc83bf28037a75585e45aa42657",
+      "elapsedMs": 16
+    },
+    {
+      "path": "/bible/source/unit_bbc6294e611f929e2e7a122f2aee7604fe989c5ce276898f71fa6c478c1a100e",
+      "status": 200,
+      "bytes": 24643,
+      "sha256": "b1d3e9ac549c1c301319a880a97c101026229872e967a13cd386740494862c5c",
+      "elapsedMs": 16
+    },
+    {
+      "path": "/quran/source/unit_98a8c93c45b7e5fd43d4266b9800f779648049381a973f357b7fa660638f0331",
+      "status": 200,
+      "bytes": 26812,
+      "sha256": "d1bb9ad8ef3a05051545a7b4ecb90c6f280ad774675fce944b7329c3193b4330",
+      "elapsedMs": 16
+    },
+    {
+      "path": "/quran/source/unit_fe2868e10eb26686fb8d3db64a19dab7159b6d1bb776dd0eaa8ebdf4d3e36f00",
+      "status": 200,
+      "bytes": 26776,
+      "sha256": "5409ce802f42b843731a4865373fc1637bcdb1093982bfbad86a148e8f2200ac",
+      "elapsedMs": 16
+    },
+    {
+      "path": "/quran/source/unit_5b6c2a5158cb6f505639c8cdb1e16fe9ecadba312654a4a5a1fd131a2772b810",
+      "status": 200,
+      "bytes": 27159,
+      "sha256": "48f2144a230d57d4775fc8c707d589b7cfda0a5bb5a2e492130677cafb8ff9af",
+      "elapsedMs": 14
+    },
+    {
+      "path": "/gita/1/1",
+      "status": 200,
+      "bytes": 198795,
+      "sha256": "7c786bb96683de3388537f4bc24569a782e7186292d6403d0cfb070ab6ec08ec",
+      "elapsedMs": 95
+    },
+    {
+      "path": "/gita/1",
+      "status": 200,
+      "bytes": 124873,
+      "sha256": "0c488581409ff0df0927fb88422d9dbdd77249522e3bbcc1fdd13cae990f5da4",
+      "elapsedMs": 15
+    },
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 28892,
+      "sha256": "da006c1ebe778081348ca79e87263c5a9db2a7bb45117670ffd9cdce85f7d6ce",
+      "elapsedMs": 8
+    },
+    {
+      "path": "/texts",
+      "status": 200,
+      "bytes": 26122,
+      "sha256": "b591da11943e098d415d76452ff3c1e23b1153d3900fcda027339b017184f551",
+      "elapsedMs": 7
+    },
+    {
+      "path": "/sources",
+      "status": 200,
+      "bytes": 72804,
+      "sha256": "eb43df0b0560998fd09bc7681b1e9a7fd4e7595fcda13286db37521f011cb36b",
+      "elapsedMs": 11
+    },
+    {
+      "path": "/data",
+      "status": 200,
+      "bytes": 40986,
+      "sha256": "0ad940ed0e67b48c496bd1f5b3e6ddcb0c3a4a75ac2f5fe2a55fec5bb462a3bc",
+      "elapsedMs": 9
+    },
+    {
+      "path": "/hebrew-bible",
+      "status": 404,
+      "bytes": 9231,
+      "sha256": "e33524c06b02dbf252497db03219629b847d6c52b6f77e7616644d7cbd9df04a",
+      "elapsedMs": 32
+    },
+    {
+      "path": "/hebrew-bible/1/1",
+      "status": 404,
+      "bytes": 9280,
+      "sha256": "65d89d508d759054bb7c882d68e293c85a0862f274ba31f352e79aaf61f0a216",
+      "elapsedMs": 7
+    },
+    {
+      "path": "/hebrew-bible/edition",
+      "status": 404,
+      "bytes": 9294,
+      "sha256": "2cfb0155aef30cb7f26bb3a42c08d94a78111db844f6c7635ac85b0b67ae2ebe",
+      "elapsedMs": 7
+    },
+    {
+      "path": "/hebrew-bible/Ruth/1",
+      "status": 404,
+      "bytes": 9292,
+      "sha256": "2584f8c9313fc8a54fb839cf4edaf716f9d8096738026ce9c9dd92277be80ea3",
+      "elapsedMs": 7
+    },
+    {
+      "path": "/hebrew-bible/Ruth/1/1",
+      "status": 404,
+      "bytes": 9302,
+      "sha256": "e90ca6b71718f601d78053821f0d07d9ded0f9a10ad35e0ad27e39f154b1a0f3",
+      "elapsedMs": 6
+    },
+    {
+      "path": "/hebrew-bible/source/removed-source-unit",
+      "status": 404,
+      "bytes": 9372,
+      "sha256": "6ba2ce0afa7ffee883fc3d3e5e8877591eecf7f255e004e3b2d2bfc537cc2ac2",
+      "elapsedMs": 12
+    },
+    {
+      "path": "/ashtavakragita",
+      "status": 404,
+      "bytes": 9239,
+      "sha256": "fad0e455459fc85bc1bc195b861a0d491a7389669ff93016dd965c33f3263455",
+      "elapsedMs": 7
+    },
+    {
+      "path": "/ashtavakragita/1/1",
+      "status": 404,
+      "bytes": 9288,
+      "sha256": "bd10eae66b6dc2023d40099a5e12a122c4df86ec829434568544545447d779dd",
+      "elapsedMs": 7
+    },
+    {
+      "path": "/ashtavakragita/edition",
+      "status": 404,
+      "bytes": 9302,
+      "sha256": "93fbd6632a475bb9ce13d091b3e7f33f295de4c5cd929cce4537a10a53f9e346",
+      "elapsedMs": 7
+    },
+    {
+      "path": "/ashtavakragita/source/removed-source-unit",
+      "status": 404,
+      "bytes": 9380,
+      "sha256": "705abfbb7800f8baf79582db9fdd4ed1185041138450ea3397eef43c849eb5f1",
+      "elapsedMs": 7
+    },
+    {
+      "path": "/iliad",
+      "status": 404,
+      "bytes": 9203,
+      "sha256": "b3f9911899f2d7b28ff59bad94237ecf0dbf818cf041c7dde87ebf22e827ec01",
+      "elapsedMs": 6
+    },
+    {
+      "path": "/iliad/1/1",
+      "status": 404,
+      "bytes": 9252,
+      "sha256": "5c0eb8d2d6fcac773099f0a12f6b14c70fefcc887c28200e2b59321ad362a5b4",
+      "elapsedMs": 6
+    },
+    {
+      "path": "/iliad/edition",
+      "status": 404,
+      "bytes": 9266,
+      "sha256": "e7993ebbbe51875ffec394836dd48f4272d17eac9f4afbcbce4123162ae292ef",
+      "elapsedMs": 6
+    },
+    {
+      "path": "/iliad/source/removed-source-unit",
+      "status": 404,
+      "bytes": 9344,
+      "sha256": "c36d42da1f3b224ae651dbcf3f347b90952769fe5245cc0814ca1eaaeb13b5ae",
+      "elapsedMs": 6
+    },
+    {
+      "path": "/aeneid",
+      "status": 404,
+      "bytes": 9207,
+      "sha256": "f31ae418252f11163751880267e2ea89fb5fd76dbb2cf150947999e55199da35",
+      "elapsedMs": 5
+    },
+    {
+      "path": "/aeneid/1/1",
+      "status": 404,
+      "bytes": 9256,
+      "sha256": "e99b5bc792a1b8ff4c3d35a7298afc060927fe92c5dddf1dcb1c8012a402a9c3",
+      "elapsedMs": 6
+    },
+    {
+      "path": "/aeneid/edition",
+      "status": 404,
+      "bytes": 9270,
+      "sha256": "0381ab01e1334ccf7d60e44f20176f331d5d09ada004cd39d20e774b47667a96",
+      "elapsedMs": 6
+    },
+    {
+      "path": "/aeneid/source/removed-source-unit",
+      "status": 404,
+      "bytes": 9348,
+      "sha256": "9e806ae6081b0ef01d64201ce8b4aed0249eb866a7462b7ab6c2d241926078df",
+      "elapsedMs": 7
+    }
+  ]
+}

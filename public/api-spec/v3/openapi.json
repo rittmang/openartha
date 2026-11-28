@@ -1,0 +1,4464 @@
+{
+  "openapi": "3.1.2",
+  "jsonSchemaDialect": "https://json-schema.org/draft/2020-12/schema",
+  "info": {
+    "title": "OpenArtha reading API",
+    "version": "3.0.0-preview.1",
+    "description": "Generic reading core over immutable corpus releases. Preview. Public editions and exact coverage are declared by the release manifest; private research editions are excluded. Historical Gita release remains addressable. Unknown or repeated query parameters are rejected. UTF-16 offsets; no Unicode normalization. No write API."
+  },
+  "servers": [
+    {
+      "url": "/"
+    }
+  ],
+  "paths": {
+    "/api/v3": {
+      "get": {
+        "operationId": "get_discovery_0",
+        "summary": "Discover the reading API",
+        "parameters": [
+          {
+            "name": "release",
+            "in": "query",
+            "description": "Immutable release ID; omission resolves to the current release once per request.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "description": "Overrides Accept. Errors always use application/problem+json.",
+            "schema": {
+              "enum": [
+                "json",
+                "markdown"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful reading envelope. Empty lists and empty text are valid. See resolution state.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Content-Location": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Corpus-Release": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-API-Version": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/discovery"
+                }
+              },
+              "text/markdown": {
+                "schema": {
+                  "type": "string",
+                  "description": "Same JSON envelope, pretty-printed in a fenced json block."
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "Matching If-None-Match; no body.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Content-Location": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Corpus-Release": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-API-Version": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "RFC 9457 error. 400 invalid input; 404 unknown selection; 405 unsupported method; 406 media; 413 oversized complete response; 414 URI; 422 section exceeding 10,000 references; 503 database or integrity failure. Errors are no-store.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/Problem"
+                }
+              }
+            }
+          }
+        }
+      },
+      "head": {
+        "summary": "Headers for: Discover the reading API",
+        "parameters": [
+          {
+            "name": "release",
+            "in": "query",
+            "description": "Immutable release ID; omission resolves to the current release once per request.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "description": "Overrides Accept. Errors always use application/problem+json.",
+            "schema": {
+              "enum": [
+                "json",
+                "markdown"
+              ]
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Same status and headers as GET; no body."
+          },
+          "default": {
+            "description": "Same error status as GET; no body."
+          }
+        }
+      },
+      "options": {
+        "summary": "CORS preflight",
+        "parameters": [],
+        "responses": {
+          "204": {
+            "description": "GET, HEAD, OPTIONS permitted; Access-Control-Allow-Origin: *."
+          }
+        }
+      }
+    },
+    "/api/v3/releases/{releaseId}": {
+      "get": {
+        "operationId": "get_release_1",
+        "summary": "Inspect the immutable release",
+        "parameters": [
+          {
+            "name": "release",
+            "in": "query",
+            "description": "Immutable release ID; omission resolves to the current release once per request.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "description": "Overrides Accept. Errors always use application/problem+json.",
+            "schema": {
+              "enum": [
+                "json",
+                "markdown"
+              ]
+            }
+          },
+          {
+            "name": "releaseId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful reading envelope. Empty lists and empty text are valid. See resolution state.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Content-Location": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Corpus-Release": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-API-Version": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/release"
+                }
+              },
+              "text/markdown": {
+                "schema": {
+                  "type": "string",
+                  "description": "Same JSON envelope, pretty-printed in a fenced json block."
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "Matching If-None-Match; no body.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Content-Location": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Corpus-Release": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-API-Version": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "RFC 9457 error. 400 invalid input; 404 unknown selection; 405 unsupported method; 406 media; 413 oversized complete response; 414 URI; 422 section exceeding 10,000 references; 503 database or integrity failure. Errors are no-store.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/Problem"
+                }
+              }
+            }
+          }
+        }
+      },
+      "head": {
+        "summary": "Headers for: Inspect the immutable release",
+        "parameters": [
+          {
+            "name": "release",
+            "in": "query",
+            "description": "Immutable release ID; omission resolves to the current release once per request.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "description": "Overrides Accept. Errors always use application/problem+json.",
+            "schema": {
+              "enum": [
+                "json",
+                "markdown"
+              ]
+            }
+          },
+          {
+            "name": "releaseId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Same status and headers as GET; no body."
+          },
+          "default": {
+            "description": "Same error status as GET; no body."
+          }
+        }
+      },
+      "options": {
+        "summary": "CORS preflight",
+        "parameters": [
+          {
+            "name": "releaseId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "GET, HEAD, OPTIONS permitted; Access-Control-Allow-Origin: *."
+          }
+        }
+      }
+    },
+    "/api/v3/works": {
+      "get": {
+        "operationId": "get_works_2",
+        "summary": "List works in release order",
+        "parameters": [
+          {
+            "name": "release",
+            "in": "query",
+            "description": "Immutable release ID; omission resolves to the current release once per request.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "description": "Overrides Accept. Errors always use application/problem+json.",
+            "schema": {
+              "enum": [
+                "json",
+                "markdown"
+              ]
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "description": "Page size, bound into the cursor.",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100,
+              "default": 20
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "description": "Opaque continuation returned by links.next. Other selections and page size must remain identical.",
+            "schema": {
+              "type": "string",
+              "maxLength": 2048
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful reading envelope. Empty lists and empty text are valid. See resolution state.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Content-Location": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Corpus-Release": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-API-Version": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/works"
+                }
+              },
+              "text/markdown": {
+                "schema": {
+                  "type": "string",
+                  "description": "Same JSON envelope, pretty-printed in a fenced json block."
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "Matching If-None-Match; no body.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Content-Location": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Corpus-Release": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-API-Version": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "RFC 9457 error. 400 invalid input; 404 unknown selection; 405 unsupported method; 406 media; 413 oversized complete response; 414 URI; 422 section exceeding 10,000 references; 503 database or integrity failure. Errors are no-store.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/Problem"
+                }
+              }
+            }
+          }
+        }
+      },
+      "head": {
+        "summary": "Headers for: List works in release order",
+        "parameters": [
+          {
+            "name": "release",
+            "in": "query",
+            "description": "Immutable release ID; omission resolves to the current release once per request.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "description": "Overrides Accept. Errors always use application/problem+json.",
+            "schema": {
+              "enum": [
+                "json",
+                "markdown"
+              ]
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "description": "Page size, bound into the cursor.",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100,
+              "default": 20
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "description": "Opaque continuation returned by links.next. Other selections and page size must remain identical.",
+            "schema": {
+              "type": "string",
+              "maxLength": 2048
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Same status and headers as GET; no body."
+          },
+          "default": {
+            "description": "Same error status as GET; no body."
+          }
+        }
+      },
+      "options": {
+        "summary": "CORS preflight",
+        "parameters": [],
+        "responses": {
+          "204": {
+            "description": "GET, HEAD, OPTIONS permitted; Access-Control-Allow-Origin: *."
+          }
+        }
+      }
+    },
+    "/api/v3/works/{work}": {
+      "get": {
+        "operationId": "get_work_3",
+        "summary": "Inspect work and reference defaults",
+        "parameters": [
+          {
+            "name": "release",
+            "in": "query",
+            "description": "Immutable release ID; omission resolves to the current release once per request.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "description": "Overrides Accept. Errors always use application/problem+json.",
+            "schema": {
+              "enum": [
+                "json",
+                "markdown"
+              ]
+            }
+          },
+          {
+            "name": "work",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful reading envelope. Empty lists and empty text are valid. See resolution state.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Content-Location": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Corpus-Release": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-API-Version": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/work"
+                }
+              },
+              "text/markdown": {
+                "schema": {
+                  "type": "string",
+                  "description": "Same JSON envelope, pretty-printed in a fenced json block."
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "Matching If-None-Match; no body.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Content-Location": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Corpus-Release": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-API-Version": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "RFC 9457 error. 400 invalid input; 404 unknown selection; 405 unsupported method; 406 media; 413 oversized complete response; 414 URI; 422 section exceeding 10,000 references; 503 database or integrity failure. Errors are no-store.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/Problem"
+                }
+              }
+            }
+          }
+        }
+      },
+      "head": {
+        "summary": "Headers for: Inspect work and reference defaults",
+        "parameters": [
+          {
+            "name": "release",
+            "in": "query",
+            "description": "Immutable release ID; omission resolves to the current release once per request.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "description": "Overrides Accept. Errors always use application/problem+json.",
+            "schema": {
+              "enum": [
+                "json",
+                "markdown"
+              ]
+            }
+          },
+          {
+            "name": "work",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Same status and headers as GET; no body."
+          },
+          "default": {
+            "description": "Same error status as GET; no body."
+          }
+        }
+      },
+      "options": {
+        "summary": "CORS preflight",
+        "parameters": [
+          {
+            "name": "work",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "GET, HEAD, OPTIONS permitted; Access-Control-Allow-Origin: *."
+          }
+        }
+      }
+    },
+    "/api/v3/works/{work}/versions": {
+      "get": {
+        "operationId": "get_versions_4",
+        "summary": "List current reading versions in manifest order",
+        "parameters": [
+          {
+            "name": "release",
+            "in": "query",
+            "description": "Immutable release ID; omission resolves to the current release once per request.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "description": "Overrides Accept. Errors always use application/problem+json.",
+            "schema": {
+              "enum": [
+                "json",
+                "markdown"
+              ]
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "description": "Page size, bound into the cursor.",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100,
+              "default": 20
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "description": "Opaque continuation returned by links.next. Other selections and page size must remain identical.",
+            "schema": {
+              "type": "string",
+              "maxLength": 2048
+            }
+          },
+          {
+            "name": "work",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful reading envelope. Empty lists and empty text are valid. See resolution state.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Content-Location": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Corpus-Release": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-API-Version": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/versions"
+                }
+              },
+              "text/markdown": {
+                "schema": {
+                  "type": "string",
+                  "description": "Same JSON envelope, pretty-printed in a fenced json block."
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "Matching If-None-Match; no body.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Content-Location": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Corpus-Release": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-API-Version": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "RFC 9457 error. 400 invalid input; 404 unknown selection; 405 unsupported method; 406 media; 413 oversized complete response; 414 URI; 422 section exceeding 10,000 references; 503 database or integrity failure. Errors are no-store.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/Problem"
+                }
+              }
+            }
+          }
+        }
+      },
+      "head": {
+        "summary": "Headers for: List current reading versions in manifest order",
+        "parameters": [
+          {
+            "name": "release",
+            "in": "query",
+            "description": "Immutable release ID; omission resolves to the current release once per request.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "description": "Overrides Accept. Errors always use application/problem+json.",
+            "schema": {
+              "enum": [
+                "json",
+                "markdown"
+              ]
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "description": "Page size, bound into the cursor.",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100,
+              "default": 20
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "description": "Opaque continuation returned by links.next. Other selections and page size must remain identical.",
+            "schema": {
+              "type": "string",
+              "maxLength": 2048
+            }
+          },
+          {
+            "name": "work",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Same status and headers as GET; no body."
+          },
+          "default": {
+            "description": "Same error status as GET; no body."
+          }
+        }
+      },
+      "options": {
+        "summary": "CORS preflight",
+        "parameters": [
+          {
+            "name": "work",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "GET, HEAD, OPTIONS permitted; Access-Control-Allow-Origin: *."
+          }
+        }
+      }
+    },
+    "/api/v3/works/{work}/versions/{version}/revisions": {
+      "get": {
+        "operationId": "get_revisions_5",
+        "summary": "List published revisions in manifest order",
+        "parameters": [
+          {
+            "name": "release",
+            "in": "query",
+            "description": "Immutable release ID; omission resolves to the current release once per request.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "description": "Overrides Accept. Errors always use application/problem+json.",
+            "schema": {
+              "enum": [
+                "json",
+                "markdown"
+              ]
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "description": "Page size, bound into the cursor.",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100,
+              "default": 20
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "description": "Opaque continuation returned by links.next. Other selections and page size must remain identical.",
+            "schema": {
+              "type": "string",
+              "maxLength": 2048
+            }
+          },
+          {
+            "name": "work",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          },
+          {
+            "name": "version",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful reading envelope. Empty lists and empty text are valid. See resolution state.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Content-Location": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Corpus-Release": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-API-Version": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/revisions"
+                }
+              },
+              "text/markdown": {
+                "schema": {
+                  "type": "string",
+                  "description": "Same JSON envelope, pretty-printed in a fenced json block."
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "Matching If-None-Match; no body.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Content-Location": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Corpus-Release": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-API-Version": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "RFC 9457 error. 400 invalid input; 404 unknown selection; 405 unsupported method; 406 media; 413 oversized complete response; 414 URI; 422 section exceeding 10,000 references; 503 database or integrity failure. Errors are no-store.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/Problem"
+                }
+              }
+            }
+          }
+        }
+      },
+      "head": {
+        "summary": "Headers for: List published revisions in manifest order",
+        "parameters": [
+          {
+            "name": "release",
+            "in": "query",
+            "description": "Immutable release ID; omission resolves to the current release once per request.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "description": "Overrides Accept. Errors always use application/problem+json.",
+            "schema": {
+              "enum": [
+                "json",
+                "markdown"
+              ]
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "description": "Page size, bound into the cursor.",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100,
+              "default": 20
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "description": "Opaque continuation returned by links.next. Other selections and page size must remain identical.",
+            "schema": {
+              "type": "string",
+              "maxLength": 2048
+            }
+          },
+          {
+            "name": "work",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          },
+          {
+            "name": "version",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Same status and headers as GET; no body."
+          },
+          "default": {
+            "description": "Same error status as GET; no body."
+          }
+        }
+      },
+      "options": {
+        "summary": "CORS preflight",
+        "parameters": [
+          {
+            "name": "work",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          },
+          {
+            "name": "version",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "GET, HEAD, OPTIONS permitted; Access-Control-Allow-Origin: *."
+          }
+        }
+      }
+    },
+    "/api/v3/works/{work}/versions/{version}/revisions/{revisionId}": {
+      "get": {
+        "operationId": "get_revision_6",
+        "summary": "Inspect source, rights and original review metadata",
+        "parameters": [
+          {
+            "name": "release",
+            "in": "query",
+            "description": "Immutable release ID; omission resolves to the current release once per request.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "description": "Overrides Accept. Errors always use application/problem+json.",
+            "schema": {
+              "enum": [
+                "json",
+                "markdown"
+              ]
+            }
+          },
+          {
+            "name": "work",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          },
+          {
+            "name": "version",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          },
+          {
+            "name": "revisionId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful reading envelope. Empty lists and empty text are valid. See resolution state.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Content-Location": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Corpus-Release": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-API-Version": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/revision"
+                }
+              },
+              "text/markdown": {
+                "schema": {
+                  "type": "string",
+                  "description": "Same JSON envelope, pretty-printed in a fenced json block."
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "Matching If-None-Match; no body.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Content-Location": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Corpus-Release": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-API-Version": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "RFC 9457 error. 400 invalid input; 404 unknown selection; 405 unsupported method; 406 media; 413 oversized complete response; 414 URI; 422 section exceeding 10,000 references; 503 database or integrity failure. Errors are no-store.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/Problem"
+                }
+              }
+            }
+          }
+        }
+      },
+      "head": {
+        "summary": "Headers for: Inspect source, rights and original review metadata",
+        "parameters": [
+          {
+            "name": "release",
+            "in": "query",
+            "description": "Immutable release ID; omission resolves to the current release once per request.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "description": "Overrides Accept. Errors always use application/problem+json.",
+            "schema": {
+              "enum": [
+                "json",
+                "markdown"
+              ]
+            }
+          },
+          {
+            "name": "work",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          },
+          {
+            "name": "version",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          },
+          {
+            "name": "revisionId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Same status and headers as GET; no body."
+          },
+          "default": {
+            "description": "Same error status as GET; no body."
+          }
+        }
+      },
+      "options": {
+        "summary": "CORS preflight",
+        "parameters": [
+          {
+            "name": "work",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          },
+          {
+            "name": "version",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          },
+          {
+            "name": "revisionId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "GET, HEAD, OPTIONS permitted; Access-Control-Allow-Origin: *."
+          }
+        }
+      }
+    },
+    "/api/v3/works/{work}/reference-systems": {
+      "get": {
+        "operationId": "get_systems_7",
+        "summary": "List declared reference systems",
+        "parameters": [
+          {
+            "name": "release",
+            "in": "query",
+            "description": "Immutable release ID; omission resolves to the current release once per request.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "description": "Overrides Accept. Errors always use application/problem+json.",
+            "schema": {
+              "enum": [
+                "json",
+                "markdown"
+              ]
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "description": "Page size, bound into the cursor.",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100,
+              "default": 20
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "description": "Opaque continuation returned by links.next. Other selections and page size must remain identical.",
+            "schema": {
+              "type": "string",
+              "maxLength": 2048
+            }
+          },
+          {
+            "name": "work",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful reading envelope. Empty lists and empty text are valid. See resolution state.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Content-Location": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Corpus-Release": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-API-Version": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/systems"
+                }
+              },
+              "text/markdown": {
+                "schema": {
+                  "type": "string",
+                  "description": "Same JSON envelope, pretty-printed in a fenced json block."
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "Matching If-None-Match; no body.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Content-Location": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Corpus-Release": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-API-Version": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "RFC 9457 error. 400 invalid input; 404 unknown selection; 405 unsupported method; 406 media; 413 oversized complete response; 414 URI; 422 section exceeding 10,000 references; 503 database or integrity failure. Errors are no-store.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/Problem"
+                }
+              }
+            }
+          }
+        }
+      },
+      "head": {
+        "summary": "Headers for: List declared reference systems",
+        "parameters": [
+          {
+            "name": "release",
+            "in": "query",
+            "description": "Immutable release ID; omission resolves to the current release once per request.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "description": "Overrides Accept. Errors always use application/problem+json.",
+            "schema": {
+              "enum": [
+                "json",
+                "markdown"
+              ]
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "description": "Page size, bound into the cursor.",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100,
+              "default": 20
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "description": "Opaque continuation returned by links.next. Other selections and page size must remain identical.",
+            "schema": {
+              "type": "string",
+              "maxLength": 2048
+            }
+          },
+          {
+            "name": "work",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Same status and headers as GET; no body."
+          },
+          "default": {
+            "description": "Same error status as GET; no body."
+          }
+        }
+      },
+      "options": {
+        "summary": "CORS preflight",
+        "parameters": [
+          {
+            "name": "work",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "GET, HEAD, OPTIONS permitted; Access-Control-Allow-Origin: *."
+          }
+        }
+      }
+    },
+    "/api/v3/works/{work}/references": {
+      "get": {
+        "operationId": "get_references_8",
+        "summary": "Resolve or list references in declared source order",
+        "parameters": [
+          {
+            "name": "release",
+            "in": "query",
+            "description": "Immutable release ID; omission resolves to the current release once per request.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "description": "Overrides Accept. Errors always use application/problem+json.",
+            "schema": {
+              "enum": [
+                "json",
+                "markdown"
+              ]
+            }
+          },
+          {
+            "name": "system",
+            "in": "query",
+            "description": "Declared reference system ID; default is work.defaultSystem.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "path",
+            "in": "query",
+            "description": "JSON array of 1–16 nonempty string components, each at most 128 UTF-16 code units. Exact, case-sensitive, no normalization.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "minItems": 1,
+                  "maxItems": 16,
+                  "items": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 128
+                  }
+                }
+              }
+            }
+          },
+          {
+            "name": "scope",
+            "in": "query",
+            "description": "section selects mapped descendants at a declared sectionDepth, not a claim of complete edition text.",
+            "schema": {
+              "enum": [
+                "exact",
+                "section"
+              ],
+              "default": "exact"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "description": "Page size, bound into the cursor.",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100,
+              "default": 20
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "description": "Opaque continuation returned by links.next. Other selections and page size must remain identical.",
+            "schema": {
+              "type": "string",
+              "maxLength": 2048
+            }
+          },
+          {
+            "name": "work",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful reading envelope. Empty lists and empty text are valid. See resolution state.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Content-Location": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Corpus-Release": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-API-Version": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/references"
+                }
+              },
+              "text/markdown": {
+                "schema": {
+                  "type": "string",
+                  "description": "Same JSON envelope, pretty-printed in a fenced json block."
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "Matching If-None-Match; no body.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Content-Location": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Corpus-Release": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-API-Version": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "RFC 9457 error. 400 invalid input; 404 unknown selection; 405 unsupported method; 406 media; 413 oversized complete response; 414 URI; 422 section exceeding 10,000 references; 503 database or integrity failure. Errors are no-store.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/Problem"
+                }
+              }
+            }
+          }
+        }
+      },
+      "head": {
+        "summary": "Headers for: Resolve or list references in declared source order",
+        "parameters": [
+          {
+            "name": "release",
+            "in": "query",
+            "description": "Immutable release ID; omission resolves to the current release once per request.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "description": "Overrides Accept. Errors always use application/problem+json.",
+            "schema": {
+              "enum": [
+                "json",
+                "markdown"
+              ]
+            }
+          },
+          {
+            "name": "system",
+            "in": "query",
+            "description": "Declared reference system ID; default is work.defaultSystem.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "path",
+            "in": "query",
+            "description": "JSON array of 1–16 nonempty string components, each at most 128 UTF-16 code units. Exact, case-sensitive, no normalization.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "minItems": 1,
+                  "maxItems": 16,
+                  "items": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 128
+                  }
+                }
+              }
+            }
+          },
+          {
+            "name": "scope",
+            "in": "query",
+            "description": "section selects mapped descendants at a declared sectionDepth, not a claim of complete edition text.",
+            "schema": {
+              "enum": [
+                "exact",
+                "section"
+              ],
+              "default": "exact"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "description": "Page size, bound into the cursor.",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100,
+              "default": 20
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "description": "Opaque continuation returned by links.next. Other selections and page size must remain identical.",
+            "schema": {
+              "type": "string",
+              "maxLength": 2048
+            }
+          },
+          {
+            "name": "work",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Same status and headers as GET; no body."
+          },
+          "default": {
+            "description": "Same error status as GET; no body."
+          }
+        }
+      },
+      "options": {
+        "summary": "CORS preflight",
+        "parameters": [
+          {
+            "name": "work",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "GET, HEAD, OPTIONS permitted; Access-Control-Allow-Origin: *."
+          }
+        }
+      }
+    },
+    "/api/v3/works/{work}/references/{referenceId}": {
+      "get": {
+        "operationId": "get_reference_9",
+        "summary": "Inspect abstract reference and neighboring citations",
+        "parameters": [
+          {
+            "name": "release",
+            "in": "query",
+            "description": "Immutable release ID; omission resolves to the current release once per request.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "description": "Overrides Accept. Errors always use application/problem+json.",
+            "schema": {
+              "enum": [
+                "json",
+                "markdown"
+              ]
+            }
+          },
+          {
+            "name": "system",
+            "in": "query",
+            "description": "Declared reference system ID; default is work.defaultSystem.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "work",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          },
+          {
+            "name": "referenceId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful reading envelope. Empty lists and empty text are valid. See resolution state.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Content-Location": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Corpus-Release": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-API-Version": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/reference"
+                }
+              },
+              "text/markdown": {
+                "schema": {
+                  "type": "string",
+                  "description": "Same JSON envelope, pretty-printed in a fenced json block."
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "Matching If-None-Match; no body.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Content-Location": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Corpus-Release": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-API-Version": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "RFC 9457 error. 400 invalid input; 404 unknown selection; 405 unsupported method; 406 media; 413 oversized complete response; 414 URI; 422 section exceeding 10,000 references; 503 database or integrity failure. Errors are no-store.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/Problem"
+                }
+              }
+            }
+          }
+        }
+      },
+      "head": {
+        "summary": "Headers for: Inspect abstract reference and neighboring citations",
+        "parameters": [
+          {
+            "name": "release",
+            "in": "query",
+            "description": "Immutable release ID; omission resolves to the current release once per request.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "description": "Overrides Accept. Errors always use application/problem+json.",
+            "schema": {
+              "enum": [
+                "json",
+                "markdown"
+              ]
+            }
+          },
+          {
+            "name": "system",
+            "in": "query",
+            "description": "Declared reference system ID; default is work.defaultSystem.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "work",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          },
+          {
+            "name": "referenceId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Same status and headers as GET; no body."
+          },
+          "default": {
+            "description": "Same error status as GET; no body."
+          }
+        }
+      },
+      "options": {
+        "summary": "CORS preflight",
+        "parameters": [
+          {
+            "name": "work",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          },
+          {
+            "name": "referenceId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "GET, HEAD, OPTIONS permitted; Access-Control-Allow-Origin: *."
+          }
+        }
+      }
+    },
+    "/api/v3/works/{work}/versions/{version}/passages": {
+      "get": {
+        "operationId": "get_passages_10",
+        "summary": "Read citation mappings with whole-resolution state",
+        "parameters": [
+          {
+            "name": "release",
+            "in": "query",
+            "description": "Immutable release ID; omission resolves to the current release once per request.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "description": "Overrides Accept. Errors always use application/problem+json.",
+            "schema": {
+              "enum": [
+                "json",
+                "markdown"
+              ]
+            }
+          },
+          {
+            "name": "revision",
+            "in": "query",
+            "description": "Published immutable revision ID belonging to the selected version; default is its current revision in the release.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "system",
+            "in": "query",
+            "description": "Declared reference system ID; default is work.defaultSystem.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "path",
+            "in": "query",
+            "description": "JSON array of 1–16 nonempty string components, each at most 128 UTF-16 code units. Exact, case-sensitive, no normalization.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "minItems": 1,
+                  "maxItems": 16,
+                  "items": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 128
+                  }
+                }
+              }
+            },
+            "required": true
+          },
+          {
+            "name": "scope",
+            "in": "query",
+            "description": "section selects mapped descendants at a declared sectionDepth, not a claim of complete edition text.",
+            "schema": {
+              "enum": [
+                "exact",
+                "section"
+              ],
+              "default": "exact"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "description": "Page size, bound into the cursor.",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100,
+              "default": 20
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "description": "Opaque continuation returned by links.next. Other selections and page size must remain identical.",
+            "schema": {
+              "type": "string",
+              "maxLength": 2048
+            }
+          },
+          {
+            "name": "work",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          },
+          {
+            "name": "version",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful reading envelope. Empty lists and empty text are valid. See resolution state.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Content-Location": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Corpus-Release": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-API-Version": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/passages"
+                }
+              },
+              "text/markdown": {
+                "schema": {
+                  "type": "string",
+                  "description": "Same JSON envelope, pretty-printed in a fenced json block."
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "Matching If-None-Match; no body.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Content-Location": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Corpus-Release": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-API-Version": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "RFC 9457 error. 400 invalid input; 404 unknown selection; 405 unsupported method; 406 media; 413 oversized complete response; 414 URI; 422 section exceeding 10,000 references; 503 database or integrity failure. Errors are no-store.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/Problem"
+                }
+              }
+            }
+          }
+        }
+      },
+      "head": {
+        "summary": "Headers for: Read citation mappings with whole-resolution state",
+        "parameters": [
+          {
+            "name": "release",
+            "in": "query",
+            "description": "Immutable release ID; omission resolves to the current release once per request.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "description": "Overrides Accept. Errors always use application/problem+json.",
+            "schema": {
+              "enum": [
+                "json",
+                "markdown"
+              ]
+            }
+          },
+          {
+            "name": "revision",
+            "in": "query",
+            "description": "Published immutable revision ID belonging to the selected version; default is its current revision in the release.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "system",
+            "in": "query",
+            "description": "Declared reference system ID; default is work.defaultSystem.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "path",
+            "in": "query",
+            "description": "JSON array of 1–16 nonempty string components, each at most 128 UTF-16 code units. Exact, case-sensitive, no normalization.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "minItems": 1,
+                  "maxItems": 16,
+                  "items": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 128
+                  }
+                }
+              }
+            },
+            "required": true
+          },
+          {
+            "name": "scope",
+            "in": "query",
+            "description": "section selects mapped descendants at a declared sectionDepth, not a claim of complete edition text.",
+            "schema": {
+              "enum": [
+                "exact",
+                "section"
+              ],
+              "default": "exact"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "description": "Page size, bound into the cursor.",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100,
+              "default": 20
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "description": "Opaque continuation returned by links.next. Other selections and page size must remain identical.",
+            "schema": {
+              "type": "string",
+              "maxLength": 2048
+            }
+          },
+          {
+            "name": "work",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          },
+          {
+            "name": "version",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Same status and headers as GET; no body."
+          },
+          "default": {
+            "description": "Same error status as GET; no body."
+          }
+        }
+      },
+      "options": {
+        "summary": "CORS preflight",
+        "parameters": [
+          {
+            "name": "work",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          },
+          {
+            "name": "version",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "GET, HEAD, OPTIONS permitted; Access-Control-Allow-Origin: *."
+          }
+        }
+      }
+    },
+    "/api/v3/works/{work}/versions/{version}/units": {
+      "get": {
+        "operationId": "get_units_11",
+        "summary": "Read all units in source ordinal order, including unnumbered text",
+        "parameters": [
+          {
+            "name": "release",
+            "in": "query",
+            "description": "Immutable release ID; omission resolves to the current release once per request.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "description": "Overrides Accept. Errors always use application/problem+json.",
+            "schema": {
+              "enum": [
+                "json",
+                "markdown"
+              ]
+            }
+          },
+          {
+            "name": "revision",
+            "in": "query",
+            "description": "Published immutable revision ID belonging to the selected version; default is its current revision in the release.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "description": "Page size, bound into the cursor.",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100,
+              "default": 20
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "description": "Opaque continuation returned by links.next. Other selections and page size must remain identical.",
+            "schema": {
+              "type": "string",
+              "maxLength": 2048
+            }
+          },
+          {
+            "name": "work",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          },
+          {
+            "name": "version",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful reading envelope. Empty lists and empty text are valid. See resolution state.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Content-Location": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Corpus-Release": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-API-Version": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/units"
+                }
+              },
+              "text/markdown": {
+                "schema": {
+                  "type": "string",
+                  "description": "Same JSON envelope, pretty-printed in a fenced json block."
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "Matching If-None-Match; no body.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Content-Location": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Corpus-Release": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-API-Version": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "RFC 9457 error. 400 invalid input; 404 unknown selection; 405 unsupported method; 406 media; 413 oversized complete response; 414 URI; 422 section exceeding 10,000 references; 503 database or integrity failure. Errors are no-store.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/Problem"
+                }
+              }
+            }
+          }
+        }
+      },
+      "head": {
+        "summary": "Headers for: Read all units in source ordinal order, including unnumbered text",
+        "parameters": [
+          {
+            "name": "release",
+            "in": "query",
+            "description": "Immutable release ID; omission resolves to the current release once per request.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "description": "Overrides Accept. Errors always use application/problem+json.",
+            "schema": {
+              "enum": [
+                "json",
+                "markdown"
+              ]
+            }
+          },
+          {
+            "name": "revision",
+            "in": "query",
+            "description": "Published immutable revision ID belonging to the selected version; default is its current revision in the release.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "description": "Page size, bound into the cursor.",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100,
+              "default": 20
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "description": "Opaque continuation returned by links.next. Other selections and page size must remain identical.",
+            "schema": {
+              "type": "string",
+              "maxLength": 2048
+            }
+          },
+          {
+            "name": "work",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          },
+          {
+            "name": "version",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Same status and headers as GET; no body."
+          },
+          "default": {
+            "description": "Same error status as GET; no body."
+          }
+        }
+      },
+      "options": {
+        "summary": "CORS preflight",
+        "parameters": [
+          {
+            "name": "work",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          },
+          {
+            "name": "version",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "GET, HEAD, OPTIONS permitted; Access-Control-Allow-Origin: *."
+          }
+        }
+      }
+    },
+    "/api/v3/works/{work}/versions/{version}/units/{unitId}": {
+      "get": {
+        "operationId": "get_unit_12",
+        "summary": "Read a complete source unit with previous/next navigation",
+        "parameters": [
+          {
+            "name": "release",
+            "in": "query",
+            "description": "Immutable release ID; omission resolves to the current release once per request.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "description": "Overrides Accept. Errors always use application/problem+json.",
+            "schema": {
+              "enum": [
+                "json",
+                "markdown"
+              ]
+            }
+          },
+          {
+            "name": "revision",
+            "in": "query",
+            "description": "Published immutable revision ID belonging to the selected version; default is its current revision in the release.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "work",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          },
+          {
+            "name": "version",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          },
+          {
+            "name": "unitId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful reading envelope. Empty lists and empty text are valid. See resolution state.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Content-Location": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Corpus-Release": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-API-Version": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/unit"
+                }
+              },
+              "text/markdown": {
+                "schema": {
+                  "type": "string",
+                  "description": "Same JSON envelope, pretty-printed in a fenced json block."
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "Matching If-None-Match; no body.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Content-Location": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Corpus-Release": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-API-Version": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "RFC 9457 error. 400 invalid input; 404 unknown selection; 405 unsupported method; 406 media; 413 oversized complete response; 414 URI; 422 section exceeding 10,000 references; 503 database or integrity failure. Errors are no-store.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/Problem"
+                }
+              }
+            }
+          }
+        }
+      },
+      "head": {
+        "summary": "Headers for: Read a complete source unit with previous/next navigation",
+        "parameters": [
+          {
+            "name": "release",
+            "in": "query",
+            "description": "Immutable release ID; omission resolves to the current release once per request.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "description": "Overrides Accept. Errors always use application/problem+json.",
+            "schema": {
+              "enum": [
+                "json",
+                "markdown"
+              ]
+            }
+          },
+          {
+            "name": "revision",
+            "in": "query",
+            "description": "Published immutable revision ID belonging to the selected version; default is its current revision in the release.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "work",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          },
+          {
+            "name": "version",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          },
+          {
+            "name": "unitId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Same status and headers as GET; no body."
+          },
+          "default": {
+            "description": "Same error status as GET; no body."
+          }
+        }
+      },
+      "options": {
+        "summary": "CORS preflight",
+        "parameters": [
+          {
+            "name": "work",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          },
+          {
+            "name": "version",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          },
+          {
+            "name": "unitId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "GET, HEAD, OPTIONS permitted; Access-Control-Allow-Origin: *."
+          }
+        }
+      }
+    },
+    "/api/v3/works/{work}/versions/{version}/units/{unitId}/references": {
+      "get": {
+        "operationId": "get_mappings_13",
+        "summary": "List unit realizations by refOrdinal",
+        "parameters": [
+          {
+            "name": "release",
+            "in": "query",
+            "description": "Immutable release ID; omission resolves to the current release once per request.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "description": "Overrides Accept. Errors always use application/problem+json.",
+            "schema": {
+              "enum": [
+                "json",
+                "markdown"
+              ]
+            }
+          },
+          {
+            "name": "revision",
+            "in": "query",
+            "description": "Published immutable revision ID belonging to the selected version; default is its current revision in the release.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "description": "Page size, bound into the cursor.",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100,
+              "default": 20
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "description": "Opaque continuation returned by links.next. Other selections and page size must remain identical.",
+            "schema": {
+              "type": "string",
+              "maxLength": 2048
+            }
+          },
+          {
+            "name": "work",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          },
+          {
+            "name": "version",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          },
+          {
+            "name": "unitId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful reading envelope. Empty lists and empty text are valid. See resolution state.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Content-Location": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Corpus-Release": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-API-Version": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/mappings"
+                }
+              },
+              "text/markdown": {
+                "schema": {
+                  "type": "string",
+                  "description": "Same JSON envelope, pretty-printed in a fenced json block."
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "Matching If-None-Match; no body.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Content-Location": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Corpus-Release": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-API-Version": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "RFC 9457 error. 400 invalid input; 404 unknown selection; 405 unsupported method; 406 media; 413 oversized complete response; 414 URI; 422 section exceeding 10,000 references; 503 database or integrity failure. Errors are no-store.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/Problem"
+                }
+              }
+            }
+          }
+        }
+      },
+      "head": {
+        "summary": "Headers for: List unit realizations by refOrdinal",
+        "parameters": [
+          {
+            "name": "release",
+            "in": "query",
+            "description": "Immutable release ID; omission resolves to the current release once per request.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "description": "Overrides Accept. Errors always use application/problem+json.",
+            "schema": {
+              "enum": [
+                "json",
+                "markdown"
+              ]
+            }
+          },
+          {
+            "name": "revision",
+            "in": "query",
+            "description": "Published immutable revision ID belonging to the selected version; default is its current revision in the release.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "description": "Page size, bound into the cursor.",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100,
+              "default": 20
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "description": "Opaque continuation returned by links.next. Other selections and page size must remain identical.",
+            "schema": {
+              "type": "string",
+              "maxLength": 2048
+            }
+          },
+          {
+            "name": "work",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          },
+          {
+            "name": "version",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          },
+          {
+            "name": "unitId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Same status and headers as GET; no body."
+          },
+          "default": {
+            "description": "Same error status as GET; no body."
+          }
+        }
+      },
+      "options": {
+        "summary": "CORS preflight",
+        "parameters": [
+          {
+            "name": "work",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          },
+          {
+            "name": "version",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          },
+          {
+            "name": "unitId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "GET, HEAD, OPTIONS permitted; Access-Control-Allow-Origin: *."
+          }
+        }
+      }
+    },
+    "/api/v3/works/{work}/versions/{version}/units/{unitId}/targets": {
+      "get": {
+        "operationId": "get_mappings_14",
+        "summary": "List unit relation targets by ordinal",
+        "parameters": [
+          {
+            "name": "release",
+            "in": "query",
+            "description": "Immutable release ID; omission resolves to the current release once per request.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "description": "Overrides Accept. Errors always use application/problem+json.",
+            "schema": {
+              "enum": [
+                "json",
+                "markdown"
+              ]
+            }
+          },
+          {
+            "name": "revision",
+            "in": "query",
+            "description": "Published immutable revision ID belonging to the selected version; default is its current revision in the release.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "description": "Page size, bound into the cursor.",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100,
+              "default": 20
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "description": "Opaque continuation returned by links.next. Other selections and page size must remain identical.",
+            "schema": {
+              "type": "string",
+              "maxLength": 2048
+            }
+          },
+          {
+            "name": "work",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          },
+          {
+            "name": "version",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          },
+          {
+            "name": "unitId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful reading envelope. Empty lists and empty text are valid. See resolution state.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Content-Location": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Corpus-Release": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-API-Version": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/mappings"
+                }
+              },
+              "text/markdown": {
+                "schema": {
+                  "type": "string",
+                  "description": "Same JSON envelope, pretty-printed in a fenced json block."
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "Matching If-None-Match; no body.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Content-Location": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Corpus-Release": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-API-Version": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "RFC 9457 error. 400 invalid input; 404 unknown selection; 405 unsupported method; 406 media; 413 oversized complete response; 414 URI; 422 section exceeding 10,000 references; 503 database or integrity failure. Errors are no-store.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/Problem"
+                }
+              }
+            }
+          }
+        }
+      },
+      "head": {
+        "summary": "Headers for: List unit relation targets by ordinal",
+        "parameters": [
+          {
+            "name": "release",
+            "in": "query",
+            "description": "Immutable release ID; omission resolves to the current release once per request.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "description": "Overrides Accept. Errors always use application/problem+json.",
+            "schema": {
+              "enum": [
+                "json",
+                "markdown"
+              ]
+            }
+          },
+          {
+            "name": "revision",
+            "in": "query",
+            "description": "Published immutable revision ID belonging to the selected version; default is its current revision in the release.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "description": "Page size, bound into the cursor.",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100,
+              "default": 20
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "description": "Opaque continuation returned by links.next. Other selections and page size must remain identical.",
+            "schema": {
+              "type": "string",
+              "maxLength": 2048
+            }
+          },
+          {
+            "name": "work",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          },
+          {
+            "name": "version",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          },
+          {
+            "name": "unitId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Same status and headers as GET; no body."
+          },
+          "default": {
+            "description": "Same error status as GET; no body."
+          }
+        }
+      },
+      "options": {
+        "summary": "CORS preflight",
+        "parameters": [
+          {
+            "name": "work",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          },
+          {
+            "name": "version",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          },
+          {
+            "name": "unitId",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "GET, HEAD, OPTIONS permitted; Access-Control-Allow-Origin: *."
+          }
+        }
+      }
+    },
+    "/api/v3/works/{work}/related": {
+      "get": {
+        "operationId": "get_passages_15",
+        "summary": "Read current or pinned related edition mappings",
+        "parameters": [
+          {
+            "name": "release",
+            "in": "query",
+            "description": "Immutable release ID; omission resolves to the current release once per request.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "description": "Overrides Accept. Errors always use application/problem+json.",
+            "schema": {
+              "enum": [
+                "json",
+                "markdown"
+              ]
+            }
+          },
+          {
+            "name": "system",
+            "in": "query",
+            "description": "Declared reference system ID; default is work.defaultSystem.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "path",
+            "in": "query",
+            "description": "JSON array of 1–16 nonempty string components, each at most 128 UTF-16 code units. Exact, case-sensitive, no normalization.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "minItems": 1,
+                  "maxItems": 16,
+                  "items": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 128
+                  }
+                }
+              }
+            },
+            "required": true
+          },
+          {
+            "name": "version",
+            "in": "query",
+            "description": "Optional single version filter for related readings. revision requires version; default is all current versions in this release.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "revision",
+            "in": "query",
+            "description": "Published immutable revision ID belonging to the selected version; default is its current revision in the release.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "description": "Page size, bound into the cursor.",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100,
+              "default": 20
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "description": "Opaque continuation returned by links.next. Other selections and page size must remain identical.",
+            "schema": {
+              "type": "string",
+              "maxLength": 2048
+            }
+          },
+          {
+            "name": "work",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful reading envelope. Empty lists and empty text are valid. See resolution state.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Content-Location": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Corpus-Release": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-API-Version": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/passages"
+                }
+              },
+              "text/markdown": {
+                "schema": {
+                  "type": "string",
+                  "description": "Same JSON envelope, pretty-printed in a fenced json block."
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "Matching If-None-Match; no body.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Content-Location": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Corpus-Release": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-API-Version": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "RFC 9457 error. 400 invalid input; 404 unknown selection; 405 unsupported method; 406 media; 413 oversized complete response; 414 URI; 422 section exceeding 10,000 references; 503 database or integrity failure. Errors are no-store.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/Problem"
+                }
+              }
+            }
+          }
+        }
+      },
+      "head": {
+        "summary": "Headers for: Read current or pinned related edition mappings",
+        "parameters": [
+          {
+            "name": "release",
+            "in": "query",
+            "description": "Immutable release ID; omission resolves to the current release once per request.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "description": "Overrides Accept. Errors always use application/problem+json.",
+            "schema": {
+              "enum": [
+                "json",
+                "markdown"
+              ]
+            }
+          },
+          {
+            "name": "system",
+            "in": "query",
+            "description": "Declared reference system ID; default is work.defaultSystem.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "path",
+            "in": "query",
+            "description": "JSON array of 1–16 nonempty string components, each at most 128 UTF-16 code units. Exact, case-sensitive, no normalization.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "minItems": 1,
+                  "maxItems": 16,
+                  "items": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 128
+                  }
+                }
+              }
+            },
+            "required": true
+          },
+          {
+            "name": "version",
+            "in": "query",
+            "description": "Optional single version filter for related readings. revision requires version; default is all current versions in this release.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "revision",
+            "in": "query",
+            "description": "Published immutable revision ID belonging to the selected version; default is its current revision in the release.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "description": "Page size, bound into the cursor.",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100,
+              "default": 20
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "description": "Opaque continuation returned by links.next. Other selections and page size must remain identical.",
+            "schema": {
+              "type": "string",
+              "maxLength": 2048
+            }
+          },
+          {
+            "name": "work",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Same status and headers as GET; no body."
+          },
+          "default": {
+            "description": "Same error status as GET; no body."
+          }
+        }
+      },
+      "options": {
+        "summary": "CORS preflight",
+        "parameters": [
+          {
+            "name": "work",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "GET, HEAD, OPTIONS permitted; Access-Control-Allow-Origin: *."
+          }
+        }
+      }
+    },
+    "/api/v3/works/{work}/versions/{version}/search": {
+      "get": {
+        "operationId": "get_search_16",
+        "summary": "Search one revision with the unicode-literal-substring-v1 profile",
+        "parameters": [
+          {
+            "name": "release",
+            "in": "query",
+            "description": "Immutable release ID; omission resolves to the current release once per request.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "description": "Overrides Accept. Errors always use application/problem+json.",
+            "schema": {
+              "enum": [
+                "json",
+                "markdown"
+              ]
+            }
+          },
+          {
+            "name": "revision",
+            "in": "query",
+            "description": "Published immutable revision ID belonging to the selected version; default is its current revision in the release.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "q",
+            "in": "query",
+            "description": "Exact Unicode literal substring; no normalization, wildcard syntax, stemming or tokenization. Maximum 128 UTF-16 code units (stricter than JSON Schema codepoint maxLength). No NUL.",
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "pattern": "^[^\\u0000]*$"
+            },
+            "required": true
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "description": "Page size, bound into the cursor.",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100,
+              "default": 20
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "description": "Opaque continuation returned by links.next. Other selections and page size must remain identical.",
+            "schema": {
+              "type": "string",
+              "maxLength": 2048
+            }
+          },
+          {
+            "name": "work",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          },
+          {
+            "name": "version",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful reading envelope. Empty lists and empty text are valid. See resolution state.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Content-Location": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Corpus-Release": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-API-Version": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            },
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/search"
+                }
+              },
+              "text/markdown": {
+                "schema": {
+                  "type": "string",
+                  "description": "Same JSON envelope, pretty-printed in a fenced json block."
+                }
+              }
+            }
+          },
+          "304": {
+            "description": "Matching If-None-Match; no body.",
+            "headers": {
+              "ETag": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Content-Location": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-Corpus-Release": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "X-API-Version": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Cache-Control": {
+                "schema": {
+                  "type": "string"
+                }
+              },
+              "Vary": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "RFC 9457 error. 400 invalid input; 404 unknown selection; 405 unsupported method; 406 media; 413 oversized complete response; 414 URI; 422 section exceeding 10,000 references; 503 database or integrity failure. Errors are no-store.",
+            "content": {
+              "application/problem+json": {
+                "schema": {
+                  "$ref": "./schema.json#/$defs/Problem"
+                }
+              }
+            }
+          }
+        }
+      },
+      "head": {
+        "summary": "Headers for: Search one revision with the unicode-literal-substring-v1 profile",
+        "parameters": [
+          {
+            "name": "release",
+            "in": "query",
+            "description": "Immutable release ID; omission resolves to the current release once per request.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "format",
+            "in": "query",
+            "description": "Overrides Accept. Errors always use application/problem+json.",
+            "schema": {
+              "enum": [
+                "json",
+                "markdown"
+              ]
+            }
+          },
+          {
+            "name": "revision",
+            "in": "query",
+            "description": "Published immutable revision ID belonging to the selected version; default is its current revision in the release.",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "q",
+            "in": "query",
+            "description": "Exact Unicode literal substring; no normalization, wildcard syntax, stemming or tokenization. Maximum 128 UTF-16 code units (stricter than JSON Schema codepoint maxLength). No NUL.",
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 128,
+              "pattern": "^[^\\u0000]*$"
+            },
+            "required": true
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "description": "Page size, bound into the cursor.",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100,
+              "default": 20
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "description": "Opaque continuation returned by links.next. Other selections and page size must remain identical.",
+            "schema": {
+              "type": "string",
+              "maxLength": 2048
+            }
+          },
+          {
+            "name": "work",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          },
+          {
+            "name": "version",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Same status and headers as GET; no body."
+          },
+          "default": {
+            "description": "Same error status as GET; no body."
+          }
+        }
+      },
+      "options": {
+        "summary": "CORS preflight",
+        "parameters": [
+          {
+            "name": "work",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          },
+          {
+            "name": "version",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 256
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "GET, HEAD, OPTIONS permitted; Access-Control-Allow-Origin: *."
+          }
+        }
+      }
+    }
+  }
+}

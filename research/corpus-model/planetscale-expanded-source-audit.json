@@ -1,0 +1,149 @@
+{
+  "method": "Independent stdlib XML parsing and direct read-only SQL; no adapter/model oracle",
+  "checks": 135311,
+  "sources": {
+    "web": {
+      "bookContainers": 86,
+      "scripturalBooks": 84,
+      "chapterMarkers": 1391,
+      "verseMarkers": 37654,
+      "noteCounts": {
+        "f": 2514,
+        "x": 358
+      },
+      "printedNumbers": [
+        [
+          [
+            "S3Y",
+            "1",
+            "55"
+          ],
+          "56"
+        ],
+        [
+          [
+            "S3Y",
+            "1",
+            "56"
+          ],
+          "55"
+        ]
+      ],
+      "omissions": [
+        "SIR.1.5",
+        "SIR.1.7",
+        "SIR.1.21",
+        "SIR.3.19",
+        "SIR.3.25",
+        "SIR.10.21",
+        "SIR.11.15-16",
+        "SIR.13.14",
+        "SIR.16.15-16",
+        "SIR.17.5",
+        "SIR.17.9",
+        "SIR.17.16",
+        "SIR.17.18",
+        "SIR.17.21",
+        "SIR.18.3",
+        "SIR.19.18-19",
+        "SIR.19.21",
+        "SIR.20.3",
+        "SIR.20.32",
+        "SIR.22.9-10",
+        "SIR.23.28",
+        "SIR.24.18",
+        "SIR.24.24",
+        "SIR.25.12",
+        "SIR.26.19-27",
+        "LUK.17.36",
+        "ACT.8.37",
+        "ACT.15.34",
+        "ACT.24.7",
+        "ROM.16.25"
+      ],
+      "substantiveTextSha256": "27ce0adfb8e15c586048ff9611296ff1a9f58827e9db06cead0cc7ef4eb36285",
+      "records": 59142,
+      "bodyAndNotesExactlyAccounted": true
+    },
+    "quran": {
+      "surahs": 114,
+      "ayahs": 6236,
+      "basmalas": 112,
+      "exactTextSha256": "fc41b8ef000861bec5e4bdc734084099e4e7344359148aea3ae21b8883d841ac",
+      "divisionMembershipsChecked": {
+        "juzs": 30,
+        "hizbs": 240,
+        "manzils": 7,
+        "rukus": 556,
+        "pages": 604
+      },
+      "noticeExact": true
+    },
+    "ruth": {
+      "verses": 85,
+      "words": 1306,
+      "segments": 269,
+      "notes": 36,
+      "qere": 13,
+      "emptyQere": 1,
+      "wordTextAndMorphologyExact": true,
+      "relations": {
+        "catchword_of": 11,
+        "note_on": 23,
+        "qere_of": 13
+      }
+    },
+    "ashtavakragita": {
+      "chapters": 20,
+      "xmlVerseGroups": 297,
+      "printedVerseReferences": 298,
+      "allPrintedBodiesChecked": true,
+      "outOfOrderXmlIdChapters": [
+        "1"
+      ],
+      "records": 340
+    },
+    "iliad": {
+      "scope": "complete Book 1 only",
+      "importedLines": 611,
+      "rawSourceBooks": 24,
+      "rawSourceTotalLines": 15687,
+      "combiningCharactersRetained": 0,
+      "precomposedDiacriticsRetained": 5250,
+      "deletedElementsRetained": 0
+    },
+    "aeneid": {
+      "scope": "complete Book 1 only",
+      "importedLines": 756,
+      "rawSourceBooks": 12,
+      "rawSourceTotalLines": 9897,
+      "combiningCharactersRetained": 0,
+      "precomposedDiacriticsRetained": 0,
+      "deletedElementsRetained": 2
+    },
+    "diamond": {
+      "physicalLines": 342,
+      "firstLine": "0748c15",
+      "lastLine": "0752c07",
+      "backRecords": 110,
+      "apparatusEntries": 30,
+      "notesIncludingNested": 75,
+      "bilingualEntries": 5,
+      "gaijiOccurrences": 4,
+      "anchors": 139,
+      "completeHeaderRetained": true,
+      "derivedUnpunctuatedProjection": 342,
+      "rights": "noncommercial; local research only"
+    }
+  },
+  "lockedSourceAndEvidenceFilesChecked": 13,
+  "databaseCounts": {
+    "works": 10,
+    "revisions": 126,
+    "units": 167634,
+    "reference_entries": 160315,
+    "realizations": 336340,
+    "relations": 79399
+  },
+  "status": "passed"
+}

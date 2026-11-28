@@ -11,6 +11,11 @@ const navigationFiles = [
   'app/gita/[chapter]/[verse]/page.tsx',
   'components/breadcrumbs.tsx',
   'components/passage-card.tsx',
+  'components/text-library.tsx',
+  'components/text-reader.tsx',
+  'app/texts/page.tsx',
+  'app/[text]/page.tsx',
+  'app/[text]/[...reference]/page.tsx',
 ];
 
 test('reader navigation uses native links that survive client-router failures', async () => {
@@ -23,7 +28,7 @@ test('reader navigation uses native links that survive client-router failures', 
     assert.doesNotMatch(source, /next\/link|<Link\b/);
   }
 
-  assert.match(sources[0], /href="\/gita">Start reading the Gita<\/a>/);
+  assert.match(sources[0], /href="\/texts">Explore the library<\/a>/);
   assert.match(sources[1], />OA<\/text>/);
   assert.match(sources[1], /shortcut: '\/favicon\.svg'/);
   assert.match(favicon, />OA<\/text>/);

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OpenArtha corpus capacity evidence</title>
+<style>
+:root { font-family:var(--font-sans,system-ui); color:var(--foreground); }
+* { box-sizing:border-box; }
+body { margin:0; }
+.controls { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; }
+label { font-size:14px; font-weight:600; }
+select { font:inherit; color:var(--foreground); background:var(--secondary); border:1px solid var(--border); border-radius:var(--radius); padding:7px 10px; }
+svg { display:block; width:100%; height:254px; margin-top:8px; overflow:visible; }
+svg text { fill:var(--foreground); font:12px var(--font-sans,system-ui); }
+.grid { stroke:var(--border); stroke-width:1; }
+.muted, .axis { color:var(--muted-foreground); }
+svg .axis { fill:var(--muted-foreground); }
+.notes { font-size:12px; line-height:1.5; margin:4px 0 14px; }
+.stats { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+.stat { padding:16px; border-radius:var(--radius); background:var(--card); }
+.stat strong { display:block; font-size:24px; font-weight:600; }
+.stat span { display:block; font-size:12px; line-height:1.5; margin-top:3px; }
+.dot { display:inline-block; width:8px; height:8px; border-radius:50%; margin-right:4px; }
+@media(max-width:420px) { .stats { gap:8px; } .stat { padding:12px; } .stat strong { font-size:21px; } }
+</style>
+</head>
+<body>
+<div class="controls">
+  <label for="metric">Corpus storage as works increase</label>
+  <select id="metric" aria-label="Storage representation">
+    <option value="postgres">PostgreSQL + indexes</option>
+    <option value="gzip">Gzipped lossless snapshot</option>
+  </select>
+</div>
+<svg id="chart" viewBox="0 0 650 254" role="img" aria-labelledby="chart-title chart-description">
+  <title id="chart-title">Projected PostgreSQL volume for 1 to 1,000 Bible-sized works</title>
+  <desc id="chart-description">One actual Bible collection uses 0.523 GB. Equal-size projections are 5.226 GB for 10, 52.263 GB for 100, and 522.633 GB for 1,000. Vertical scale is logarithmic. Backups and headroom are excluded.</desc>
+  <g id="plot"></g>
+</svg>
+<p class="notes muted"><span class="dot" style="background:var(--chart-2)"></span>1 work measured &nbsp; <span class="dot" style="background:var(--chart-1)"></span>10–1,000 projected from that collection. Logarithmic GB scale. Excludes backups, extra releases and additional delivery formats.</p>
+<div class="stats">
+  <div class="stat"><strong>37.7 million</strong><span>Citation rows actually built and checked locally. All sampled lookups used indexes.</span></div>
+  <div class="stat"><strong>2.9 KB</strong><span>Experimental streaming Worker at every scale. Two object lookups; no corpus-body parsing.</span></div>
+</div>
+<p class="notes muted" style="margin-top:12px">Local evidence, not a production load test. Workers Free still caps dynamic calls at 100,000/day/account. Direct static/CDN reads avoid Worker invocation; storage has separate costs.</p>
+<script>
+const rows = [
+  {works:1,postgres:0.522633216,gzip:0.081893882},
+  {works:10,postgres:5.22633216,gzip:0.81893882},
+  {works:100,postgres:52.2633216,gzip:8.1893882},
+  {works:1000,postgres:522.633216,gzip:81.893882},
+];
+const plot = document.querySelector('#plot');
+const selected = document.querySelector('#metric');
+const svg = (name,attributes,text) => {
+  const node=document.createElementNS('http://www.w3.org/2000/svg',name);
+  for(const [key,value] of Object.entries(attributes)) node.setAttribute(key,value);
+  if(text!==undefined) node.textContent=text;
+  plot.append(node); return node;
+};
+const y = value => 214 - (Math.log10(value)+2)*36;
+function render(){
+  plot.replaceChildren();
+  const chart=document.querySelector('#chart');
+  const width=Math.max(350,chart.getBoundingClientRect().width);
+  chart.setAttribute('viewBox',`0 0 ${width} 254`);
+  const right=width-12,step=(right-53)/4;
+  svg('text',{x:53,y:14,class:'axis'},'GB · logarithmic scale');
+  for(const tick of [0.01,0.1,1,10,100,1000]){
+    svg('line',{x1:53,y1:y(tick),x2:right,y2:y(tick),class:'grid'});
+    svg('text',{x:44,y:y(tick)+4,'text-anchor':'end',class:'axis'},tick.toLocaleString());
+  }
+  rows.forEach((row,i)=>{
+    const center=53+(i+0.5)*step,value=row[selected.value],top=y(value),bar=Math.min(66,step*0.68);
+    svg('rect',{x:center-bar/2,y:top,width:bar,height:214-top,rx:3,fill:`var(--chart-${i===0?2:1})`});
+    svg('text',{x:center,y:top-8,'text-anchor':'middle'},value.toFixed(value<1?3:2));
+    svg('text',{x:center,y:238,'text-anchor':'middle'},row.works.toLocaleString()+' work'+(row.works===1?'':'s'));
+  });
+  const name=selected.value==='postgres'?'PostgreSQL with indexes':'Compressed lossless snapshot';
+  document.querySelector('#chart-title').textContent=name+' volume at 1–1,000 Bible-sized works';
+  document.querySelector('#chart-description').textContent=rows.map(r=>r.works+' works: '+r[selected.value].toFixed(3)+' GB').join('; ')+'. One work measured, other full-body volumes projected. Logarithmic vertical scale.';
+}
+selected.addEventListener('change',render); window.addEventListener('resize',render); render();
+</script>
+</body>
+</html>

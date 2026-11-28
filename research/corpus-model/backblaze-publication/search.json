@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "readOnly": true,
+  "browserUsed": false,
+  "cases": [
+    {
+      "q": "fruit",
+      "results": 5,
+      "engine": "unified-postgres-publication-v2"
+    },
+    {
+      "q": "fruit action",
+      "results": 5,
+      "engine": "unified-postgres-publication-v2"
+    },
+    {
+      "q": "Krishna",
+      "results": 5,
+      "engine": "unified-postgres-publication-v2"
+    }
+  ]
+}

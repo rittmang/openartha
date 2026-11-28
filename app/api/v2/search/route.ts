@@ -12,7 +12,7 @@ export async function GET(request: Request) {
     return wantsMarkdown(request) ? markdownResponse(`# Search error\n\n${message}\n`, { status: 400 }) : jsonResponse({ error: { code: 'MISSING_QUERY', message } }, { status: 400 });
   }
 
-  const root = searchCorpusDetailed(query).results;
+  const root = (await searchCorpusDetailed(query)).results;
   const commentary = await searchCommentaries(query, limit);
   const combined = [
     ...root.map((result) => ({ corpus: 'root' as const, workId: 'gita', corpusVersion: result.passage.corpusVersion, kind: result.kind, canonicalRef: result.passage.canonicalRef, passage: publicPassage(result.passage), match: { hits: result.hits } })),
@@ -25,5 +25,5 @@ export async function GET(request: Request) {
       ? `- [${result.passage.chapter}.${result.passage.verse}](/gita/${result.passage.chapter}/${result.passage.verse}) — root corpus · ${result.kind}`
       : `- [${result.commentary.chapter}.${result.commentary.verse}](/gita/${result.commentary.chapter}/${result.commentary.verse}#commentaries) — ${result.commentary.author} · ${result.commentary.contentType} · ${result.kind}`), '',
   ].join('\n'));
-  return jsonResponse({ data: combined, meta: { workId: 'gita', corpusVersion: corpus.corpusVersion, commentaryCorpusVersion: commentarySource.corpusVersion, query, returned: combined.length, limit, engine: 'unified-d1-fts5-v2' } });
+  return jsonResponse({ data: combined, meta: { workId: 'gita', corpusVersion: corpus.corpusVersion, commentaryCorpusVersion: commentarySource.corpusVersion, query, returned: combined.length, limit, engine: 'unified-postgres-publication-v2' } });
 }
