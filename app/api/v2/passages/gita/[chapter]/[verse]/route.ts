@@ -10,7 +10,7 @@ export async function GET(request: Request, { params }: { params: Promise<{ chap
     const message = 'Chapter and verse must be positive integers.';
     return wantsMarkdown(request) ? markdownResponse(`# Invalid reference\n\n${message}\n`, { status: 400 }) : jsonResponse({ error: { code: 'INVALID_REFERENCE', message } }, { status: 400 });
   }
-  const passage = getPassage(chapter, verse);
+  const passage = await getPassage(chapter, verse);
   if (!passage) {
     const message = `No passage exists at Bhagavad Gita ${chapter}.${verse}.`;
     return wantsMarkdown(request) ? markdownResponse(`# Passage not found\n\n${message}\n`, { status: 404 }) : jsonResponse({ error: { code: 'PASSAGE_NOT_FOUND', message } }, { status: 404 });

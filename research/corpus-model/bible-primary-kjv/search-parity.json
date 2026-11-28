@@ -1,0 +1,129 @@
+{
+  "status": "passed",
+  "readOnly": true,
+  "browserUsed": false,
+  "cases": [
+    "heaven",
+    "In the beginning",
+    "Septuagint",
+    "Yahweh",
+    "a phrase with no match xyz123",
+    "God created"
+  ],
+  "completeMatchInventoryCompared": true,
+  "pageAndCursorBodiesEqual": true,
+  "timings": [
+    {
+      "q": "heaven",
+      "baseline": true,
+      "allRows": true,
+      "ms": 10296,
+      "matches": 578
+    },
+    {
+      "q": "heaven",
+      "baseline": false,
+      "allRows": true,
+      "ms": 1272,
+      "matches": 578
+    },
+    {
+      "q": "In the beginning",
+      "baseline": true,
+      "allRows": true,
+      "ms": 2956,
+      "matches": 6
+    },
+    {
+      "q": "In the beginning",
+      "baseline": false,
+      "allRows": true,
+      "ms": 366,
+      "matches": 6
+    },
+    {
+      "q": "Septuagint",
+      "baseline": true,
+      "allRows": true,
+      "ms": 2817,
+      "matches": 10
+    },
+    {
+      "q": "Septuagint",
+      "baseline": false,
+      "allRows": true,
+      "ms": 458,
+      "matches": 10
+    },
+    {
+      "q": "Yahweh",
+      "baseline": true,
+      "allRows": true,
+      "ms": 2438,
+      "matches": 5801
+    },
+    {
+      "q": "Yahweh",
+      "baseline": false,
+      "allRows": true,
+      "ms": 453,
+      "matches": 5801
+    },
+    {
+      "q": "a phrase with no match xyz123",
+      "baseline": true,
+      "allRows": true,
+      "ms": 2550,
+      "matches": 0
+    },
+    {
+      "q": "a phrase with no match xyz123",
+      "baseline": false,
+      "allRows": true,
+      "ms": 266,
+      "matches": 0
+    },
+    {
+      "q": "God created",
+      "baseline": true,
+      "allRows": true,
+      "ms": 2581,
+      "matches": 11
+    },
+    {
+      "q": "God created",
+      "baseline": false,
+      "allRows": true,
+      "ms": 354,
+      "matches": 11
+    },
+    {
+      "q": "heaven",
+      "baseline": true,
+      "allRows": false,
+      "ms": 2636,
+      "matches": 21
+    },
+    {
+      "q": "heaven",
+      "baseline": false,
+      "allRows": false,
+      "ms": 464,
+      "matches": 21
+    },
+    {
+      "q": "heaven",
+      "baseline": true,
+      "allRows": false,
+      "ms": 2338,
+      "matches": 21
+    },
+    {
+      "q": "heaven",
+      "baseline": false,
+      "allRows": false,
+      "ms": 315,
+      "matches": 21
+    }
+  ]
+}

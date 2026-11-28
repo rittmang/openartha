@@ -1,0 +1,19 @@
+{
+  "status": "deployed",
+  "worker": "openartha",
+  "deployedAt": "2026-11-16T05:43:06.968Z",
+  "url": "https://openartha.rittmang.xyz/texts",
+  "version": "fc1d426e-8057-4b59-ad2c-921ced858f51",
+  "manifest": "reading-layers-a700bf362891e483384ec96e",
+  "buildSha256": "c250212f4b2d1fa1e8c471e70f4c90dd0fa12fdf8e8b69d6c8e7287414775797",
+  "importReceiptSha256": "9373cc0d79d0a0252cc88cf3d422608dab4942f7f2695f688bc0b0d2fd8d4c95",
+  "predeploymentReceiptSha256": "e5a9ab351cb965d02f1636ee72baa7a5d64ac7fff1d4539f80166d9a52d94263",
+  "privateBindingConfigured": true,
+  "browserUsed": false,
+  "postdeploymentChecks": false,
+  "d1Changed": false,
+  "unspammedMutated": false,
+  "billingChanged": false,
+  "gitPushPerformed": false,
+  "authorization": "User: ok deploy now, openartha should be having this now"
+}

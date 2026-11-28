@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "requests": 115,
+  "works": [
+    "aeneid",
+    "ashtavakragita",
+    "bible",
+    "diamond-sutra-kumarajiva",
+    "hebrew-bible",
+    "iliad",
+    "quran",
+    "ramcharitmanas",
+    "valmiki-ramayana"
+  ],
+  "realSourceRevisions": 10,
+  "sourceUnits": 1200,
+  "scope": "First120 source units per selected imported revision, including complete Genesis1 and Quran surah1; local research excerpts only.",
+  "syntheticChecks": [
+    "split before pagination",
+    "omitted vs unmapped",
+    "shared-span relation",
+    "partial section",
+    "component-prefix isolation",
+    "UTF-16 emoji slice",
+    "Hebrew word slice checksum"
+  ],
+  "productionManifestChanged": false,
+  "productionDatabaseAccessed": false
+}

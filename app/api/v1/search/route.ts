@@ -10,7 +10,7 @@ export async function GET(request: Request) {
     const message = 'Provide a non-empty q search parameter.';
     return wantsMarkdown(request) ? markdownResponse(`# Search error\n\n${message}\n`, { status: 400 }) : jsonResponse({ error: { code: 'MISSING_QUERY', message } }, { status: 400 });
   }
-  const search = searchCorpusDetailed(query);
+  const search = await searchCorpusDetailed(query);
   const results = search.results.slice(0, limit);
   if (wantsMarkdown(request)) {
     return markdownResponse([

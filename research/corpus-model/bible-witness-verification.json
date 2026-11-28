@@ -1,0 +1,360 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "scope": "offline pinned-source, source-range, semantic sentinel and inventory verification; not blanket linguistic certification",
+  "coverage": {
+    "canonicalReferences": 37654,
+    "importedWitnessPairs": 14426,
+    "witnessPairsBySource": {
+      "rp2018-byzantine": 7953,
+      "brenton-greek": 5582,
+      "clementine-iv-esdras": 874,
+      "oshb-wlc-boundaries": 17
+    },
+    "remainingWithoutWitness": 101,
+    "genuineWebOmissions": 30,
+    "unacquiredRestoredLatinReferences": 70,
+    "selectedHebrewWitnessOmissions": 1,
+    "withheldMappings": {
+      "NEH/7/68": "The selected WLC Hebrew witness has no horses-and-mules verse here. Its Nehemiah 7:68 is WEB 7:69 (camels/donkeys). No Hebrew is copied from the parallel Ezra passage to fabricate this witness.",
+      "SIR/1/5": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+      "SIR/1/7": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+      "SIR/1/21": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+      "SIR/3/19": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+      "SIR/3/25": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+      "SIR/10/21": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+      "SIR/11/15-16": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+      "SIR/13/14": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+      "SIR/16/15-16": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+      "SIR/17/5": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+      "SIR/17/9": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+      "SIR/17/16": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+      "SIR/17/18": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+      "SIR/17/21": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+      "SIR/18/3": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+      "SIR/19/18-19": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+      "SIR/19/21": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+      "SIR/20/3": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+      "SIR/20/32": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+      "SIR/22/9-10": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+      "SIR/23/28": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+      "SIR/24/18": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+      "SIR/24/24": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+      "SIR/25/12": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+      "SIR/26/19-27": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+      "2ES/7/36": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/37": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/38": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/39": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/40": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/41": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/42": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/43": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/44": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/45": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/46": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/47": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/48": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/49": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/50": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/51": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/52": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/53": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/54": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/55": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/56": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/57": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/58": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/59": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/60": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/61": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/62": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/63": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/64": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/65": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/66": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/67": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/68": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/69": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/70": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/71": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/72": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/73": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/74": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/75": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/76": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/77": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/78": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/79": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/80": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/81": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/82": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/83": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/84": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/85": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/86": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/87": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/88": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/89": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/90": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/91": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/92": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/93": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/94": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/95": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/96": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/97": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/98": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/99": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/100": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/101": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/102": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/103": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/104": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "2ES/7/105": "The Clementine Latin witness lacks this restored 70-verse passage (WEB 7:36–105). An earlier-language original does not survive. A complete attributable Latin witness remains to be acquired; no text is reconstructed.",
+      "LUK/17/36": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+      "ACT/8/37": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+      "ACT/15/34": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+      "ACT/24/7": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body.",
+      "ROM/16/25": "WEB explicitly marks this verse omitted; no different edition is substituted as its missing body."
+    },
+    "policy": "Separate attributed transmitted witnesses, no reconstructed lost originals; exact source ranges and edition variants retained. Pinned inputs and semantic boundary sentinels verified; human linguistic review remains pending."
+  },
+  "artifactSha256": "1d1c05a43a0940fa84fb89c01d732cc1949cc0a3a97a024050ac5fa5127f6e18",
+  "alignmentSha256": "8877a62fbd77f12ebb970a06cab2f478e4fabb070c20368a95b81841758e5eb4",
+  "sources": [
+    {
+      "file": "byz/MAT.csv",
+      "url": "https://raw.githubusercontent.com/byztxt/byzantine-majority-text/cd06053d36d7add3761b0c8ee0bba3a33582666f/csv-unicode/ccat/no-variants/MAT.csv",
+      "sha256": "f098a3be6c8a7ecf406189ff41000f7933adf41d522fc6b6484b303314820d5d",
+      "bytes": 232895
+    },
+    {
+      "file": "byz/MAR.csv",
+      "url": "https://raw.githubusercontent.com/byztxt/byzantine-majority-text/cd06053d36d7add3761b0c8ee0bba3a33582666f/csv-unicode/ccat/no-variants/MAR.csv",
+      "sha256": "80e7a72edb34474381c0287b58e2feea1d2495bf8318503dbaee570d4c056550",
+      "bytes": 146628
+    },
+    {
+      "file": "byz/LUK.csv",
+      "url": "https://raw.githubusercontent.com/byztxt/byzantine-majority-text/cd06053d36d7add3761b0c8ee0bba3a33582666f/csv-unicode/ccat/no-variants/LUK.csv",
+      "sha256": "68edd943238ec1cb51fd1ba7f0f59ff0d9b6841fe780ea6812449e9b0debee98",
+      "bytes": 247844
+    },
+    {
+      "file": "byz/JOH.csv",
+      "url": "https://raw.githubusercontent.com/byztxt/byzantine-majority-text/cd06053d36d7add3761b0c8ee0bba3a33582666f/csv-unicode/ccat/no-variants/JOH.csv",
+      "sha256": "06251d70a77f4d17e8dbde054e82ee947ef7834378348e5bcfa938803b42447b",
+      "bytes": 186333
+    },
+    {
+      "file": "byz/ACT.csv",
+      "url": "https://raw.githubusercontent.com/byztxt/byzantine-majority-text/cd06053d36d7add3761b0c8ee0bba3a33582666f/csv-unicode/ccat/no-variants/ACT.csv",
+      "sha256": "922d4e0e618438c2595114346865b322d8599bca76edc62b9ba1811f746d83cb",
+      "bytes": 240542
+    },
+    {
+      "file": "byz/ROM.csv",
+      "url": "https://raw.githubusercontent.com/byztxt/byzantine-majority-text/cd06053d36d7add3761b0c8ee0bba3a33582666f/csv-unicode/ccat/no-variants/ROM.csv",
+      "sha256": "0cda390213ff3782ceeb6a99a2686d541fb298977186ade0f60b024a17b92981",
+      "bytes": 88436
+    },
+    {
+      "file": "byz/1CO.csv",
+      "url": "https://raw.githubusercontent.com/byztxt/byzantine-majority-text/cd06053d36d7add3761b0c8ee0bba3a33582666f/csv-unicode/ccat/no-variants/1CO.csv",
+      "sha256": "3df74494005fbde8705623f9f5c58225dbe53138a3c21d544b175220d3ba455a",
+      "bytes": 84526
+    },
+    {
+      "file": "byz/2CO.csv",
+      "url": "https://raw.githubusercontent.com/byztxt/byzantine-majority-text/cd06053d36d7add3761b0c8ee0bba3a33582666f/csv-unicode/ccat/no-variants/2CO.csv",
+      "sha256": "500e00228db3b04f5eff6de2dc2614ff44dba60b7085a194f96e2c121b2adad9",
+      "bytes": 56612
+    },
+    {
+      "file": "byz/GAL.csv",
+      "url": "https://raw.githubusercontent.com/byztxt/byzantine-majority-text/cd06053d36d7add3761b0c8ee0bba3a33582666f/csv-unicode/ccat/no-variants/GAL.csv",
+      "sha256": "0eb3b8e924e9c7c826b1bc189c272f9020f37b00e305ccc519521ffc4d2b71bb",
+      "bytes": 28291
+    },
+    {
+      "file": "byz/EPH.csv",
+      "url": "https://raw.githubusercontent.com/byztxt/byzantine-majority-text/cd06053d36d7add3761b0c8ee0bba3a33582666f/csv-unicode/ccat/no-variants/EPH.csv",
+      "sha256": "d6d0f6c83d616350e5f78a26af2f6ac5f9836f8b98ef3703526ee90ebad0591d",
+      "bytes": 30651
+    },
+    {
+      "file": "byz/PHP.csv",
+      "url": "https://raw.githubusercontent.com/byztxt/byzantine-majority-text/cd06053d36d7add3761b0c8ee0bba3a33582666f/csv-unicode/ccat/no-variants/PHP.csv",
+      "sha256": "ff818b91ba818894fcf9bf901e93687611307f0c020cba6a5d2308111fee82f6",
+      "bytes": 20348
+    },
+    {
+      "file": "byz/COL.csv",
+      "url": "https://raw.githubusercontent.com/byztxt/byzantine-majority-text/cd06053d36d7add3761b0c8ee0bba3a33582666f/csv-unicode/ccat/no-variants/COL.csv",
+      "sha256": "2ff3f88b702d59e31192de87ccbf97f8478704c9fffc8be606090d74fa21c7f8",
+      "bytes": 20173
+    },
+    {
+      "file": "byz/1TH.csv",
+      "url": "https://raw.githubusercontent.com/byztxt/byzantine-majority-text/cd06053d36d7add3761b0c8ee0bba3a33582666f/csv-unicode/ccat/no-variants/1TH.csv",
+      "sha256": "06889bdfcaef08c16ecbe65141acbc66c04a5498fb39780b7e3278e25381c814",
+      "bytes": 18923
+    },
+    {
+      "file": "byz/2TH.csv",
+      "url": "https://raw.githubusercontent.com/byztxt/byzantine-majority-text/cd06053d36d7add3761b0c8ee0bba3a33582666f/csv-unicode/ccat/no-variants/2TH.csv",
+      "sha256": "0cfbe3d62e5ba1933608fa1a89566c353264b620f3679e4c8d39b673123f4967",
+      "bytes": 10342
+    },
+    {
+      "file": "byz/1TI.csv",
+      "url": "https://raw.githubusercontent.com/byztxt/byzantine-majority-text/cd06053d36d7add3761b0c8ee0bba3a33582666f/csv-unicode/ccat/no-variants/1TI.csv",
+      "sha256": "09ff4375a477e1836492fc2bb8ff64de460e264db928f709474b211f6be524b4",
+      "bytes": 22129
+    },
+    {
+      "file": "byz/2TI.csv",
+      "url": "https://raw.githubusercontent.com/byztxt/byzantine-majority-text/cd06053d36d7add3761b0c8ee0bba3a33582666f/csv-unicode/ccat/no-variants/2TI.csv",
+      "sha256": "baf93b830c393d9b99d5b924bc223af6580daac150b78a783cfaa3b19fd7984f",
+      "bytes": 16383
+    },
+    {
+      "file": "byz/TIT.csv",
+      "url": "https://raw.githubusercontent.com/byztxt/byzantine-majority-text/cd06053d36d7add3761b0c8ee0bba3a33582666f/csv-unicode/ccat/no-variants/TIT.csv",
+      "sha256": "1e18cf9ac5e168baee75ba9041209ad3fa251cc0a8214a6b253dc463514ef063",
+      "bytes": 9254
+    },
+    {
+      "file": "byz/PHM.csv",
+      "url": "https://raw.githubusercontent.com/byztxt/byzantine-majority-text/cd06053d36d7add3761b0c8ee0bba3a33582666f/csv-unicode/ccat/no-variants/PHM.csv",
+      "sha256": "2af01ed66ab87fc6ba13e5fd5a607db8d223f2b143f8ec7352091ac091a9baf3",
+      "bytes": 4101
+    },
+    {
+      "file": "byz/HEB.csv",
+      "url": "https://raw.githubusercontent.com/byztxt/byzantine-majority-text/cd06053d36d7add3761b0c8ee0bba3a33582666f/csv-unicode/ccat/no-variants/HEB.csv",
+      "sha256": "3fd70fa4077efa736ebb8ac33fdde6bc5d6460ac14b51ae5c4acfea90e6c51ba",
+      "bytes": 65777
+    },
+    {
+      "file": "byz/JAM.csv",
+      "url": "https://raw.githubusercontent.com/byztxt/byzantine-majority-text/cd06053d36d7add3761b0c8ee0bba3a33582666f/csv-unicode/ccat/no-variants/JAM.csv",
+      "sha256": "aedd167524683df076f8a6a0518347a4788f8f7b3130122e0a9ca2ce0d0ab8e0",
+      "bytes": 22325
+    },
+    {
+      "file": "byz/1PE.csv",
+      "url": "https://raw.githubusercontent.com/byztxt/byzantine-majority-text/cd06053d36d7add3761b0c8ee0bba3a33582666f/csv-unicode/ccat/no-variants/1PE.csv",
+      "sha256": "78bced495de92e84be3210e879fdb5d10d0aa0b4d3f68003a33c11e7702667fd",
+      "bytes": 22947
+    },
+    {
+      "file": "byz/2PE.csv",
+      "url": "https://raw.githubusercontent.com/byztxt/byzantine-majority-text/cd06053d36d7add3761b0c8ee0bba3a33582666f/csv-unicode/ccat/no-variants/2PE.csv",
+      "sha256": "28cc901bb641c65d747bc05874f76f7caf325835cb9b043d1c772b74330f9c64",
+      "bytes": 14949
+    },
+    {
+      "file": "byz/1JO.csv",
+      "url": "https://raw.githubusercontent.com/byztxt/byzantine-majority-text/cd06053d36d7add3761b0c8ee0bba3a33582666f/csv-unicode/ccat/no-variants/1JO.csv",
+      "sha256": "4a5837d952c3bdf1b46b25f73aab153af788aba65914165d3e17f3dcdcd03af8",
+      "bytes": 24645
+    },
+    {
+      "file": "byz/2JO.csv",
+      "url": "https://raw.githubusercontent.com/byztxt/byzantine-majority-text/cd06053d36d7add3761b0c8ee0bba3a33582666f/csv-unicode/ccat/no-variants/2JO.csv",
+      "sha256": "ffe5d0b2b96458edc279cbc1197d4cd87fbf843cd20cdf0db22516f17aa7ca85",
+      "bytes": 2966
+    },
+    {
+      "file": "byz/3JO.csv",
+      "url": "https://raw.githubusercontent.com/byztxt/byzantine-majority-text/cd06053d36d7add3761b0c8ee0bba3a33582666f/csv-unicode/ccat/no-variants/3JO.csv",
+      "sha256": "2b19485c09429cbecc20e74a6ba3b01a10781f3c4a736c0c5f95535be6b82e77",
+      "bytes": 2797
+    },
+    {
+      "file": "byz/JUD.csv",
+      "url": "https://raw.githubusercontent.com/byztxt/byzantine-majority-text/cd06053d36d7add3761b0c8ee0bba3a33582666f/csv-unicode/ccat/no-variants/JUD.csv",
+      "sha256": "f3c4ae23ff6bfe32e318fb9a713b548faa3ef29f28912b17a24b51d5a9fddc2d",
+      "bytes": 6222
+    },
+    {
+      "file": "byz/REV.csv",
+      "url": "https://raw.githubusercontent.com/byztxt/byzantine-majority-text/cd06053d36d7add3761b0c8ee0bba3a33582666f/csv-unicode/ccat/no-variants/REV.csv",
+      "sha256": "ed98308c411311fea00e4eb501b86a78f297e536a62d27baf1a96298673a9c23",
+      "bytes": 116498
+    },
+    {
+      "file": "byz/README.md",
+      "url": "https://raw.githubusercontent.com/byztxt/byzantine-majority-text/cd06053d36d7add3761b0c8ee0bba3a33582666f/README.md",
+      "sha256": "e392e0b871e515bdc347933e12484e7a3b4a7002db760b0fc91ecefe6278a9b1",
+      "bytes": 5289
+    },
+    {
+      "file": "byz/LICENSE",
+      "url": "https://raw.githubusercontent.com/byztxt/byzantine-majority-text/cd06053d36d7add3761b0c8ee0bba3a33582666f/LICENSE",
+      "sha256": "fdffef129e576b7ced7ebcbf4af010765e61a59066c378d19388208eab633d24",
+      "bytes": 7208
+    },
+    {
+      "file": "byz/csv-unicode/README.md",
+      "url": "https://raw.githubusercontent.com/byztxt/byzantine-majority-text/cd06053d36d7add3761b0c8ee0bba3a33582666f/csv-unicode/README.md",
+      "sha256": "850812be5a366c941af7a9f69ed7a3c6fbb976f9970a8cc21cbc65dc6920aa81",
+      "bytes": 929
+    },
+    {
+      "file": "grcbrent_usfx.zip",
+      "url": "https://ebible.org/Scriptures/grcbrent_usfx.zip",
+      "sha256": "aea14a058c2142dc04c7ba0597e7550fbe8b61a85782c3ec65c4bf90d3485ab1",
+      "bytes": 1816952
+    },
+    {
+      "file": "eng-Brenton_usfx.zip",
+      "url": "https://ebible.org/Scriptures/eng-Brenton_usfx.zip",
+      "sha256": "484a544d237c6b43aaab8abcb97c856f0d9f6c8a5ecd25fae861b56edef9549a",
+      "bytes": 1548146
+    },
+    {
+      "file": "latVUC_usfx.zip",
+      "url": "https://ebible.org/Scriptures/latVUC_usfx.zip",
+      "sha256": "0fccff9aabf8ab7a654b9e613431a8b06bcbeb636033b5236311280674bdb31c",
+      "bytes": 3716345
+    },
+    {
+      "file": "esdras-wikisource.json",
+      "url": "https://la.wikisource.org/w/api.php?action=query&revids=148869&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&format=json",
+      "sha256": "1198ed6a7d9749ab5a35de121747e17cde957b135cdeef1da85bffa79ccd3f1d",
+      "bytes": 108550
+    }
+  ],
+  "semanticSentinels": {
+    "MAT/6/13": "ἡ βασιλεία καὶ ἡ δύναμις καὶ ἡ δόξα",
+    "MAT/5/44": "εὐλογεῖτε τοὺς καταρωμένους",
+    "JHN/5/3": "τὴν τοῦ ὕδατος κίνησιν",
+    "MAT/23/13": "τῶν χηρῶν",
+    "MAT/23/14": "κλείετε τὴν βασιλείαν",
+    "ACT/19/41": "ἀπέλυσεν τὴν ἐκκλησίαν",
+    "2CO/13/13": "Ἀσπάζονται",
+    "ROM/14/24": "Τῷ δὲ δυναμένῳ",
+    "1JN/5/7": "τρεῖς εἰσὶν οἱ μαρτυροῦντες",
+    "TOB/7/1": "καὶ ἦλθεν εἰς Ἐκβάτανα",
+    "JDT/1/1": "ὃς ἐβασίλευσε Μήδων ἐν Ἐκβατάνοις",
+    "ESG/9/8": "Φαραδαθὰ",
+    "WIS/18/16": "ξίφος ὀξὺ",
+    "SIR/39/1": "Πλὴν τοῦ ἐπιδόντος τὴν ψυχὴν",
+    "BAR/4/18": "Ὁ γὰρ ἐπαγαγὼν τὰ κακὰ",
+    "SUS/1/64": "Δανιὴλ ἐγένετο μέγας",
+    "BEL/1/21": "συνέλαβε τοὺς ἱερεῖς",
+    "1MA/9/13": "ἐσάλπισαν οἱ παρὰ Ἰούδα",
+    "2MA/7/8": "οὗτος τὴν ἑξῆς ἔλαβε βάσανον",
+    "1ES/8/20": "ἕως ἀργυρίου ταλάντων ἑκατὸν",
+    "MAN/1/8": "ἐπηγγείλω μετάνοιαν καὶ ἄφεσιν",
+    "3MA/4/14": "Ἀπογραφῆναι δὲ πᾶν τὸ φῦλον",
+    "4MA/6/27": "σὺ οἶσθα, Θεὲ",
+    "LJE/6/73": "δίκαιος οὐκ ἔχων εἴδωλα",
+    "PS2/151/1": "Μικρὸς ἤμην",
+    "S3Y/1/30": "τὸ ὄνομα τῆς δόξης"
+  },
+  "databaseWrites": false
+}

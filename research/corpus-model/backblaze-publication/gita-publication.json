@@ -1,0 +1,51 @@
+{
+  "status": "passed",
+  "release": "reading-972254d26834a904d37869cb",
+  "works": [
+    "gita"
+  ],
+  "masterParity": {
+    "works": {
+      "rows": 3,
+      "fingerprint": "190b11073f8c6e402ac8ac178958571f"
+    },
+    "revisions": {
+      "rows": 143,
+      "fingerprint": "15bb65ba81092b5553aec3b9413a1f1f"
+    },
+    "units": {
+      "rows": 299652,
+      "fingerprint": "4ddabd9479f20d1f6d99865eb53aa026"
+    },
+    "reference_entries": {
+      "rows": 86495,
+      "fingerprint": "b3f3276e7351b21903a77dddf50e1281"
+    },
+    "realizations": {
+      "rows": 260866,
+      "fingerprint": "02fc9bc8a00d525e2e6e46ee41c7fc8d"
+    },
+    "relations": {
+      "rows": 264966,
+      "fingerprint": "98080ec5948656706d721f0d4e6f5cdf"
+    }
+  },
+  "counts": {
+    "gita": 700,
+    "bible": 0,
+    "quran": 0,
+    "openingBasmalas": 0,
+    "psalmHeadings": 0,
+    "explicitOmissions": 0
+  },
+  "coverage": {},
+  "commentaries": 21000,
+  "objects": 5641,
+  "rawBytes": 595631270,
+  "storedBytes": 117871942,
+  "maxObjectBytes": 6371087,
+  "maxObjectLimit": 8388608,
+  "browserUsed": false,
+  "activeReleaseChanged": false,
+  "htmlHeadVerified": true
+}

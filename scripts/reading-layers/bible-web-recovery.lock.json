@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "edition": "World English Bible Classic, 2020 stable text",
+  "sourceDate": "2026-11-13",
+  "exportDate": "2026-11-13",
+  "acquiredDate": "2026-11-15",
+  "scope": "Complete 2 Esdras; existing canonical references and frozen source retained",
+  "sources": [
+    {
+      "file": "eng-web_usfx.zip",
+      "url": "https://ebible.org/Scriptures/eng-web_usfx.zip",
+      "sha256": "a142222b375b647461f9bf3107596674ad21aaacaa6fa69605312b696a6f034b"
+    },
+    {
+      "file": "eng-web_usfm.zip",
+      "url": "https://ebible.org/Scriptures/eng-web_usfm.zip",
+      "sha256": "107c0c220a67b9e43baa18e849e19076d41b8e169a0c71d4b9fd2d77db94c152"
+    },
+    {
+      "file": "2ES07.htm",
+      "url": "https://ebible.org/eng-web/2ES07.htm",
+      "sha256": "43300560ed9edd142eebed899be6495e07ed19f63598397fcea88b099070e753"
+    }
+  ]
+}

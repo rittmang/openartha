@@ -1,0 +1,44 @@
+{
+  "status": "passed",
+  "datasetsVerified": 110,
+  "recordsVerified": 79676,
+  "sourceAssetsVerified": 823,
+  "jsonDocumentsReconstructed": 756,
+  "sqlTablesReconstructed": {
+    "commentary_authors": 23,
+    "commentary_editions": 30,
+    "commentary_fts": 21121,
+    "commentary_sources": 2,
+    "commentary_unit_chunks": 21675,
+    "commentary_units": 21537,
+    "corpus_versions": 1,
+    "editions": 1,
+    "passage_sources": 1400,
+    "passages": 700,
+    "passages_fts": 700,
+    "reviews": 0,
+    "sources": 3,
+    "text_representations": 2100,
+    "variants": 1,
+    "works": 1
+  },
+  "canonicalRepresentations": {
+    "sanskrit": 700,
+    "iast": 700,
+    "telang": 700
+  },
+  "currentVedicFields": 29,
+  "vedicParatext": 515,
+  "arnold": {
+    "canonicalReferences": 700,
+    "omissions": 16,
+    "groupedRecords": 21,
+    "notes": 37,
+    "chapters": 18
+  },
+  "limits": [
+    "Checks verify preservation and structure, not expert correctness or a new independent human review.",
+    "XML/CSV source bytes are archived; this adapter does not claim generic XML/TEI apparatus semantics.",
+    "Review metadata is preserved exactly; existing machine/model/human labels are not upgraded."
+  ]
+}

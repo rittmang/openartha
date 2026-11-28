@@ -1,0 +1,53 @@
+{
+  "status": "audit-complete-defects-confirmed",
+  "completedAt": "2026-11-15T23:42:29.791070+00:00",
+  "independentReviewers": 3,
+  "inspectedScreenshots": 20,
+  "method": "Independent browser page/layout evaluation and inspected Chrome desktop/device-emulated mobile screenshots; full artifact/source inventory. Shared preview screenshot failure disclosed in reports.",
+  "reports": [
+    {
+      "path": "docs/reports/visual-bible-hebrew-audit.md",
+      "sha256": "3fff0a1710f120226322ebf8ae81fb5e2a1f962547b742bc38b28e6db689a982"
+    },
+    {
+      "path": "docs/reports/visual-bible-greek-audit.md",
+      "sha256": "1c1ee47779859514bdb4706c3bb309289c6c24a506c648386ec597ae83674e28"
+    },
+    {
+      "path": "docs/reports/visual-quran-audit.md",
+      "sha256": "8f789f1c8f0ab625ea090b16671061ab2ba99836c76caa49cc49f51b551f481b"
+    }
+  ],
+  "inputSha256": {
+    "corpus/reading-layers/bible.json": "934109530bbd123c5750a919d896a8067a07b983fbbde69851e1d1328769b96d",
+    "corpus/reading-layers/quran.json": "a824f064d1218736365f6f43405d249cd4fc87521e2c6086916e299037273710",
+    "corpus/reading-layers/manifest.json": "4bdd4713852a89544d4327b6a3de3317e633c5eb1b113f41f5c9ad1bc2bb57ac",
+    "scripts/reading-layers/bible.py": "d1750505206ca5018c3748f538d2b2126fc9581f5a3ec7c0117e9c7b3c03de0f"
+  },
+  "coverage": {
+    "bible": {
+      "canonicalReferences": 37654,
+      "originalRomanPairs": 31061,
+      "missingPairs": 6593,
+      "additionalBookMissingPairs": 6551,
+      "hebrewMappingGaps": 18,
+      "ntGaps": 24,
+      "hebrewWawLossAffectedReadings": 386,
+      "greekBreathingAffectedVerses": 2280,
+      "greekBreathingInstances": 2985,
+      "hiddenPsalmHeadings": 138
+    },
+    "quran": {
+      "numberedAyahs": 6236,
+      "arabicRomanPrimaryAndComparisonEnglish": 6236,
+      "arabicOnlyUnnumberedOpenings": 112,
+      "withoutTranslatorNotes": 3668,
+      "independentTafsirEditions": 0
+    }
+  },
+  "applicationChanges": false,
+  "corpusChanges": false,
+  "databaseWrites": false,
+  "deployed": false,
+  "scope": "Independent visual/source-completeness audit; repairs recorded as follow-up work."
+}

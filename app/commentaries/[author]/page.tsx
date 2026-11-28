@@ -3,7 +3,6 @@ import { notFound } from 'next/navigation';
 import { chapterTitles, corpus } from '@/app/lib/corpus';
 import { commentaryAuthors, commentaryFieldLabels } from '@/app/lib/commentaries';
 import { Breadcrumbs } from '@/components/breadcrumbs';
-
 type Props = { params: Promise<{ author: string }> };
 
 function describeFields(fields: string[]) {

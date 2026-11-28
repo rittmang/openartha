@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "status": "pass",
+  "scope": "Offline transliteration and qere/standalone-Psalm-heading companions only; no database writes.",
+  "beforeArtifact": {
+    "path": "work/reading-layers/bible-transliteration-before.json",
+    "sha256": "934109530bbd123c5750a919d896a8067a07b983fbbde69851e1d1328769b96d"
+  },
+  "afterArtifact": {
+    "path": "corpus/reading-layers/bible.json",
+    "sha256": "fb2cd881e013d34ce86e20e4c5f28ddb725820a4747eaa12e27afc601a3d6ae2"
+  },
+  "preservedPrimaryOriginalPairs": 31061,
+  "preservedKjvTranslations": 31100,
+  "canonicalReferences": 37654,
+  "correctedHebrewRomanReadings": 386,
+  "restoredConsonantalWawCharacters": 412,
+  "correctedGreekRomanReadings": 2280,
+  "greekChangesOnlyReorderH": true,
+  "qereVersePairs": 1106,
+  "qereVerseSourceNotes": 1258,
+  "qereHeadingPairs": 2,
+  "qereAllSourceNotes": 1260,
+  "qereOriginalKetivWordsRetained": 1268,
+  "hebrewHeadingPairs": 63,
+  "completeSingleVerseHebrewTitles": 59,
+  "completeTwoVerseHebrewTitles": 4,
+  "embeddedHebrewTitleSplitsWithheld": 53,
+  "englishHeadingsExpectedFromBase": 138,
+  "tests": {
+    "command": "python3 -m unittest discover -s scripts/reading-layers -p 'test_bible_transliteration.py' -v",
+    "passed": 19
+  },
+  "checks": {
+    "all104PinnedInputHashes": true,
+    "all7939GreekBodiesVsPublisherText": true,
+    "allExistingOriginalObjectsUnchanged": true,
+    "allExistingKjvObjectsUnchanged": true,
+    "allHebrewChangesOnlyRestoreWaw": true,
+    "allGreekChangesOnlyReorderH": true
+  },
+  "sentinels": {
+    "ISA/53/5": {
+      "beforeRoman": "wəhûʾ məḥōlāl mipəšāʿēnû məḏukāʾ mēʿăōnōṯênû mûsar šəlōmēnû ʿālāyw ûḇaḥăḇurāṯō nirəpāʾ-lānû.",
+      "afterRoman": "wəhûʾ məḥōlāl mipəšāʿēnû məḏukāʾ mēʿăwōnōṯênû mûsar šəlōmēnû ʿālāyw ûḇaḥăḇurāṯō nirəpāʾ-lānû.",
+      "qere": []
+    },
+    "ECC/12/13": {
+      "beforeRoman": "sōp̄ dāḇār hakōl nišəmāʿ ʾeṯ-hāʾĕlōhîm yərāʾ wəʾeṯ-miṣəōṯāyw šəmōr kî-zeh kāl-hāʾāḏām.",
+      "afterRoman": "sōp̄ dāḇār hakōl nišəmāʿ ʾeṯ-hāʾĕlōhîm yərāʾ wəʾeṯ-miṣəwōṯāyw šəmōr kî-zeh kāl-hāʾāḏām.",
+      "qere": []
+    },
+    "MAT/6/9": {
+      "beforeRoman": "ohytōs oyn proseychesthe hymeis· pater hēmōn ho en tois oyranois· hagiasthētō to onoma soy, ",
+      "afterRoman": "hoytōs oyn proseychesthe hymeis· pater hēmōn ho en tois oyranois· hagiasthētō to onoma soy, ",
+      "qere": []
+    },
+    "1JN/5/7": {
+      "beforeRoman": "hoti treis eisin ohi martyroyntes, ",
+      "afterRoman": "hoti treis eisin hoi martyroyntes, ",
+      "qere": []
+    },
+    "DAN/2/5": {
+      "beforeRoman": "ʿānēh maləkāʾ wəʾāmar lḵšḏyʾ miləṯāʾ minî ʾazədāʾ hēn lāʾ ṯəhōḏəʿûnanî ḥeləmāʾ ûp̄išərēh hadāmîn tiṯəʿaḇəḏûn ûḇātêḵōn nəwālî yitəśāmûn.",
+      "afterRoman": "ʿānēh maləkāʾ wəʾāmar lḵšḏyʾ miləṯāʾ minî ʾazədāʾ hēn lāʾ ṯəhōḏəʿûnanî ḥeləmāʾ ûp̄išərēh hadāmîn tiṯəʿaḇəḏûn ûḇātêḵōn nəwālî yitəśāmûn.",
+      "qere": [
+        {
+          "kind": "qere",
+          "label": "Qere — source-backed read witness",
+          "sourceReference": "DAN/2/5",
+          "note": "A separately attributed OSHB/WLC qere (read) witness: only the source XML x-qere readings replace their associated catchWord, or insert a source word where no catchWord is given. Empty qere readings omit the indicated written word. The unchanged ketiv (written) witness remains available. Pointing and vowels come only from the source; no vowels are reconstructed. Projection uses the same declared word spacing as the ketiv witness, retaining source punctuation and morpheme slashes.",
+          "substitutions": [
+            {
+              "kind": "substitution",
+              "catchWord": "ל/כשדי/א",
+              "ketiv": "ל/כשדי/א",
+              "qere": "לְ/כַשְׂדָּאֵ֔/י",
+              "ketivWordIds": [
+                "27MEz"
+              ],
+              "qereWordIds": [
+                "27Q2u"
+              ],
+              "sourceLeafStart": 3,
+              "sourceLeafCount": 1
+            }
+          ],
+          "original": {
+            "text": "עָנֵ֤ה מַלְכָּ/א֙ וְ/אָמַ֣ר לְ/כַשְׂדָּאֵ֔/י מִלְּתָ֖/א מִנִּ֣/י אַזְדָּ֑א הֵ֣ן לָ֤א תְהֽוֹדְעוּנַּ֨/נִי֙ חֶלְמָ֣/א וּ/פִשְׁרֵ֔/הּ הַדָּמִין֙ תִּתְעַבְד֔וּן וּ/בָתֵּי/כ֖וֹן נְוָלִ֥י יִתְּשָׂמֽוּן׃",
+            "sourceId": "oshb-wlc-qere",
+            "language": "arc"
+          },
+          "roman": {
+            "text": "ʿānēh maləkāʾ wəʾāmar ləḵaśədāʾê miləṯāʾ minî ʾazədāʾ hēn lāʾ ṯəhōḏəʿûnanî ḥeləmāʾ ûp̄išərēh hadāmîn tiṯəʿaḇəḏûn ûḇātêḵōn nəwālî yitəśāmûn.",
+            "sourceId": "oshb-wlc-qere-roman",
+            "language": "arc-Latn"
+          }
+        }
+      ]
+    },
+    "RUT/3/12": {
+      "beforeRoman": "wəʿatāh kî ʾāmənām kî ʾm ḡōʾēl ʾānōḵî wəḡam yēš gōʾēl qārōḇ mimenî.",
+      "afterRoman": "wəʿatāh kî ʾāmənām kî ʾm ḡōʾēl ʾānōḵî wəḡam yēš gōʾēl qārōḇ mimenî.",
+      "qere": [
+        {
+          "kind": "qere",
+          "label": "Qere — source-backed read witness",
+          "sourceReference": "RUT/3/12",
+          "note": "A separately attributed OSHB/WLC qere (read) witness: only the source XML x-qere readings replace their associated catchWord, or insert a source word where no catchWord is given. Empty qere readings omit the indicated written word. The unchanged ketiv (written) witness remains available. Pointing and vowels come only from the source; no vowels are reconstructed. Projection uses the same declared word spacing as the ketiv witness, retaining source punctuation and morpheme slashes.",
+          "substitutions": [
+            {
+              "kind": "omission",
+              "catchWord": "אם",
+              "ketiv": "אם",
+              "qere": "",
+              "ketivWordIds": [
+                "08tQE"
+              ],
+              "qereWordIds": [],
+              "sourceLeafStart": 4,
+              "sourceLeafCount": 1
+            }
+          ],
+          "original": {
+            "text": "וְ/עַתָּה֙ כִּ֣י אָמְנָ֔ם כִּ֥י גֹאֵ֖ל אָנֹ֑כִי וְ/גַ֛ם יֵ֥שׁ גֹּאֵ֖ל קָר֥וֹב מִמֶּֽ/נִּי׃",
+            "sourceId": "oshb-wlc-qere",
+            "language": "he"
+          },
+          "roman": {
+            "text": "wəʿatāh kî ʾāmənām kî ḡōʾēl ʾānōḵî wəḡam yēš gōʾēl qārōḇ mimenî.",
+            "sourceId": "oshb-wlc-qere-roman",
+            "language": "he-Latn"
+          }
+        }
+      ]
+    }
+  },
+  "deterministicGeneration": {
+    "status": "pass",
+    "before": {
+      "corpus/reading-layers/bible.json": "aa1e5d90e28a6c237df11977085d3aa1a9f234f08bba133c81eb5b46aa0da071",
+      "corpus/reading-layers/bible-headings.json": "adb07c0504be938d40c863ff1a08b48f39d1c9917f7771fdfa710a9d7b7e5fc6",
+      "research/corpus-model/bible-reading-layers.json": "266dcd92b64ebb82f174e5d37ed189418ac18da2c4cf0d09777c8237921a1c66"
+    },
+    "after": {
+      "corpus/reading-layers/bible.json": "aa1e5d90e28a6c237df11977085d3aa1a9f234f08bba133c81eb5b46aa0da071",
+      "corpus/reading-layers/bible-headings.json": "adb07c0504be938d40c863ff1a08b48f39d1c9917f7771fdfa710a9d7b7e5fc6",
+      "research/corpus-model/bible-reading-layers.json": "266dcd92b64ebb82f174e5d37ed189418ac18da2c4cf0d09777c8237921a1c66"
+    }
+  },
+  "mixedLanguageSourceNotes": [
+    "GEN/31/47",
+    "DAN/2/4"
+  ]
+}

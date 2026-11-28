@@ -1,0 +1,52 @@
+{
+  "status": "expanded-verified",
+  "targetFingerprint": "4935a4a8d6b2eb69e5ff04886c148c6f49759a758504e741397f79a72c6f0d4b",
+  "schema": "openartha",
+  "serverVersion": "18.7 (Debian 18.7-1.pgdg12+2)",
+  "baselinePortableSha256": "e1dc8fbafcc88f09f9ea7bc2c8d2e9ecda6f6bad89f06cd813d17583882f0cee",
+  "deltaPortableSha256": "ad7b818ea791e2b77267a7f7263d2406edf12a777c08148496e9785e7d993883",
+  "unionPortableSha256": "9aef5b200bf21720117abe65052240543b46ab4d296ffbad1d2802995faf867a",
+  "gitaPortableSha256": "e1dc8fbafcc88f09f9ea7bc2c8d2e9ecda6f6bad89f06cd813d17583882f0cee",
+  "schemaSha256": "988a257c50b780752c85166d2717a9643d9baafe449ac2a3e0daa5d169338346",
+  "expansionManifestSha256": "c26de519e710cf496a81b656656b3b76625a7a5e72b0af9111022bf5d5a28e5e",
+  "counts": {
+    "baseline": {
+      "works": 1,
+      "revisions": 110,
+      "units": 79676,
+      "reference_entries": 5712,
+      "realizations": 99863,
+      "relations": 76362
+    },
+    "delta": {
+      "works": 9,
+      "revisions": 16,
+      "units": 87958,
+      "reference_entries": 154603,
+      "realizations": 236477,
+      "relations": 3037
+    },
+    "union": {
+      "works": 10,
+      "revisions": 126,
+      "units": 167634,
+      "reference_entries": 160315,
+      "realizations": 336340,
+      "relations": 79399
+    }
+  },
+  "allRowsComparedBeforeCommit": true,
+  "readOnlyRerun": false,
+  "ownCatalogUnchanged": true,
+  "outsideCatalogUnchanged": true,
+  "bootstrapMarkersUnchanged": true,
+  "ownCatalogSha256": "2cb28a99407a66d485f9ce719ec1320d899e370407cf265ce644d0584b2b4ff5",
+  "outsideCatalogSha256": "4dff368b1a64d4028d5d5efcca3d36bf37c95e866d47c8958367a00f86ad06f7",
+  "databaseBytesBefore": 350484159,
+  "databaseBytesAfter": 705590975,
+  "explicitMaxDatabaseBytes": 2147483648,
+  "d1Accessed": false,
+  "unspammedMutated": false,
+  "appCutover": false,
+  "seconds": 1457.243
+}

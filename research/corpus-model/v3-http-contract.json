@@ -1,0 +1,298 @@
+{
+  "status": "passed",
+  "base": "http://localhost:5175",
+  "release": "release_c011b22330af97a6d9b1489612a5a14f974dbd28abb6558062a58c3d950f6d28",
+  "requests": 47,
+  "schemas": "JSON Schema 2020-12, strict Ajv; all 17 OpenAPI resource shapes exercised through HTTP",
+  "checks": [
+    "pagination",
+    "literal search",
+    "omission",
+    "checksums",
+    "related editions",
+    "HEAD",
+    "ETag/304",
+    "Markdown",
+    "CORS",
+    "errors",
+    "release pinning"
+  ],
+  "results": [
+    {
+      "path": "/api/v3",
+      "status": 200,
+      "bytes": 1289,
+      "milliseconds": 64
+    },
+    {
+      "path": "/api/v3/releases/release_c011b22330af97a6d9b1489612a5a14f974dbd28abb6558062a58c3d950f6d28?release=release_c011b22330af97a6d9b1489612a5a14f974dbd28abb6558062a58c3d950f6d28",
+      "status": 200,
+      "bytes": 1094,
+      "milliseconds": 14
+    },
+    {
+      "path": "/api/v3/works",
+      "status": 200,
+      "bytes": 1837,
+      "milliseconds": 12
+    },
+    {
+      "path": "/api/v3/works/gita",
+      "status": 200,
+      "bytes": 1841,
+      "milliseconds": 8
+    },
+    {
+      "path": "/api/v3/works/gita/versions?limit=100",
+      "status": 200,
+      "bytes": 36225,
+      "milliseconds": 12
+    },
+    {
+      "path": "/api/v3/works/gita/versions/gita-devanagari/revisions",
+      "status": 200,
+      "bytes": 1656,
+      "milliseconds": 9
+    },
+    {
+      "path": "/api/v3/works/gita/versions/gita-devanagari/revisions/rev_3f345056a17a2b3eb616d3be886688ac4c0919ebe8735ddcec03a91ccdb7e128",
+      "status": 200,
+      "bytes": 9181,
+      "milliseconds": 21
+    },
+    {
+      "path": "/api/v3/works/gita/versions/gita-devanagari/revisions/rev_3f345056a17a2b3eb616d3be886688ac4c0919ebe8735ddcec03a91ccdb7e128?limit=0",
+      "status": 400,
+      "bytes": 431,
+      "milliseconds": 10
+    },
+    {
+      "path": "/api/v3/works/gita/reference-systems",
+      "status": 200,
+      "bytes": 1297,
+      "milliseconds": 16
+    },
+    {
+      "path": "/api/v3/works/gita/references?path=%5B%2213%22%5D&scope=section&limit=100",
+      "status": 200,
+      "bytes": 29006,
+      "milliseconds": 26
+    },
+    {
+      "path": "/api/v3/works/gita/references/ref_153d81876b03ffe3cfc6ec1c454af5c8d7918317c5623a3ac8161528e67cb5d2?release=release_c011b22330af97a6d9b1489612a5a14f974dbd28abb6558062a58c3d950f6d28&system=gita-standard",
+      "status": 200,
+      "bytes": 1899,
+      "milliseconds": 15
+    },
+    {
+      "path": "/api/v3/works/gita/versions/gita-devanagari/passages?path=%5B%2213%22%5D&scope=section&limit=7",
+      "status": 200,
+      "bytes": 21452,
+      "milliseconds": 96
+    },
+    {
+      "path": "/api/v3/works/gita/versions/gita-devanagari/passages?path=%5B%2213%22%5D&scope=section&limit=7&release=release_c011b22330af97a6d9b1489612a5a14f974dbd28abb6558062a58c3d950f6d28&revision=rev_3f345056a17a2b3eb616d3be886688ac4c0919ebe8735ddcec03a91ccdb7e128&cursor=eyJ2IjoxLCJjb250ZXh0IjoiZjQxYTlhOWUxZjFkZTQ1YjFjM2RhNjJkN2M3ZmJmNjlhMjU0MTExN2E5Y2I2MzQ4NjI5NTRiNTgyNDhjMjM2NyIsInBvc2l0aW9uIjpbNywicmV2XzNmMzQ1MDU2YTE3YTJiM2ViNjE2ZDNiZTg4NjY4OGFjNGMwOTE5ZWJlODczNWRkY2VjMDNhOTFjY2RiN2UxMjgiLDQ5NSwwXX0",
+      "status": 200,
+      "bytes": 21326,
+      "milliseconds": 52
+    },
+    {
+      "path": "/api/v3/works/gita/versions/gita-devanagari/passages?path=%5B%2213%22%5D&scope=section&limit=7&release=release_c011b22330af97a6d9b1489612a5a14f974dbd28abb6558062a58c3d950f6d28&revision=rev_3f345056a17a2b3eb616d3be886688ac4c0919ebe8735ddcec03a91ccdb7e128&cursor=eyJ2IjoxLCJjb250ZXh0IjoiZjQxYTlhOWUxZjFkZTQ1YjFjM2RhNjJkN2M3ZmJmNjlhMjU0MTExN2E5Y2I2MzQ4NjI5NTRiNTgyNDhjMjM2NyIsInBvc2l0aW9uIjpbMTQsInJldl8zZjM0NTA1NmExN2EyYjNlYjYxNmQzYmU4ODY2ODhhYzRjMDkxOWViZTg3MzVkZGNlYzAzYTkxY2NkYjdlMTI4Iiw1MDIsMF19",
+      "status": 200,
+      "bytes": 21445,
+      "milliseconds": 51
+    },
+    {
+      "path": "/api/v3/works/gita/versions/gita-devanagari/passages?path=%5B%2213%22%5D&scope=section&limit=7&release=release_c011b22330af97a6d9b1489612a5a14f974dbd28abb6558062a58c3d950f6d28&revision=rev_3f345056a17a2b3eb616d3be886688ac4c0919ebe8735ddcec03a91ccdb7e128&cursor=eyJ2IjoxLCJjb250ZXh0IjoiZjQxYTlhOWUxZjFkZTQ1YjFjM2RhNjJkN2M3ZmJmNjlhMjU0MTExN2E5Y2I2MzQ4NjI5NTRiNTgyNDhjMjM2NyIsInBvc2l0aW9uIjpbMjEsInJldl8zZjM0NTA1NmExN2EyYjNlYjYxNmQzYmU4ODY2ODhhYzRjMDkxOWViZTg3MzVkZGNlYzAzYTkxY2NkYjdlMTI4Iiw1MDksMF19",
+      "status": 200,
+      "bytes": 21395,
+      "milliseconds": 53
+    },
+    {
+      "path": "/api/v3/works/gita/versions/gita-devanagari/passages?path=%5B%2213%22%5D&scope=section&limit=7&release=release_c011b22330af97a6d9b1489612a5a14f974dbd28abb6558062a58c3d950f6d28&revision=rev_3f345056a17a2b3eb616d3be886688ac4c0919ebe8735ddcec03a91ccdb7e128&cursor=eyJ2IjoxLCJjb250ZXh0IjoiZjQxYTlhOWUxZjFkZTQ1YjFjM2RhNjJkN2M3ZmJmNjlhMjU0MTExN2E5Y2I2MzQ4NjI5NTRiNTgyNDhjMjM2NyIsInBvc2l0aW9uIjpbMjgsInJldl8zZjM0NTA1NmExN2EyYjNlYjYxNmQzYmU4ODY2ODhhYzRjMDkxOWViZTg3MzVkZGNlYzAzYTkxY2NkYjdlMTI4Iiw1MTYsMF19",
+      "status": 200,
+      "bytes": 18145,
+      "milliseconds": 68
+    },
+    {
+      "path": "/api/v3/works/gita/versions/gita-devanagari/units/unit_5d63a6b47251ecc1a9dc0535caf1236341f7f756aae3578a28b1086dd4f73917?release=release_c011b22330af97a6d9b1489612a5a14f974dbd28abb6558062a58c3d950f6d28&revision=rev_3f345056a17a2b3eb616d3be886688ac4c0919ebe8735ddcec03a91ccdb7e128",
+      "status": 200,
+      "bytes": 4326,
+      "milliseconds": 16
+    },
+    {
+      "path": "/api/v3/works/gita/versions/gita-devanagari/units/unit_5d63a6b47251ecc1a9dc0535caf1236341f7f756aae3578a28b1086dd4f73917/references?release=release_c011b22330af97a6d9b1489612a5a14f974dbd28abb6558062a58c3d950f6d28&revision=rev_3f345056a17a2b3eb616d3be886688ac4c0919ebe8735ddcec03a91ccdb7e128",
+      "status": 200,
+      "bytes": 1198,
+      "milliseconds": 18
+    },
+    {
+      "path": "/api/v3/works/gita/versions/gita-devanagari/units/unit_5d63a6b47251ecc1a9dc0535caf1236341f7f756aae3578a28b1086dd4f73917/targets?release=release_c011b22330af97a6d9b1489612a5a14f974dbd28abb6558062a58c3d950f6d28&revision=rev_3f345056a17a2b3eb616d3be886688ac4c0919ebe8735ddcec03a91ccdb7e128",
+      "status": 200,
+      "bytes": 829,
+      "milliseconds": 13
+    },
+    {
+      "path": "/api/v3/works/gita/versions/gita-devanagari/units?limit=2",
+      "status": 200,
+      "bytes": 7037,
+      "milliseconds": 15
+    },
+    {
+      "path": "/api/v3/works/gita/related?path=%5B%221%22,%221%22%5D&limit=7",
+      "status": 200,
+      "bytes": 21921,
+      "milliseconds": 18
+    },
+    {
+      "path": "/api/v3/works/gita/related?path=%5B%221%22%2C%221%22%5D&limit=7&release=release_c011b22330af97a6d9b1489612a5a14f974dbd28abb6558062a58c3d950f6d28&cursor=eyJ2IjoxLCJjb250ZXh0IjoiNzU2OGQ5MjYyOWMwZWM2ZjEyMzAyNjQxMzc2ZWFkMzllNDNiZTkwZWQwZDk4ZWJjYjUyZDcyNTQzZmUzZDFhMyIsInBvc2l0aW9uIjpbMSwicmV2XzIzZGE5YjIxZGU5ODAyM2RiYjJjOWFiMWZmMWQ1MTljZmYwZWVlOTY1ZDM2N2QxZTBhZDA2M2E3ZmJlNGQ1MmIiLDAsMF19",
+      "status": 200,
+      "bytes": 25462,
+      "milliseconds": 17
+    },
+    {
+      "path": "/api/v3/works/gita/related?path=%5B%221%22%2C%221%22%5D&limit=7&release=release_c011b22330af97a6d9b1489612a5a14f974dbd28abb6558062a58c3d950f6d28&cursor=eyJ2IjoxLCJjb250ZXh0IjoiNzU2OGQ5MjYyOWMwZWM2ZjEyMzAyNjQxMzc2ZWFkMzllNDNiZTkwZWQwZDk4ZWJjYjUyZDcyNTQzZmUzZDFhMyIsInBvc2l0aW9uIjpbMSwicmV2XzRjNDM0Y2ExYzc4YmY0ZDZlYzBkZmViZGUwN2NjYTNjZGQzZjkwMWEyNTU2NjI2ZGY5YTE1NmI3ZTAzNjczN2EiLDAsMF19",
+      "status": 200,
+      "bytes": 35955,
+      "milliseconds": 17
+    },
+    {
+      "path": "/api/v3/works/gita/related?path=%5B%221%22%2C%221%22%5D&limit=7&release=release_c011b22330af97a6d9b1489612a5a14f974dbd28abb6558062a58c3d950f6d28&cursor=eyJ2IjoxLCJjb250ZXh0IjoiNzU2OGQ5MjYyOWMwZWM2ZjEyMzAyNjQxMzc2ZWFkMzllNDNiZTkwZWQwZDk4ZWJjYjUyZDcyNTQzZmUzZDFhMyIsInBvc2l0aW9uIjpbMSwicmV2Xzk2ZjM2YjFhYTdjY2FkZGNjNTA2MjhmMjNhMGUzZDFlOGI4YzQzMzUxM2JmNmJjY2M2ZmIzNTgyNGU0ZmI1OTQiLDAsMF19",
+      "status": 200,
+      "bytes": 34573,
+      "milliseconds": 17
+    },
+    {
+      "path": "/api/v3/works/gita/related?path=%5B%221%22%2C%221%22%5D&limit=7&release=release_c011b22330af97a6d9b1489612a5a14f974dbd28abb6558062a58c3d950f6d28&cursor=eyJ2IjoxLCJjb250ZXh0IjoiNzU2OGQ5MjYyOWMwZWM2ZjEyMzAyNjQxMzc2ZWFkMzllNDNiZTkwZWQwZDk4ZWJjYjUyZDcyNTQzZmUzZDFhMyIsInBvc2l0aW9uIjpbMSwicmV2X2U1MWQ5ZmE1OGYzNTU2ZmE1NTMwYzkwY2ZlOGMwYzBiZmE1ZjY0ZDk5MDY2YjkwNGU5NjRlMWJjNDk0MjA1OTkiLDAsMF19",
+      "status": 200,
+      "bytes": 35102,
+      "milliseconds": 18
+    },
+    {
+      "path": "/api/v3/works/gita/versions/gita-devanagari/search?q=%E0%A4%A7%E0%A4%B0%E0%A5%8D%E0%A4%AE&limit=2",
+      "status": 200,
+      "bytes": 7138,
+      "milliseconds": 15
+    },
+    {
+      "path": "/api/v3/works/gita/versions/gita-devanagari/search?q=%25_%27%3BSELECT&limit=2",
+      "status": 200,
+      "bytes": 1041,
+      "milliseconds": 12
+    },
+    {
+      "path": "/api/v3/works/gita/versions/edwin-arnold-et/passages?path=%5B%221%22,%2243%22%5D",
+      "status": 200,
+      "bytes": 5917,
+      "milliseconds": 13
+    },
+    {
+      "path": "/api/v3/works?foo=bar",
+      "status": 400,
+      "bytes": 320,
+      "milliseconds": 5
+    },
+    {
+      "path": "/api/v3/works?limit=1&limit=2",
+      "status": 400,
+      "bytes": 322,
+      "milliseconds": 5
+    },
+    {
+      "path": "/api/v3/works?limit=101",
+      "status": 400,
+      "bytes": 318,
+      "milliseconds": 5
+    },
+    {
+      "path": "/api/v3/works?cursor=bnVsbA",
+      "status": 400,
+      "bytes": 355,
+      "milliseconds": 6
+    },
+    {
+      "path": "/api/v3/works?format=xml",
+      "status": 400,
+      "bytes": 314,
+      "milliseconds": 5
+    },
+    {
+      "path": "/api/v3/works?release=missing",
+      "status": 404,
+      "bytes": 314,
+      "milliseconds": 5
+    },
+    {
+      "path": "/api/v3/works/gita/versions/gita-devanagari/passages?path=bad",
+      "status": 400,
+      "bytes": 404,
+      "milliseconds": 6
+    },
+    {
+      "path": "/api/v3/works/gita/versions/gita-devanagari/passages?path=%5B%221%22,%22999%22%5D",
+      "status": 404,
+      "bytes": 390,
+      "milliseconds": 5
+    },
+    {
+      "path": "/api/v3/works/gita/versions/gita-devanagari/passages?system=missing&path=%5B%221%22%5D",
+      "status": 404,
+      "bytes": 396,
+      "milliseconds": 5
+    },
+    {
+      "path": "/api/v3/works/gita/versions/gita-devanagari/units?revision=raw",
+      "status": 404,
+      "bytes": 357,
+      "milliseconds": 5
+    },
+    {
+      "path": "/api/v3/works/gita/versions/gita-devanagari/search?q=%00",
+      "status": 400,
+      "bytes": 384,
+      "milliseconds": 7
+    },
+    {
+      "path": "/api/v3/works/gita/versions/gita-devanagari/passages?path=%5B%2213%22%5D&scope=section&limit=8&release=release_c011b22330af97a6d9b1489612a5a14f974dbd28abb6558062a58c3d950f6d28&revision=rev_3f345056a17a2b3eb616d3be886688ac4c0919ebe8735ddcec03a91ccdb7e128&cursor=eyJ2IjoxLCJjb250ZXh0IjoiZjQxYTlhOWUxZjFkZTQ1YjFjM2RhNjJkN2M3ZmJmNjlhMjU0MTExN2E5Y2I2MzQ4NjI5NTRiNTgyNDhjMjM2NyIsInBvc2l0aW9uIjpbNywicmV2XzNmMzQ1MDU2YTE3YTJiM2ViNjE2ZDNiZTg4NjY4OGFjNGMwOTE5ZWJlODczNWRkY2VjMDNhOTFjY2RiN2UxMjgiLDQ5NSwwXX0",
+      "status": 400,
+      "bytes": 394,
+      "milliseconds": 6
+    },
+    {
+      "path": "/api/v3",
+      "status": 405,
+      "bytes": 333,
+      "milliseconds": 8
+    },
+    {
+      "path": "/api/v3",
+      "status": 406,
+      "bytes": 341,
+      "milliseconds": 7
+    },
+    {
+      "path": "/api/v3",
+      "status": 200,
+      "bytes": 0,
+      "milliseconds": 7
+    },
+    {
+      "path": "/api/v3",
+      "status": 304,
+      "bytes": 0,
+      "milliseconds": 6
+    },
+    {
+      "path": "/api/v3",
+      "status": 204,
+      "bytes": 0,
+      "milliseconds": 4
+    },
+    {
+      "path": "/api/v3?release=release_c011b22330af97a6d9b1489612a5a14f974dbd28abb6558062a58c3d950f6d28",
+      "status": 200,
+      "bytes": 1289,
+      "milliseconds": 5
+    }
+  ]
+}

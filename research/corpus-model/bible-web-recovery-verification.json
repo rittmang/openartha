@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "coverage": {
+    "preferredEnglishReferences": 944,
+    "book": "2ES",
+    "chapters": 16,
+    "currentUsfxUsfmExactBodyAgreement": true,
+    "newFootnotesRetained": 90,
+    "newCrossReferencesRetained": 1,
+    "changedVersusFrozenBodies": 919,
+    "frozenSourceMutated": false,
+    "databaseWrites": false
+  },
+  "artifactSha256": "7e4ac4bc9690d549a3cf1639b00281c10c09f714ef43773f6a08cc6632f45ded",
+  "sourceLockSha256": "31482239895566b3b26f979a23b1144f2fae5c6f45aa5e085c5b541b2fc91b70",
+  "sourceInputs": [
+    {
+      "file": "eng-web_usfx.zip",
+      "url": "https://ebible.org/Scriptures/eng-web_usfx.zip",
+      "sha256": "a142222b375b647461f9bf3107596674ad21aaacaa6fa69605312b696a6f034b"
+    },
+    {
+      "file": "eng-web_usfm.zip",
+      "url": "https://ebible.org/Scriptures/eng-web_usfm.zip",
+      "sha256": "107c0c220a67b9e43baa18e849e19076d41b8e169a0c71d4b9fd2d77db94c152"
+    },
+    {
+      "file": "2ES07.htm",
+      "url": "https://ebible.org/eng-web/2ES07.htm",
+      "sha256": "43300560ed9edd142eebed899be6495e07ed19f63598397fcea88b099070e753"
+    }
+  ],
+  "sourceUsfxTags": {
+    "book": 1,
+    "id": 1,
+    "h": 1,
+    "toc": 3,
+    "p": 190,
+    "bk": 3,
+    "c": 16,
+    "v": 944,
+    "ve": 944,
+    "f": 90,
+    "fr": 90,
+    "ft": 93,
+    "fqa": 54,
+    "ref": 4,
+    "x": 1,
+    "xo": 1,
+    "xt": 1
+  },
+  "sourceUsfmMarkers": {
+    "id": 1,
+    "h": 1,
+    "toc1": 1,
+    "toc2": 1,
+    "toc3": 1,
+    "mt1": 1,
+    "ip": 1,
+    "bk": 3,
+    "bk*": 3,
+    "c": 16,
+    "p": 188,
+    "v": 944,
+    "f": 90,
+    "fr": 90,
+    "ft": 93,
+    "fqa": 54,
+    "f*": 90,
+    "x": 1,
+    "xo": 1,
+    "xt": 1,
+    "x*": 1
+  },
+  "knownSourceDefect": {
+    "reference": "2ES/7/36",
+    "frozenBody": "And the\n pit of torment shall appear, and near it shall be the place of rest: and the furnace of\n shall be showed, and near it the paradise of delight.\n",
+    "currentBody": "The pit of torment will appear, and near it will be the place of rest. The furnace of hell will be shown, and near it the paradise of delight.",
+    "finding": "The older frozen XML places Gehenna only in a footnote and has no body noun after furnace of. Current official USFX, USFM and HTML independently contain furnace of hell."
+  }
+}

@@ -1,0 +1,350 @@
+{
+  "status": "Local verification examples; Bible/Quran fixture IDs are not production resources.",
+  "tanzilCopyrightNotice": "\n\n# PLEASE DO NOT REMOVE OR CHANGE THIS COPYRIGHT BLOCK\n#====================================================================\n#\n#  Tanzil Quran Text (Uthmani, Version 1.1)\n#  Copyright (C) 2007-2026 Tanzil Project\n#  License: Creative Commons Attribution 3.0\n#\n#  This copy of the Quran text is carefully produced, highly \n#  verified and continuously monitored by a group of specialists \n#  at Tanzil Project.\n#\n#  TERMS OF USE:\n#\n#  - Permission is granted to copy and distribute verbatim copies \n#    of this text, but CHANGING IT IS NOT ALLOWED.\n#\n#  - This Quran text can be used in any website or application, \n#    provided that its source (Tanzil Project) is clearly indicated, \n#    and a link is made to tanzil.net to enable users to keep\n#    track of changes.\n#\n#  - This copyright notice shall be included in all verbatim copies \n#    of the text, and shall be reproduced appropriately in all files \n#    derived from or containing substantial portion of this text.\n#\n#  Please check updates at: http://tanzil.net/updates/\n#\n#====================================================================\n\t\n",
+  "attribution": {
+    "gita": "VedicScriptures Bhagavad Gita, source-specific GPL-3.0 transcription terms retained in revision metadata.",
+    "bible": "World English Bible, public domain, eBible.org pinned USFX research import.",
+    "quran": "Tanzil Quran Text, Uthmani1.1, https://tanzil.net — verbatim excerpts; Tanzil attribution and no-change terms apply. See research/corpus-model/source-catalog.json."
+  },
+  "examples": [
+    {
+      "work": "gita",
+      "request": "/api/v3/works/gita/versions/gita-devanagari/passages?path=%5B%221%22,%221%22%5D",
+      "response": {
+        "data": [
+          {
+            "referenceId": "ref_666b96bfff32c44e49287a9a81895e9ccb9f6957f21c84459cad1f0b03e83952",
+            "position": 1,
+            "unitId": "unit_d14c9de6f1857b2ebb68ae627d493949e0094eb909d35fb44a69490cd2378e0e",
+            "revisionId": "rev_3f345056a17a2b3eb616d3be886688ac4c0919ebe8735ddcec03a91ccdb7e128",
+            "unitOrdinal": 0,
+            "mappingOrdinal": 0,
+            "state": "present",
+            "via": "realization",
+            "predicate": null,
+            "descriptor": {
+              "label": "1.1",
+              "path": [
+                "1",
+                "1"
+              ],
+              "system": "gita-standard"
+            },
+            "start": 0,
+            "end": 98,
+            "text": "धृतराष्ट्र उवाच।\nधर्मक्षेत्रे कुरुक्षेत्रे समवेता युयुत्सवः।\nमामकाः पाण्डवाश्चैव किमकुर्वत सञ्जय ॥",
+            "checksum": "de9a5729800ec279cdfde765bc2c4c15e704cb19e18c9a16c3f7b4157889f08d",
+            "unitChecksum": "de9a5729800ec279cdfde765bc2c4c15e704cb19e18c9a16c3f7b4157889f08d",
+            "metadata": {
+              "canonicalRef": "gita.1.1",
+              "chapter": 1,
+              "checksum": "0f6ece3b971831356f6d814e63b8fe8d6f0c28998831b58f046accf3a8e52a07",
+              "corpusVersion": "gita-1.0.0-rc.1",
+              "editionId": "gita-standard-700",
+              "id": "gita.1.1",
+              "provenance": [
+                {
+                  "locator": "BG1.1",
+                  "role": "Devanagari and IAST digital witness",
+                  "sourceId": "vedic-scriptures"
+                },
+                {
+                  "locator": "Chapter 1; aligned against BG1.1",
+                  "role": "English translation witness",
+                  "sourceId": "telang-1882"
+                }
+              ],
+              "representation": "devanagari",
+              "review": {
+                "firstHumanReview": "verified",
+                "firstReviewConfidence": 0.98,
+                "firstReviewDate": "2026-09-19",
+                "firstReviewNotes": "Faithfully and accurately translates the complete Sanskrit verse without any omissions or boundary bleeding.",
+                "releaseEligible": false,
+                "reviewerModel": "google/gemini-3.8-flash",
+                "secondHumanReview": "pending",
+                "transcription": "machine-cross-checked"
+              },
+              "script": "Deva",
+              "sourceIdentity": "gita.1.1",
+              "speaker": "Dhritarashtra",
+              "translation": {
+                "alignmentConfidence": 0.751,
+                "editionYear": 1882,
+                "status": "first review verified; second review pending",
+                "translator": "Kashinath Trimbak Telang"
+              },
+              "verse": 1,
+              "workId": "gita"
+            },
+            "versionId": "gita-devanagari",
+            "links": {
+              "unit": "/api/v3/works/gita/versions/gita-devanagari/units/unit_d14c9de6f1857b2ebb68ae627d493949e0094eb909d35fb44a69490cd2378e0e?release=release_f73556effb0546f8dd7e4be56d6ca7301e44b26a69475b482931e22a7cc68d53&revision=rev_3f345056a17a2b3eb616d3be886688ac4c0919ebe8735ddcec03a91ccdb7e128",
+              "source": "/api/v3/works/gita/versions/gita-devanagari/revisions/rev_3f345056a17a2b3eb616d3be886688ac4c0919ebe8735ddcec03a91ccdb7e128?release=release_f73556effb0546f8dd7e4be56d6ca7301e44b26a69475b482931e22a7cc68d53",
+              "targets": "/api/v3/works/gita/versions/gita-devanagari/units/unit_d14c9de6f1857b2ebb68ae627d493949e0094eb909d35fb44a69490cd2378e0e/targets?release=release_f73556effb0546f8dd7e4be56d6ca7301e44b26a69475b482931e22a7cc68d53&revision=rev_3f345056a17a2b3eb616d3be886688ac4c0919ebe8735ddcec03a91ccdb7e128"
+            }
+          }
+        ],
+        "meta": {
+          "apiVersion": "3.0.0-preview.1",
+          "release": {
+            "id": "release_f73556effb0546f8dd7e4be56d6ca7301e44b26a69475b482931e22a7cc68d53",
+            "checksum": "da411b27690f98d11ad41d41490257ed39b963432388b9438e26adff49ae07eb"
+          },
+          "selection": {
+            "work": "gita",
+            "version": "gita-devanagari",
+            "revision": "rev_3f345056a17a2b3eb616d3be886688ac4c0919ebe8735ddcec03a91ccdb7e128",
+            "system": "gita-standard",
+            "path": [
+              "1",
+              "1"
+            ],
+            "scope": "exact"
+          },
+          "offsetUnit": "utf16-code-unit",
+          "normalization": "none",
+          "resolution": {
+            "state": "present",
+            "parts": 1,
+            "mappedReferences": 1,
+            "requestedReferences": 1
+          },
+          "coverage": "selected-reference"
+        },
+        "links": {
+          "self": "/api/v3/works/gita/versions/gita-devanagari/passages?path=%5B%221%22%2C%221%22%5D&release=release_f73556effb0546f8dd7e4be56d6ca7301e44b26a69475b482931e22a7cc68d53&revision=rev_3f345056a17a2b3eb616d3be886688ac4c0919ebe8735ddcec03a91ccdb7e128",
+          "root": "/api/v3?release=release_f73556effb0546f8dd7e4be56d6ca7301e44b26a69475b482931e22a7cc68d53",
+          "previous": null,
+          "nextReference": "/api/v3/works/gita/versions/gita-devanagari/passages?release=release_f73556effb0546f8dd7e4be56d6ca7301e44b26a69475b482931e22a7cc68d53&revision=rev_3f345056a17a2b3eb616d3be886688ac4c0919ebe8735ddcec03a91ccdb7e128&system=gita-standard&path=%5B%221%22%2C%222%22%5D",
+          "next": null
+        }
+      }
+    },
+    {
+      "work": "bible",
+      "request": "/api/v3/works/bible/versions/bible-web-usfx/passages?system=bible-web&path=%5B%22GEN%22%2C%221%22%2C%221%22%5D&limit=5",
+      "response": {
+        "data": [
+          {
+            "referenceId": "ref_cb7786b6c9f40c3cc0d5eca626d242e75cc83ff4d2fef0c9b341357db475f694",
+            "position": 1,
+            "unitId": "unit_d61e2c264c19dbf1d97f3d5562336f4361d0bd0b6afcc94de931cf3387cffeb6",
+            "revisionId": "rev_19c0a1eb583dc595c433139ab5c55be173c7cca6097a9783a0c6997f8c44e80b",
+            "unitOrdinal": 44,
+            "mappingOrdinal": 0,
+            "state": "present",
+            "via": "realization",
+            "predicate": null,
+            "descriptor": {
+              "label": "GEN:1:1",
+              "path": [
+                "GEN",
+                "1",
+                "1"
+              ],
+              "system": "bible-web"
+            },
+            "start": 0,
+            "end": 21,
+            "text": "In the beginning, God",
+            "checksum": "04297a6e40f336276b6be3ba348cb40b9953a851b87ce3188b5d1398cad729d1",
+            "unitChecksum": "04297a6e40f336276b6be3ba348cb40b9953a851b87ce3188b5d1398cad729d1",
+            "metadata": {
+              "block": "p-46",
+              "book": "GEN",
+              "chapter": "1",
+              "sourceSpans": [
+                {
+                  "elements": [
+                    {
+                      "attributes": {},
+                      "tag": "p"
+                    }
+                  ],
+                  "end": 21,
+                  "start": 0
+                }
+              ],
+              "sourceVerseLabel": "1"
+            },
+            "versionId": "bible-web-usfx",
+            "links": {
+              "unit": "/api/v3/works/bible/versions/bible-web-usfx/units/unit_d61e2c264c19dbf1d97f3d5562336f4361d0bd0b6afcc94de931cf3387cffeb6?release=fixtures_a5ccfa5fdcff689fa21757a329e8e9224605b9c63925389bf2bd92c18cdd5a79&revision=rev_19c0a1eb583dc595c433139ab5c55be173c7cca6097a9783a0c6997f8c44e80b",
+              "source": "/api/v3/works/bible/versions/bible-web-usfx/revisions/rev_19c0a1eb583dc595c433139ab5c55be173c7cca6097a9783a0c6997f8c44e80b?release=fixtures_a5ccfa5fdcff689fa21757a329e8e9224605b9c63925389bf2bd92c18cdd5a79",
+              "targets": "/api/v3/works/bible/versions/bible-web-usfx/units/unit_d61e2c264c19dbf1d97f3d5562336f4361d0bd0b6afcc94de931cf3387cffeb6/targets?release=fixtures_a5ccfa5fdcff689fa21757a329e8e9224605b9c63925389bf2bd92c18cdd5a79&revision=rev_19c0a1eb583dc595c433139ab5c55be173c7cca6097a9783a0c6997f8c44e80b"
+            }
+          },
+          {
+            "referenceId": "ref_cb7786b6c9f40c3cc0d5eca626d242e75cc83ff4d2fef0c9b341357db475f694",
+            "position": 1,
+            "unitId": "unit_ef1ca61c3000f1cfc07a702749e1046c3b71c2356a66278fe9a9568a54b97027",
+            "revisionId": "rev_19c0a1eb583dc595c433139ab5c55be173c7cca6097a9783a0c6997f8c44e80b",
+            "unitOrdinal": 46,
+            "mappingOrdinal": 0,
+            "state": "present",
+            "via": "realization",
+            "predicate": null,
+            "descriptor": {
+              "label": "GEN:1:1",
+              "path": [
+                "GEN",
+                "1",
+                "1"
+              ],
+              "system": "bible-web"
+            },
+            "start": 0,
+            "end": 36,
+            "text": " created the heavens and the earth.\n",
+            "checksum": "f9df7f06fee38b580ff214871555c6a3f2e329cc5837addcf0971d825c4fadaa",
+            "unitChecksum": "f9df7f06fee38b580ff214871555c6a3f2e329cc5837addcf0971d825c4fadaa",
+            "metadata": {
+              "block": "p-46",
+              "book": "GEN",
+              "chapter": "1",
+              "sourceSpans": [
+                {
+                  "elements": [
+                    {
+                      "attributes": {},
+                      "tag": "p"
+                    }
+                  ],
+                  "end": 36,
+                  "start": 0
+                }
+              ],
+              "sourceVerseLabel": "1"
+            },
+            "versionId": "bible-web-usfx",
+            "links": {
+              "unit": "/api/v3/works/bible/versions/bible-web-usfx/units/unit_ef1ca61c3000f1cfc07a702749e1046c3b71c2356a66278fe9a9568a54b97027?release=fixtures_a5ccfa5fdcff689fa21757a329e8e9224605b9c63925389bf2bd92c18cdd5a79&revision=rev_19c0a1eb583dc595c433139ab5c55be173c7cca6097a9783a0c6997f8c44e80b",
+              "source": "/api/v3/works/bible/versions/bible-web-usfx/revisions/rev_19c0a1eb583dc595c433139ab5c55be173c7cca6097a9783a0c6997f8c44e80b?release=fixtures_a5ccfa5fdcff689fa21757a329e8e9224605b9c63925389bf2bd92c18cdd5a79",
+              "targets": "/api/v3/works/bible/versions/bible-web-usfx/units/unit_ef1ca61c3000f1cfc07a702749e1046c3b71c2356a66278fe9a9568a54b97027/targets?release=fixtures_a5ccfa5fdcff689fa21757a329e8e9224605b9c63925389bf2bd92c18cdd5a79&revision=rev_19c0a1eb583dc595c433139ab5c55be173c7cca6097a9783a0c6997f8c44e80b"
+            }
+          }
+        ],
+        "meta": {
+          "apiVersion": "3.0.0-preview.1",
+          "release": {
+            "id": "fixtures_a5ccfa5fdcff689fa21757a329e8e9224605b9c63925389bf2bd92c18cdd5a79",
+            "checksum": "524e5e85b272d4c94a1c51445a83c74e56116752a29fad5a095096839b354e27"
+          },
+          "selection": {
+            "work": "bible",
+            "version": "bible-web-usfx",
+            "revision": "rev_19c0a1eb583dc595c433139ab5c55be173c7cca6097a9783a0c6997f8c44e80b",
+            "system": "bible-web",
+            "path": [
+              "GEN",
+              "1",
+              "1"
+            ],
+            "scope": "exact"
+          },
+          "offsetUnit": "utf16-code-unit",
+          "normalization": "none",
+          "resolution": {
+            "state": "split",
+            "parts": 2,
+            "mappedReferences": 1,
+            "requestedReferences": 1
+          },
+          "coverage": "selected-reference"
+        },
+        "links": {
+          "self": "/api/v3/works/bible/versions/bible-web-usfx/passages?system=bible-web&path=%5B%22GEN%22%2C%221%22%2C%221%22%5D&limit=5&release=fixtures_a5ccfa5fdcff689fa21757a329e8e9224605b9c63925389bf2bd92c18cdd5a79&revision=rev_19c0a1eb583dc595c433139ab5c55be173c7cca6097a9783a0c6997f8c44e80b",
+          "root": "/api/v3?release=fixtures_a5ccfa5fdcff689fa21757a329e8e9224605b9c63925389bf2bd92c18cdd5a79",
+          "previous": null,
+          "nextReference": "/api/v3/works/bible/versions/bible-web-usfx/passages?release=fixtures_a5ccfa5fdcff689fa21757a329e8e9224605b9c63925389bf2bd92c18cdd5a79&revision=rev_19c0a1eb583dc595c433139ab5c55be173c7cca6097a9783a0c6997f8c44e80b&system=bible-web&path=%5B%22GEN%22%2C%221%22%2C%222%22%5D",
+          "next": null
+        }
+      }
+    },
+    {
+      "work": "quran",
+      "request": "/api/v3/works/quran/versions/quran-tanzil-uthmani/passages?system=quran-kufan&path=%5B%221%22%2C%222%22%5D&limit=5",
+      "response": {
+        "data": [
+          {
+            "referenceId": "ref_0f3e6978cb2375737ef555dbd4509025c0d79e061a4b88579d3793723d301d80",
+            "position": 1,
+            "unitId": "unit_9958c517d7d477a0e86f5767bfe64d30c5065964b41a0f862e001d0b853699f2",
+            "revisionId": "rev_240e3a1de34f44c450d86047297ab96e9a2430bee0e3a43cd1a6de32c248d5f6",
+            "unitOrdinal": 1,
+            "mappingOrdinal": 0,
+            "state": "present",
+            "via": "realization",
+            "predicate": null,
+            "descriptor": {
+              "label": "1:2",
+              "path": [
+                "1",
+                "2"
+              ],
+              "system": "quran-kufan"
+            },
+            "start": 0,
+            "end": 37,
+            "text": "ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَٰلَمِينَ",
+            "checksum": "5abcd9e1410e57f62499e3ee2cbe2d3e094cd520aa3a8c625f01cae755997017",
+            "unitChecksum": "5abcd9e1410e57f62499e3ee2cbe2d3e094cd520aa3a8c625f01cae755997017",
+            "metadata": {
+              "aya": "2",
+              "divisions": {
+                "hizb-quarter": "1",
+                "juz": "1",
+                "madani-page": "1",
+                "manzil": "1",
+                "ruku": "1"
+              },
+              "hizbDerivation": "floor((source quarter index - 1)/4)+1",
+              "sura": "1"
+            },
+            "versionId": "quran-tanzil-uthmani",
+            "links": {
+              "unit": "/api/v3/works/quran/versions/quran-tanzil-uthmani/units/unit_9958c517d7d477a0e86f5767bfe64d30c5065964b41a0f862e001d0b853699f2?release=fixtures_a5ccfa5fdcff689fa21757a329e8e9224605b9c63925389bf2bd92c18cdd5a79&revision=rev_240e3a1de34f44c450d86047297ab96e9a2430bee0e3a43cd1a6de32c248d5f6",
+              "source": "/api/v3/works/quran/versions/quran-tanzil-uthmani/revisions/rev_240e3a1de34f44c450d86047297ab96e9a2430bee0e3a43cd1a6de32c248d5f6?release=fixtures_a5ccfa5fdcff689fa21757a329e8e9224605b9c63925389bf2bd92c18cdd5a79",
+              "targets": "/api/v3/works/quran/versions/quran-tanzil-uthmani/units/unit_9958c517d7d477a0e86f5767bfe64d30c5065964b41a0f862e001d0b853699f2/targets?release=fixtures_a5ccfa5fdcff689fa21757a329e8e9224605b9c63925389bf2bd92c18cdd5a79&revision=rev_240e3a1de34f44c450d86047297ab96e9a2430bee0e3a43cd1a6de32c248d5f6"
+            }
+          }
+        ],
+        "meta": {
+          "apiVersion": "3.0.0-preview.1",
+          "release": {
+            "id": "fixtures_a5ccfa5fdcff689fa21757a329e8e9224605b9c63925389bf2bd92c18cdd5a79",
+            "checksum": "524e5e85b272d4c94a1c51445a83c74e56116752a29fad5a095096839b354e27"
+          },
+          "selection": {
+            "work": "quran",
+            "version": "quran-tanzil-uthmani",
+            "revision": "rev_240e3a1de34f44c450d86047297ab96e9a2430bee0e3a43cd1a6de32c248d5f6",
+            "system": "quran-kufan",
+            "path": [
+              "1",
+              "2"
+            ],
+            "scope": "exact"
+          },
+          "offsetUnit": "utf16-code-unit",
+          "normalization": "none",
+          "resolution": {
+            "state": "present",
+            "parts": 1,
+            "mappedReferences": 1,
+            "requestedReferences": 1
+          },
+          "coverage": "selected-reference"
+        },
+        "links": {
+          "self": "/api/v3/works/quran/versions/quran-tanzil-uthmani/passages?system=quran-kufan&path=%5B%221%22%2C%222%22%5D&limit=5&release=fixtures_a5ccfa5fdcff689fa21757a329e8e9224605b9c63925389bf2bd92c18cdd5a79&revision=rev_240e3a1de34f44c450d86047297ab96e9a2430bee0e3a43cd1a6de32c248d5f6",
+          "root": "/api/v3?release=fixtures_a5ccfa5fdcff689fa21757a329e8e9224605b9c63925389bf2bd92c18cdd5a79",
+          "previous": "/api/v3/works/quran/versions/quran-tanzil-uthmani/passages?release=fixtures_a5ccfa5fdcff689fa21757a329e8e9224605b9c63925389bf2bd92c18cdd5a79&revision=rev_240e3a1de34f44c450d86047297ab96e9a2430bee0e3a43cd1a6de32c248d5f6&system=quran-kufan&path=%5B%221%22%2C%221%22%5D",
+          "nextReference": "/api/v3/works/quran/versions/quran-tanzil-uthmani/passages?release=fixtures_a5ccfa5fdcff689fa21757a329e8e9224605b9c63925389bf2bd92c18cdd5a79&revision=rev_240e3a1de34f44c450d86047297ab96e9a2430bee0e3a43cd1a6de32c248d5f6&system=quran-kufan&path=%5B%221%22%2C%223%22%5D",
+          "next": null
+        }
+      }
+    }
+  ]
+}

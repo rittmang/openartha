@@ -1,0 +1,1060 @@
+{
+  "status": "sampled-primary-layers-and-availability-passed-with-residual-defects",
+  "recordedAt": "2026-11-17T05:24:54.754561+00:00",
+  "target": "https://openartha.rittmang.xyz",
+  "deployedVersion": "d71d650b-82ba-4bd4-b9e9-251318b0edd9",
+  "publicationPin": {
+    "release": "reading-972254d26834a904d37869cb",
+    "workReleases": {
+      "gita": "reading-972254d26834a904d37869cb",
+      "bible": "reading-9a0174a548719120aa139a1c",
+      "quran": "reading-9a0174a548719120aa139a1c"
+    },
+    "origin": "https://f000.backblazeb2.com/file/openartha",
+    "maxObjectBytes": 8388608
+  },
+  "browserUsed": true,
+  "authorization": "User explicitly requested independent subagents visually inspecting the live texts using a browser and checking prior resource failures. This scoped instruction overrides the repository default browser/post-deployment restrictions.",
+  "independentReviewers": [
+    {
+      "id": "hebrew",
+      "report": "docs/reports/post-b2-visual-bible-hebrew.md",
+      "observation": "work/reading-layers/post-b2-visual/hebrew/browser-evidence.json",
+      "newTextDetailReferences": 7,
+      "nonOmittedDetailReferences": 7,
+      "distinctChapters": 2,
+      "distinctNewTextUrls": 12,
+      "newTextNavigations": 15,
+      "gitaBaselineNavigations": 1,
+      "screenshots": 43
+    },
+    {
+      "id": "greek",
+      "report": "docs/reports/post-b2-visual-bible-greek.md",
+      "observation": "work/reading-layers/post-b2-visual/greek/browser-observations.json",
+      "newTextDetailReferences": 14,
+      "nonOmittedDetailReferences": 13,
+      "distinctChapters": 1,
+      "distinctNewTextUrls": 15,
+      "newTextNavigations": 21,
+      "gitaBaselineNavigations": 1,
+      "screenshots": 68
+    },
+    {
+      "id": "quran",
+      "report": "docs/reports/post-b2-visual-quran.md",
+      "observation": "work/reading-layers/post-b2-visual/quran/browser-observations.json",
+      "newTextDetailReferences": 10,
+      "nonOmittedDetailReferences": 10,
+      "distinctChapters": 3,
+      "distinctNewTextUrls": 18,
+      "newTextNavigations": 22,
+      "gitaBaselineNavigations": 1,
+      "screenshots": 71
+    }
+  ],
+  "totals": {
+    "newTextDetailReferences": 31,
+    "nonOmittedDetailReferences": 30,
+    "distinctChapters": 6,
+    "distinctNewTextUrls": 45,
+    "newTextNavigations": 58,
+    "gitaBaselineNavigations": 3,
+    "screenshots": 182
+  },
+  "results": {
+    "navigationFailures": 0,
+    "cloudflare1102Pages": 0,
+    "wholeReadingUnavailableFallbacks": 0,
+    "allSampledNonOmittedPrimaryLayersPresent": true,
+    "allReviewerTabsClosed": true,
+    "actualInternalLinksPassed": true,
+    "psalm119PaginationPages": 4,
+    "quran2PaginationPages": 6
+  },
+  "workerEvidence": {
+    "file": "research/corpus-model/post-b2-visual-worker-events.json",
+    "events": 50,
+    "outcomes": {
+      "ok": 50
+    },
+    "exceptions": 0,
+    "cpuTimingAvailable": false,
+    "observerStopped": true
+  },
+  "residualDefects": [
+    {
+      "reference": "NUM/26/1",
+      "finding": "Paragraph marker transliterated as terminal p̄ in Roman aid."
+    },
+    {
+      "reference": "2ES/7/36",
+      "finding": "Complete preferred current WEB; preserved frozen comparison still has known missing noun without direct warning on comparison card."
+    },
+    {
+      "reference": "ACT/19/40; ACT/19/41; ACT/8/37",
+      "finding": "Retained alignment/omission notes are stale or confusing despite populated preferred witnesses or genuine source omission."
+    },
+    {
+      "reference": "PSA/119/176",
+      "finding": "Previous/next navigation row extends to403.56px at390px viewport; primary body layers fit."
+    }
+  ],
+  "limits": [
+    "Visual samples are not exhaustive source alignment or expert pronunciation certification.",
+    "Preservation audit and full data coverage are separate evidence from rendered visual sampling.",
+    "Genuine source omissions and alternate witnesses remain explicit.",
+    "No forced cold-cache, dynamic-API/search, load or daily-quota test; browser timing is not Worker CPU.",
+    "Commentary breadth remains narrower than Gita, especially additional Bible books."
+  ],
+  "changes": {
+    "application": false,
+    "corpus": false,
+    "hostedDatabase": false,
+    "b2Objects": false,
+    "deployment": false,
+    "billing": false
+  },
+  "evidenceFiles": [
+    {
+      "path": "docs/reports/post-b2-visual-bible-hebrew.md",
+      "bytes": 12171,
+      "sha256": "66e890a7d3f7f3cd6e5d7bb9c23e6487f8b721f06a6bd2d514ac9d4c2315d020"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/hebrew/browser-evidence.json",
+      "bytes": 281733,
+      "sha256": "b485d0ce6242346f5eef810a345cea19ebd679ba921b66cd4d7cce73493a76a2"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/hebrew/dan-2-4-desktop-original.png",
+      "bytes": 291079,
+      "sha256": "6e2bb1981701b77c4f26fcec3834e761192d48fc79ff71d04696c48a5929a8ec"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/hebrew/dan-2-4-desktop-roman-english.png",
+      "bytes": 296618,
+      "sha256": "cd0f124243510c793271377ef4cf1b89c1f75008bf765aa99b832e4f2939e336"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/hebrew/dan-2-5-desktop-original.png",
+      "bytes": 284090,
+      "sha256": "49d60be60203458b3d0d3749ac78d0f15aa5d3912a3c70278bbc6dbcdc79b86e"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/hebrew/dan-2-5-desktop-roman-english.png",
+      "bytes": 306622,
+      "sha256": "c8e057306588477c6b68877d3476bb81e70dfec077f7ed9b8d6dc1216bebbae1"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/hebrew/ecc-12-13-desktop-original.png",
+      "bytes": 241127,
+      "sha256": "bb8a945e63cb6ac2316a91851d97a02a45c4da91f978094bcc08a1114a608081"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/hebrew/ecc-12-13-desktop-roman-english.png",
+      "bytes": 229627,
+      "sha256": "8e3e7f94131758e9f6015e9086cc9eb467cecc521e14d6f58f4f8c23683de06d"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/hebrew/ecc-12-13-mobile-original.png",
+      "bytes": 178942,
+      "sha256": "bb88e63c1ee4272af91713ab1d7a07e6c1c3ff48d951355b6997b27dc290bf72"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/hebrew/ecc-12-13-mobile-roman-english.png",
+      "bytes": 193206,
+      "sha256": "87ff085f24a6df634f53fd1a22965980ac18a6eb8624721d91f2e1fdbfb3d45c"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/hebrew/ecc-12-13-repeat-desktop-commentary-end.png",
+      "bytes": 168593,
+      "sha256": "2b729e58f1e7053fae966e714167e5303c8d19fbf43755661647352e21759793"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/hebrew/ecc-12-13-repeat-desktop-commentary-middle.png",
+      "bytes": 337012,
+      "sha256": "779f8508389208bc10eba8a698f2f2811806ca58d815c239253afdbc8981e558"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/hebrew/ecc-12-13-repeat-desktop-commentary-start.png",
+      "bytes": 347554,
+      "sha256": "a37f068118d02feb460114d68153c3cb6e63ad489ca0eff10a4c24c31fdfb40f"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/hebrew/gita-1-1-desktop-top.png",
+      "bytes": 263595,
+      "sha256": "145304521b1a869114b5f196a0dfbe39a0c0e18cfe8f4e91a20155d26fc62962"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/hebrew/isa-53-5-desktop-commentary-end.png",
+      "bytes": 199779,
+      "sha256": "5edcfe756b0fb3067d296301dd32b7030ac8cc905297deb4b823907d1a7d4599"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/hebrew/isa-53-5-desktop-roman-english.png",
+      "bytes": 249543,
+      "sha256": "885defd8376d55abe59d3d74e8485c1b2d59ffaf66005e24d066f7d429ccd739"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/hebrew/isa-53-5-desktop-top.png",
+      "bytes": 154021,
+      "sha256": "599ebe2d3ddc8cb90e8cca4b04bf22780275397a98cbba9c662a39f8a20fc3c3"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/hebrew/isa-53-5-mobile-english-ending.png",
+      "bytes": 165880,
+      "sha256": "6ebf4e45e3784bc22f478eee47410bc989cbe668ec39f8935eca3933dcd6902d"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/hebrew/isa-53-5-mobile-original.png",
+      "bytes": 196256,
+      "sha256": "7bd101ababfbf5a2211bfd9e05a2946913713eba4c47b5677be9807a8b0efa85"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/hebrew/isa-53-5-mobile-roman-english.png",
+      "bytes": 205028,
+      "sha256": "f1c175a30bc7f86495940d05623373777222feab8223ed091d710c3624ab60a9"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/hebrew/neh-7-68-desktop-original.png",
+      "bytes": 282188,
+      "sha256": "ed90546a198930b678bd6b63b3eec477b4360035a40830f1c79ce7ea6287ebd4"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/hebrew/neh-7-68-desktop-roman-english.png",
+      "bytes": 236092,
+      "sha256": "ee581fc7641709b057fbfce54f6d6d77e6fe1191b2a230c21b5c5414b0feef23"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/hebrew/num-26-1-desktop-original-roman.png",
+      "bytes": 274588,
+      "sha256": "62cb56462cbb2dc739e82c4ca9335efabf3323387406a8e491e1f477d15ebb88"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/hebrew/num-26-1-desktop-roman-english.png",
+      "bytes": 220377,
+      "sha256": "32467347463bb89bb735a69caa212ecc7b7e0773cae78503d782b32c27c209c6"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/hebrew/psa-119-176-mobile-commentary-end.png",
+      "bytes": 173088,
+      "sha256": "75166a7efc2460f4f578b290cdfb786b052670c068f11cf5c3d330621bcbe428"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/hebrew/psa-119-176-mobile-commentary-middle.png",
+      "bytes": 235117,
+      "sha256": "3b94f0d188c67241b1dc2b8f24421d43d14e88b3a2953dec45d4260748959f3f"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/hebrew/psa-119-176-mobile-commentary-start.png",
+      "bytes": 194494,
+      "sha256": "eb9c6df5086e38bbaca2f1688f02fc34109e05cee79340a0f8e4a411143b950a"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/hebrew/psa-119-176-mobile-navigation-overflow.png",
+      "bytes": 127653,
+      "sha256": "8e9e409cb00b65ea7515fc39f6f36fd37f8bdf9ef31678fd3aa325e0764737c2"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/hebrew/psa-119-176-mobile-original.png",
+      "bytes": 131316,
+      "sha256": "67510503ed46e2f0a7be92723b85bb15b0936a870138c7f57ca65af7bc9cb9f2"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/hebrew/psa-119-176-mobile-roman-english.png",
+      "bytes": 183497,
+      "sha256": "1a06a575660434fa4052458749c943700fb882aa98e3a0ae10d79e3252e6a148"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/hebrew/psa-119-mobile-page-2-top.png",
+      "bytes": 119125,
+      "sha256": "26932873522029e2035590cce77a92b3359e10a4443681bfb06647c7707b9095"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/hebrew/psa-119-mobile-page-3-top.png",
+      "bytes": 125577,
+      "sha256": "45cb77ff5affe9bcb6e7cb9ca89d7caa37718f95a4b30755afdf8e09c16f3a7c"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/hebrew/psa-119-mobile-page-4-top.png",
+      "bytes": 113369,
+      "sha256": "71cdd97c27ccb4829a4e79b2c5a3a270f9b4c6e0a92778ee985a3a506a63aeeb"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/hebrew/psa-119-mobile-top.png",
+      "bytes": 103133,
+      "sha256": "7e083d2393828979230e96734cc46ff997a4f750244b73897cf52d82af2331f9"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/hebrew/psa-119-mobile-verse-176.png",
+      "bytes": 155754,
+      "sha256": "6d5328103a127ef04424bd473ddc7b796214417f15b5eccf2ff57a60b7ca55cb"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/hebrew/psa-3-desktop-top.png",
+      "bytes": 161667,
+      "sha256": "e0a934a152fc84c89f814532ea7b8a8aa7a4c986916bb94214f58696ca20d3d3"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/hebrew/psa-3-mobile-heading.png",
+      "bytes": 165363,
+      "sha256": "8511fbb587be605a531d62b30c919734255a60e8e3824609d2e54960ce9b2520"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/hebrew/psa-3-mobile-verse-1.png",
+      "bytes": 144407,
+      "sha256": "ddfad6ee629996aca533e8c0f60f6a3644e9d700b02cb02c78d16996925ac87f"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/hebrew/psa-3-mobile-verse-2.png",
+      "bytes": 150129,
+      "sha256": "aa9a0293160af7903874f59975ef4efcbdb08b3da6a4723db7047ec8c3b78baa"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/hebrew/psa-3-mobile-verse-3.png",
+      "bytes": 148492,
+      "sha256": "0931ce2fdb7696213fe0b4b745f2bb15173558878c91da513b6f0bd22e70607a"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/hebrew/psa-3-mobile-verse-4.png",
+      "bytes": 147129,
+      "sha256": "fd198be81cbd0873193f0fff97cc2669f1b939f554b7b54ac1c4b4cebc0791a2"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/hebrew/psa-3-mobile-verse-5.png",
+      "bytes": 148080,
+      "sha256": "78843d1f7d0356494653beb0ec0fe3b28fef2ab7eeddff9922fcc902ccf1c141"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/hebrew/psa-3-mobile-verse-6.png",
+      "bytes": 163971,
+      "sha256": "88351fd29f5f0e908e3ca473624f3dcd2fb706b42c662aedadca53d4af1d5224"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/hebrew/psa-3-mobile-verse-7.png",
+      "bytes": 160245,
+      "sha256": "f615a28c52d60f9273f6c5308fab12b8ccaf162108028f74050ad9ed163ad40b"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/hebrew/psa-3-mobile-verse-8.png",
+      "bytes": 136635,
+      "sha256": "156e915b1e807c19ce8c7015db54bf60a631ba76154039f2b8f6a378623470f8"
+    },
+    {
+      "path": "docs/reports/post-b2-visual-bible-greek.md",
+      "bytes": 11561,
+      "sha256": "8e74e79d822e3ec017dc4ed9bad06d66565e40a2a8878abc96dabb45be462d10"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/browser-observations.json",
+      "bytes": 197075,
+      "sha256": "a7a38929d211c5bd93b3409d9dd69bf1583cd73049bee25590c53dc9923a5bef"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/2es7-36-desktop-english-end.png",
+      "bytes": 375991,
+      "sha256": "d54dcd230a7e9d2c62b3901e893c26df9f80172d07be859f2a56d9499d73f624"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/2es7-36-desktop-interpretations-end.png",
+      "bytes": 176503,
+      "sha256": "badacd768e71f6f079742b29d8b12482ef16b1fa7da196e7dd425447152f6815"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/2es7-36-desktop-original.png",
+      "bytes": 238794,
+      "sha256": "eb8d2c9b31e63afc39e1d52731f2d698594bdb83cd6e77285c58b04a3b8a0be1"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/2es7-36-desktop-roman-english.png",
+      "bytes": 369637,
+      "sha256": "926ac0474deb6332719f2584740ca5afe7d72985a5768332bc743a4b24ec6731"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/2es7-36-mobile-english-end.png",
+      "bytes": 281010,
+      "sha256": "0e5104733b38d7e7f6683b09e194c011ab30c66662ad9e6fad826818d75372c1"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/2es7-36-mobile-original-end.png",
+      "bytes": 202513,
+      "sha256": "4edf4badd4447d1ec9d81634d62fe29ef86b3f50f04137dfb67805478762afed"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/2es7-36-mobile-retained-frozen-defect.png",
+      "bytes": 128954,
+      "sha256": "ee58e12fcfb288840f0ec488d47c680d60be3760eb5e6a52c10f7bd430c65a4b"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/2es7-36-mobile-roman-end.png",
+      "bytes": 301574,
+      "sha256": "b12997622f44136b08942068be986cb12940a9a7dd7fb569898d0aacf7e3bc70"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/2es7-36-mobile-top.png",
+      "bytes": 180362,
+      "sha256": "7d8276cece792d84fca41feba54c53988e4109db3fbfe016ba186b6a0516c529"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/act19-40-desktop-roman-english.png",
+      "bytes": 328073,
+      "sha256": "2f28a288b97a05732f40d604b17cebee5b27170d32a76c602fb0536bf019f6b0"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/act19-40-desktop-top.png",
+      "bytes": 270760,
+      "sha256": "c9b1c7d38c3b4fb1ab82826bbe4ff8448fc3ab63cf2dd20235866147d723f9f2"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/act19-41-desktop-roman-english.png",
+      "bytes": 229704,
+      "sha256": "f72d2990bdd0eec6eead0fe6069f274f4ea5a0462b17ba40df95ac2df723996d"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/act19-41-desktop-top.png",
+      "bytes": 284198,
+      "sha256": "cedc3749c26dafd85278958b1b74a312457f20e8666a3eba43737093e1231944"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/act8-37-omitted-desktop-roman-english.png",
+      "bytes": 189374,
+      "sha256": "056f2d6e73b9a8eb2681e609b28dcc4efebbd344c6e9e10dbf291cf6ae399519"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/act8-37-omitted-desktop-top.png",
+      "bytes": 137217,
+      "sha256": "ce06f666279a9c104693d5c8df4ef4d35e9f7234304096e2172e7869a09d2b57"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/gita-baseline-desktop.png",
+      "bytes": 106177,
+      "sha256": "6665514a609e7b2eaa5c5b99bc8678562ef1e6b2b3095e08116c4a40eeed71be"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/jhn5-3-desktop-commentary-end.png",
+      "bytes": 437205,
+      "sha256": "59f82a2d372a9fce0277e70125c81958ff4cb800f853ed2da45a6b9390d5f06f"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/jhn5-3-desktop-original.png",
+      "bytes": 279142,
+      "sha256": "3a0550ae1c31a7d49b297052a1e318cc49a8e747e861b6234919700cf27d7b3f"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/jhn5-3-desktop-roman-english.png",
+      "bytes": 295341,
+      "sha256": "3a559275f137a1bb198fc63eeef5d3ca86906332b456d4faa7d2cbb2404828b6"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/jhn5-3-next-link.png",
+      "bytes": 189203,
+      "sha256": "2dc11e3320cdffa587b1c328aee5394c8eea4dce5e4339879b9a761388d4ef5a"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/jhn5-4-desktop-commentary-end.png",
+      "bytes": 437182,
+      "sha256": "bf57bca46a6517382d70fd088cdb2f3e18b9b6137b63a3235a1b2c827c98c6cd"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/jhn5-4-desktop-english-end.png",
+      "bytes": 340881,
+      "sha256": "c3d67a3808f2be123c92d6fcbd1b3ea42911438cdf0f7f15b007fcc3b9e5c6d7"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/jhn5-4-desktop-original-after-next.png",
+      "bytes": 281598,
+      "sha256": "427620cf8c5207e1c0eaa0ecddcd9d4ab5ed827a711969d4244a6d3e5c0a7151"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/jhn5-4-desktop-roman-english.png",
+      "bytes": 342195,
+      "sha256": "eb6f83e01f12abaf54ddf38606b685b803d0d98239dca9ca207fd10621cdf254"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/jhn7-53-desktop-original-roman.png",
+      "bytes": 290019,
+      "sha256": "075446d979a56a5a1be6e051a9db1db926e9cab1d0c8e8610276051aeb8857d1"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/jhn7-53-desktop-roman-english.png",
+      "bytes": 220310,
+      "sha256": "e9f91139b28344002f9d9dcc0a8e1ed9e1ea7b9cf83e8f00aa9a242a0717a29e"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/jhn8-1-desktop-commentary-end.png",
+      "bytes": 370840,
+      "sha256": "9fb0da95f455fb4caf7ea830e2ce81de58448eed97b95a2ff98570baaad55c06"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/jhn8-1-desktop-original.png",
+      "bytes": 291843,
+      "sha256": "aaab8c5af9008658d18e54862bd8c5406675ced859ec585aa5484c2b2715b6b9"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/jhn8-1-desktop-roman-english.png",
+      "bytes": 222316,
+      "sha256": "b2058a02cc997444f493deb1ea63c6ded95173b0214cec4f3284cfc4743ff240"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/jhn8-11-desktop-commentary-end.png",
+      "bytes": 371137,
+      "sha256": "62949103a3657b24e89f000032d9ec33474e9b6436f19936b1e11fc8474bea5c"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/jhn8-11-desktop-original.png",
+      "bytes": 258400,
+      "sha256": "166a08a98da26334f60c2915c6954f9aa8e33b6d54b357e02ad9c9ae3edf10ac"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/jhn8-11-desktop-roman-english.png",
+      "bytes": 271778,
+      "sha256": "12855485844d2b3abfda942d1a57454816a6ca9e9db43d29f126a484e164d5ff"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/mat17-21-chapter-desktop-card.png",
+      "bytes": 432964,
+      "sha256": "4abe9df5f9eb50cdf3eb7d1fd7613cd895ad1b300dd24b1f60d852bcee72a13e"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/mat17-21-desktop-detail.png",
+      "bytes": 287579,
+      "sha256": "d605e7754d67482563bc02dc7790fdd519c060cbd69b1fbd339fb9c9cf937e19"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/mat17-21-desktop-roman-english.png",
+      "bytes": 248818,
+      "sha256": "f6c8b8e7258ec04946c68a144d0fdc47c8e2f0f6065bd2cec1fa52969294d797"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/mat17-21-mobile-chapter-card.png",
+      "bytes": 221147,
+      "sha256": "4b6b69785b00f632a034d064580a5a44b23e8bb0173a939de6e47771f25c96a4"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/mat17-27-mobile-last-card-end.png",
+      "bytes": 251295,
+      "sha256": "f6e3e9f7af420a58a59ff11d56ae03c25940ea39f6d1f89dfdce55596db61d19"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/mat17-27-mobile-last-card.png",
+      "bytes": 248186,
+      "sha256": "0a67511d9c94b7f4c16956265f59d6bd7bce87c49ac43c505f3c4762ea347822"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/mat17-chapter-desktop-top.png",
+      "bytes": 332731,
+      "sha256": "8c480e290b2da04c1b004ba0897c7a7a7ca66697500ae8a0ab989faf0e64f1d4"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/mat17-mobile-top-card.png",
+      "bytes": 198263,
+      "sha256": "8b01f3b8f062846d54308d016a4ddd4c8abbb6f65a5384651d56587579910609"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/mat5-44-desktop-commentary-end-settled.png",
+      "bytes": 337041,
+      "sha256": "ba4e4c19484645d84f212928901bb5bc7b75acab4f02ca3550dae9b546f6626c"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/mat5-44-desktop-english-end-settled.png",
+      "bytes": 334911,
+      "sha256": "3477eb41698b77d47861ab002a999975686ccc3040cc5b8461905220bcb6f4f0"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/mat5-44-desktop-original.png",
+      "bytes": 266956,
+      "sha256": "0b73629292699fe3091915504be24513783cb95a7b79c7fdaf813f5419dc0820"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/mat5-44-desktop-roman-english-settled.png",
+      "bytes": 336272,
+      "sha256": "8bca9a510f7536e0910e984f6356dbd3f79c916b13e6fe4ed68e7bf4174f1353"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/mat5-44-interim-smooth-scroll-commentary-attempt.png",
+      "bytes": 315981,
+      "sha256": "3e2df9b5355c8e24965abeed1e815bad2340af7b5e8e53672ffa9be150c4f32a"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/mat5-44-interim-smooth-scroll-commentary-end-attempt.png",
+      "bytes": 355433,
+      "sha256": "6b31dba61dc168ca1b6ed0f869631ee4dd48692e34178a3b75b340cb04b2d30a"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/mat5-44-interim-smooth-scroll-roman-attempt.png",
+      "bytes": 285029,
+      "sha256": "84b47b0df8f0c04716c1f0edd63ed2df8d4c7062fa7f0735370d5f1dbb60ba88"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/mat6-13-desktop-commentary-0.png",
+      "bytes": 441119,
+      "sha256": "f8945ee87f9f93f2cc70e181a865f63e03f002ee8962ceeec787996371d00c1d"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/mat6-13-desktop-commentary-1.png",
+      "bytes": 313526,
+      "sha256": "90fff01bc3d7fd5cf39da586868f8dbd32c26602bd903e7ae0ec8320f1e7e2a5"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/mat6-13-desktop-original.png",
+      "bytes": 264379,
+      "sha256": "ec2d068af552b6729e301e997e41a194e5979ef659366e33591522c975d9deb8"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/mat6-13-desktop-roman-english.png",
+      "bytes": 317318,
+      "sha256": "42c98fc1d2f099b9a33de014a5b5a050960913c5453898e102e11ceceabe40eb"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/mat6-13-interim-witness-click-tool-error.png",
+      "bytes": 215960,
+      "sha256": "de51524e91aad34b9ca1b1a0d29fed896b33e39b5298057f66c69ee03d8bf20f"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/mat6-13-mobile-commentary-end.png",
+      "bytes": 253326,
+      "sha256": "9e3e103101a519f46ad9d730dd037b3c58e133087c612b4b36ed5627a8f2339b"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/mat6-13-mobile-english-end.png",
+      "bytes": 257957,
+      "sha256": "4219dadc73493c455eebfb449dfa3424beea349f60f8a929304bf7a9444338a6"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/mat6-13-mobile-original-end.png",
+      "bytes": 208213,
+      "sha256": "eaa834e66de558d2d55a78ec6a2aa2df0ac7061feec6e558bf98228e8413f7ca"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/mat6-13-mobile-roman-end.png",
+      "bytes": 280982,
+      "sha256": "4358235d5d5001de899a221f8283cfe3f70f7333569ca3e5f4f97a3049eeaa56"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/mat6-13-mobile-sbl-witness-expanded.png",
+      "bytes": 220718,
+      "sha256": "69a6c14840ea1d28bf3111f394bd0f21253c3bf310a13b5c5eec69f734151340"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/mat6-13-mobile-top.png",
+      "bytes": 207993,
+      "sha256": "f269e895031ef1687c653fb523fff38ae864a9faf0c263df240850d77bafc850"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/mat6-9-desktop-original.png",
+      "bytes": 291922,
+      "sha256": "3ed02b02395acbc1f8742cbc1513462fc250cbf8c87ce7d4e2519527148aa3a9"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/mat6-9-desktop-roman-english.png",
+      "bytes": 255233,
+      "sha256": "506aa86dd87ae21407e720b0f24ff3ee27ce47e3cde24c33adda880ee51f2be7"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/tob1-1-desktop-english-end.png",
+      "bytes": 309607,
+      "sha256": "51a5b86f843038733a4a66de9d68f123917a3388759c12e9d8d38c76e2ebb9fa"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/tob1-1-desktop-interpretations-end.png",
+      "bytes": 213574,
+      "sha256": "3f37746d347d8b3d66f827fc561c6c9c34990478249f8020d51bb8af761a8c1e"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/tob1-1-desktop-original.png",
+      "bytes": 291013,
+      "sha256": "acf54e488017721e85e0a4f8375eb06dd507d86f37fa8616b4da86d9225358cd"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/tob1-1-desktop-roman-english.png",
+      "bytes": 309709,
+      "sha256": "00d549e375ab56d482e27afeb3ef8bf7c0964549b77adcaed50acdb8013fb52e"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/tob1-1-mobile-english-end.png",
+      "bytes": 256830,
+      "sha256": "66fac137e7a5580cb8d95e15862672b35edc3bf97d7e4e8353269c9c785bae9b"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/tob1-1-mobile-original-end.png",
+      "bytes": 196757,
+      "sha256": "c4a99b5271658b1fd42ac53f5983fde3ffb437e0246fdc5db15f316c6eb670dc"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/tob1-1-mobile-roman-end.png",
+      "bytes": 287901,
+      "sha256": "2659802a832b95abddb7801c2fbc08ef17393513489b5ae89c65f264f30d136c"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/greek/tob1-1-mobile-top.png",
+      "bytes": 196300,
+      "sha256": "6182b5b09b70fbd1f7e096e13a3406f60c514555a910415733177afbf85e93df"
+    },
+    {
+      "path": "docs/reports/post-b2-visual-quran.md",
+      "bytes": 11870,
+      "sha256": "708bf54ddcf0e0e235734d41902927b7e421f0670f66810cdfe98748375d153d"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/browser-observations.json",
+      "bytes": 280311,
+      "sha256": "da1c5e52c64a75aa978a248b2fb8ec7913ac25fe054799c8e9bfef16ab108ee3"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/gita-desktop-top.png",
+      "bytes": 263595,
+      "sha256": "145304521b1a869114b5f196a0dfbe39a0c0e18cfe8f4e91a20155d26fc62962"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-1-7-desktop-roman-english.png",
+      "bytes": 449502,
+      "sha256": "f125606750a3de34e7b7f2a02dfb205ae0d222015723d46bb0949d2fd2ee58cc"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-1-7-desktop-top.png",
+      "bytes": 293048,
+      "sha256": "40f40917312d423ca9f6c84ec391277214652039a2ce94f2efa0937d5ad7d620"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-1-7-mobile-y0.png",
+      "bytes": 212245,
+      "sha256": "e807f6863bf4db3d0844385c73fdb7e65695309db1797a34dbb2d5c508390f77"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-1-7-mobile-y3100.png",
+      "bytes": 433217,
+      "sha256": "29962aea2d6ceee56fa86f28cb3b9de03b98bc5487129e71f3fdc6390bc44d5b"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-1-7-mobile-y4300.png",
+      "bytes": 291016,
+      "sha256": "acd9745c0c1d2b379fca78f1966fec8f1fe131e2c60fb937d5524614bc986fbc"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-1-7-mobile-y5600.png",
+      "bytes": 226868,
+      "sha256": "c11ae8d23731eecf025ef385ed07c1b70c4d016677fe578fd18eef3a50d2bb76"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-1-7-mobile-y620.png",
+      "bytes": 347609,
+      "sha256": "be84036bb2db037fd173c3e72133012e003526ac1adcd7509eef98f3fc702fe3"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-112-1-mobile-detail-roman-english.png",
+      "bytes": 307795,
+      "sha256": "c317891eb37dab1d060b21ba76ee48462b1af4e0386b144235103c33128875b4"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-112-1-mobile-detail-top.png",
+      "bytes": 189664,
+      "sha256": "8638ae5c0459e2eea6b04a8d0d4434c546afa7fdd6b2ede8a2c7cc06eec70ba3"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-112-mobile-after-rejected-link.png",
+      "bytes": 218237,
+      "sha256": "f071c793d1b36a80f899f235d2116b2996c13ecfab33ac6b174a639cafaf8abe"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-112-mobile-cards-1-2.png",
+      "bytes": 158324,
+      "sha256": "82ab22c8b49441f2070881100a20bf5afb18343e202a0ca12f58b93c07ffc6b4"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-112-mobile-cards-3-4.png",
+      "bytes": 218237,
+      "sha256": "f071c793d1b36a80f899f235d2116b2996c13ecfab33ac6b174a639cafaf8abe"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-112-mobile-footer-after-rejected-link.png",
+      "bytes": 276325,
+      "sha256": "a25bc65e5762c2e5ba6fb69a207554fb6b46903d6b65c78cdc73b70be7060e03"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-112-mobile-top.png",
+      "bytes": 219034,
+      "sha256": "4fa96979719f1d64ca12d72945ff2b9c77b89dc8734d606d3ed452c0c6166f36"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-114-6-mobile-roman-english.png",
+      "bytes": 295507,
+      "sha256": "3cf871dda61cb7ad609be275f6b385f9ef522cb324e070f1c67a3b5a97794b51"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-114-6-mobile-top.png",
+      "bytes": 193610,
+      "sha256": "06f3cc9174bcbf3c3b9aa869f8ac4d85b8fa2f5ede4687403779a1f8a59dd485"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-2-1-desktop-roman-english.png",
+      "bytes": 264984,
+      "sha256": "c7ad33fa220f26a2e1b0a9615cdad953868667549fae5ed952b30b7395571650"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-2-1-desktop-top.png",
+      "bytes": 160648,
+      "sha256": "a3878728af4a440faf1e5b7cf3dbfac7b4c35ec95568798e55d3180e42546729"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-2-2-desktop-roman-english.png",
+      "bytes": 398801,
+      "sha256": "aca2a1d7a0359ca1655e431f82221b41124a094034176fa161b8ff0801f5a364"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-2-2-desktop-top.png",
+      "bytes": 259333,
+      "sha256": "73fc4c84f46248f56d7507faa511919c86510ef28d5283ee1f0a617fdc34419f"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-2-255-desktop-arabic-end-roman.png",
+      "bytes": 565328,
+      "sha256": "082b43ce2d3514e60d7efea9cecb0711758fc054cc6546addf64de88193c2f8d"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-2-255-desktop-english-end.png",
+      "bytes": 666188,
+      "sha256": "7b7ce8efaf81e94b09f9cd61c717c2ff144820dc3799e7d26ab0a63b39a57958"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-2-255-desktop-roman-end-english.png",
+      "bytes": 600407,
+      "sha256": "2759423c0e16728bb7f5c0b862ef655fbb5917fa43f7a7c36768e1d8167eba3a"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-2-255-desktop-top.png",
+      "bytes": 545640,
+      "sha256": "dc7d930fc3f92fb053d2d0abb1e6fac5451209b669d4a0f27dbe5e35d41f3a8c"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-2-282-desktop-top.png",
+      "bytes": 529359,
+      "sha256": "4ff294594c61777cdea6ad9b6a4b4352dfa60fc08ee7650ec37bd5d0154b27fc"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-2-282-desktop-y10500.png",
+      "bytes": 317258,
+      "sha256": "ddbd9b1dd27302913ce97fbaa5b515b99164516c3429eaa3ad1e797962600c08"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-2-282-desktop-y11300.png",
+      "bytes": 319173,
+      "sha256": "cd24beb43ebb0cd21439ba8d231766c503b8bc7fbe761f816a4596dd66402d27"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-2-282-desktop-y1300.png",
+      "bytes": 580853,
+      "sha256": "de2e968e6ca76e9650210a877fafe5d4b83e863442c48a8833c7d27ebf12c1fb"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-2-282-desktop-y1950.png",
+      "bytes": 867828,
+      "sha256": "ada3c70324c2366a5a76488e0994ab9c728bb55d0287b4aff93c3739620d7b57"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-2-282-desktop-y2600.png",
+      "bytes": 615715,
+      "sha256": "0ebc9467cbbda8e5d71fc74c45fdf1d1a168dc1eb4efeaae0c567b004917acd1"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-2-282-desktop-y3250.png",
+      "bytes": 811274,
+      "sha256": "d4561b186a0a990bf91083c4efb5d79a8d64fbfea7ccbf60f3d54066d6967ec5"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-2-282-desktop-y3900.png",
+      "bytes": 812472,
+      "sha256": "c8417fa77811629accef9bb5c8a6bd1128845b903fea3a80cf2ff57da434965a"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-2-282-desktop-y4550.png",
+      "bytes": 477568,
+      "sha256": "4ea8906742c30edea5ca418fa4a12eda91a76e106500cc8c8d31d481113b9a68"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-2-282-desktop-y650.png",
+      "bytes": 808544,
+      "sha256": "221569791fee0d42b9732af5fd31f6e6b6c5c303345395f572a7d3a83a76cf3f"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-2-282-desktop-y9350.png",
+      "bytes": 756710,
+      "sha256": "f703d3c2158df3628b61fe0d02b915b880ea6052218a09a6d4728b3d375af94c"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-2-282-desktop-y9950.png",
+      "bytes": 530355,
+      "sha256": "931d74bd7ba8c4d81142e62b7e8c648384cba78d4e2bd95a5a72e246867d6eb5"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-2-282-mobile-top.png",
+      "bytes": 268967,
+      "sha256": "db7b1532a25d5871627be52dcc26788638892d6dbeafa48db11ac85315547a5d"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-2-282-mobile-y10300.png",
+      "bytes": 406792,
+      "sha256": "280f585fba50245521cb34caa06ced044e5b7c4bfe5a1060ed5a151c301195ad"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-2-282-mobile-y10950.png",
+      "bytes": 452834,
+      "sha256": "ed757a6c2d8f98afd80ccd42bc7b0bdb2ab4ffcfbbdef865dd51263201a4c86c"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-2-282-mobile-y11600.png",
+      "bytes": 273139,
+      "sha256": "21b078179b3efe6030771fef7fb21293613d2d0338a22fbe18a882f92ff4b118"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-2-282-mobile-y12250.png",
+      "bytes": 203341,
+      "sha256": "0cdf62bee69c2df5293ead7e15848e18f8c9c15e2767ce719760c7e86206ce18"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-2-282-mobile-y1300.png",
+      "bytes": 379898,
+      "sha256": "85b14d0ca487b1af15ce77c6447d60f4036954ef209b8f50526a3eb11a022089"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-2-282-mobile-y13200.png",
+      "bytes": 276989,
+      "sha256": "6ca0bbd8e7a7bd64f55aaa59a509496ce53d2c692969bde8aecafa24a889e597"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-2-282-mobile-y1950.png",
+      "bytes": 413237,
+      "sha256": "e88c1bb878bc74312c51db4f0a9021fc9d02386a51ea270493aa1978f810fcf3"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-2-282-mobile-y2600.png",
+      "bytes": 541884,
+      "sha256": "115261077ae45e79de9a6912de6950163b225c5691bae8799feea1dfde154d1a"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-2-282-mobile-y3250.png",
+      "bytes": 424918,
+      "sha256": "cbd5196d3eb2c893d845cf8453226c50c33473b40ce47bbdbfd72798ad967b2a"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-2-282-mobile-y3900.png",
+      "bytes": 485357,
+      "sha256": "e000ce83bda35788f3e60eb3051b35ca0a8ffe2aab015b4d8ed76957d68700d3"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-2-282-mobile-y4550.png",
+      "bytes": 507709,
+      "sha256": "d7665ba2e6b9d64a190ab0a5831a32e79601e1bbd90e0f4240327c58fa36e74d"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-2-282-mobile-y5200.png",
+      "bytes": 385537,
+      "sha256": "2beab18a646788429105d90b64d0bc5d2d4663a0eeb1a1443a73c10aa02babfc"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-2-282-mobile-y650.png",
+      "bytes": 366086,
+      "sha256": "0f2fa545db876984e28756a6eaf785b253c359fcfd608d8aa48451ba030311aa"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-2-mobile-first-page.png",
+      "bytes": 233720,
+      "sha256": "838c1323c96efcc7a085da5cca227deffa045d2b84ea86898c450c35948b4e61"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-2-mobile-long-card-y25033.png",
+      "bytes": 369057,
+      "sha256": "4f25822b29aa186b691167c2ac4d5ec4aa4ebecfae27a2b32a26d5f794ba196d"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-2-mobile-long-card-y25733.png",
+      "bytes": 440809,
+      "sha256": "b93c53ddd7afd72b76654d2f048829972f82ba59f9bee6bd9d6e3b90c0a7233e"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-2-mobile-long-card-y26433.png",
+      "bytes": 561493,
+      "sha256": "7317fdf780d81e80d59f2d64ef3440f9f8de50c88354e741c611fb48d2fd5a2d"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-2-mobile-long-card-y27133.png",
+      "bytes": 549371,
+      "sha256": "fbd29442d9407de49772315e2062ca4522febc66345b69234b7bcf04a49307f4"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-2-mobile-long-card-y27833.png",
+      "bytes": 402069,
+      "sha256": "0b360685aee24b4ce29a245bae52d1cf9d0c66223a9ac63b5f9347f8e3e0ae1f"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-2-mobile-page2.png",
+      "bytes": 215811,
+      "sha256": "e407b8b0cdd385a3cb22d9ffab139983f32aa4edf23550b943f626b054296868"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-2-mobile-page3.png",
+      "bytes": 242680,
+      "sha256": "7ad1f99b34eb3dab7242e7ea20ea44298b298ab461836e2bcdb208af47eb5f7b"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-2-mobile-page4.png",
+      "bytes": 234872,
+      "sha256": "a6c34cb7b2564c221c5a65b18c63e0c93cc360d07d5a37ccbf53b1d6f0d2d6e2"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-2-mobile-page5.png",
+      "bytes": 225112,
+      "sha256": "7c398e5b2c62cd88bcd87793ff5e74d2d2fb29d58090b0ed9c031cbcc7796f3a"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-2-mobile-page6.png",
+      "bytes": 220992,
+      "sha256": "48218b5eb0fd07b6e86646f180a4d4163ac4cde85360de59c02fceaa43f1db6e"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-27-30-mobile-english.png",
+      "bytes": 323004,
+      "sha256": "12ac0b9b3506ad031af744b42e2a10e813a15fe7ee0c75cb6f75be97564494bf"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-27-30-mobile-roman.png",
+      "bytes": 334128,
+      "sha256": "04aecfcfd7506c5b41f66f8dbc163515079aa1448fc5dc067f0621df156854a3"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-27-30-mobile-top.png",
+      "bytes": 200326,
+      "sha256": "e3bf4bfeb8fed48ab3f837c566b0cd97bb49d2e8046ced78ac417df6f03405db"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-36-1-mobile-roman-english.png",
+      "bytes": 280393,
+      "sha256": "443e9655bad68e9e1461f07373836ce4117c0adbe5bf640b536aa2b4b0454ef1"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-36-1-mobile-top.png",
+      "bytes": 167150,
+      "sha256": "1640c3138627d691d271a4a56ba149c173af4cb087e3bbd5ef9239af726c2474"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-9-1-mobile-english.png",
+      "bytes": 335382,
+      "sha256": "4295decedf461739ce34da4e54595aaea943556ac1c806f08e29ed3eb5084107"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-9-1-mobile-roman.png",
+      "bytes": 360499,
+      "sha256": "3174808285e2c5144ea1b5846d42aec2c20b7114c2ca8e5525196096e3586db2"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-9-1-mobile-top.png",
+      "bytes": 207748,
+      "sha256": "53cdace2d1971707e51882aa0f7260ba33f7a8761f6d682add6dc38541e0ba43"
+    },
+    {
+      "path": "work/reading-layers/post-b2-visual/quran/quran-9-mobile-opening-without-basmala.png",
+      "bytes": 243820,
+      "sha256": "a5534985cf30d01564529e1e10fee20fe29a20b317405c18ce8623bbb671e575"
+    }
+  ]
+}

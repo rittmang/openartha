@@ -1,0 +1,106 @@
+{
+  "format": "openartha-work-removal/1",
+  "status": "read-only-discovered",
+  "schema": "openartha",
+  "workIds": [
+    "hebrew-bible",
+    "ashtavakragita"
+  ],
+  "targetFingerprint": "18de5efd5279b870d76e4dcd1db34bd438c5b058947e9e3279566a039301371e",
+  "localFixture": true,
+  "serverVersion": "16.6 (Postgres.app)",
+  "countsBefore": {
+    "works": 8,
+    "revisions": 134,
+    "units": 282921,
+    "reference_entries": 158282,
+    "realizations": 334306,
+    "relations": 195111
+  },
+  "removedCounts": {
+    "works": 0,
+    "revisions": 0,
+    "units": 0,
+    "reference_entries": 0,
+    "realizations": 0,
+    "relations": 0
+  },
+  "clientTLS": {
+    "encrypted": false,
+    "protocol": null,
+    "verificationMode": "disable"
+  },
+  "backendTLSObserved": false,
+  "removedCountsByWork": {
+    "hebrew-bible": {
+      "works": 0,
+      "revisions": 0,
+      "units": 0,
+      "reference_entries": 0,
+      "realizations": 0,
+      "relations": 0
+    },
+    "ashtavakragita": {
+      "works": 0,
+      "revisions": 0,
+      "units": 0,
+      "reference_entries": 0,
+      "realizations": 0,
+      "relations": 0
+    }
+  },
+  "countsAfter": {
+    "works": 8,
+    "revisions": 134,
+    "units": 282921,
+    "reference_entries": 158282,
+    "realizations": 334306,
+    "relations": 195111
+  },
+  "retainedRows": [
+    {
+      "table": "works",
+      "count": 8,
+      "sha256": "d2ae5230e8123b311c12c851fe0d28c3f3e2686c2a95f5538bfa9635b3a7cc38"
+    },
+    {
+      "table": "revisions",
+      "count": 134,
+      "sha256": "b6751665ee05e4010cc78aa61c7b0e266d6769f75c40f93b944680e953936156"
+    },
+    {
+      "table": "units",
+      "count": 282921,
+      "sha256": "c4e480a750324b334bc773f94ba68feb249015e4f73a172c86509a17cc6ce89b"
+    },
+    {
+      "table": "reference_entries",
+      "count": 158282,
+      "sha256": "589305193c25de581036cdedd0cf86f7f80cdc17b9fdf2b26bf875af86ee9345"
+    },
+    {
+      "table": "realizations",
+      "count": 334306,
+      "sha256": "8dd40b616b6db404713b19b5e7fa7fa9da89b382181cf43cf0aa0c99c5d96683"
+    },
+    {
+      "table": "relations",
+      "count": 195111,
+      "sha256": "d9e9b795cfcb2bcafc37658dcb3fcc667257df8b336e6d6d2f2ed8392c4d80e6"
+    }
+  ],
+  "retainedRowsSha256": "a4f0fdc8dd318acb37da495e919b3e96988714cf2d5d14e3723e8a59d54b7f4d",
+  "fingerprintFormat": "SHA256(concatenated SHA256(UTF8(to_jsonb(row)::text)) hexadecimal digests ordered by primary key using C text collation)",
+  "retainedRowsIdenticalBeforeCommit": false,
+  "ownCatalogUnchanged": true,
+  "outsideCatalogUnchanged": true,
+  "bootstrapMarkersUnchanged": true,
+  "ownCatalogSha256": "cdc5af87ffd3335820b2201b966eefe7bf0b5d2e2343106d677d7864cada313d",
+  "outsideCatalogSha256": "462ff3a33b29d7bbaf4be2e498863b629ba8306e842ec614e8a7c5584df6546a",
+  "crossWorkDependencies": false,
+  "externalIncomingForeignKeys": false,
+  "removedBodiesExported": false,
+  "d1Accessed": false,
+  "unspammedMutated": false,
+  "seconds": 8.221
+}

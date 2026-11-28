@@ -5,12 +5,11 @@ import { getPassageCommentaries } from '@/app/lib/commentaries';
 import { Breadcrumbs } from '@/components/breadcrumbs';
 import { CommentaryWitnesses } from '@/components/commentary-witnesses';
 import { StatusPill } from '@/components/status-pill';
-
 type Props = { params: Promise<{ chapter: string; verse: string }> };
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const values = await params;
-  const passage = getPassage(Number(values.chapter), Number(values.verse));
+  const passage = await getPassage(Number(values.chapter), Number(values.verse));
   if (!passage) return {};
   const title = `Bhagavad Gita ${passage.chapter}.${passage.verse}`;
   const description = passage.representations.english.slice(0, 155);
@@ -18,8 +17,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title,
     description,
     alternates: { canonical: `/gita/${passage.chapter}/${passage.verse}` },
-    openGraph: { title, description, images: [] },
-    twitter: { title, description, images: [] },
+    openGraph: { title, description, images: ['/og.png'] },
+    twitter: { title, description, images: ['/og.png'] },
   };
 }
 
@@ -28,9 +27,9 @@ export default async function VersePage({ params }: Props) {
   const chapter = Number(values.chapter);
   const verse = Number(values.verse);
   if (!Number.isInteger(chapter) || !Number.isInteger(verse)) notFound();
-  const passage = getPassage(chapter, verse);
+  const passage = await getPassage(chapter, verse);
   if (!passage) notFound();
-  const adjacent = getAdjacentPassages(passage);
+  const adjacent = await getAdjacentPassages(passage);
   const commentaries = await getPassageCommentaries(chapter, verse);
   const chapterTitle = chapterTitles[chapter - 1][0];
   const jsonLd = {

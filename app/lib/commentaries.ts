@@ -2,8 +2,12 @@ import { env } from 'cloudflare:workers';
 import authorRegistry from '@/corpus/gita-commentaries/authors.json';
 import sourceRegistry from '@/corpus/gita-commentaries/source.json';
 import { findSearchTerms, normalizeSearchText, type SearchMatchKind, type SearchRange } from '@/app/lib/search';
-import { translationAuthors, readingMetadataById } from '@/app/lib/translations';
-import { getPassageReadingRows, getAuthorChapterReadingRows, searchReadingRows, toCommentary } from '@/app/lib/commentary-repository';
+import { translationAuthors } from '@/app/lib/translations';
+import { publishedJson } from './publication';
+import { postgresReader } from './v3/postgres';
+import { currentRelease } from './v3/core';
+import { unit as checkedUnit } from './v3/repository';
+import { toCommentary, type CommentaryRow } from './commentary-repository';
 
 export type CommentaryAuthor = {
   id: string;
@@ -88,37 +92,13 @@ export function commentaryLang(commentary: Pick<Commentary, 'language' | 'script
 
 export { commentaryReviewSummary } from '@/app/lib/commentary-review';
 
-function database() {
-  return (env as unknown as { DB?: D1Database }).DB;
-}
-
 export async function getPassageCommentaries(chapter: number, verse: number) {
-  const db = database();
-  if (!db) return [];
-  try {
-    const rows = await getPassageReadingRows(db, chapter, verse);
-    return rows.map((row) => toCommentary(row, readingMetadataById.get(row.id)));
-  } catch (error) {
-    console.error('Could not load passage commentaries', error);
-    return [];
-  }
+  return (await publishedJson<{ commentaries: Commentary[] }>(`gita/verses/${chapter}/${verse}.json`)).commentaries;
 }
-
 export async function getAuthorChapterCommentaries(authorId: string, chapter: number) {
-  const db = database();
-  if (!db) return [];
-  try {
-    const rows = await getAuthorChapterReadingRows(db, authorId, chapter);
-    return rows.map((row) => toCommentary(row, readingMetadataById.get(row.id)));
-  } catch (error) {
-    console.error('Could not load author chapter', error);
-    return [];
-  }
-}
-
-function ftsQuery(rawQuery: string) {
-  const terms = rawQuery.normalize('NFC').match(/[\p{L}\p{M}\p{N}]+/gu) ?? [];
-  return terms.map((term) => `"${term.replaceAll('"', '""')}"*`).join(' AND ');
+  return (await publishedJson<{ commentaries: Commentary[] }>(`gita/chapters/${chapter}.json`)).commentaries
+    .filter((item) => item.authorId === authorId)
+    .sort((a, b) => a.verse - b.verse || a.contentType.localeCompare(b.contentType) || a.language.localeCompare(b.language) || a.id.localeCompare(b.id));
 }
 
 function matchEvidence(content: string, query: string) {
@@ -135,17 +115,29 @@ function matchEvidence(content: string, query: string) {
 }
 
 export async function searchCommentaries(query: string, limit = 60): Promise<CommentarySearchResult[]> {
-  const db = database();
-  const match = ftsQuery(query);
-  if (!db || !match) return [];
+  const terms = normalizeSearchText(query).match(/[\p{L}\p{M}\p{N}]+/gu) || [];
+  if (!terms.length) return [];
+  const session = await postgresReader(() => env.OPENARTHA_DATABASE_URL)(currentRelease);
   try {
-    const rows = await searchReadingRows(db, match, limit);
-    return rows.map((row) => ({
-      ...toCommentary(row, readingMetadataById.get(row.id)),
-      ...matchEvidence(row.content, query),
-    })).sort((left, right) => left.kind === right.kind ? 0 : left.kind === 'exact' ? -1 : 1);
-  } catch (error) {
-    console.error('Could not search commentaries', error);
-    return [];
-  }
+    const revisions = currentRelease.revisions.filter((r) => r.workId === 'gita' && r.current).map((r) => r.id);
+    const hits = await session.reader.query(`SELECT u.*,r.metadata_json AS revision_metadata
+      FROM openartha.units u JOIN openartha.revisions r ON r.id=u.revision_id
+      WHERE u.revision_id=ANY($1::text[]) AND u.kind='text'
+      AND u.metadata_json::jsonb->>'passage_id' IS NOT NULL
+      AND NOT EXISTS (SELECT 1 FROM unnest($2::text[]) AS term WHERE
+        strpos(regexp_replace(normalize(lower(u.text),NFKD), U&'[\\0300-\\036F]', '', 'g'),term)=0)
+      ORDER BY u.ordinal,u.id LIMIT $3`, [revisions, terms, Math.min(100, Math.max(1, limit))]);
+    return hits.map((row) => {
+      const unit = checkedUnit(row), metadata = unit.metadata;
+      const revision = JSON.parse(String(row.revision_metadata));
+      const edition = revision.edition, source = revision.source, author = revision.author;
+      const [, chapter, verse] = String(metadata.passage_id).split('.');
+      const record = toCommentary({ ...metadata, ...edition, id: metadata.id,
+        canonical_ref: metadata.passage_id, chapter: Number(chapter), verse: Number(verse),
+        edition_id: edition.id, display_name: author.display_name, content: unit.text,
+        repository_url: source.repository_url, commit_sha: source.commit_sha, license: source.license,
+      } as CommentaryRow, metadata.original);
+      return { ...record, ...matchEvidence(record.content, query) };
+    }).sort((a,b) => a.kind === b.kind ? 0 : a.kind === 'exact' ? -1 : 1);
+  } finally { await session.close(); }
 }

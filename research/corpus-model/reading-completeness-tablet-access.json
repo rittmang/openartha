@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "baseUrl": "http://100.103.235.35:5175",
+  "method": "Tailnet IP read-only HTTP checks; no browser",
+  "fontMatchesPinnedBytes": true,
+  "requests": [
+    {
+      "path": "/texts",
+      "status": 200,
+      "sha256": "0e6ff65ffc6887d05f4d1616934c1775b81456841b24005d15d2d24b27669d7f",
+      "bytes": 26122
+    },
+    {
+      "path": "/bible/GEN/1/1",
+      "status": 200,
+      "sha256": "a376e24f398e0b55356ea9cc13e1d20c80d82f9100309e42d57de2a97ef7ff21",
+      "bytes": 60723
+    },
+    {
+      "path": "/quran/2/1",
+      "status": 200,
+      "sha256": "59df1b841fef3dbf7423b9a2f1c87a93dd78086e7a8fd594c857b51500ab21ea",
+      "bytes": 75084
+    },
+    {
+      "path": "/fonts/noto-serif-hebrew/NotoSerifHebrew.ttf",
+      "status": 200,
+      "sha256": "93caef921360788dc3b0e32136bb26f16bc57717ec482d48fc7fd43820617165",
+      "bytes": 183600
+    }
+  ]
+}

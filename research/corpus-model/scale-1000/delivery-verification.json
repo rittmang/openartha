@@ -1,0 +1,74 @@
+{
+  "status": "passed",
+  "verifiedAt": "2026-11-16T07:46:47.142Z",
+  "method": "Actual local workerd/Miniflare R2 put/get/stream integration; no cache or DB binding",
+  "workerBytes": 2881,
+  "workerGzipBytes": 1265,
+  "workerSha256": "81144382727c649fc007e2ee8f99b016c33e4c4d4fb0d5714f453844e80c9b51",
+  "scales": [
+    {
+      "works": 1,
+      "actualPublishedSentinelObjects": 2,
+      "actualPointers": 1,
+      "workerBytes": 2881,
+      "workerSha256": "81144382727c649fc007e2ee8f99b016c33e4c4d4fb0d5714f453844e80c9b51",
+      "coldUncachedReadingRequests": 1,
+      "localWallTimeMedianMs": 5.64650000000006,
+      "localWallTimeP95Ms": 5.64650000000006,
+      "expectedObjectOperationsPerReading": 2,
+      "corpusBytesParsedByWorker": 0
+    },
+    {
+      "works": 10,
+      "actualPublishedSentinelObjects": 20,
+      "actualPointers": 10,
+      "workerBytes": 2881,
+      "workerSha256": "81144382727c649fc007e2ee8f99b016c33e4c4d4fb0d5714f453844e80c9b51",
+      "coldUncachedReadingRequests": 10,
+      "localWallTimeMedianMs": 14.496833000000038,
+      "localWallTimeP95Ms": 14.725708999999938,
+      "expectedObjectOperationsPerReading": 2,
+      "corpusBytesParsedByWorker": 0
+    },
+    {
+      "works": 100,
+      "actualPublishedSentinelObjects": 200,
+      "actualPointers": 100,
+      "workerBytes": 2881,
+      "workerSha256": "81144382727c649fc007e2ee8f99b016c33e4c4d4fb0d5714f453844e80c9b51",
+      "coldUncachedReadingRequests": 100,
+      "localWallTimeMedianMs": 9.53533399999992,
+      "localWallTimeP95Ms": 14.162750000000187,
+      "expectedObjectOperationsPerReading": 2,
+      "corpusBytesParsedByWorker": 0
+    },
+    {
+      "works": 1000,
+      "actualPublishedSentinelObjects": 2000,
+      "actualPointers": 1000,
+      "workerBytes": 2881,
+      "workerSha256": "81144382727c649fc007e2ee8f99b016c33e4c4d4fb0d5714f453844e80c9b51",
+      "coldUncachedReadingRequests": 1000,
+      "localWallTimeMedianMs": 8.973667000000205,
+      "localWallTimeP95Ms": 13.660542000000532,
+      "expectedObjectOperationsPerReading": 2,
+      "corpusBytesParsedByWorker": 0
+    }
+  ],
+  "productionAccess": false,
+  "provisionedServices": false,
+  "limits": [
+    "Not a deployed CPU measurement or guarantee of the Workers Free 10ms limit",
+    "All 1,000 work pointers are created, but only two sentinel pages per work, not 37.7 million page objects",
+    "Sentinel bodies contain source-backed Bible records; this is byte-preservation/streaming verification, not a new production UI or complete release exporter",
+    "Workerd latency is local wall time including host-side R2 emulation, not Cloudflare CPU time",
+    "Full corpus object counts, storage, generation time and provider throughput remain separate capacity constraints"
+  ],
+  "sentinelBytes": {
+    "GEN/1/1": 22334,
+    "2ES/7/36": 37537
+  },
+  "instrumentedObjectOperationsPerReading": 2,
+  "assertions": 3405,
+  "localRuntimeDisposed": true
+}

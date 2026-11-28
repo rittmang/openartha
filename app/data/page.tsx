@@ -4,10 +4,10 @@ import commentaryManifest from '@/public/data/gita-commentaries-0.2.1/manifest.j
 import translationManifest from '@/public/data/gita-edwin-arnold-1.0.0/manifest.json';
 import { corpus } from '@/app/lib/corpus';
 import { StatusPill } from '@/components/status-pill';
-
+import { texts, readingTexts } from '@/app/lib/text-catalog';
 export const metadata: Metadata = {
   title: 'Download OpenArtha data',
-  description: 'Download versioned Bhagavad Gita text and commentary data in TEI XML, JSONL, and CSV, with manifests, rights records, and SHA-256 checksums.',
+  description: 'Explore the multi-text reading API and download versioned Bhagavad Gita text and commentary data with manifests, source rights and checksums.',
   alternates: { canonical: '/data' },
 };
 
@@ -34,9 +34,10 @@ export default function DataPage() {
   return (
     <main className="shell page-shell data-page">
       <header className="page-header split-header">
-        <div><div className="eyebrow">Open data</div><h1>Take the whole text with you.</h1><p>The same source-aware records are available as versioned, checksummed exports.</p></div>
+        <div><div className="eyebrow">Open data</div><h1>Take the text further.</h1><p>Explore the reading API across the library, or download versioned, checksummed Gita exports.</p></div>
         <StatusPill>{corpus.corpusVersion}</StatusPill>
       </header>
+      <section className="release-card commentary-release" aria-labelledby="multi-text-data-title"><div className="release-heading"><div><span>V3 · Reading API preview</span><h2 id="multi-text-data-title">The multi-text library</h2></div><span>{readingTexts.length} reading works · source-specific rights</span></div><div className="download-list">{texts.filter((text) => text.available).map((text) => <a key={text.id} href={`/api/v3/works/${text.id}`}><span className="file-type">API</span><span><strong>{text.title}</strong><small>{text.scope} · {text.edition}</small></span><span aria-hidden="true">↗</span></a>)}</div><div className="manifest-links"><a href="/api/v3/works">Works catalogue</a><a href="/api-spec/v3/openapi.json">OpenAPI specification</a><a href="/texts">Read in the library</a></div></section>
       <section className="release-card" aria-labelledby="release-title">
         <div className="release-heading"><div><span>Current release candidate</span><h2 id="release-title">{manifest.corpusVersion}</h2></div><span>{manifest.passages} passages · {manifest.chapters} chapters</span></div>
         <div className="download-list">
@@ -68,7 +69,7 @@ export default function DataPage() {
         <div><span className="eyebrow">Release gate</span><h2>Structured does not mean verified.</h2></div>
         <div><p>{corpus.releaseBlocker}</p><p>The current files deliberately identify themselves as a research preview. Stable <code>gita-1.0.0</code> will be cut only when all 700 passages satisfy the review gate.</p><a className="text-link" href="/methodology">See how releases are checked →</a></div>
       </section>
-      <section className="api-callout"><div><span className="eyebrow">Read-only API</span><h2>Build with OpenArtha.</h2></div><div><code>GET /api/v2/works/gita/passages/2/47</code><code>GET /api/v2/works/gita/search?q=yoga</code><code>GET /api/v1/works</code><a href="/api/v1/works">View the works API →</a></div></section>
+      <section className="api-callout"><div><span className="eyebrow">Read-only API</span><h2>Build with OpenArtha.</h2></div><div><code>GET /api/v3/works</code><code>GET /api/v3/works/bible/versions</code><code>GET /api/v3/works/quran/versions</code><a href="/api/v3">View the multi-text API →</a><p>Existing Gita integrations remain available through V1 and V2.</p></div></section>
     </main>
   );
 }

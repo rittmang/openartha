@@ -1,0 +1,28 @@
+{
+  "status": "already-imported-verified",
+  "targetFingerprint": "local-rehearsal",
+  "serverVersion": "16.6 (Postgres.app)",
+  "schema": "openartha",
+  "counts": {
+    "works": 1,
+    "revisions": 110,
+    "units": 79676,
+    "reference_entries": 5712,
+    "realizations": 99863,
+    "relations": 76362
+  },
+  "portableSha256": "e1dc8fbafcc88f09f9ea7bc2c8d2e9ecda6f6bad89f06cd813d17583882f0cee",
+  "schemaSha256": "988a257c50b780752c85166d2717a9643d9baafe449ac2a3e0daa5d169338346",
+  "outsideCatalogSha256": "f7fbf15c84c78860c2fa39f34ee487e3187a4df8efb9f75f88e6a84554e262a6",
+  "outsideCatalogUnchanged": true,
+  "schemaCatalogSha256": "5ebc4e82739f7666b32752bfe59287c3e9e7fe08092bcafb82eb201957eb663d",
+  "allRowsComparedBeforeCommit": false,
+  "consoleProvisionedNamespace": false,
+  "appCutover": false,
+  "d1Accessed": false,
+  "seconds": 23.054,
+  "sizes": {
+    "schemaBytes": 309575680,
+    "databaseBytes": 317616611
+  }
+}

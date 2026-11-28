@@ -1,0 +1,19 @@
+{
+  "status": "local-review-confirmed",
+  "recordedAt": "2026-11-17T07:54:38.563Z",
+  "userAuthorization": "ok deploy",
+  "reviewUrl": "http://100.103.235.35:5177/bible/GEN/1/1",
+  "publicationPin": {
+    "release": "reading-62e7ee080cfe44ff25252ddc",
+    "workReleases": {
+      "gita": "reading-972254d26834a904d37869cb",
+      "bible": "reading-62e7ee080cfe44ff25252ddc",
+      "quran": "reading-62e7ee080cfe44ff25252ddc"
+    },
+    "origin": "https://f000.backblazeb2.com/file/openartha",
+    "maxObjectBytes": 8388608
+  },
+  "manifestSha256": "6d0bc126e18b2522b7f16a7a8fd66f6843fe4872433f5d2fc1b8fe7cfca78ecf",
+  "postDeploymentChecksAuthorized": false,
+  "contentChangesSinceReview": false
+}

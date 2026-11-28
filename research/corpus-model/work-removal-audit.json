@@ -1,0 +1,138 @@
+{
+  "format": "openartha-independent-work-removal-audit/1",
+  "status": "passed",
+  "auditedAt": "2026-11-15T22:19:34.763269+00:00",
+  "workIds": [
+    "hebrew-bible",
+    "ashtavakragita"
+  ],
+  "databases": {
+    "local": {
+      "receiptChainRetainedRowsIdentical": true,
+      "readbackHasZeroRemovedRows": true,
+      "catalogHashesStable": true,
+      "retainedRowsSha256": "a4f0fdc8dd318acb37da495e919b3e96988714cf2d5d14e3723e8a59d54b7f4d",
+      "removedCounts": {
+        "works": 2,
+        "revisions": 9,
+        "units": 1706,
+        "reference_entries": 2033,
+        "realizations": 2034,
+        "relations": 1281
+      },
+      "method": "independent read-only recomputation of all six live local tables plus receipt-chain audit"
+    },
+    "hosted": {
+      "receiptChainRetainedRowsIdentical": true,
+      "readbackHasZeroRemovedRows": true,
+      "catalogHashesStable": true,
+      "retainedRowsSha256": "f2f5c29f377c40053e82e579277c571d8f03a07acda63d0276e569ef1ec83179",
+      "removedCounts": {
+        "works": 2,
+        "revisions": 2,
+        "units": 472,
+        "reference_entries": 2033,
+        "realizations": 2034,
+        "relations": 47
+      },
+      "method": "independent audit of discovery, rollback rehearsal, commit and separate read-only readback receipts; no second remote connection",
+      "verifiedClientTLS": true
+    }
+  },
+  "sqliteSnapshots": [
+    {
+      "path": "work/corpus-model/current-reading.sqlite",
+      "retainedPortableSha256": "3482c68547853a65e9ae994325125e6d81748947ba7c6dc4856b1f0327edc05c",
+      "independentRecomputationMatches": true,
+      "foreignKeysPassed": true
+    },
+    {
+      "path": "work/corpus-model/reading.sqlite",
+      "retainedPortableSha256": "359017636efedb5507686f93e3fae38d2dd77c8a25cafe2ee6d0187afed1ef27",
+      "independentRecomputationMatches": true,
+      "foreignKeysPassed": true
+    },
+    {
+      "path": "work/corpus-model/rebuilt.sqlite",
+      "retainedPortableSha256": "359017636efedb5507686f93e3fae38d2dd77c8a25cafe2ee6d0187afed1ef27",
+      "independentRecomputationMatches": true,
+      "foreignKeysPassed": true
+    },
+    {
+      "path": "work/corpus-postgres/expanded/prepared-reconstructed.sqlite",
+      "retainedPortableSha256": "808ad9ff34c2e9f3b2928c86e3688f065ccf570350a058c93e812ef148ff31b9",
+      "independentRecomputationMatches": true,
+      "foreignKeysPassed": true
+    },
+    {
+      "path": "work/corpus-postgres/expanded/union.sqlite",
+      "retainedPortableSha256": "808ad9ff34c2e9f3b2928c86e3688f065ccf570350a058c93e812ef148ff31b9",
+      "independentRecomputationMatches": true,
+      "foreignKeysPassed": true
+    }
+  ],
+  "filesystem": {
+    "exclusiveCompanionDocumentsRemoved": true,
+    "exclusiveSaritXmlRemoved": true,
+    "exclusiveDuplicateRuthXmlRemoved": true,
+    "ashtavakragitaScansAndOcrRemoved": true,
+    "obsoleteMixedPostgresClustersDisposed": true,
+    "obsoleteMixedExportsDisposedOrRegenerated": true,
+    "canonicalPortableAndCompressedPortableAgree": true,
+    "mixedApiExampleBodiesRemoved": true,
+    "noAshtavakragitaOpeningBodyNeedleFoundOutsideGitDependenciesBuildAndLivePostgresStorage": true,
+    "sourceArchivesExcludeBothExclusiveSourceHashes": true,
+    "historicalMetadataOnlyReceiptsRetained": true
+  },
+  "sharedBibleWitness": {
+    "ruthXmlRetained": true,
+    "oshbLicenseRetained": true,
+    "oshbReadmeRetained": true,
+    "standaloneRuthGeneratorDependencyRemoved": true
+  },
+  "publication": {
+    "publicReleaseWorks": [
+      "gita",
+      "bible",
+      "quran",
+      "iliad",
+      "aeneid"
+    ],
+    "websiteReadingWorks": [
+      "gita",
+      "bible",
+      "quran"
+    ],
+    "removedWorkMembershipAbsentFromReleasesNavigationCompanionManifest": true,
+    "publicReleaseIdAndChecksumValid": true,
+    "companionBaseReleaseMatches": true,
+    "navigationReleaseMatches": true,
+    "readingLayerPackageHashesValid": true,
+    "readingLayerPackageCounts": {
+      "revisions": 10,
+      "units": 115759,
+      "relations": 115759
+    },
+    "artifactSha256": {
+      "corpus/releases/expanded-public.json": "073f2e15af30c2d760c9648c49791264143ec824d8b16b24afafe669ac759692",
+      "corpus/reading-layers/manifest.json": "4bdd4713852a89544d4327b6a3de3317e633c5eb1b113f41f5c9ad1bc2bb57ac",
+      "corpus/reader-navigation.json": "e2ee48735c97bbba726a23029c3df7727eebb5b05c4ea71ec1ac2d1d0b940770",
+      "work/reading-layers/package/package.json": "e37a2b705313b98110088d903ea7bf8f68619322627134dc16fd179bb8bc8441"
+    }
+  },
+  "operatorReview": {
+    "blockingFindings": [],
+    "fixedAuthorizedWorkIds": true,
+    "schemaQualifiedDeletes": true,
+    "foreignKeySafeDeleteOrder": true,
+    "crossWorkAndExternalIncomingForeignKeysRefused": true,
+    "unexpectedTriggersFunctionsRulesRlsAndPoliciesRefused": true,
+    "ownTablesLockedBeforeMutations": true,
+    "everyRetainedCompleteRowFingerprintedBeforeCommit": true,
+    "outsideCatalogUnchanged": true,
+    "targetFingerprintPinned": true,
+    "hostedClientUsesVerifyFullTls": true,
+    "removedPassageBodiesNotExported": true
+  },
+  "verificationScope": "Data, source files, offline publication packages and deletion operator; parent handles final application tests/build/HTTP checks. Auditor performed no database mutations, deployments or browser calls."
+}

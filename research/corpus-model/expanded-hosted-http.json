@@ -1,0 +1,95 @@
+{
+  "status": "passed",
+  "targetFingerprint": "7b78c3e7fdbc9541739451c44466a36d222e99e5a4d8a363d44efa27fe9b21fe",
+  "port": 6432,
+  "release": "release_f73556effb0546f8dd7e4be56d6ca7301e44b26a69475b482931e22a7cc68d53",
+  "requests": 35,
+  "connectionTimeoutMilliseconds": 15000,
+  "statementTimeoutMilliseconds": 4000,
+  "method": "Local loopback HTTP handler, actual verified-TLS hosted PostgreSQL, repeatable-read READ ONLY sessions",
+  "allSixNewPublicEditions": [
+    {
+      "work": "bible",
+      "revision": "rev_19c0a1eb583dc595c433139ab5c55be173c7cca6097a9783a0c6997f8c44e80b",
+      "firstReference": [
+        "GEN",
+        "1",
+        "1"
+      ],
+      "passage": [
+        "GEN",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "work": "quran",
+      "revision": "rev_240e3a1de34f44c450d86047297ab96e9a2430bee0e3a43cd1a6de32c248d5f6",
+      "firstReference": [
+        "1",
+        "1"
+      ],
+      "passage": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "work": "hebrew-bible",
+      "revision": "rev_44d9ffd37595cf7bea81475d1a47a78bfbf96ecbc426ca6ea47f457acebb88f4",
+      "firstReference": [
+        "Ruth",
+        "1",
+        "1"
+      ],
+      "passage": [
+        "Ruth",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "work": "ashtavakragita",
+      "revision": "rev_dcffc1fc5d7a94ee1783d8d1d4b3f42427d269134a376af25cb9bf0fab062240",
+      "firstReference": [
+        "1",
+        "1"
+      ],
+      "passage": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "work": "iliad",
+      "revision": "rev_71fcfa89494353b7cc9fd6bd7a5ffca0e722cd8247d74503493f6c32bd589384",
+      "firstReference": [
+        "1",
+        "1"
+      ],
+      "passage": [
+        "1",
+        "1"
+      ]
+    },
+    {
+      "work": "aeneid",
+      "revision": "rev_ab897579f9693394c23d11f291b5f3545bec18ebaaff576a7a463ce619c7e43c",
+      "firstReference": [
+        "1",
+        "1"
+      ],
+      "passage": [
+        "1",
+        "1"
+      ]
+    }
+  ],
+  "privateWorksExcluded": true,
+  "oldGitaReleaseRetained": true,
+  "milliseconds": {
+    "p50": 1704.3119589999988,
+    "max": 4444.2758330000015
+  },
+  "d1Accessed": false
+}

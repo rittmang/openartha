@@ -1,0 +1,53 @@
+{
+  "status": "deployed-and-verified",
+  "recordedAt": "2026-11-17T04:28:28.921895+00:00",
+  "versionId": "d71d650b-82ba-4bd4-b9e9-251318b0edd9",
+  "url": "https://openartha.rittmang.xyz",
+  "legacyAlias": "https://gita.rittmang.xyz",
+  "command": "pnpm exec vinext-cloudflare deploy --skip-build",
+  "buildSha256": "4dbcf7c26d82e18315bc08a6f33c3378b85e6113d9bd193722734474b62fa62d",
+  "reviewedBuildDigestMatchedBeforeDeploy": true,
+  "userAuthorization": "looks okay deploy and verify, get rid of junk data then",
+  "verificationAuthorization": "Latest explicit user request authorizes non-browser production HTTP checks, overriding the older default post-deployment-check restriction in AGENTS.md.",
+  "publicationPin": {
+    "release": "reading-972254d26834a904d37869cb",
+    "workReleases": {
+      "gita": "reading-972254d26834a904d37869cb",
+      "bible": "reading-9a0174a548719120aa139a1c",
+      "quran": "reading-9a0174a548719120aa139a1c"
+    },
+    "origin": "https://f000.backblazeb2.com/file/openartha",
+    "maxObjectBytes": 8388608
+  },
+  "checks": {
+    "firstHttpPass": "passed",
+    "repeatedHttpPass": "passed",
+    "pagesPerPass": 15,
+    "apiRoutesPerPass": 6,
+    "headAndConditionalRequests": "passed",
+    "styles": "passed",
+    "markdown": "passed",
+    "notFoundAndNoStore": "passed",
+    "publicationHeaders": "passed",
+    "chapterJson": "passed",
+    "v3Catalog": "passed",
+    "boundedDynamicSearch": "passed",
+    "corsPreflight": "passed",
+    "sampled1102Errors": 0,
+    "browserUsed": false
+  },
+  "limits": "Sampled functional production checks, not an exhaustive route or load test and not a measurement of deployed CPU limits.",
+  "cleanup": {
+    "report": "cleanup.json",
+    "removedFiles": 119362,
+    "removedFileBytes": 15421385595,
+    "removedAllocatedFileBytes": 15681912832,
+    "temporaryPreviewStopped": true,
+    "configuredLocalDevelopmentDatabaseRetained": true
+  },
+  "hostedDatabaseWrites": false,
+  "d1Changed": false,
+  "remoteObjectsDeleted": false,
+  "otherBucketsChanged": false,
+  "billingChanged": false
+}

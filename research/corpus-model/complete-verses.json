@@ -1,0 +1,892 @@
+{
+  "status": "passed",
+  "verifiedAt": "2026-11-15T06:21:33.156178+00:00",
+  "method": "Independent XML verse-marker traversal; read-only frozen SQLite UTF-16 slices; loopback SSR HTML GET with scripts excluded; Python standard library only; no browser",
+  "limits": "No browser layout/hydration, remote or D1/database writes. All 37,654 scripture bodies and 2,872 notes checked against XML locally; HTTP covers the listed chapters/verses/search pages only unless --all-chapters.",
+  "revision": "rev_19c0a1eb583dc595c433139ab5c55be173c7cca6097a9783a0c6997f8c44e80b",
+  "assertions": 210267,
+  "elapsedSeconds": 31.09,
+  "sourceVerseMarkers": 37654,
+  "sourceNotes": 2872,
+  "sourceChapters": 1391,
+  "sourceScriptureTextSha256": "e6e12d29a1a3a5ff8eb6d0b88dd97fe463d769bfd68ad6f9ba2e143e9a45de7a",
+  "sourceVerseInventorySha256": "e43cfae204b6475c9ea3776115e94293fe3d04c18f5de5d06415c290ff9854d2",
+  "storedScriptureFragments": 55286,
+  "numericRangeAliases": 17,
+  "httpCompleteVerseComparisons": 1374,
+  "httpAttachedNotes": 371,
+  "httpUnmappedSourceRecords": 40,
+  "httpRequestCount": 86,
+  "suites": [
+    "independent raw XML oracle: every source verse marker, complete body and separate notes",
+    "all 37,654 complete source verses match stored slices; 2,872 notes, omissions, joined labels and aliases independently checked",
+    "actual SSR complete verses, note attachment, poetry, omission/range/printed-number cases, reference pagination and unique complete search results"
+  ],
+  "completeChapterReconstructions": [
+    {
+      "path": "/bible/GEN/1",
+      "pages": 1,
+      "completeVerses": 31,
+      "textSha256": "2d97c9de883205ee317f8d9a03451b2d3605ed91254958fe6ec87d454d5f39bc",
+      "notes": 2
+    },
+    {
+      "path": "/bible/PSA/3",
+      "pages": 1,
+      "completeVerses": 8,
+      "textSha256": "4b91d3a15f9ebb9cf1182bead8c5cae2b0932d5952481bb6f2eec28002dad9c6",
+      "notes": 1
+    },
+    {
+      "path": "/bible/PSA/119",
+      "pages": 4,
+      "completeVerses": 176,
+      "textSha256": "a4a4e317c40ab095438cd33ebbef2135a1146eaf38f7ef929e20c8c10df1c974",
+      "notes": 0
+    },
+    {
+      "path": "/bible/S3Y/1",
+      "pages": 2,
+      "completeVerses": 64,
+      "textSha256": "eb7b1403db7eccf698986edbcbb40e7e9eaaff52d569f7f29e60678ce15e8072",
+      "notes": 12
+    },
+    {
+      "path": "/bible/REV/22",
+      "pages": 1,
+      "completeVerses": 21,
+      "textSha256": "913afa5a7fe3778f5601b64676bc99a3eacb801804c4ebc9ac22ee9e2314c4ab",
+      "notes": 3
+    },
+    {
+      "path": "/bible/1ES/5",
+      "pages": 2,
+      "completeVerses": 73,
+      "textSha256": "917e310f09b9fdfb5ae769acd293b9c8a153ca49c65dc3d95fa014aad3428cae",
+      "notes": 108
+    },
+    {
+      "path": "/bible/TOB/13",
+      "pages": 1,
+      "completeVerses": 18,
+      "textSha256": "f7f52bbf9cb0d57a25ca7f12f292ca48e286e410aab23c1788f6b5392cbc8c4e",
+      "notes": 1
+    },
+    {
+      "path": "/bible/ISA/45",
+      "pages": 1,
+      "completeVerses": 25,
+      "textSha256": "4d4768e0a6d96d5efd47ccaf71e171539a83750bdd7bc5fe6ecf0dea53ade86d",
+      "notes": 3
+    },
+    {
+      "path": "/bible/ESG/4",
+      "pages": 1,
+      "completeVerses": 16,
+      "textSha256": "a9929c82af212d329ccd9ccae21d45741d789a9762c175167a87536f6616a2c7",
+      "notes": 8
+    },
+    {
+      "path": "/bible/ESG/8",
+      "pages": 1,
+      "completeVerses": 17,
+      "textSha256": "a9fbedf3c1a3e201fa18fc1904e78eba1bae727e66751e442ca88d0697144e64",
+      "notes": 10
+    },
+    {
+      "path": "/bible/SIR/1",
+      "pages": 1,
+      "completeVerses": 30,
+      "textSha256": "b74112adcfac9170ac68b1508dcfe618cc40f5cf72d217fbb368a33d1748c59e",
+      "notes": 10
+    },
+    {
+      "path": "/bible/SIR/3",
+      "pages": 1,
+      "completeVerses": 31,
+      "textSha256": "957829f58defdff0fcce589a3401a1e8155c40b3fd2793412169a4499ba6289f",
+      "notes": 4
+    },
+    {
+      "path": "/bible/SIR/10",
+      "pages": 1,
+      "completeVerses": 31,
+      "textSha256": "6367aa14a5b63e6abfd489af0bf30d4745f3278069292a5b51e34771b18ec929",
+      "notes": 5
+    },
+    {
+      "path": "/bible/SIR/11",
+      "pages": 1,
+      "completeVerses": 33,
+      "textSha256": "9d2cc9c76aa45b08b0c632babbd19b00eec99d81d47f1857ffdc649e346028a6",
+      "notes": 2
+    },
+    {
+      "path": "/bible/SIR/13",
+      "pages": 1,
+      "completeVerses": 26,
+      "textSha256": "6931b35410800615940cfd15ae5ebd53e18324842db67a31458f9f9228a3352b",
+      "notes": 4
+    },
+    {
+      "path": "/bible/SIR/16",
+      "pages": 1,
+      "completeVerses": 29,
+      "textSha256": "0af8aa609348c10f46ccb8c583e62ac5c7dae907364a3eaa692fd9922900b7e7",
+      "notes": 6
+    },
+    {
+      "path": "/bible/SIR/17",
+      "pages": 1,
+      "completeVerses": 32,
+      "textSha256": "4da3944e440ff1bfa18ef93e50364f32c47a4e39b255f5adb890379c15b9c2af",
+      "notes": 12
+    },
+    {
+      "path": "/bible/SIR/18",
+      "pages": 1,
+      "completeVerses": 33,
+      "textSha256": "ae3334692ee41533ac0ad105c035c28c34f901ed7ec687438f4857a903d51e8f",
+      "notes": 4
+    },
+    {
+      "path": "/bible/SIR/19",
+      "pages": 1,
+      "completeVerses": 29,
+      "textSha256": "087bf44d8495543859d97f7494de4e1ebbdb111e5ea80ba0d854cdaab3000ee1",
+      "notes": 8
+    },
+    {
+      "path": "/bible/SIR/20",
+      "pages": 1,
+      "completeVerses": 32,
+      "textSha256": "a9dc9606e4cae720a267fd7522f164a2d5b5ba65375be5d31436391deac23241",
+      "notes": 5
+    },
+    {
+      "path": "/bible/SIR/22",
+      "pages": 1,
+      "completeVerses": 26,
+      "textSha256": "13b2be8c33c87c94c87c214ec901ef752f94626577311eb3a144d5ec3e9ef269",
+      "notes": 3
+    },
+    {
+      "path": "/bible/SIR/23",
+      "pages": 1,
+      "completeVerses": 28,
+      "textSha256": "c016995410af9522bc36f528a0430493a435edf56516352ae5d49b47ba23254b",
+      "notes": 8
+    },
+    {
+      "path": "/bible/SIR/24",
+      "pages": 1,
+      "completeVerses": 34,
+      "textSha256": "990fae35572b9b8f6305b661583d1a90eca6a9a89aefc39ae64c0ea7ae2a841a",
+      "notes": 6
+    },
+    {
+      "path": "/bible/SIR/25",
+      "pages": 1,
+      "completeVerses": 26,
+      "textSha256": "2a5835eb843bbb7d574c516a7a8c0055f3f1846a6142f6c2cd13b1f89c7dde33",
+      "notes": 3
+    },
+    {
+      "path": "/bible/SIR/26",
+      "pages": 1,
+      "completeVerses": 21,
+      "textSha256": "a830bf1953c81c75e2110c16e89c651fce4fa2e7af942225135ff65eb4c0f3a2",
+      "notes": 4
+    },
+    {
+      "path": "/bible/LUK/17",
+      "pages": 1,
+      "completeVerses": 37,
+      "textSha256": "0396fb33938591859c35509db70c33c6b229e0506021bb7381b976f8c2591a0c",
+      "notes": 1
+    },
+    {
+      "path": "/bible/ACT/8",
+      "pages": 1,
+      "completeVerses": 40,
+      "textSha256": "f0d7d0a1f3ce8f710a30dc13813d81c295293b2dd71883ba079c6d3d2a2367e2",
+      "notes": 2
+    },
+    {
+      "path": "/bible/ACT/15",
+      "pages": 1,
+      "completeVerses": 41,
+      "textSha256": "5c010e2753ca36e91bd1db5126c5fc6a609ff136c4552de6303219ba9171637c",
+      "notes": 5
+    },
+    {
+      "path": "/bible/ACT/24",
+      "pages": 1,
+      "completeVerses": 27,
+      "textSha256": "12db2e3cbcf81da3672b0675f5445d264db2e2212da8fb61c69e0e5fa1d0cb55",
+      "notes": 3
+    },
+    {
+      "path": "/bible/ROM/16",
+      "pages": 1,
+      "completeVerses": 25,
+      "textSha256": "3fcfa8bb12088e89a2549c98e0c11d5f65a4f9553cc1362196fa17c2d9d86355",
+      "notes": 3
+    }
+  ],
+  "searches": [
+    {
+      "query": "God",
+      "pages": 5,
+      "uniqueCompleteVerses": 93,
+      "unmappedSourceRecords": 7,
+      "more": true
+    },
+    {
+      "query": "created",
+      "pages": 5,
+      "uniqueCompleteVerses": 89,
+      "unmappedSourceRecords": 0,
+      "more": false
+    },
+    {
+      "query": "the",
+      "pages": 5,
+      "uniqueCompleteVerses": 69,
+      "unmappedSourceRecords": 31,
+      "more": true
+    },
+    {
+      "query": "Elohim",
+      "pages": 3,
+      "uniqueCompleteVerses": 40,
+      "unmappedSourceRecords": 2,
+      "more": false
+    },
+    {
+      "query": "God created",
+      "pages": 1,
+      "uniqueCompleteVerses": 11,
+      "unmappedSourceRecords": 0,
+      "more": false
+    }
+  ],
+  "implementationSha256": {
+    "app/lib/reader-data.ts": "192d0e12eb30b5120311343e182c4e28fb4b040bef9d664209743560669323f6",
+    "app/lib/reading-groups.ts": "257518e014a6c079977b1611be753615674b334b4237f1d503b8dfcb31a83c04",
+    "components/text-reader.tsx": "cc99dc435cdc72b4d342845b5ccb26e344964dc8022aaa4f133b9ab54a25f643",
+    "app/lib/text-catalog.ts": "5a32b87721829c7a15ad3aa4a6bcd681d613b19d9c67fb365b307330ca0a1e08",
+    "app/lib/text-navigation.ts": "b90b51abe6cdcf8295129eb2fb60bd9a248d1f809d8158ca7cb67f7f7f9ecf8c",
+    "app/[text]/page.tsx": "f53e94fc08a65a3bdf5b29aa801b2e13bfac8e549c456ae10b5e69ed3b7ee034",
+    "app/[text]/[...reference]/page.tsx": "7c952ca0f6ef0c93138d7f6d5d75c1d3c68f0f3cdcb925ee963d23779e4ef09c"
+  },
+  "inputs": {
+    "scriptSha256": "71cf4a4864136de5666bee0fe296ff32f96090e2053fbd03795cb8de373a4a39",
+    "sourceSha256": "5ffa2626f170a109a4a96afc90775c06f0821cb4ba81ed34e63663e085708d68",
+    "databaseSha256": "4d934567d1eec7e5e629373ae8c064c60bcb6c85d1767645a49f4de8d79ae135"
+  },
+  "http": [
+    {
+      "path": "/bible/GEN/1",
+      "status": 200,
+      "bytes": 100247,
+      "sha256": "0980e9a11bb8d6a4a57caf54656dbbd4546743cabf32d4249529e132638be06d",
+      "elapsedMs": 143
+    },
+    {
+      "path": "/bible/PSA/3",
+      "status": 200,
+      "bytes": 48900,
+      "sha256": "16867bf02791be1f158fcede126ee0c8a940f4391af42922f135d720a6d3a60a",
+      "elapsedMs": 105
+    },
+    {
+      "path": "/bible/PSA/119",
+      "status": 200,
+      "bytes": 170243,
+      "sha256": "0449d5d4d2b3692f91b92251a2eecbfb48d1d1d0986fce1b0c8bc9bc7aa47514",
+      "elapsedMs": 238
+    },
+    {
+      "path": "/bible/PSA/119?cursor=eyJ2IjoxLCJjb250ZXh0IjoiOTE0M2E5ODJlZDQyY2FlNDY0ODYwNjRjZTFhYWMxYTQxZWExNDQzMmM3MTQ4N2VhNzBiMmQ1NWM5Njk0NmJkYyIsInBvc2l0aW9uIjpbNTBdfQ",
+      "status": 200,
+      "bytes": 170744,
+      "sha256": "4b7d75cf751ac7dd9513447b54c2a0a8d9cf1d5094ef88ae6423635a4ed2aae4",
+      "elapsedMs": 233
+    },
+    {
+      "path": "/bible/PSA/119?cursor=eyJ2IjoxLCJjb250ZXh0IjoiOTE0M2E5ODJlZDQyY2FlNDY0ODYwNjRjZTFhYWMxYTQxZWExNDQzMmM3MTQ4N2VhNzBiMmQ1NWM5Njk0NmJkYyIsInBvc2l0aW9uIjpbMTAwXX0",
+      "status": 200,
+      "bytes": 172285,
+      "sha256": "677964202f61a135ac9e47dc2ecb4bead252cf207693978cd1d1dda4fa0da058",
+      "elapsedMs": 230
+    },
+    {
+      "path": "/bible/PSA/119?cursor=eyJ2IjoxLCJjb250ZXh0IjoiOTE0M2E5ODJlZDQyY2FlNDY0ODYwNjRjZTFhYWMxYTQxZWExNDQzMmM3MTQ4N2VhNzBiMmQ1NWM5Njk0NmJkYyIsInBvc2l0aW9uIjpbMTUwXX0",
+      "status": 200,
+      "bytes": 99527,
+      "sha256": "9b8ab8fb45b5bf593d86a558583596c83b36ccd2b2677c62ddd6e35b023f1138",
+      "elapsedMs": 200
+    },
+    {
+      "path": "/bible/S3Y/1",
+      "status": 200,
+      "bytes": 153932,
+      "sha256": "374168cfc2747dee327adc0add081eb6472e0c911935f00c64e932df482ca5ad",
+      "elapsedMs": 145
+    },
+    {
+      "path": "/bible/S3Y/1?cursor=eyJ2IjoxLCJjb250ZXh0IjoiNGE5YTZkMTdmYjZmM2RhZDk1ZDVlOGU5M2QyYmI4NDI2NzVlOTdiMWI2ZDg2OTJmNjIwZjdiZGQ2NzRkZGFmOCIsInBvc2l0aW9uIjpbNTBdfQ",
+      "status": 200,
+      "bytes": 62519,
+      "sha256": "4e8c0b6d6e9379bfd9368d2059ff62e45ed4760660f4499863da4323d959c8d4",
+      "elapsedMs": 107
+    },
+    {
+      "path": "/bible/REV/22",
+      "status": 200,
+      "bytes": 78579,
+      "sha256": "6e8fbd409077e1aab4c9909ea5288246bba85306fcdd6a987a5a45b790670475",
+      "elapsedMs": 113
+    },
+    {
+      "path": "/bible/1ES/5",
+      "status": 200,
+      "bytes": 281310,
+      "sha256": "cfe9e003729efffefa8afaad75132bb44924ca847f37fe0cf7ef4d772be374a7",
+      "elapsedMs": 162
+    },
+    {
+      "path": "/bible/1ES/5?cursor=eyJ2IjoxLCJjb250ZXh0IjoiN2QyM2FjZWVkNDdiZWQ1NDk3YmEzOTJiZjdiNmM2MGUxYTQ0YTQwOGNmN2ZhZjEwMTQ0ODUwYjEzNDQwZmQyYSIsInBvc2l0aW9uIjpbNTBdfQ",
+      "status": 200,
+      "bytes": 89666,
+      "sha256": "39597120d279e424b6eb0634b9b376748f61c36820e30c74f563673d4f5de0e3",
+      "elapsedMs": 117
+    },
+    {
+      "path": "/bible/TOB/13",
+      "status": 200,
+      "bytes": 94379,
+      "sha256": "903da8e0f179fc2a492c04068a755a1466079690dc09327e35854a2536bec960",
+      "elapsedMs": 115
+    },
+    {
+      "path": "/bible/ISA/45",
+      "status": 200,
+      "bytes": 137908,
+      "sha256": "86e97c067c571ab197af9c1aaa1fb1ed06a6a047d99778b2e6cf1c20979b3213",
+      "elapsedMs": 124
+    },
+    {
+      "path": "/bible/ESG/4",
+      "status": 200,
+      "bytes": 81546,
+      "sha256": "ee848328b021785c55598d30cc18090fa568f8e534fcbf2322d27c7b780a438c",
+      "elapsedMs": 104
+    },
+    {
+      "path": "/bible/ESG/8",
+      "status": 200,
+      "bytes": 87167,
+      "sha256": "e830a4914f98a97eb8da7c10e33f0d624ad3bfa14064d5dd3c77e8271eeb4b6f",
+      "elapsedMs": 107
+    },
+    {
+      "path": "/bible/SIR/1",
+      "status": 200,
+      "bytes": 124903,
+      "sha256": "21d1c4ecb6e6031bbcd4bc3d1ed2d82d18160753faceb8744259a36075dcc1bf",
+      "elapsedMs": 119
+    },
+    {
+      "path": "/bible/SIR/3",
+      "status": 200,
+      "bytes": 116449,
+      "sha256": "a63cd807f4d77c1e1ab80213a26303d4cbb5325fd27ce8400e6787db448c5b8c",
+      "elapsedMs": 115
+    },
+    {
+      "path": "/bible/SIR/10",
+      "status": 200,
+      "bytes": 121956,
+      "sha256": "6036731ab2498dcba8f2eac257d4030222c6ec30cb0c60f52f4f26a56c09a5df",
+      "elapsedMs": 112
+    },
+    {
+      "path": "/bible/SIR/11",
+      "status": 200,
+      "bytes": 129103,
+      "sha256": "2efd5c1507e55423ce5823402ebc55030e9075136cf8dfdfc6a7c3769e964606",
+      "elapsedMs": 160
+    },
+    {
+      "path": "/bible/SIR/13",
+      "status": 200,
+      "bytes": 112109,
+      "sha256": "ba1c49eea9775769a031bc0c7bad6529a8ed98eede1ae7e4ec81241d65cddb8f",
+      "elapsedMs": 120
+    },
+    {
+      "path": "/bible/SIR/16",
+      "status": 200,
+      "bytes": 120723,
+      "sha256": "54fbf66c85aa482bc75b736fe51ee2c0c29545b7c2460dcb52bb374899025f3e",
+      "elapsedMs": 121
+    },
+    {
+      "path": "/bible/SIR/17",
+      "status": 200,
+      "bytes": 126553,
+      "sha256": "52f1885c41d9ebb0abfbc9c2934ba2ba78c6b1d1803343896e93fef292b3aba1",
+      "elapsedMs": 143
+    },
+    {
+      "path": "/bible/SIR/18",
+      "status": 200,
+      "bytes": 123335,
+      "sha256": "b8024f2ae66410f4bc621bfdd6f380bd136ecf07cf6e6057b03d4e8eb3568458",
+      "elapsedMs": 142
+    },
+    {
+      "path": "/bible/SIR/19",
+      "status": 200,
+      "bytes": 114995,
+      "sha256": "0485fd6ca559541dc700654515f78bbc9662036f810a5b90c0209d1bc88935e2",
+      "elapsedMs": 119
+    },
+    {
+      "path": "/bible/SIR/20",
+      "status": 200,
+      "bytes": 123232,
+      "sha256": "c83f2ac4ea6618d610aa439d11edb95d79ae4cadc17548f9f440ebd6a1ed2cb5",
+      "elapsedMs": 150
+    },
+    {
+      "path": "/bible/SIR/22",
+      "status": 200,
+      "bytes": 111292,
+      "sha256": "f344f54fff17b6d2cc2289583563769cc279e06c578fef46ae23521f6e300203",
+      "elapsedMs": 125
+    },
+    {
+      "path": "/bible/SIR/23",
+      "status": 200,
+      "bytes": 131455,
+      "sha256": "5d5d4944b447cf83f431ee41513375616521600634107ad0fb8966c742412796",
+      "elapsedMs": 121
+    },
+    {
+      "path": "/bible/SIR/24",
+      "status": 200,
+      "bytes": 135565,
+      "sha256": "0b485653d152460f1c6f6be22e0cd78d9c2d51cf5318cd70bb5aa0a58b2c4dcd",
+      "elapsedMs": 145
+    },
+    {
+      "path": "/bible/SIR/25",
+      "status": 200,
+      "bytes": 108706,
+      "sha256": "5a4e4372c5e1a47787b190d5d7af989060cdcc4537edfc0ffd407d2e6709280c",
+      "elapsedMs": 125
+    },
+    {
+      "path": "/bible/SIR/26",
+      "status": 200,
+      "bytes": 95423,
+      "sha256": "326b380fc93c418c89aa37d7c1c6c2396d14744835ceb7276105d3e55dae605e",
+      "elapsedMs": 116
+    },
+    {
+      "path": "/bible/LUK/17",
+      "status": 200,
+      "bytes": 111782,
+      "sha256": "680c4b799d984e9e5b26a5af6d1f2ffbcaebbc4d955533023e8613d075c5db7d",
+      "elapsedMs": 138
+    },
+    {
+      "path": "/bible/ACT/8",
+      "status": 200,
+      "bytes": 122711,
+      "sha256": "f284e6f3339140df721077fbb148fe168baa77d284636d1f343bcbe361cd7446",
+      "elapsedMs": 147
+    },
+    {
+      "path": "/bible/ACT/15",
+      "status": 200,
+      "bytes": 130544,
+      "sha256": "945d8bd71d7813b534293fb52426ff56f7ef5824c805db7580e0f5c348bb4c8d",
+      "elapsedMs": 140
+    },
+    {
+      "path": "/bible/ACT/24",
+      "status": 200,
+      "bytes": 89926,
+      "sha256": "1b07a29f8b627e46dbf1611f654866f3c564d5c41beba95dc4542f5ae5f8ecea",
+      "elapsedMs": 117
+    },
+    {
+      "path": "/bible/ROM/16",
+      "status": 200,
+      "bytes": 86046,
+      "sha256": "c39e216b4bc253170548b54f5b2e436966ead3eaf9685dc0af6699fecdc9c9c1",
+      "elapsedMs": 113
+    },
+    {
+      "path": "/bible/GEN/1/1",
+      "status": 200,
+      "bytes": 24531,
+      "sha256": "b44f4288282ed73e41536605483b37b891a4c2b3a669f7777b2444fb6a6421d5",
+      "elapsedMs": 229
+    },
+    {
+      "path": "/bible/PSA/3/1",
+      "status": 200,
+      "bytes": 23740,
+      "sha256": "2db0d8e20f49f933208765961acc7cd82187a22edcc4bf0721e70960a97f6661",
+      "elapsedMs": 228
+    },
+    {
+      "path": "/bible/1ES/5/31",
+      "status": 200,
+      "bytes": 43272,
+      "sha256": "92a873c70d759bcef55433adf0f59b015dee7aeece6b6c62d8cef72c1ecad522",
+      "elapsedMs": 233
+    },
+    {
+      "path": "/bible/TOB/13/6",
+      "status": 200,
+      "bytes": 32545,
+      "sha256": "3e0ccffd9e6ac5ae3fec53cdb1850bc5a4997e440f77827d39d9b8b1a28237b4",
+      "elapsedMs": 237
+    },
+    {
+      "path": "/bible/ISA/45/14",
+      "status": 200,
+      "bytes": 30529,
+      "sha256": "64ff88b50925f57e68e0044135e4821862bcceb1ac3a5b2d669928f1134a926c",
+      "elapsedMs": 234
+    },
+    {
+      "path": "/bible/ESG/4/17",
+      "status": 200,
+      "bytes": 42788,
+      "sha256": "f7d311786309753ca704e96a2426200912747460270978a513d6eff5db8a6b5b",
+      "elapsedMs": 230
+    },
+    {
+      "path": "/bible/ESG/8/13",
+      "status": 200,
+      "bytes": 41538,
+      "sha256": "70d750048c0fb0cc7198ab817b894d1eb5b72f59cdcd241f84489ab1803851d6",
+      "elapsedMs": 229
+    },
+    {
+      "path": "/bible/SIR/11/15-16",
+      "status": 200,
+      "bytes": 24057,
+      "sha256": "6abad2d96ca351bb601413ac5216059d5ca3e7cc37add34f4241d6b87fc79377",
+      "elapsedMs": 435
+    },
+    {
+      "path": "/bible/SIR/16/15-16",
+      "status": 200,
+      "bytes": 24057,
+      "sha256": "11b7d1f268bdf9a5a33745f5af3edfe3ad547b4e8d397c9d4efb16e071f9db24",
+      "elapsedMs": 446
+    },
+    {
+      "path": "/bible/SIR/19/18-19",
+      "status": 200,
+      "bytes": 24057,
+      "sha256": "b226cf3e4c586ae33dc15fbe97034dc00daed99ec9a3dcf31bdc827352308654",
+      "elapsedMs": 475
+    },
+    {
+      "path": "/bible/SIR/22/9-10",
+      "status": 200,
+      "bytes": 24024,
+      "sha256": "e582c804a071353204a2d2d9e0ec4b7795f76f761cbcdd55ca445d2c638aea98",
+      "elapsedMs": 496
+    },
+    {
+      "path": "/bible/SIR/26/19-27",
+      "status": 200,
+      "bytes": 24049,
+      "sha256": "d98c416163a443805509e668dfb423b15234ef9aef34d7cb96f4cbf53c010878",
+      "elapsedMs": 1386
+    },
+    {
+      "path": "/bible/SIR/11/15",
+      "status": 200,
+      "bytes": 24247,
+      "sha256": "e5072dcd95aadac98bec734295bf5225322c59532c43ebc5df21777485e9e087",
+      "elapsedMs": 382
+    },
+    {
+      "path": "/bible/SIR/11/16",
+      "status": 200,
+      "bytes": 24247,
+      "sha256": "3861a7d6d8c95bf6068c28736f35a9b47cbeffcf17fc1c915c3e2eed45042e96",
+      "elapsedMs": 450
+    },
+    {
+      "path": "/bible/SIR/16/15",
+      "status": 200,
+      "bytes": 24247,
+      "sha256": "b99ecb43ae3831d1f0b7860592418d548807c0e480065abd7f4a3bdada56094b",
+      "elapsedMs": 371
+    },
+    {
+      "path": "/bible/SIR/16/16",
+      "status": 200,
+      "bytes": 24247,
+      "sha256": "d600b7427387257c86201d7a869181569e3a122a2132064e86fe9554ca7a262f",
+      "elapsedMs": 425
+    },
+    {
+      "path": "/bible/SIR/19/18",
+      "status": 200,
+      "bytes": 24247,
+      "sha256": "095ee87bf2c8198f6d274f476861034de8c02adddabe71a0b3a1835716faccfd",
+      "elapsedMs": 413
+    },
+    {
+      "path": "/bible/SIR/19/19",
+      "status": 200,
+      "bytes": 24247,
+      "sha256": "7a8b476c2070c02376ac0c27a1ef11af78a5767775296d42f370a78f9dd390ec",
+      "elapsedMs": 358
+    },
+    {
+      "path": "/bible/SIR/22/9",
+      "status": 200,
+      "bytes": 24210,
+      "sha256": "077aa9fad20e761af34d3f2a63884500ef60439c1784152beb5ec54e5c3af6e8",
+      "elapsedMs": 420
+    },
+    {
+      "path": "/bible/SIR/22/10",
+      "status": 200,
+      "bytes": 24241,
+      "sha256": "f5d8f0a8bbcd6ff6ac0362c89ee3a374dba7992b4e8f7c52b1f31b8cd96f74e4",
+      "elapsedMs": 346
+    },
+    {
+      "path": "/bible/SIR/26/19",
+      "status": 200,
+      "bytes": 24239,
+      "sha256": "c2a66b517d20fc9a150aa003e1d46db1eb3c56ae3313907b62357b54189efe5c",
+      "elapsedMs": 1274
+    },
+    {
+      "path": "/bible/SIR/26/20",
+      "status": 200,
+      "bytes": 24239,
+      "sha256": "4be73f4aeae9de8f5d1da758fc1ca76408da0498a5c3ada26bb1df27ce31f27a",
+      "elapsedMs": 1151
+    },
+    {
+      "path": "/bible/SIR/26/21",
+      "status": 200,
+      "bytes": 24239,
+      "sha256": "5899b2a1c185f144cb3b7002bfda018cdd48761802878aeb6f1970362d1ec4fd",
+      "elapsedMs": 1167
+    },
+    {
+      "path": "/bible/SIR/26/22",
+      "status": 200,
+      "bytes": 24239,
+      "sha256": "3243730c665942fd2737e46fc3a4cdb79849a6e6e737d2e59d9e09001dac033e",
+      "elapsedMs": 1089
+    },
+    {
+      "path": "/bible/SIR/26/23",
+      "status": 200,
+      "bytes": 24239,
+      "sha256": "6f8cb6be8dd5621b5661d98bf7a21bd0c5a2fc9d6c0f9e7e5b40d82631537423",
+      "elapsedMs": 1089
+    },
+    {
+      "path": "/bible/SIR/26/24",
+      "status": 200,
+      "bytes": 24239,
+      "sha256": "e1d65e428813d6c3516258a17a00c6f3d76892f7b354a93245b656b0d1c94fb8",
+      "elapsedMs": 1060
+    },
+    {
+      "path": "/bible/SIR/26/25",
+      "status": 200,
+      "bytes": 24239,
+      "sha256": "55fd5bed303b9319c101f4878e6328f88ac83092ee047f638044a6076110ff90",
+      "elapsedMs": 1083
+    },
+    {
+      "path": "/bible/SIR/26/26",
+      "status": 200,
+      "bytes": 24239,
+      "sha256": "9a3f50dea134dd2f40511d51414944ef0e997cd6801486b63c3d5d1391abe8e7",
+      "elapsedMs": 1087
+    },
+    {
+      "path": "/bible/SIR/26/27",
+      "status": 200,
+      "bytes": 24239,
+      "sha256": "300b0350e62a7a90f9b77f803282f53bec829194018318e2923b391c1a5b8cb3",
+      "elapsedMs": 1078
+    },
+    {
+      "path": "/bible?q=God",
+      "status": 200,
+      "bytes": 76060,
+      "sha256": "8f66717c84241ad413b17b23c6bc70c8fc450b51be240d2f48427af58c6b54f7",
+      "elapsedMs": 344
+    },
+    {
+      "path": "/bible?q=God&cursor=eyJ2IjoxLCJjb250ZXh0IjoiNjc3YzFmZTg2MGUyMTZlMWIxNDQ2NGFkYWMxOWQyYTRmN2VhZDY4Y2IzMjMyMjNhOTViNjRjYzg5YjUxMjFmYyIsInBvc2l0aW9uIjpbNTksInJlZl9jMjE5NjNiNWM5OTgzNTMxOTcwMjE3NDQwNzIwMDU2MTZkNjQ1ZWRkODdiZWVhZjMyYTEzY2U4YjNlZDdhNDNjIl19",
+      "status": 200,
+      "bytes": 76452,
+      "sha256": "052687d591fc2246f812c548c6ec7b5ee5e7bca01977bf0fc220e42b488bab1f",
+      "elapsedMs": 336
+    },
+    {
+      "path": "/bible?q=God&cursor=eyJ2IjoxLCJjb250ZXh0IjoiNjc3YzFmZTg2MGUyMTZlMWIxNDQ2NGFkYWMxOWQyYTRmN2VhZDY4Y2IzMjMyMjNhOTViNjRjYzg5YjUxMjFmYyIsInBvc2l0aW9uIjpbODksInJlZl83YjNmZjcwNjhhNzIyZmFhYzMwMmQ4NzcxYzFkZDc5ODQ2ZjVkNjY4YTk5ZGJjOTRlMTAxOWUxYzg0NDhkZjY0Il19",
+      "status": 200,
+      "bytes": 79632,
+      "sha256": "6de0d3e0397bbc19e8f9ea783e76e3ee892e90fcf44a3ef0136b50e343aec982",
+      "elapsedMs": 342
+    },
+    {
+      "path": "/bible?q=God&cursor=eyJ2IjoxLCJjb250ZXh0IjoiNjc3YzFmZTg2MGUyMTZlMWIxNDQ2NGFkYWMxOWQyYTRmN2VhZDY4Y2IzMjMyMjNhOTViNjRjYzg5YjUxMjFmYyIsInBvc2l0aW9uIjpbMTk0LCJyZWZfOTRkYTBmYTY3YzU2YTk2YTVkNWZmMTNhZTA0MWIwYTNjYTc2Njk0YmExMzg4Zjc3YjEwOGQzYzljNGEzNDBjNCJdfQ",
+      "status": 200,
+      "bytes": 74209,
+      "sha256": "b2db9a33bd4545516125e2616b8c46f18170661fb7d2f55fd0a425f29962e286",
+      "elapsedMs": 343
+    },
+    {
+      "path": "/bible?q=God&cursor=eyJ2IjoxLCJjb250ZXh0IjoiNjc3YzFmZTg2MGUyMTZlMWIxNDQ2NGFkYWMxOWQyYTRmN2VhZDY4Y2IzMjMyMjNhOTViNjRjYzg5YjUxMjFmYyIsInBvc2l0aW9uIjpbMzI4LCJyZWZfM2ZkMTQ2NTNiMmM5ZmJkNGU4YzViODE2MjE1OTk2NWFjMDAzN2Y2Zjg4YzM4NGYzNmFiZjkyNWY5NzU2N2I1NSJdfQ",
+      "status": 200,
+      "bytes": 82834,
+      "sha256": "820fe22bfb9fc336e5c0afe356eff05e52bb37ae8b3d10354824071ef5807bee",
+      "elapsedMs": 333
+    },
+    {
+      "path": "/bible?q=created",
+      "status": 200,
+      "bytes": 95415,
+      "sha256": "342ba3030665a33f2bf4975af02466d992a548535a8c4723f5071ec39df26180",
+      "elapsedMs": 342
+    },
+    {
+      "path": "/bible?q=created&cursor=eyJ2IjoxLCJjb250ZXh0IjoiODFmOTM5NzgwZTZkZGI5OTI4ODc4MDgzMDU0ODkzZTVhZjJlOWNmMjBiOGRjZDg1MTE4NzdkMTlkYzdjYWMzYSIsInBvc2l0aW9uIjpbMjc1MzgsInJlZl84MmMwMmJiNDRmODhlMTBjYzEyOGVhOTRlYTcwY2M1YWZhZjc5MjdiOTIxYThhNTgzZGE5ODMxYmY4NjcxYWNkIl19",
+      "status": 200,
+      "bytes": 116385,
+      "sha256": "653530cee8a58191fc0a3394bf60c3f419d06d199401ff30525c05c5b9d08c22",
+      "elapsedMs": 341
+    },
+    {
+      "path": "/bible?q=created&cursor=eyJ2IjoxLCJjb250ZXh0IjoiODFmOTM5NzgwZTZkZGI5OTI4ODc4MDgzMDU0ODkzZTVhZjJlOWNmMjBiOGRjZDg1MTE4NzdkMTlkYzdjYWMzYSIsInBvc2l0aW9uIjpbMzk4MzksInJlZl8wZDA0ZTVjMDVlM2EzZDA0N2YxMGU3NDAyZjI5MWYzNDg0NmQ1ZjM0ODgyY2U0ZTg1ZDdmYTJlYzRkOWUwMjQ3Il19",
+      "status": 200,
+      "bytes": 92710,
+      "sha256": "f031ea0fd1a0319e933af2aa21badc1ef869be8b66387238abbc166b06b73e46",
+      "elapsedMs": 234
+    },
+    {
+      "path": "/bible?q=created&cursor=eyJ2IjoxLCJjb250ZXh0IjoiODFmOTM5NzgwZTZkZGI5OTI4ODc4MDgzMDU0ODkzZTVhZjJlOWNmMjBiOGRjZDg1MTE4NzdkMTlkYzdjYWMzYSIsInBvc2l0aW9uIjpbNDI3MzcsInJlZl82MzE5N2Y1NjE1ZTQ2NzYxNzVhYTI4Y2Q0YzgzMGQwMzUxZGYyNWJhYzg2MmRhY2NjOWE5NjVmZjgxYzljMjc5Il19",
+      "status": 200,
+      "bytes": 83412,
+      "sha256": "d01ca491067ede754e6b1fdbdd099c2a52a6fc1353d24d8b9ddab5c003fc3a26",
+      "elapsedMs": 236
+    },
+    {
+      "path": "/bible?q=created&cursor=eyJ2IjoxLCJjb250ZXh0IjoiODFmOTM5NzgwZTZkZGI5OTI4ODc4MDgzMDU0ODkzZTVhZjJlOWNmMjBiOGRjZDg1MTE4NzdkMTlkYzdjYWMzYSIsInBvc2l0aW9uIjpbNTUyMDMsInJlZl8xYWY3YWY3OWM1MjQyZjRkOWJkYjhiY2Y0Yzg1ZWQzZGZkNjk5OTc3NzBjZTdmYzdjM2RmM2YzYzg5NzUzYWZmIl19",
+      "status": 200,
+      "bytes": 49241,
+      "sha256": "94f6ac4dda180602ec39a9c1a6b374728edf92056c1ea6b077063755cd8be32f",
+      "elapsedMs": 192
+    },
+    {
+      "path": "/bible?q=the",
+      "status": 200,
+      "bytes": 70040,
+      "sha256": "c7e4e6f504e016345651c0bd1a3def332fe77e9e4d8920e5950e79657461dcba",
+      "elapsedMs": 336
+    },
+    {
+      "path": "/bible?q=the&cursor=eyJ2IjoxLCJjb250ZXh0IjoiYWIzZWM0NTk0NzcxYzcxNTg2OTE0NzljMjZiODk4NzhiNzkzYjA1NWE5ODU2YWY2NTFmZGMzOTNhN2U1Mjc2OCIsInBvc2l0aW9uIjpbMjMsInVuaXRfYTAzYjg3ODUyZWE2NWM0MzIzMjhiMDYyNDgwZGE5ODdiYjVhY2FjM2EzNGRiYjg0NTFlNWYxNzY4NTVlZDgzZiJdfQ",
+      "status": 200,
+      "bytes": 74163,
+      "sha256": "6336f8deffb4acbb0b1d2e7fc8d2466a995a3dec3c50bbb121181d977f196fe0",
+      "elapsedMs": 306
+    },
+    {
+      "path": "/bible?q=the&cursor=eyJ2IjoxLCJjb250ZXh0IjoiYWIzZWM0NTk0NzcxYzcxNTg2OTE0NzljMjZiODk4NzhiNzkzYjA1NWE5ODU2YWY2NTFmZGMzOTNhN2U1Mjc2OCIsInBvc2l0aW9uIjpbNTQsInJlZl8xMTA4NjkyNTg0Yjc4YzNhNDIyZmQ0YTkzNzNjZGU2OTIzNjUyYTQxMDJkYTRiM2Q3NDRjMzk0MmE4MDAyZDgxIl19",
+      "status": 200,
+      "bytes": 74315,
+      "sha256": "ba391df36105706c191a8c46fb5f0cd271e849863d895ab7b36c67a76398b9aa",
+      "elapsedMs": 302
+    },
+    {
+      "path": "/bible?q=the&cursor=eyJ2IjoxLCJjb250ZXh0IjoiYWIzZWM0NTk0NzcxYzcxNTg2OTE0NzljMjZiODk4NzhiNzkzYjA1NWE5ODU2YWY2NTFmZGMzOTNhN2U1Mjc2OCIsInBvc2l0aW9uIjpbNzQsInJlZl9iMzQwZTViNWFjMDc5ODExODQ3YWFkMjQ2N2I4MWZlNGRhMWYwZjFkMWJmMmY2NDU2MzRhZjE3OGVmZThiZmVkIl19",
+      "status": 200,
+      "bytes": 76581,
+      "sha256": "a4d486d76c5fdcc4ad08f4f154277ce1e0fbcb245e53c05893770aa97121b6f8",
+      "elapsedMs": 307
+    },
+    {
+      "path": "/bible?q=the&cursor=eyJ2IjoxLCJjb250ZXh0IjoiYWIzZWM0NTk0NzcxYzcxNTg2OTE0NzljMjZiODk4NzhiNzkzYjA1NWE5ODU2YWY2NTFmZGMzOTNhN2U1Mjc2OCIsInBvc2l0aW9uIjpbMTAwLCJyZWZfODEyZWVlYjAyNmZiM2JmZWU5OTg0MDE0YTI4NGY4MGM5Njc3MjQ1Yzc5NDZiYTM3MDU3ZjhlZjRkMGVmZTQwOCJdfQ",
+      "status": 200,
+      "bytes": 76460,
+      "sha256": "4d47a99a7d46380a6749656e79303d347d8248156d681a017ba3ece1fbd76c66",
+      "elapsedMs": 309
+    },
+    {
+      "path": "/bible?q=Elohim",
+      "status": 200,
+      "bytes": 110144,
+      "sha256": "03ddb921a8fb95c88826f020ec5b99fabbafe56d4181e054487e46f3f947dbc7",
+      "elapsedMs": 358
+    },
+    {
+      "path": "/bible?q=Elohim&cursor=eyJ2IjoxLCJjb250ZXh0IjoiNGE3MjIwZjZmMDkzYjI1OTExZjIwMDEwYzdjNmRjZTcyNDQ3NjU5ZjNkOTgwYzRhMmM5NjljZjRlYzExYzA3NiIsInBvc2l0aW9uIjpbMTg3MDksInJlZl8wYjg3OGM1Y2ZiMDI4ZTNlMDQ0ZTUyZDcxNTIwYTllZDQwZGExODU5ODg2MTljYzRhYWIzOGJmZTU1MzViNjU3Il19",
+      "status": 200,
+      "bytes": 109619,
+      "sha256": "4c1d4c2268cf481da828954ea77049db69c349d75e9e444d9ddc3f8d73b124ef",
+      "elapsedMs": 313
+    },
+    {
+      "path": "/bible?q=Elohim&cursor=eyJ2IjoxLCJjb250ZXh0IjoiNGE3MjIwZjZmMDkzYjI1OTExZjIwMDEwYzdjNmRjZTcyNDQ3NjU5ZjNkOTgwYzRhMmM5NjljZjRlYzExYzA3NiIsInBvc2l0aW9uIjpbMzY4NTIsInJlZl9mMzQ3N2Q4MjAwZDZhZDkwZWU3NDIyMDkyMThmNDA3ZThmZGNhZDIwZjMwNjBmNzUwNjFhYWY0OGFlZmY0M2NmIl19",
+      "status": 200,
+      "bytes": 30615,
+      "sha256": "b016b65af42d7005607f1c749b9eb1baa8635af6470214e139430f015712f508",
+      "elapsedMs": 230
+    },
+    {
+      "path": "/bible?q=God+created",
+      "status": 200,
+      "bytes": 56962,
+      "sha256": "20cf7d58e38c0de8dc9ee29ca284e8bc531f28dab8a5127824b94e009b69cbcd",
+      "elapsedMs": 335
+    },
+    {
+      "path": "/texts",
+      "status": 200,
+      "bytes": 28244,
+      "sha256": "eadbee73575af3b25a3cc7a1376397c69e683452917d484944980fb62a4baef7",
+      "elapsedMs": 7
+    },
+    {
+      "path": "/iliad",
+      "status": 404,
+      "bytes": 9203,
+      "sha256": "31f88a46b4e5d0c1a94e3ddab02b9b41e7d378d5994bb4e4fbaa7b53c1353b85",
+      "elapsedMs": 5
+    },
+    {
+      "path": "/aeneid",
+      "status": 404,
+      "bytes": 9207,
+      "sha256": "60b070a79ace9dde5415e9f8470d836f490304bcc0044ce4015ba0a9771b5191",
+      "elapsedMs": 5
+    }
+  ]
+}

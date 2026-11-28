@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-15",
+  "method": "Independent raw-source parse; does not call either artifact builder",
+  "numberedSourceStringsVerified": 22537,
+  "numberedAyahs": 6236,
+  "unnumberedOpenings": 112,
+  "independentCommentaryGroups": 1952,
+  "independentlyVerifiedSupplementalMappings": 284,
+  "allCommentaryHtmlMatchesRawApi": true,
+  "allProjectedNonWhitespaceCharactersPreserved": true,
+  "allNumberedReferencesCoveredExactlyOnce": true,
+  "publisherCopyrightFreeGrantPdfPage": 5,
+  "publisherPdfSha256": "e7a3c08bb0b4bac952f52fbfa6a553bd83b0ed2540b339c89da352147f3f6a71",
+  "artifacts": {
+    "quran.json": "4acb5ff54c56a58452077a96bc1d6e2d7db2d2718ce655ed85733d2cc60de6d2",
+    "quran-tafsir.json": "8f453e1defc57bb2c228ac1e7494112fd8b7bc034e3619ef4c53009c4f55aa1f"
+  },
+  "databaseWrites": false,
+  "browserUsage": false,
+  "limits": [
+    "Machine-generated Roman Quran witness is not linguistically certified.",
+    "Publisher PDF and API digital commentary are separate witnesses; entire PDF not compared word for word."
+  ]
+}

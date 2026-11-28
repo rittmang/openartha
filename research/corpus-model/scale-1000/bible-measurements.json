@@ -1,0 +1,208 @@
+{
+  "measuredAt": "2026-11-16T07:36:49.727416+00:00",
+  "method": "Read-only frozen SQLite plus reviewed companion COPY; all six tables, all fields; independently decoded against COPY",
+  "counts": {
+    "works": 1,
+    "revisions": 26,
+    "units": 188691,
+    "reference_entries": 73050,
+    "realizations": 117351,
+    "relations": 159383
+  },
+  "totalRows": 538502,
+  "canonicalReferences": 37654,
+  "navigationReferenceEntries": 37671,
+  "chapters": 1391,
+  "textBytes": 30115094,
+  "portableArrayBytes": 273018021,
+  "largestRecordBytes": 47285,
+  "chunkLimitBytes": 16777216,
+  "chunks": [
+    {
+      "file": "chunk-000.json",
+      "bytes": 16776964,
+      "gzipBytes": 3786618,
+      "records": 27586,
+      "sha256": "0846b1e5fd066897ac9a7a9a060d76be87f85e3012510ddc536d661ba8b0d02e"
+    },
+    {
+      "file": "chunk-001.json",
+      "bytes": 16776599,
+      "gzipBytes": 3748316,
+      "records": 26990,
+      "sha256": "eafb06d4e2355065e912edee03016f104f2a119a83fb0bb732ac7022ed46b033"
+    },
+    {
+      "file": "chunk-002.json",
+      "bytes": 16776721,
+      "gzipBytes": 3857903,
+      "records": 22503,
+      "sha256": "8597a5d6c40400a8113537c577940f5f92cfe2cdf54e180516c45c2d43e77c80"
+    },
+    {
+      "file": "chunk-003.json",
+      "bytes": 16777042,
+      "gzipBytes": 3932201,
+      "records": 24317,
+      "sha256": "4c30c9b50fc13f61ab01dfabd359e4659841353ad35a286af8333358a2624210"
+    },
+    {
+      "file": "chunk-004.json",
+      "bytes": 16776803,
+      "gzipBytes": 3619052,
+      "records": 21219,
+      "sha256": "0a6c29d3a5d271403c4abed274d833af5be0ecc1e0461ad0fd7fae1aca6933c2"
+    },
+    {
+      "file": "chunk-005.json",
+      "bytes": 16776620,
+      "gzipBytes": 3841816,
+      "records": 24555,
+      "sha256": "bfe3a56e49a25461e48bf417effa570b7ad07ccecd0f855ec7e5d500d0ccc50b"
+    },
+    {
+      "file": "chunk-006.json",
+      "bytes": 16776629,
+      "gzipBytes": 3038953,
+      "records": 17188,
+      "sha256": "09d444ecce41f6c3e47ff45aae83adba089f49d344ac8c4f0a6ed824d87bf1cb"
+    },
+    {
+      "file": "chunk-007.json",
+      "bytes": 16776840,
+      "gzipBytes": 3150509,
+      "records": 15045,
+      "sha256": "3fcebd9b9758c9f191c2849963b3236b937b6db0de7a189c63de1ffe9ba00f69"
+    },
+    {
+      "file": "chunk-008.json",
+      "bytes": 16775476,
+      "gzipBytes": 3035913,
+      "records": 8260,
+      "sha256": "5713cb28a21ac755b0d7160f727738b5ef911186a2ccbf593c4e82dd9d817ba3"
+    },
+    {
+      "file": "chunk-009.json",
+      "bytes": 16777163,
+      "gzipBytes": 4313141,
+      "records": 78394,
+      "sha256": "ae1a079484b9f91c5d61c075357b5774f4fa38cb9652238946f0af0baead0a8f"
+    },
+    {
+      "file": "chunk-010.json",
+      "bytes": 16776873,
+      "gzipBytes": 2869460,
+      "records": 47896,
+      "sha256": "7b55c75f7de7013166828d2024f4b3de654373d5d346b8c8b3f7e548567865e1"
+    },
+    {
+      "file": "chunk-011.json",
+      "bytes": 16777004,
+      "gzipBytes": 2702369,
+      "records": 47733,
+      "sha256": "b82cbefedc1408be3d29d271db0ae9dbf86a35bf77076dcff95f7154d266c513"
+    },
+    {
+      "file": "chunk-012.json",
+      "bytes": 16776985,
+      "gzipBytes": 4276018,
+      "records": 44512,
+      "sha256": "02d342fccd950be9005e5510e74e4a5b04542e5df95bbc4818a1c5d149bafb75"
+    },
+    {
+      "file": "chunk-013.json",
+      "bytes": 16777127,
+      "gzipBytes": 5208852,
+      "records": 43121,
+      "sha256": "484245dd5b448907f32d2dba654ad496d7d4eb1f5c6a1cee8415b09c41d6c120"
+    },
+    {
+      "file": "chunk-014.json",
+      "bytes": 16777192,
+      "gzipBytes": 4951870,
+      "records": 40941,
+      "sha256": "7b2029d626af4344314b70e27e3942b5a4c8ebc99a387342f13678169e9ffbb3"
+    },
+    {
+      "file": "chunk-015.json",
+      "bytes": 16776883,
+      "gzipBytes": 3912032,
+      "records": 37862,
+      "sha256": "93a74a6275123da36666e2ff4a6c1d37b333502bda448717def24182b83a7fc9"
+    },
+    {
+      "file": "chunk-016.json",
+      "bytes": 4589117,
+      "gzipBytes": 915773,
+      "records": 10380,
+      "sha256": "c1642d619064c371a0dcb301ba6d80f8074ed30462748b315b5f7a5780ebb122"
+    }
+  ],
+  "recordIndexBytes": 50888369,
+  "recordIndexGzipBytes": 20733086,
+  "snapshotBytes": 323906407,
+  "snapshotGzipBytes": 81893882,
+  "snapshotFilesPerWork": 19,
+  "fieldRoundTrip": "passed",
+  "columns": {
+    "works": [
+      "id"
+    ],
+    "revisions": [
+      "id",
+      "edition_id",
+      "work_id",
+      "title",
+      "language",
+      "kind",
+      "source_json",
+      "metadata_json",
+      "header_json",
+      "checksum",
+      "record_count"
+    ],
+    "units": [
+      "id",
+      "revision_id",
+      "source_key",
+      "ordinal",
+      "kind",
+      "text",
+      "text_checksum",
+      "metadata_json",
+      "extras_json"
+    ],
+    "reference_entries": [
+      "id",
+      "work_id",
+      "system",
+      "path_json"
+    ],
+    "realizations": [
+      "reference_id",
+      "revision_id",
+      "unit_id",
+      "ref_ordinal",
+      "role",
+      "state",
+      "start_offset",
+      "end_offset",
+      "descriptor_json"
+    ],
+    "relations": [
+      "id",
+      "unit_id",
+      "target_reference_id",
+      "ordinal",
+      "predicate",
+      "descriptor_json"
+    ]
+  },
+  "portableSha256": "0fefc09902cd8735610412a5f0e5527868f9e6af416ea22df8a537d925c81228",
+  "limits": [
+    "One actual Bible collection, not 1,000 distinct works or a production load test",
+    "Full lossless pack is a capacity experiment, not an efficient mobile random-access reader",
+    "Gzip measurements are measured representations, not a guarantee of CDN negotiation",
+    "A real release needs publication allowlisting, bounded indexes, and atomic publication"
+  ]
+}

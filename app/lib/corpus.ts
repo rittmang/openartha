@@ -1,6 +1,6 @@
-import corpusJson from '@/corpus/gita/gita.json';
-import searchIndex from '@/corpus/gita/search-index.json';
-import { searchPassages, type PassageSearchIndex } from '@/app/lib/search';
+import corpusJson from '../../corpus/publication/gita-metadata.json';
+import { publishedJson } from './publication';
+import { searchPassages, type PassageSearchIndex } from './search';
 export type { CorpusSearchResults, PassageSearchResult, SearchHit, SearchMatchKind } from '@/app/lib/search';
 
 export type Source = {
@@ -76,7 +76,7 @@ export type Corpus = {
   verses: Passage[];
 };
 
-export const corpus = corpusJson as Corpus;
+export const corpus = corpusJson as Omit<Corpus, 'verses'>;
 
 export const chapterTitles = [
   ['Arjuna Viṣāda Yoga', 'The Yoga of Arjuna’s Dejection'],
@@ -99,30 +99,27 @@ export const chapterTitles = [
   ['Mokṣa Sannyāsa Yoga', 'Liberation through Renunciation'],
 ] as const;
 
-export function getPassage(chapter: number, verse: number) {
-  return corpus.verses.find((passage) => passage.chapter === chapter && passage.verse === verse);
-}
 
-export function getChapter(chapter: number) {
-  return corpus.verses.filter((passage) => passage.chapter === chapter);
+export async function getPassage(chapter: number, verse: number) {
+  if (!Number.isInteger(chapter) || !Number.isInteger(verse) || chapter < 1 || chapter > 18 || verse < 1 || verse > corpus.chapterCounts[chapter - 1]) return undefined;
+  return (await publishedJson<{ passage: Passage }>(`gita/verses/${chapter}/${verse}.json`)).passage;
 }
-
-export function getAdjacentPassages(passage: Passage) {
-  const index = corpus.verses.findIndex((item) => item.id === passage.id);
-  return {
-    previous: index > 0 ? corpus.verses[index - 1] : null,
-    next: index < corpus.verses.length - 1 ? corpus.verses[index + 1] : null,
-  };
+export async function getChapter(chapter: number) {
+  if (!Number.isInteger(chapter) || chapter < 1 || chapter > 18) return [];
+  return (await publishedJson<{ passages: Passage[] }>(`gita/chapters/${chapter}.json`)).passages;
 }
-
-export function searchCorpusDetailed(query: string) {
-  return searchPassages(corpus.verses, query, searchIndex.passages as PassageSearchIndex);
+export async function getAdjacentPassages(passage: Passage) {
+  const { chapter: c, verse: v } = passage;
+  const previous = v > 1 ? [c, v - 1] : c > 1 ? [c - 1, corpus.chapterCounts[c - 2]] : null;
+  const next = v < corpus.chapterCounts[c - 1] ? [c, v + 1] : c < 18 ? [c + 1, 1] : null;
+  return { previous: previous ? await getPassage(previous[0], previous[1]) : null, next: next ? await getPassage(next[0], next[1]) : null };
 }
-
-export function searchCorpus(query: string, limit = 30) {
-  return searchCorpusDetailed(query).results
-    .slice(0, Math.max(1, Math.min(limit, 100)))
-    .map((result) => result.passage);
+export async function searchCorpusDetailed(query: string) {
+  const [body, index] = await Promise.all([publishedJson<Corpus>('gita/core.json'), publishedJson<{ passages: PassageSearchIndex }>('gita/search-index.json')]);
+  return searchPassages(body.verses, query, index.passages);
+}
+export async function searchCorpus(query: string, limit = 30) {
+  return (await searchCorpusDetailed(query)).results.slice(0, Math.max(1, Math.min(limit, 100))).map((result) => result.passage);
 }
 
 export function publicPassage(passage: Passage) {

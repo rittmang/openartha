@@ -1,0 +1,148 @@
+{
+  "status": "passed",
+  "release": "reading-62e7ee080cfe44ff25252ddc",
+  "works": [
+    "bible",
+    "quran"
+  ],
+  "masterParity": {
+    "works": {
+      "rows": 3,
+      "fingerprint": "190b11073f8c6e402ac8ac178958571f"
+    },
+    "revisions": {
+      "rows": 143,
+      "fingerprint": "15bb65ba81092b5553aec3b9413a1f1f"
+    },
+    "units": {
+      "rows": 299652,
+      "fingerprint": "4ddabd9479f20d1f6d99865eb53aa026"
+    },
+    "reference_entries": {
+      "rows": 86495,
+      "fingerprint": "b3f3276e7351b21903a77dddf50e1281"
+    },
+    "realizations": {
+      "rows": 260866,
+      "fingerprint": "02fc9bc8a00d525e2e6e46ee41c7fc8d"
+    },
+    "relations": {
+      "rows": 264966,
+      "fingerprint": "98080ec5948656706d721f0d4e6f5cdf"
+    }
+  },
+  "counts": {
+    "gita": 0,
+    "bible": 37654,
+    "quran": 6236,
+    "openingBasmalas": 112,
+    "psalmHeadings": 138,
+    "explicitOmissions": 30
+  },
+  "coverage": {
+    "bible": {
+      "readings": 37654,
+      "chapters": 1391
+    },
+    "quran": {
+      "readings": 6236,
+      "chapters": 114
+    }
+  },
+  "commentaries": 21000,
+  "objects": 91261,
+  "rawBytes": 2180791688,
+  "storedBytes": 558699554,
+  "maxObjectBytes": 969392,
+  "maxObjectLimit": 8388608,
+  "browserUsed": false,
+  "activeReleaseChanged": false,
+  "htmlHeadVerified": true,
+  "combinedVerseAliases": [
+    [
+      "SIR",
+      "19",
+      "18"
+    ],
+    [
+      "SIR",
+      "11",
+      "15"
+    ],
+    [
+      "SIR",
+      "26",
+      "22"
+    ],
+    [
+      "SIR",
+      "26",
+      "23"
+    ],
+    [
+      "SIR",
+      "19",
+      "19"
+    ],
+    [
+      "SIR",
+      "26",
+      "27"
+    ],
+    [
+      "SIR",
+      "26",
+      "26"
+    ],
+    [
+      "SIR",
+      "16",
+      "15"
+    ],
+    [
+      "SIR",
+      "11",
+      "16"
+    ],
+    [
+      "SIR",
+      "22",
+      "9"
+    ],
+    [
+      "SIR",
+      "26",
+      "19"
+    ],
+    [
+      "SIR",
+      "26",
+      "21"
+    ],
+    [
+      "SIR",
+      "26",
+      "25"
+    ],
+    [
+      "SIR",
+      "26",
+      "24"
+    ],
+    [
+      "SIR",
+      "16",
+      "16"
+    ],
+    [
+      "SIR",
+      "26",
+      "20"
+    ],
+    [
+      "SIR",
+      "22",
+      "10"
+    ]
+  ]
+}

@@ -1,0 +1,965 @@
+{
+  "method": "Independent Python stdlib; pinned raw XML/JSON, read-only SQLite, and loopback HTTP; no adapter/model/repository imports",
+  "limitations": [
+    "Source completeness covers the stated pinned source scope, not scholarly completeness or cross-edition equivalence.",
+    "Every non-Gita unit and every reference catalog entry is compared; passage endpoints are tested on source-specific edge cases and representative exact/section selections."
+  ],
+  "auditorSha256": "4cffff38783eb292816a6ca5adb0f15cf13fdca262699db6d3456c97606c1365",
+  "databaseSha256": "4d934567d1eec7e5e629373ae8c064c60bcb6c85d1767645a49f4de8d79ae135",
+  "rawSourceAudit": {
+    "method": "Independent stdlib XML parsing and direct read-only SQL; no adapter/model oracle",
+    "checks": 135311,
+    "sources": {
+      "web": {
+        "bookContainers": 86,
+        "scripturalBooks": 84,
+        "chapterMarkers": 1391,
+        "verseMarkers": 37654,
+        "noteCounts": {
+          "f": 2514,
+          "x": 358
+        },
+        "printedNumbers": [
+          [
+            [
+              "S3Y",
+              "1",
+              "55"
+            ],
+            "56"
+          ],
+          [
+            [
+              "S3Y",
+              "1",
+              "56"
+            ],
+            "55"
+          ]
+        ],
+        "omissions": [
+          "SIR.1.5",
+          "SIR.1.7",
+          "SIR.1.21",
+          "SIR.3.19",
+          "SIR.3.25",
+          "SIR.10.21",
+          "SIR.11.15-16",
+          "SIR.13.14",
+          "SIR.16.15-16",
+          "SIR.17.5",
+          "SIR.17.9",
+          "SIR.17.16",
+          "SIR.17.18",
+          "SIR.17.21",
+          "SIR.18.3",
+          "SIR.19.18-19",
+          "SIR.19.21",
+          "SIR.20.3",
+          "SIR.20.32",
+          "SIR.22.9-10",
+          "SIR.23.28",
+          "SIR.24.18",
+          "SIR.24.24",
+          "SIR.25.12",
+          "SIR.26.19-27",
+          "LUK.17.36",
+          "ACT.8.37",
+          "ACT.15.34",
+          "ACT.24.7",
+          "ROM.16.25"
+        ],
+        "substantiveTextSha256": "27ce0adfb8e15c586048ff9611296ff1a9f58827e9db06cead0cc7ef4eb36285",
+        "records": 59142,
+        "bodyAndNotesExactlyAccounted": true
+      },
+      "quran": {
+        "surahs": 114,
+        "ayahs": 6236,
+        "basmalas": 112,
+        "exactTextSha256": "fc41b8ef000861bec5e4bdc734084099e4e7344359148aea3ae21b8883d841ac",
+        "divisionMembershipsChecked": {
+          "juzs": 30,
+          "hizbs": 240,
+          "manzils": 7,
+          "rukus": 556,
+          "pages": 604
+        },
+        "noticeExact": true
+      },
+      "ruth": {
+        "verses": 85,
+        "words": 1306,
+        "segments": 269,
+        "notes": 36,
+        "qere": 13,
+        "emptyQere": 1,
+        "wordTextAndMorphologyExact": true,
+        "relations": {
+          "catchword_of": 11,
+          "note_on": 23,
+          "qere_of": 13
+        }
+      },
+      "ashtavakragita": {
+        "chapters": 20,
+        "xmlVerseGroups": 297,
+        "printedVerseReferences": 298,
+        "allPrintedBodiesChecked": true,
+        "outOfOrderXmlIdChapters": [
+          "1"
+        ],
+        "records": 340
+      },
+      "iliad": {
+        "scope": "complete Book 1 only",
+        "importedLines": 611,
+        "rawSourceBooks": 24,
+        "rawSourceTotalLines": 15687,
+        "combiningCharactersRetained": 0,
+        "precomposedDiacriticsRetained": 5250,
+        "deletedElementsRetained": 0
+      },
+      "aeneid": {
+        "scope": "complete Book 1 only",
+        "importedLines": 756,
+        "rawSourceBooks": 12,
+        "rawSourceTotalLines": 9897,
+        "combiningCharactersRetained": 0,
+        "precomposedDiacriticsRetained": 0,
+        "deletedElementsRetained": 2
+      },
+      "diamond": {
+        "physicalLines": 342,
+        "firstLine": "0748c15",
+        "lastLine": "0752c07",
+        "backRecords": 110,
+        "apparatusEntries": 30,
+        "notesIncludingNested": 75,
+        "bilingualEntries": 5,
+        "gaijiOccurrences": 4,
+        "anchors": 139,
+        "completeHeaderRetained": true,
+        "derivedUnpunctuatedProjection": 342,
+        "rights": "noncommercial; local research only"
+      }
+    },
+    "lockedSourceAndEvidenceFilesChecked": 13,
+    "databaseCounts": {
+      "works": 10,
+      "revisions": 126,
+      "units": 167634,
+      "reference_entries": 160315,
+      "realizations": 336340,
+      "relations": 79399
+    },
+    "status": "passed"
+  },
+  "ramayanaRawAudit": {
+    "files": {
+      "valmiki-gretil.xml": {
+        "sha256": "a569551e8a972935d540bc53e57effa919868367234ab3b5334d07a1e7f84901",
+        "bytes": 4244751
+      },
+      "README.md": {
+        "sha256": "92d83153fdfadd1f37b3d10a710dba7499e88e32eeba6041c0d63828f62e4c9a",
+        "bytes": 988
+      },
+      "LICENSE": {
+        "sha256": "6b0382b16279f26ff69014300541967a356a666eb0b91b422f6862f6b7dad17e",
+        "bytes": 1211
+      },
+      "balkanda.json": {
+        "sha256": "0e1253afa6816501bc5f0433b9d6ccad68513d27a84c7462fdf8974a250ec768",
+        "bytes": 545898
+      },
+      "ayodhyakanda.json": {
+        "sha256": "67bddebb204ab0e7039634e8f517f9fec7bb8da3076a0404400f63c7968c28f8",
+        "bytes": 478009
+      },
+      "aranyakanda.json": {
+        "sha256": "ece69b631cea2d842285156f144c8e1b545df2fc494f70c92dafc8ce0686d702",
+        "bytes": 94808
+      },
+      "kishkindhakanda.json": {
+        "sha256": "f407d99b6d621f68abb5a6d7677793ffeede4fcb5a0dd06cf021057ec9ad77c9",
+        "bytes": 53280
+      },
+      "sundarkanda.json": {
+        "sha256": "ec64dd5359fd1e070c0d203398db30916e12af7821d5c04957dfda61c0320cdb",
+        "bytes": 98311
+      },
+      "lankakanda.json": {
+        "sha256": "ba38b97a7d036d120f8272fc9885c5e6de79019cacbbc0299d61b6547a61de65",
+        "bytes": 202491
+      },
+      "uttarakanda.json": {
+        "sha256": "454baae0153780ba735f2a2291dfe71962ed092ce7b6aabd31e561dc6d044fa7",
+        "bytes": 198969
+      }
+    },
+    "valmikiGroups": 18761,
+    "valmikiLines": 38043,
+    "manasBlocks": 1074
+  },
+  "public": {
+    "release": {
+      "id": "release_f73556effb0546f8dd7e4be56d6ca7301e44b26a69475b482931e22a7cc68d53",
+      "checksum": "da411b27690f98d11ad41d41490257ed39b963432388b9438e26adff49ae07eb"
+    },
+    "manifestSha256": "cabd3989bcc5df842aaffe222c06857a59eb517530743f7bf8e6c28477119778",
+    "http": {
+      "requests": 1908,
+      "bytes": 223801708,
+      "largestResponseBytes": 312847,
+      "expectedErrors": [
+        {
+          "path": "/api/v3/works/diamond-sutra-kumarajiva",
+          "status": 404,
+          "code": "WORK_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3/works/valmiki-ramayana",
+          "status": 404,
+          "code": "WORK_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3/works/ramcharitmanas",
+          "status": 404,
+          "code": "WORK_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3?release=release_c2f07b8560108d6260cf9878b2f7c93459e1e9e4300164245badc5a9e1a92ffa",
+          "status": 404,
+          "code": "RELEASE_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3/works/gita/versions/gita-variants-gita-1.0.0-rc.1/units?revision=rev_fe155ac8f38040f5d120604530ff0c41e95d548c850ec5da03ae0353e195d156",
+          "status": 404,
+          "code": "VERSION_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3/works/gita/versions/gita-vedic-source-slok-43dfc8db815d01e15a347ea294b089334cf2aa17/units?revision=rev_49b2ed3833dfd0ef1b85089c222f856c62ba9cd264cc959ef5a8227729e5214f",
+          "status": 404,
+          "code": "VERSION_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3/works/gita/versions/gita-vedic-source-transliteration-43dfc8db815d01e15a347ea294b089334cf2aa17/units?revision=rev_e9953141a17e06b229a7b52ca96360b2e7f0dab5cbc790f984f8e2f75e4d77e9",
+          "status": 404,
+          "code": "VERSION_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3/works/gita/versions/gita-vedic-raw-swami-tejomayananda-ht-43dfc8db815d01e15a347ea294b089334cf2aa17/units?revision=rev_c131f5f8bf1c561bb4cd56870122f5f42cb1029b1ed38d35327e3d75a4481521",
+          "status": 404,
+          "code": "VERSION_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3/works/gita/versions/gita-vedic-raw-swami-sivananda-et-43dfc8db815d01e15a347ea294b089334cf2aa17/units?revision=rev_e9b1afc7c499dbab6b968e30de458174ff725abe7fd15a28bf4fefd82a09b655",
+          "status": 404,
+          "code": "VERSION_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3/works/gita/versions/gita-vedic-raw-swami-sivananda-ec-43dfc8db815d01e15a347ea294b089334cf2aa17/units?revision=rev_4718e7627f942c465137b9167659465bba2f7ed34b24ca4a4434ec8e6c7fa573",
+          "status": 404,
+          "code": "VERSION_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3/works/gita/versions/gita-vedic-raw-purohit-swami-et-43dfc8db815d01e15a347ea294b089334cf2aa17/units?revision=rev_f17dfeba55893c8e706155f1602fad7f8b8b70f6753f597f654c50ae853d44de",
+          "status": 404,
+          "code": "VERSION_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3/works/gita/versions/gita-vedic-raw-swami-chinmayananda-hc-43dfc8db815d01e15a347ea294b089334cf2aa17/units?revision=rev_d547a7696ad2e36363d9cc5957073345def4d4d185d9f061ee76d967f00e327b",
+          "status": 404,
+          "code": "VERSION_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3/works/gita/versions/gita-vedic-raw-s-sankaranarayan-et-43dfc8db815d01e15a347ea294b089334cf2aa17/units?revision=rev_e9fce48cb52ca97d379ca49c9996f9179cbf6a8f6e5ae59e2e30b2792ee8e26b",
+          "status": 404,
+          "code": "VERSION_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3/works/gita/versions/gita-vedic-raw-swami-adidevananda-et-43dfc8db815d01e15a347ea294b089334cf2aa17/units?revision=rev_128e6ca72e28747b20ab4f8321ffccc240faae7cfc99a99972925511df794645",
+          "status": 404,
+          "code": "VERSION_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3/works/gita/versions/gita-vedic-raw-swami-gambirananda-et-43dfc8db815d01e15a347ea294b089334cf2aa17/units?revision=rev_4357f365df85dfd3c053904c5bced015976e37c26e190d4067677645968670b8",
+          "status": 404,
+          "code": "VERSION_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3/works/gita/versions/gita-vedic-raw-madhvacharya-sc-43dfc8db815d01e15a347ea294b089334cf2aa17/units?revision=rev_06d107a547273d3f8158c013e5a593ed1d4bbacaf4e1dcd4a748fc7787235011",
+          "status": 404,
+          "code": "VERSION_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3/works/gita/versions/gita-vedic-raw-anandagiri-sc-43dfc8db815d01e15a347ea294b089334cf2aa17/units?revision=rev_26c48f53e096f54d89d7664be75df8a39761b767852ae54151a75c7b2ac4e272",
+          "status": 404,
+          "code": "VERSION_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3/works/gita/versions/gita-vedic-raw-swami-ramsukhdas-ht-43dfc8db815d01e15a347ea294b089334cf2aa17/units?revision=rev_e9a5d197c7cda934d186bbee846fcd3872102e9aaf426e6cf45f50e44cd4e85e",
+          "status": 404,
+          "code": "VERSION_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3/works/gita/versions/gita-vedic-raw-swami-ramsukhdas-hc-43dfc8db815d01e15a347ea294b089334cf2aa17/units?revision=rev_c84c35b7bad8e215dc8622187f680b3bca6e6d4416819aab11407cc2a7d13c2f",
+          "status": 404,
+          "code": "VERSION_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3/works/gita/versions/gita-vedic-raw-ramanuja-sc-43dfc8db815d01e15a347ea294b089334cf2aa17/units?revision=rev_7d9bfab2d14e3da4b6fbff118f112beeaa649e9e0ae5ef12bf45584ba914e84a",
+          "status": 404,
+          "code": "VERSION_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3/works/gita/versions/gita-vedic-raw-ramanuja-et-43dfc8db815d01e15a347ea294b089334cf2aa17/units?revision=rev_7901888e76895b525cee78d152fadbf723f25f5cf53fff99d8f7a80058efd478",
+          "status": 404,
+          "code": "VERSION_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3/works/gita/versions/gita-vedic-raw-abhinavagupta-sc-43dfc8db815d01e15a347ea294b089334cf2aa17/units?revision=rev_3e39f23c76e904cf495e0ae0d8ed4e50c0b93f7bdde904ea93b1c1752e4e9121",
+          "status": 404,
+          "code": "VERSION_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3/works/gita/versions/gita-vedic-raw-abhinavagupta-et-43dfc8db815d01e15a347ea294b089334cf2aa17/units?revision=rev_081be2557541edf6a2d09bd50304373eb55179e367c99c76474bd13a2215344c",
+          "status": 404,
+          "code": "VERSION_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3/works/gita/versions/gita-vedic-raw-shankaracharya-ht-43dfc8db815d01e15a347ea294b089334cf2aa17/units?revision=rev_4d0fb53b0200e665fd961e8cf7574be989896e21d93189f73e38d9ed0860d75e",
+          "status": 404,
+          "code": "VERSION_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3/works/gita/versions/gita-vedic-raw-shankaracharya-sc-43dfc8db815d01e15a347ea294b089334cf2aa17/units?revision=rev_7ecdfba6cea3671dc9d82609baa35537e27b8d6600c27cc9b648b66741858dd6",
+          "status": 404,
+          "code": "VERSION_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3/works/gita/versions/gita-vedic-raw-shankaracharya-et-43dfc8db815d01e15a347ea294b089334cf2aa17/units?revision=rev_f135130b940879a31b95eecc114e8f1902a84cb39245aeca180366205c710db1",
+          "status": 404,
+          "code": "VERSION_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3/works/gita/versions/gita-vedic-raw-jayatirtha-sc-43dfc8db815d01e15a347ea294b089334cf2aa17/units?revision=rev_95ca0ab45329f9ea6041cc78acf3410e975788048f8e280444a73e323c29ffb8",
+          "status": 404,
+          "code": "VERSION_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3/works/gita/versions/gita-vedic-raw-vallabhacharya-sc-43dfc8db815d01e15a347ea294b089334cf2aa17/units?revision=rev_991e638bb98b2f81367d975c9a67bb00e3f4d3f4b7c71d18f015838b98091619",
+          "status": 404,
+          "code": "VERSION_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3/works/gita/versions/gita-vedic-raw-madhusudana-sarasvati-sc-43dfc8db815d01e15a347ea294b089334cf2aa17/units?revision=rev_e3b855097a2abaa3c8cba261424becb7b1e349463f3d9fd50c3d2a15ba2e684e",
+          "status": 404,
+          "code": "VERSION_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3/works/gita/versions/gita-vedic-raw-sridhara-svamin-sc-43dfc8db815d01e15a347ea294b089334cf2aa17/units?revision=rev_9f4727ffcd7786834fc64dfe9a34e0614f86ad41515972cb5ac165c221b97f49",
+          "status": 404,
+          "code": "VERSION_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3/works/gita/versions/gita-vedic-raw-dhanapati-sc-43dfc8db815d01e15a347ea294b089334cf2aa17/units?revision=rev_60179ed7964d86d9388baeffc849ec56a1c5fde569d7db9995acb72afd676e6e",
+          "status": 404,
+          "code": "VERSION_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3/works/gita/versions/gita-vedic-raw-vedanta-desika-sc-43dfc8db815d01e15a347ea294b089334cf2aa17/units?revision=rev_dc49440ea055b0aa500af1fe820f5f96a21659ef941e6e3cec63b0bbef89f175",
+          "status": 404,
+          "code": "VERSION_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3/works/gita/versions/gita-vedic-raw-purushottama-sc-43dfc8db815d01e15a347ea294b089334cf2aa17/units?revision=rev_cd905f1b05b344e36395cf063ed0e31782bb98b55b892b26e34c90adec981298",
+          "status": 404,
+          "code": "VERSION_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3/works/gita/versions/gita-vedic-raw-nilakantha-sc-43dfc8db815d01e15a347ea294b089334cf2aa17/units?revision=rev_7c61747a2cc0622c90352eacae09f7100baaeffb84a52cefc773dff6f02eae6e",
+          "status": 404,
+          "code": "VERSION_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3/works/gita/versions/gita-vedic-raw-prabhupada-et-43dfc8db815d01e15a347ea294b089334cf2aa17/units?revision=rev_88adf65e8e476a0a41a442c6edffc53dd587d09479409ae73ac6be485163d67c",
+          "status": 404,
+          "code": "VERSION_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3/works/gita/versions/gita-vedic-raw-prabhupada-ec-43dfc8db815d01e15a347ea294b089334cf2aa17/units?revision=rev_9d81679f84d2603e5d5ec0dff35aa50e99af3656aa7f2d0a4269d2f26d3fd2dd",
+          "status": 404,
+          "code": "VERSION_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3/works/gita/versions/gita-arnold-source-structure-gita-edwin-arnold-1.0.0/units?revision=rev_4787b91b5067d5188cc3874f6f8178e24e30bfd91c04607a152a7305fd9764be",
+          "status": 404,
+          "code": "VERSION_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3/works/gita/versions/gita-search-projections-gita-1.0.0-rc.1/units?revision=rev_a939c08b7be76c0af1baae7623d8cec6b45be85ee4f308551b48a5a136802e0a",
+          "status": 404,
+          "code": "VERSION_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3/works/gita/versions/gita-preservation-catalog-v1/units?revision=rev_b13163fac4a64f90668126e02859939c8f637c8573d54bce923e0a9b8ac1409f",
+          "status": 404,
+          "code": "VERSION_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3/works/diamond-sutra-kumarajiva/versions/diamond-cbeta-t235/units?revision=rev_c089bbf296e81b424fed15b75a2c19b607ea4f99320fdbec9adb5a68048aa69b",
+          "status": 404,
+          "code": "WORK_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3/works/diamond-sutra-kumarajiva/versions/diamond-cbeta-t235-unpunctuated-derived/units?revision=rev_8ba72846ca4ecc61f9a10224bc83248d0f4ef4b7bab2346b2bf21ee37b16ad7e",
+          "status": 404,
+          "code": "WORK_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3/works/valmiki-ramayana/versions/valmiki-ramayana-gretil-check/units?revision=rev_39130121897d6c36ffbbd9bac4d98d0465a6564cf547b120a474bce28862ae36",
+          "status": 404,
+          "code": "WORK_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3/works/ramcharitmanas/versions/ramcharitmanas-balkanda-check/units?revision=rev_d58613b14e0ee7b3c5e10498dfc0df5f3d65ffa61e60a48db2e0e44ecf82245f",
+          "status": 404,
+          "code": "WORK_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3/works/ramcharitmanas/versions/ramcharitmanas-ayodhyakanda-check/units?revision=rev_b3e305705c537fedbf4f85b1768ea4606e17ee80d9230a116401bc3a9ae73d4a",
+          "status": 404,
+          "code": "WORK_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3/works/ramcharitmanas/versions/ramcharitmanas-aranyakanda-check/units?revision=rev_2c13ab21b2d8650a587e051e7a1ffd70a027bd595c903d94869ab207d1f20f28",
+          "status": 404,
+          "code": "WORK_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3/works/ramcharitmanas/versions/ramcharitmanas-kishkindhakanda-check/units?revision=rev_878dab5fdd9dc1847f58ce0a59220a9649837557eb6264f40ecfbbbfef22abab",
+          "status": 404,
+          "code": "WORK_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3/works/ramcharitmanas/versions/ramcharitmanas-sundarkanda-check/units?revision=rev_da2efdcece3d8626cf2c8e227a799393869d5557743f05f94fba241a3cbd6446",
+          "status": 404,
+          "code": "WORK_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3/works/ramcharitmanas/versions/ramcharitmanas-lankakanda-check/units?revision=rev_c11b9e0a551df5b431b46eb9512f8e255aa9af198936dfac991b5c41012d4bb3",
+          "status": 404,
+          "code": "WORK_NOT_FOUND"
+        },
+        {
+          "path": "/api/v3/works/ramcharitmanas/versions/ramcharitmanas-uttarakanda-check/units?revision=rev_b33caa10288d068cc203acdd073d18d2f943e70198f7e88f5ba34dbdca1ebfdb",
+          "status": 404,
+          "code": "WORK_NOT_FOUND"
+        }
+      ],
+      "oversizeRetries": 0
+    },
+    "results": {
+      "revisions": [
+        {
+          "dataset": "bible-web-usfx",
+          "units": 59142,
+          "pages": 592
+        },
+        {
+          "dataset": "quran-tanzil-uthmani",
+          "units": 6348,
+          "pages": 64
+        },
+        {
+          "dataset": "hebrew-oshb-ruth",
+          "units": 132,
+          "pages": 2
+        },
+        {
+          "dataset": "ashtavakragita-sarit",
+          "units": 340,
+          "pages": 4
+        },
+        {
+          "dataset": "iliad-perseus-book1",
+          "units": 611,
+          "pages": 7
+        },
+        {
+          "dataset": "aeneid-perseus-book1",
+          "units": 756,
+          "pages": 8
+        }
+      ],
+      "systems": [
+        {
+          "work": "bible",
+          "system": "bible-web",
+          "references": 37671,
+          "pages": 377
+        },
+        {
+          "work": "bible",
+          "system": "bible-web-layout",
+          "references": 32503,
+          "pages": 326
+        },
+        {
+          "work": "bible",
+          "system": "bible-web-notes",
+          "references": 2872,
+          "pages": 29
+        },
+        {
+          "work": "bible",
+          "system": "bible-web-markers",
+          "references": 2,
+          "pages": 1
+        },
+        {
+          "work": "bible",
+          "system": "bible-web-printed",
+          "references": 2,
+          "pages": 1
+        },
+        {
+          "work": "quran",
+          "system": "quran-kufan",
+          "references": 6236,
+          "pages": 63
+        },
+        {
+          "work": "quran",
+          "system": "quran-tanzil-juz",
+          "references": 30,
+          "pages": 1
+        },
+        {
+          "work": "quran",
+          "system": "quran-tanzil-hizb",
+          "references": 60,
+          "pages": 1
+        },
+        {
+          "work": "quran",
+          "system": "quran-tanzil-hizb-quarter",
+          "references": 240,
+          "pages": 3
+        },
+        {
+          "work": "quran",
+          "system": "quran-tanzil-ruku",
+          "references": 556,
+          "pages": 6
+        },
+        {
+          "work": "quran",
+          "system": "quran-tanzil-manzil",
+          "references": 7,
+          "pages": 1
+        },
+        {
+          "work": "quran",
+          "system": "quran-tanzil-madani-page",
+          "references": 604,
+          "pages": 7
+        },
+        {
+          "work": "hebrew-bible",
+          "system": "bible-mt",
+          "references": 85,
+          "pages": 1
+        },
+        {
+          "work": "hebrew-bible",
+          "system": "oshb-word",
+          "references": 1306,
+          "pages": 14
+        },
+        {
+          "work": "hebrew-bible",
+          "system": "oshb-notes",
+          "references": 47,
+          "pages": 1
+        },
+        {
+          "work": "ashtavakragita",
+          "system": "ashtavakragita-chapter-verse",
+          "references": 298,
+          "pages": 3
+        },
+        {
+          "work": "ashtavakragita",
+          "system": "ashtavakragita-sarit-group-id",
+          "references": 297,
+          "pages": 3
+        },
+        {
+          "work": "iliad",
+          "system": "iliad-book-line",
+          "references": 611,
+          "pages": 7
+        },
+        {
+          "work": "iliad",
+          "system": "iliad-perseus-card",
+          "references": 17,
+          "pages": 1
+        },
+        {
+          "work": "aeneid",
+          "system": "aeneid-book-line",
+          "references": 756,
+          "pages": 8
+        },
+        {
+          "work": "aeneid",
+          "system": "aeneid-perseus-card",
+          "references": 39,
+          "pages": 1
+        }
+      ],
+      "passages": 109,
+      "passageParts": 13968,
+      "searches": [
+        {
+          "version": "bible-web-usfx",
+          "query": "Preface to t",
+          "matches": 2
+        },
+        {
+          "version": "quran-tanzil-uthmani",
+          "query": "بِسْمِ ٱللَّ",
+          "matches": 113
+        },
+        {
+          "version": "hebrew-oshb-ruth",
+          "query": "וַ/יְהִ֗י בּ",
+          "matches": 1
+        },
+        {
+          "version": "ashtavakragita-sarit",
+          "query": "Prakaraṇa 1",
+          "matches": 11
+        },
+        {
+          "version": "iliad-perseus-book1",
+          "query": "μῆνιν ἄειδε ",
+          "matches": 1
+        },
+        {
+          "version": "aeneid-perseus-book1",
+          "query": "Arma virumqu",
+          "matches": 1
+        }
+      ],
+      "unitMappings": 81
+    }
+  },
+  "local-research": {
+    "release": {
+      "id": "release_c2f07b8560108d6260cf9878b2f7c93459e1e9e4300164245badc5a9e1a92ffa",
+      "checksum": "7a5819bdd5c5534f7d3168e01681cf38e9fc4575819c6be3a7579756bd6b8c0a"
+    },
+    "manifestSha256": "2792531d2a693e16599d3f70cbe1feb13e1edc7fac0b369b7bb1ef0d970ea624",
+    "http": {
+      "requests": 2423,
+      "bytes": 249916631,
+      "largestResponseBytes": 343383,
+      "expectedErrors": [],
+      "oversizeRetries": 0
+    },
+    "results": {
+      "revisions": [
+        {
+          "dataset": "diamond-cbeta-t235",
+          "units": 452,
+          "pages": 5
+        },
+        {
+          "dataset": "diamond-cbeta-t235-unpunctuated-derived",
+          "units": 342,
+          "pages": 4
+        },
+        {
+          "dataset": "valmiki-ramayana-gretil-check",
+          "units": 18761,
+          "pages": 188
+        },
+        {
+          "dataset": "ramcharitmanas-balkanda-check",
+          "units": 361,
+          "pages": 4
+        },
+        {
+          "dataset": "ramcharitmanas-ayodhyakanda-check",
+          "units": 326,
+          "pages": 4
+        },
+        {
+          "dataset": "ramcharitmanas-aranyakanda-check",
+          "units": 46,
+          "pages": 1
+        },
+        {
+          "dataset": "ramcharitmanas-kishkindhakanda-check",
+          "units": 30,
+          "pages": 1
+        },
+        {
+          "dataset": "ramcharitmanas-sundarkanda-check",
+          "units": 60,
+          "pages": 1
+        },
+        {
+          "dataset": "ramcharitmanas-lankakanda-check",
+          "units": 121,
+          "pages": 2
+        },
+        {
+          "dataset": "ramcharitmanas-uttarakanda-check",
+          "units": 130,
+          "pages": 2
+        }
+      ],
+      "systems": [
+        {
+          "work": "bible",
+          "system": "bible-web",
+          "references": 37671,
+          "pages": 377
+        },
+        {
+          "work": "bible",
+          "system": "bible-web-layout",
+          "references": 32503,
+          "pages": 326
+        },
+        {
+          "work": "bible",
+          "system": "bible-web-notes",
+          "references": 2872,
+          "pages": 29
+        },
+        {
+          "work": "bible",
+          "system": "bible-web-markers",
+          "references": 2,
+          "pages": 1
+        },
+        {
+          "work": "bible",
+          "system": "bible-web-printed",
+          "references": 2,
+          "pages": 1
+        },
+        {
+          "work": "quran",
+          "system": "quran-kufan",
+          "references": 6236,
+          "pages": 63
+        },
+        {
+          "work": "quran",
+          "system": "quran-tanzil-juz",
+          "references": 30,
+          "pages": 1
+        },
+        {
+          "work": "quran",
+          "system": "quran-tanzil-hizb",
+          "references": 60,
+          "pages": 1
+        },
+        {
+          "work": "quran",
+          "system": "quran-tanzil-hizb-quarter",
+          "references": 240,
+          "pages": 3
+        },
+        {
+          "work": "quran",
+          "system": "quran-tanzil-ruku",
+          "references": 556,
+          "pages": 6
+        },
+        {
+          "work": "quran",
+          "system": "quran-tanzil-manzil",
+          "references": 7,
+          "pages": 1
+        },
+        {
+          "work": "quran",
+          "system": "quran-tanzil-madani-page",
+          "references": 604,
+          "pages": 7
+        },
+        {
+          "work": "hebrew-bible",
+          "system": "bible-mt",
+          "references": 85,
+          "pages": 1
+        },
+        {
+          "work": "hebrew-bible",
+          "system": "oshb-word",
+          "references": 1306,
+          "pages": 14
+        },
+        {
+          "work": "hebrew-bible",
+          "system": "oshb-notes",
+          "references": 47,
+          "pages": 1
+        },
+        {
+          "work": "ashtavakragita",
+          "system": "ashtavakragita-chapter-verse",
+          "references": 298,
+          "pages": 3
+        },
+        {
+          "work": "ashtavakragita",
+          "system": "ashtavakragita-sarit-group-id",
+          "references": 297,
+          "pages": 3
+        },
+        {
+          "work": "iliad",
+          "system": "iliad-book-line",
+          "references": 611,
+          "pages": 7
+        },
+        {
+          "work": "iliad",
+          "system": "iliad-perseus-card",
+          "references": 17,
+          "pages": 1
+        },
+        {
+          "work": "aeneid",
+          "system": "aeneid-book-line",
+          "references": 756,
+          "pages": 8
+        },
+        {
+          "work": "aeneid",
+          "system": "aeneid-perseus-card",
+          "references": 39,
+          "pages": 1
+        },
+        {
+          "work": "diamond-sutra-kumarajiva",
+          "system": "taisho-collection-page-line",
+          "references": 342,
+          "pages": 4
+        },
+        {
+          "work": "diamond-sutra-kumarajiva",
+          "system": "cbeta-source-annotation",
+          "references": 104,
+          "pages": 2
+        },
+        {
+          "work": "valmiki-ramayana",
+          "system": "valmiki-gretil-critical",
+          "references": 18761,
+          "pages": 188
+        },
+        {
+          "work": "valmiki-ramayana",
+          "system": "valmiki-gretil-line",
+          "references": 38043,
+          "pages": 381
+        },
+        {
+          "work": "ramcharitmanas",
+          "system": "manas-source-block",
+          "references": 1074,
+          "pages": 11
+        },
+        {
+          "work": "ramcharitmanas",
+          "system": "manas-source-chaupai-line",
+          "references": 9198,
+          "pages": 92
+        },
+        {
+          "work": "ramcharitmanas",
+          "system": "manas-source-meter-block",
+          "references": 1931,
+          "pages": 20
+        },
+        {
+          "work": "ramcharitmanas",
+          "system": "manas-source-doha-or-soratha",
+          "references": 911,
+          "pages": 10
+        }
+      ],
+      "passages": 179,
+      "passageParts": 27869,
+      "searches": [
+        {
+          "version": "diamond-cbeta-t235",
+          "query": "No. 235 [Nos",
+          "matches": 1
+        },
+        {
+          "version": "diamond-cbeta-t235-unpunctuated-derived",
+          "query": "No 235 Nos 2",
+          "matches": 1
+        },
+        {
+          "version": "valmiki-ramayana-gretil-check",
+          "query": "tapaḥsvādhyā",
+          "matches": 2
+        },
+        {
+          "version": "ramcharitmanas-balkanda-check",
+          "query": "चौपाई\r\nबंदउ ",
+          "matches": 1
+        },
+        {
+          "version": "ramcharitmanas-ayodhyakanda-check",
+          "query": "चौपाई\r\n जब त",
+          "matches": 2
+        },
+        {
+          "version": "ramcharitmanas-aranyakanda-check",
+          "query": "चौपाई\r\n पुर ",
+          "matches": 1
+        },
+        {
+          "version": "ramcharitmanas-kishkindhakanda-check",
+          "query": "चौपाई\r\n आगें",
+          "matches": 1
+        },
+        {
+          "version": "ramcharitmanas-sundarkanda-check",
+          "query": "चौपाई\r\n जामव",
+          "matches": 2
+        },
+        {
+          "version": "ramcharitmanas-lankakanda-check",
+          "query": "चौपाई\r\n यह ल",
+          "matches": 1
+        },
+        {
+          "version": "ramcharitmanas-uttarakanda-check",
+          "query": "चौपाई\r\n रहेउ",
+          "matches": 1
+        }
+      ],
+      "unitMappings": 288
+    }
+  },
+  "status": "passed",
+  "checks": 923669,
+  "elapsedSeconds": 352.07,
+  "completedAt": "2026-11-15T05:06:16.808420+00:00"
+}

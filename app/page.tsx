@@ -1,15 +1,14 @@
 import type { Metadata } from 'next';
 import { StatusPill } from '@/components/status-pill';
-import { corpus, getPassage } from '@/app/lib/corpus';
-import { publicCommentaryAuthors } from '@/app/lib/commentaries';
-
+import { getPassage } from '@/app/lib/corpus';
+import { TextLibrary } from '@/components/text-library';
+import { readingTexts } from '@/app/lib/text-catalog';
 export const metadata: Metadata = {
   alternates: { canonical: '/' },
 };
 
-export default function Home() {
-  const specimen = getPassage(2, 47)!;
-  const commentaryCount = publicCommentaryAuthors.reduce((total, author) => total + author.publicFields.length, 0);
+export default async function Home() {
+  const specimen = (await getPassage(2, 47))!;
   return (
     <main>
       <section className="hero shell">
@@ -17,19 +16,22 @@ export default function Home() {
         <h1>Find meaning.<br />Follow it to the source.</h1>
         <p className="hero-copy">
           OpenArtha is an open, source-aware library for reading primary texts alongside
-          translations, commentaries, and evidence. Begin with the Bhagavad Gita.
+          translations, commentaries, and evidence. Explore the Bhagavad Gita, Bible,
+          Qur’an, and more—each with its own place to read.
         </p>
         <div className="hero-actions">
-          <a className="button button-primary" href="/gita">Start reading the Gita</a>
+          <a className="button button-primary" href="/texts">Explore the library</a>
           <a className="button button-secondary" href="/methodology">See how the text is checked</a>
         </div>
-        <dl className="hero-stats" aria-label="Bhagavad Gita corpus summary">
-          <div><dt>Verses</dt><dd>{corpus.work.passageCount}</dd></div>
-          <div><dt>Chapters</dt><dd>{corpus.chapterCounts.length}</dd></div>
-          <div><dt>Translations &amp; commentaries</dt><dd>{commentaryCount}</dd></div>
-          <div><dt>Authors</dt><dd>{publicCommentaryAuthors.length}</dd></div>
+        <dl className="hero-stats" aria-label="Library summary">
+          <div><dt>Texts to read</dt><dd>{readingTexts.length}</dd></div>
+          <div><dt>Gita verses</dt><dd>700</dd></div>
+          <div><dt>With source evidence</dt><dd>Every edition</dd></div>
+          <div><dt>Access</dt><dd>Open</dd></div>
         </dl>
       </section>
+
+      <section className="shell home-library" aria-labelledby="library-title"><div className="section-heading"><h2 id="library-title">Choose a text</h2><a href="/texts">View the library →</a></div><TextLibrary /></section>
 
       <section className="shell specimen" aria-labelledby="specimen-title">
         <div className="section-heading">
@@ -54,9 +56,9 @@ export default function Home() {
           </div>
           <div className="evidence-copy">
             <p>
-              Every passage keeps its text, translation, source locator, review status, and
-              checksum together. The 700-verse structure passes automated checks; independent
-              human review is still in progress.
+              Each edition keeps its source, available coverage, attribution and checksums
+              visible. Read in numbered passages or follow the original source order, with
+              headings and notes retained. Independent human review is still in progress.
             </p>
             <StatusPill>Human review in progress</StatusPill>
             <a className="text-link" href="/methodology">See how the evidence is checked <span aria-hidden="true">→</span></a>
@@ -70,10 +72,10 @@ export default function Home() {
           <h2 id="access-title">Begin with the text—or take it further.</h2>
         </div>
         <div className="access-cards">
-          <a href="/gita" className="access-card">
+          <a href="/texts" className="access-card">
             <span className="card-number">01</span>
-            <h3>Read the Gita</h3>
-            <p>Move verse by verse through Sanskrit, transliteration, English, and source notes.</p>
+            <h3>Explore the texts</h3>
+            <p>Choose an edition and follow its own books, chapters, surahs, verses, or lines.</p>
           </a>
           <a href="/gita/commentaries" className="access-card">
             <span className="card-number">02</span>

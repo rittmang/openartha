@@ -1,0 +1,19 @@
+// Independent output audit: decode the actual upload bytes, compare preserved
+// Gita fields and all reading text hashes, and check aliases/paratext coverage.
+import{readFileSync,writeFileSync}from'node:fs';import{gunzipSync}from'node:zlib';import{createHash}from'node:crypto';import assert from'node:assert/strict';
+const directory=process.argv[2]||JSON.parse(readFileSync('work/publication/current-build.json')).directory;
+const selectedWorks=JSON.parse(readFileSync(directory+'/verification.json')).works||['gita','bible','quran'];
+const manifest=JSON.parse(readFileSync(directory+'/upload-manifest.json'));const sha=x=>createHash('sha256').update(x).digest('hex');
+const source=JSON.parse(readFileSync('work/publication/source/reconstructed.json'));const expected=source.files['corpus/gita/gita.json'];const passages=new Map(expected.verses.map(p=>[`${p.chapter}/${p.verse}`,p]));
+const units=new Map(source.tables.commentary_units.map(u=>[u.id,u]));const chunks=new Map();for(const c of source.tables.commentary_unit_chunks){if(!chunks.has(c.unit_id))chunks.set(c.unit_id,[]);chunks.get(c.unit_id).push(c);}const content=new Map([...chunks].map(([id,c])=>[id,c.sort((a,b)=>a.chunk_index-b.chunk_index).map(x=>x.content).join('')]));
+const seen=new Set();let texts=0,gita=0,html=0,json=0,openings=0,headings=0,downloadBytes=0;
+function verify(value){if(!value||typeof value!=='object')return;if(typeof value.text==='string'&&typeof value.checksum==='string'){assert.equal(sha(value.text),value.checksum);texts++;}if(typeof value.displayText==='string')assert.equal(sha(value.displayText),value.displayChecksum);for(const v of Object.values(value))verify(v);}
+for(const o of manifest.objects){assert(!seen.has(o.key),'Duplicate object key');seen.add(o.key);const body=readFileSync(directory+'/'+o.file);assert.equal(sha(body),o.sha256);const raw=gunzipSync(body);assert.equal(sha(raw),o.decodedSha256);assert.equal(raw.length,o.decodedBytes);
+ const key=o.key.replace(`pub/${manifest.release}/`,'');
+ if(key.startsWith('html/')){const text=raw.toString();assert.equal((text.match(/<head>/g)||[]).length,1);assert(text.indexOf('rel="stylesheet"')<text.indexOf('<body'));assert(!text.includes('temporarily unavailable'));assert(!text.includes('<script src='),'Published pages must work without a hydration bundle');html++;}
+ else if(key.startsWith('read/')){const page=JSON.parse(raw);verify(page);json++;for(const item of page.data){if(item.label?.includes('basmala')){openings++;for(const slot of ['roman','english'])assert(item.layers.some(l=>l.slot===slot&&l.text),'Incomplete opening');}headings+=item.headings?.length||0;}}
+ else if(key.startsWith('gita/verses/')){const page=JSON.parse(raw);const id=key.slice('gita/verses/'.length,-5);assert.deepEqual(page.passage,passages.get(id));assert.equal(page.commentaries.length,30);for(const c of page.commentaries){const u=units.get(c.id);assert(u);assert.equal(c.content,content.get(c.id));assert.equal(c.checksum,u.display_checksum);assert.equal(c.rawChecksum,u.raw_checksum);assert.equal(sha(c.content),c.checksum);}gita++;}
+ else if(key.startsWith('downloads/')){const file=key.slice('downloads/'.length);assert.deepEqual(raw,readFileSync('public/'+file),'Original download bytes changed');downloadBytes+=raw.length;}
+}
+assert.equal(gita,selectedWorks.includes('gita')?700:0);assert.equal(openings,selectedWorks.includes('quran')?112:0);assert.equal(headings,selectedWorks.includes('bible')?276:0,'Every Psalm heading appears on chapter and exact verse pages');
+const report={status:'passed',publication:manifest.release,objects:manifest.objects.length,html,json,gita,publicInterpretations:gita*30,textHashesVerified:texts,openingBasmalas:openings,psalmHeadingOccurrences:headings,sourceDownloadBytesVerified:downloadBytes,browserUsed:false,networkUsed:false};writeFileSync(directory+'/independent-output-verification.json',JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report));

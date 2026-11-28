@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "publication": "reading-62e7ee080cfe44ff25252ddc",
+  "browserUsed": false,
+  "detailPages": 43907,
+  "works": {
+    "bible": 37671,
+    "quran": 6236
+  },
+  "primarySections": 131721,
+  "comparisonDetails": 123200,
+  "readingJsonObjectsUnchanged": 45582,
+  "sourceGuidancePreserved": true,
+  "metadataClosedByDefault": true
+}

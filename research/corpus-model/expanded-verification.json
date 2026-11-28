@@ -1,0 +1,113 @@
+{
+  "format": "openartha-expanded-verification/1",
+  "status": "passed",
+  "completedAt": "2026-11-15T05:08:34.704531+00:00",
+  "scope": "Committed hosted corpus, exact reconstruction, complete local source/HTTP audit and bounded hosted V3 functional checks",
+  "storedCounts": {
+    "works": 10,
+    "revisions": 126,
+    "units": 167634,
+    "reference_entries": 160315,
+    "realizations": 336340,
+    "relations": 79399
+  },
+  "checks": {
+    "projectTests": 64,
+    "types": true,
+    "lint": true,
+    "productionBuild": true,
+    "strictSchemaAndOpenApi": true,
+    "workerContractRequests": 47,
+    "workerExpandedRequests": 28,
+    "hostedRequests": 35,
+    "independentHttpAssertions": 923669,
+    "independentHttpRequests": 4331,
+    "finalNavigationAssertions": 967,
+    "finalNavigationRequests": 123,
+    "returnedRawSourceAssertions": 135311,
+    "allStoredRevisionChecksums": 126
+  },
+  "implementationSha256": {
+    "app/api/v3/[...path]/route.ts": "818041d7dca6e7589a3d2ea6662aa95cc45e54ce5ab33445ef11d2f7eee5ef26",
+    "app/api/v3/route.ts": "818041d7dca6e7589a3d2ea6662aa95cc45e54ce5ab33445ef11d2f7eee5ef26",
+    "app/lib/v3/api.ts": "267f027eee2cabd9456c479935efd37e903186665c233bc5d83f60bf4f1aecb6",
+    "app/lib/v3/core.ts": "f8d65eb53143cb71ba3bc69ada34bb2abe0f37a7e49e3e2172042ca58dc37bbd",
+    "app/lib/v3/http.ts": "206ad36e008d215498a54312d8f19643b9a97555ae23df010595a169a51dd46d",
+    "app/lib/v3/postgres.ts": "4642353fe826b2ece65cee2ad4edcc796cd9903454f7e305dfb7dde98dc653cb",
+    "app/lib/v3/repository.ts": "73a31aa70f61b92c1f67d98f3113218b5fff2596f07d972fba0e0009c3fa6c19",
+    "app/lib/v3/types.ts": "7228b4b9fa4e7e07675175ea60be29755e0a62511cdd628eea101daee956df41",
+    "app/lib/v3/worker.ts": "bf917bb7d704283eacdb83169645a8d497e94ec332cce2f160e876c7c316571f",
+    "corpus/releases/expanded-public.json": "cabd3989bcc5df842aaffe222c06857a59eb517530743f7bf8e6c28477119778",
+    "corpus/releases/gita-bootstrap.json": "3afbaa4393d8350129e827219b6ac365fd24f7ccddb558e36a570553b4d059ae"
+  },
+  "receipts": {
+    "research/corpus-model/planetscale-expanded-import.json": {
+      "status": "expanded-verified",
+      "sha256": "d2983e93799942d48584f6052dad0296fffd92d2f09c7807d47890a85163c117"
+    },
+    "research/corpus-model/planetscale-expanded-readonly.json": {
+      "status": "already-expanded-verified",
+      "sha256": "b40553e89fc19189019f380b0699017c5c7b22e47a063fc7f6969c276f8c1ff3"
+    },
+    "research/corpus-model/planetscale-expanded-reconstruction.json": {
+      "status": "passed",
+      "sha256": "1013b995e3595c67889ace7d7c2d29ac00f5e141dfe7e4b3bd48671c319bb8dd"
+    },
+    "research/corpus-model/planetscale-expanded-source-audit.json": {
+      "status": "passed",
+      "sha256": "46ebd32b14b157f1aee65931fb6c2a4c78b0835cb2fc726662ae7c195eed721a"
+    },
+    "research/corpus-model/expanded-http-audit.json": {
+      "status": "passed",
+      "sha256": "914da4c9c61980f97095b5355fec076ad069b81d519d402f60d677c839893ba6"
+    },
+    "research/corpus-model/final-navigation-http-audit.json": {
+      "status": "passed",
+      "sha256": "db05994c3e769a5d90c7e356920ed841f0e6b6f99f6dc011e68f67a69dcdd4e1"
+    },
+    "research/corpus-model/expanded-hosted-http.json": {
+      "status": "passed",
+      "sha256": "50dd48bc18f7df579898225d8b09abba1c00b2050fa0a36eb60cc507a763ca6b"
+    },
+    "research/corpus-model/expanded-http-contract.json": {
+      "status": "passed",
+      "sha256": "04214e2e17fbf2d0696c0ce7bf11801d43d2c28807f93d34e691174847487760"
+    },
+    "research/corpus-model/expanded-worker-http.json": {
+      "status": "passed",
+      "sha256": "83f4a8d4c3182332051549c0488006536ce5f9622d8f00175db1e76eb04dc7b5"
+    },
+    "research/corpus-model/v3-readonly-failures.json": {
+      "status": "passed",
+      "sha256": "883857826ef8e583a83476b56ea48b3f663bba1b3cc117a8c65b4cb11820def7"
+    },
+    "research/corpus-model/v3-cross-text-http.json": {
+      "status": "passed",
+      "sha256": "2a96f7c67373d03dbaa97cd361c389c679921574ed9bebfbe2fc2dfb042df919"
+    }
+  },
+  "localLogSha256": {
+    "work/v3/expanded-final-tests.log": "d67fa71029f7b42836c6eba2bdb3bfc648fd28d18bf6e3233cf7d053aa3eee7d",
+    "work/v3/expanded-final-types.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "work/v3/expanded-lint.log": "9c6b8985ce59007f490e33e04ddfde5692722c5671b94869c5b0dffd78edf30c",
+    "work/v3/expanded-final-build.log": "f96f2d4bcfb476244e75aaa74892776961c8cd32a9da32325e9ffdda994476c6",
+    "work/v3/expanded-contract-final.log": "ddd2e94fb53e6fbf1f99188f7f697268d197b2bbeb4789f39123599569dc94d4",
+    "work/v3/expanded-worker-final.log": "a625be6e3106e65c4d8d5b55eb5ec202d89cc91f7bcea3355fa244a4f293de9a",
+    "work/v3/expanded-readonly-final.log": "d2f83ae3a0b4cd8d6eea1d4ccd68421b22bf6d5ae95f0aa4352454974cf57f47",
+    "work/v3/expanded-independent-final.log": "3823b61ff5b54ba84c27413ae10726677728a9530752b986af2baae2a4d938a6",
+    "work/v3/expanded-navigation-final.log": "630f48dea2806813bed14dc6b446e9ab5193f91fb605aa9a16b1fd1fcb405569"
+  },
+  "d1Accessed": false,
+  "unspammedMutated": false,
+  "schemaChanged": false,
+  "billingChanged": false,
+  "appCutover": false,
+  "pushed": false,
+  "deployed": false,
+  "localReview": "http://localhost:5175/api/v3",
+  "limitations": [
+    "Declared source scopes and publication restrictions remain; see expanded-source-review.md.",
+    "Hosted checks are bounded functional observations, not a load test or availability guarantee.",
+    "Original source archive is local; no new offsite backup or retention policy was established."
+  ]
+}

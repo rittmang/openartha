@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "readOnly": true,
+  "beforeWorkerDeployment": true,
+  "method": "Complete ordered catalogue fields compared between original and materialized-anchor SQL in one repeatable-read snapshot",
+  "comparisons": [
+    {
+      "work": "gita",
+      "references": 700,
+      "identical": true,
+      "sha256": "9f14a3a14c54ebb4a1a025784203adf5eb46d78f0d08d77cac89bc7d94ceddc9"
+    },
+    {
+      "work": "bible",
+      "references": 37671,
+      "identical": true,
+      "sha256": "99d08751c32ca10538bd24331407afae8364d23d3efa1edeb4ff6256c51b17a9"
+    },
+    {
+      "work": "quran",
+      "references": 6236,
+      "identical": true,
+      "sha256": "52d70be3f6514952a15f4523f534501a82beb4587004a3bab7382170c4c290e8"
+    }
+  ],
+  "sourceSha256": "81362488f81df9e087a00864218ef750f90c69b98426acb908ca94aec2c2d7a2"
+}

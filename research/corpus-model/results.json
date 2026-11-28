@@ -1,0 +1,5250 @@
+{
+  "status": "passed",
+  "runAt": "2026-11-14T21:59:11.665Z",
+  "releaseChecksum": "15d61b9013f42834210c5773b4b29c28f64cd7774a47b7a6c01f34173f0a509f",
+  "runtime": {
+    "node": "v24.19.0",
+    "sqlite": "3.53.3",
+    "platform": "darwin",
+    "architecture": "arm64"
+  },
+  "counts": {
+    "works": 8,
+    "revisions": 118,
+    "units": 147799,
+    "reference_entries": 90397,
+    "realizations": 266422,
+    "relations": 79399
+  },
+  "sourceFilesVerified": 14,
+  "buildMilliseconds": 19013.234375,
+  "totalMilliseconds": 128698.451875,
+  "storage": {
+    "sqliteBytes": 602480640,
+    "portableJsonlBytes": 501333287,
+    "portableSha256": "b3fc73840820e719a76cc519fdd07a5409b3a7666cab2fffb09a9dfd18e15ec9",
+    "compressedArchive": {
+      "bytes": 105885241,
+      "sha256": "204319a321c9dc266498880ba124464762048290b2a74719278535aa4a165f29"
+    },
+    "currentProjection": {
+      "datasets": 43,
+      "counts": {
+        "works": 8,
+        "revisions": 43,
+        "units": 91876,
+        "reference_entries": 86897,
+        "realizations": 211271,
+        "relations": 24799
+      },
+      "sqliteBytes": 306667520,
+      "buildAndVerifyMilliseconds": 15383.858708,
+      "completeRevisionRoundTrips": true,
+      "excludedRoles": [
+        "raw-source-representation",
+        "historical-reading-edition",
+        "derived-search-projections",
+        "migration-preservation"
+      ]
+    }
+  },
+  "comparison": {
+    "method": "Representability checks on real imported reference paths and exact source-order memberships; no claim of measuring every possible encoding.",
+    "candidates": [
+      {
+        "id": "fixed-chapter-verse",
+        "tablesOrConcepts": "Current numeric chapter + verse with passage-bound readings",
+        "verdict": "fails",
+        "evidence": {
+          "unsupportedReferences": 160590
+        },
+        "requiredExtensions": [
+          "variable-depth/opaque coordinates",
+          "unnumbered ordered content",
+          "alternate and overlapping reference systems",
+          "range links"
+        ]
+      },
+      {
+        "id": "single-tree",
+        "tablesOrConcepts": "One arbitrary-depth hierarchy owns every content unit",
+        "verdict": "fails",
+        "evidence": {
+          "crossingEditions": [
+            "bible-web-usfx",
+            "quran-tanzil-uthmani"
+          ]
+        },
+        "requiredExtensions": [
+          "separate citation mappings",
+          "cross-links/ranges independent of the primary hierarchy"
+        ]
+      },
+      {
+        "id": "ordered-content-with-references",
+        "tablesOrConcepts": "6 core tables plus immutable source files/release manifest",
+        "verdict": "passes-tested-reading-core",
+        "evidence": {
+          "datasets": 118,
+          "works": 8,
+          "revisions": 118,
+          "units": 147799,
+          "reference_entries": 90397,
+          "realizations": 266422,
+          "relations": 79399,
+          "exactRoundTrips": 118,
+          "portableRebuild": "passed"
+        },
+        "requiredExtensions": [
+          "specialized scholarly modules only when their actual data is imported"
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "edition": "gita-devanagari-gita-1.0.0-rc.1",
+        "records": 700,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 718,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "gita-iast-gita-1.0.0-rc.1",
+        "records": 700,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 718,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "gita-english-gita-1.0.0-rc.1",
+        "records": 700,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 718,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "gita-variants-gita-1.0.0-rc.1",
+        "records": 2,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 2,
+        "fixedExamples": [
+          {
+            "system": "gita-variant-prelude",
+            "path": [
+              "13",
+              "1",
+              "devanagari"
+            ],
+            "label": "Chapter 13 alternative opening (devanagari)"
+          },
+          {
+            "system": "gita-variant-prelude",
+            "path": [
+              "13",
+              "1",
+              "iast"
+            ],
+            "label": "Chapter 13 alternative opening (iast)"
+          }
+        ],
+        "tree": {
+          "groups": 4,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "gita-vedic-source-slok-43dfc8db815d01e15a347ea294b089334cf2aa17",
+        "records": 719,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 737,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "gita-vedic-source-transliteration-43dfc8db815d01e15a347ea294b089334cf2aa17",
+        "records": 719,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 737,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "gita-vedic-raw-swami-tejomayananda-ht-43dfc8db815d01e15a347ea294b089334cf2aa17",
+        "records": 719,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 737,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "gita-vedic-raw-swami-sivananda-et-43dfc8db815d01e15a347ea294b089334cf2aa17",
+        "records": 719,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 737,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "gita-vedic-raw-swami-sivananda-ec-43dfc8db815d01e15a347ea294b089334cf2aa17",
+        "records": 719,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 737,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "gita-vedic-raw-purohit-swami-et-43dfc8db815d01e15a347ea294b089334cf2aa17",
+        "records": 719,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 737,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "gita-vedic-raw-swami-chinmayananda-hc-43dfc8db815d01e15a347ea294b089334cf2aa17",
+        "records": 719,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 737,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "gita-vedic-raw-s-sankaranarayan-et-43dfc8db815d01e15a347ea294b089334cf2aa17",
+        "records": 719,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 737,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "gita-vedic-raw-swami-adidevananda-et-43dfc8db815d01e15a347ea294b089334cf2aa17",
+        "records": 719,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 737,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "gita-vedic-raw-swami-gambirananda-et-43dfc8db815d01e15a347ea294b089334cf2aa17",
+        "records": 719,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 737,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "gita-vedic-raw-madhvacharya-sc-43dfc8db815d01e15a347ea294b089334cf2aa17",
+        "records": 719,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 737,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "gita-vedic-raw-anandagiri-sc-43dfc8db815d01e15a347ea294b089334cf2aa17",
+        "records": 719,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 737,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "gita-vedic-raw-swami-ramsukhdas-ht-43dfc8db815d01e15a347ea294b089334cf2aa17",
+        "records": 719,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 737,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "gita-vedic-raw-swami-ramsukhdas-hc-43dfc8db815d01e15a347ea294b089334cf2aa17",
+        "records": 719,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 737,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "gita-vedic-raw-ramanuja-sc-43dfc8db815d01e15a347ea294b089334cf2aa17",
+        "records": 719,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 737,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "gita-vedic-raw-ramanuja-et-43dfc8db815d01e15a347ea294b089334cf2aa17",
+        "records": 719,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 737,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "gita-vedic-raw-abhinavagupta-sc-43dfc8db815d01e15a347ea294b089334cf2aa17",
+        "records": 719,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 737,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "gita-vedic-raw-abhinavagupta-et-43dfc8db815d01e15a347ea294b089334cf2aa17",
+        "records": 719,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 737,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "gita-vedic-raw-shankaracharya-ht-43dfc8db815d01e15a347ea294b089334cf2aa17",
+        "records": 719,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 737,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "gita-vedic-raw-shankaracharya-sc-43dfc8db815d01e15a347ea294b089334cf2aa17",
+        "records": 719,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 737,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "gita-vedic-raw-shankaracharya-et-43dfc8db815d01e15a347ea294b089334cf2aa17",
+        "records": 719,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 737,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "gita-vedic-raw-jayatirtha-sc-43dfc8db815d01e15a347ea294b089334cf2aa17",
+        "records": 719,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 737,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "gita-vedic-raw-vallabhacharya-sc-43dfc8db815d01e15a347ea294b089334cf2aa17",
+        "records": 719,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 737,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "gita-vedic-raw-madhusudana-sarasvati-sc-43dfc8db815d01e15a347ea294b089334cf2aa17",
+        "records": 719,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 737,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "gita-vedic-raw-sridhara-svamin-sc-43dfc8db815d01e15a347ea294b089334cf2aa17",
+        "records": 719,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 737,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "gita-vedic-raw-dhanapati-sc-43dfc8db815d01e15a347ea294b089334cf2aa17",
+        "records": 719,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 737,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "gita-vedic-raw-vedanta-desika-sc-43dfc8db815d01e15a347ea294b089334cf2aa17",
+        "records": 719,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 737,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "gita-vedic-raw-purushottama-sc-43dfc8db815d01e15a347ea294b089334cf2aa17",
+        "records": 719,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 737,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "gita-vedic-raw-nilakantha-sc-43dfc8db815d01e15a347ea294b089334cf2aa17",
+        "records": 719,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 737,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "gita-vedic-raw-prabhupada-et-43dfc8db815d01e15a347ea294b089334cf2aa17",
+        "records": 700,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 1,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 718,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "gita-vedic-raw-prabhupada-ec-43dfc8db815d01e15a347ea294b089334cf2aa17",
+        "records": 700,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 1,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 718,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "swami-tejomayananda-ht-gita-commentaries-0.2.1",
+        "records": 719,
+        "unnumbered": 19,
+        "omitted": 0,
+        "multipleReferences": 719,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 1455,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "swami-sivananda-et-gita-commentaries-0.2.1",
+        "records": 719,
+        "unnumbered": 19,
+        "omitted": 0,
+        "multipleReferences": 719,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 1455,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "swami-sivananda-ec-gita-commentaries-0.2.1",
+        "records": 719,
+        "unnumbered": 19,
+        "omitted": 0,
+        "multipleReferences": 719,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 1455,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "purohit-swami-et-gita-commentaries-0.2.1",
+        "records": 719,
+        "unnumbered": 19,
+        "omitted": 0,
+        "multipleReferences": 719,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 1455,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "swami-chinmayananda-hc-gita-commentaries-0.2.1",
+        "records": 719,
+        "unnumbered": 19,
+        "omitted": 0,
+        "multipleReferences": 719,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 1455,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "s-sankaranarayan-et-gita-commentaries-0.2.1",
+        "records": 719,
+        "unnumbered": 19,
+        "omitted": 0,
+        "multipleReferences": 719,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 1455,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "swami-adidevananda-et-gita-commentaries-0.2.1",
+        "records": 719,
+        "unnumbered": 19,
+        "omitted": 0,
+        "multipleReferences": 719,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 1455,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "swami-gambirananda-et-gita-commentaries-0.2.1",
+        "records": 719,
+        "unnumbered": 19,
+        "omitted": 0,
+        "multipleReferences": 719,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 1455,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "madhvacharya-sc-gita-commentaries-0.2.1",
+        "records": 719,
+        "unnumbered": 19,
+        "omitted": 0,
+        "multipleReferences": 719,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 1455,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "anandagiri-sc-gita-commentaries-0.2.1",
+        "records": 719,
+        "unnumbered": 19,
+        "omitted": 0,
+        "multipleReferences": 719,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 1455,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "swami-ramsukhdas-ht-gita-commentaries-0.2.1",
+        "records": 719,
+        "unnumbered": 19,
+        "omitted": 0,
+        "multipleReferences": 719,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 1455,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "swami-ramsukhdas-hc-gita-commentaries-0.2.1",
+        "records": 719,
+        "unnumbered": 19,
+        "omitted": 0,
+        "multipleReferences": 719,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 1455,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "ramanuja-sc-gita-commentaries-0.2.1",
+        "records": 719,
+        "unnumbered": 19,
+        "omitted": 0,
+        "multipleReferences": 719,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 1455,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "ramanuja-et-gita-commentaries-0.2.1",
+        "records": 719,
+        "unnumbered": 19,
+        "omitted": 0,
+        "multipleReferences": 719,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 1455,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "abhinavagupta-sc-gita-commentaries-0.2.1",
+        "records": 719,
+        "unnumbered": 19,
+        "omitted": 0,
+        "multipleReferences": 719,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 1455,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "abhinavagupta-et-gita-commentaries-0.2.1",
+        "records": 719,
+        "unnumbered": 19,
+        "omitted": 0,
+        "multipleReferences": 719,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 1455,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "shankaracharya-ht-gita-commentaries-0.2.1",
+        "records": 719,
+        "unnumbered": 19,
+        "omitted": 0,
+        "multipleReferences": 719,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 1455,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "shankaracharya-sc-gita-commentaries-0.2.1",
+        "records": 719,
+        "unnumbered": 19,
+        "omitted": 0,
+        "multipleReferences": 719,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 1455,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "shankaracharya-et-gita-commentaries-0.2.1",
+        "records": 719,
+        "unnumbered": 19,
+        "omitted": 0,
+        "multipleReferences": 719,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 1455,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "jayatirtha-sc-gita-commentaries-0.2.1",
+        "records": 719,
+        "unnumbered": 19,
+        "omitted": 0,
+        "multipleReferences": 719,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 1455,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "vallabhacharya-sc-gita-commentaries-0.2.1",
+        "records": 719,
+        "unnumbered": 19,
+        "omitted": 0,
+        "multipleReferences": 719,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 1455,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "madhusudana-sarasvati-sc-gita-commentaries-0.2.1",
+        "records": 719,
+        "unnumbered": 19,
+        "omitted": 0,
+        "multipleReferences": 719,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 1455,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "sridhara-svamin-sc-gita-commentaries-0.2.1",
+        "records": 719,
+        "unnumbered": 19,
+        "omitted": 0,
+        "multipleReferences": 719,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 1455,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "dhanapati-sc-gita-commentaries-0.2.1",
+        "records": 719,
+        "unnumbered": 19,
+        "omitted": 0,
+        "multipleReferences": 719,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 1455,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "vedanta-desika-sc-gita-commentaries-0.2.1",
+        "records": 719,
+        "unnumbered": 19,
+        "omitted": 0,
+        "multipleReferences": 719,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 1455,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "purushottama-sc-gita-commentaries-0.2.1",
+        "records": 719,
+        "unnumbered": 19,
+        "omitted": 0,
+        "multipleReferences": 719,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 1455,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "nilakantha-sc-gita-commentaries-0.2.1",
+        "records": 719,
+        "unnumbered": 19,
+        "omitted": 0,
+        "multipleReferences": 719,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 1455,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "prabhupada-et-gita-commentaries-0.2.1",
+        "records": 701,
+        "unnumbered": 1,
+        "omitted": 0,
+        "multipleReferences": 701,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 1436,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "prabhupada-ec-gita-commentaries-0.2.1",
+        "records": 701,
+        "unnumbered": 1,
+        "omitted": 0,
+        "multipleReferences": 701,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 1436,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "edwin-arnold-et-gita-edwin-arnold-1.0.0",
+        "records": 722,
+        "unnumbered": 22,
+        "omitted": 16,
+        "multipleReferences": 722,
+        "multipleTargets": 21,
+        "fixedChapterVerseUnsupportedReferences": 22,
+        "fixedExamples": [
+          {
+            "system": "gita-arnold-canonical-alignment",
+            "path": [
+              "1",
+              "0"
+            ],
+            "label": "1.0"
+          },
+          {
+            "system": "gita-arnold-canonical-alignment",
+            "path": [
+              "2",
+              "0"
+            ],
+            "label": "2.0"
+          },
+          {
+            "system": "gita-arnold-canonical-alignment",
+            "path": [
+              "3",
+              "0"
+            ],
+            "label": "3.0"
+          }
+        ],
+        "tree": {
+          "groups": 1454,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "gita-arnold-source-structure-gita-edwin-arnold-1.0.0",
+        "records": 114,
+        "unnumbered": 41,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 73,
+        "fixedExamples": [
+          {
+            "system": "gita-arnold-chapter",
+            "path": [
+              "1",
+              "heading"
+            ],
+            "label": "CHAPTER I"
+          },
+          {
+            "system": "gita-arnold-chapter",
+            "path": [
+              "1"
+            ],
+            "label": "gita.1"
+          },
+          {
+            "system": "gita-arnold-chapter",
+            "path": [
+              "2",
+              "heading"
+            ],
+            "label": "CHAPTER II"
+          }
+        ],
+        "tree": {
+          "groups": 73,
+          "noncontiguousGroups": 18,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "madhvacharya-sc-gita-commentaries-0.1.0",
+        "records": 700,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 718,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "anandagiri-sc-gita-commentaries-0.1.0",
+        "records": 700,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 718,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "ramanuja-sc-gita-commentaries-0.1.0",
+        "records": 700,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 718,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "abhinavagupta-sc-gita-commentaries-0.1.0",
+        "records": 700,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 718,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "shankaracharya-sc-gita-commentaries-0.1.0",
+        "records": 700,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 718,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "jayatirtha-sc-gita-commentaries-0.1.0",
+        "records": 700,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 718,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "vallabhacharya-sc-gita-commentaries-0.1.0",
+        "records": 700,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 718,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "madhusudana-sarasvati-sc-gita-commentaries-0.1.0",
+        "records": 700,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 718,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "sridhara-svamin-sc-gita-commentaries-0.1.0",
+        "records": 700,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 718,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "dhanapati-sc-gita-commentaries-0.1.0",
+        "records": 700,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 718,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "vedanta-desika-sc-gita-commentaries-0.1.0",
+        "records": 700,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 718,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "purushottama-sc-gita-commentaries-0.1.0",
+        "records": 700,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 718,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "nilakantha-sc-gita-commentaries-0.1.0",
+        "records": 700,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 718,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "swami-sivananda-et-gita-commentaries-0.2.0",
+        "records": 700,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 718,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "swami-sivananda-ec-gita-commentaries-0.2.0",
+        "records": 700,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 718,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "purohit-swami-et-gita-commentaries-0.2.0",
+        "records": 700,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 718,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "s-sankaranarayan-et-gita-commentaries-0.2.0",
+        "records": 700,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 718,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "swami-adidevananda-et-gita-commentaries-0.2.0",
+        "records": 700,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 718,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "swami-gambirananda-et-gita-commentaries-0.2.0",
+        "records": 700,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 718,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "ramanuja-et-gita-commentaries-0.2.0",
+        "records": 700,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 718,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "abhinavagupta-et-gita-commentaries-0.2.0",
+        "records": 700,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 718,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "shankaracharya-et-gita-commentaries-0.2.0",
+        "records": 700,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 718,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "prabhupada-et-gita-commentaries-0.2.0",
+        "records": 700,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 718,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "prabhupada-ec-gita-commentaries-0.2.0",
+        "records": 700,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 718,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "swami-tejomayananda-ht-gita-commentaries-0.2.0",
+        "records": 700,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 718,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "swami-chinmayananda-hc-gita-commentaries-0.2.0",
+        "records": 700,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 718,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "swami-ramsukhdas-ht-gita-commentaries-0.2.0",
+        "records": 700,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 718,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "swami-ramsukhdas-hc-gita-commentaries-0.2.0",
+        "records": 700,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 718,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "shankaracharya-ht-gita-commentaries-0.2.0",
+        "records": 700,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 718,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "madhvacharya-sc-gita-commentaries-0.2.0",
+        "records": 700,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 718,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "anandagiri-sc-gita-commentaries-0.2.0",
+        "records": 700,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 718,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "ramanuja-sc-gita-commentaries-0.2.0",
+        "records": 700,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 718,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "abhinavagupta-sc-gita-commentaries-0.2.0",
+        "records": 700,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 718,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "shankaracharya-sc-gita-commentaries-0.2.0",
+        "records": 700,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 718,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "jayatirtha-sc-gita-commentaries-0.2.0",
+        "records": 700,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 718,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "vallabhacharya-sc-gita-commentaries-0.2.0",
+        "records": 700,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 718,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "madhusudana-sarasvati-sc-gita-commentaries-0.2.0",
+        "records": 700,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 718,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "sridhara-svamin-sc-gita-commentaries-0.2.0",
+        "records": 700,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 718,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "dhanapati-sc-gita-commentaries-0.2.0",
+        "records": 700,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 718,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "vedanta-desika-sc-gita-commentaries-0.2.0",
+        "records": 700,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 718,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "purushottama-sc-gita-commentaries-0.2.0",
+        "records": 700,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 718,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "nilakantha-sc-gita-commentaries-0.2.0",
+        "records": 700,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 718,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "gita-search-projections-gita-1.0.0-rc.1",
+        "records": 3500,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 3500,
+        "fixedExamples": [
+          {
+            "system": "gita-search-projection",
+            "path": [
+              "1",
+              "1",
+              "english"
+            ],
+            "label": "gita.1.1 english"
+          },
+          {
+            "system": "gita-search-projection",
+            "path": [
+              "1",
+              "1",
+              "iast"
+            ],
+            "label": "gita.1.1 iast"
+          },
+          {
+            "system": "gita-search-projection",
+            "path": [
+              "1",
+              "1",
+              "devanagari"
+            ],
+            "label": "gita.1.1 devanagari"
+          }
+        ],
+        "tree": {
+          "groups": 4218,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "gita-preservation-catalog-v1",
+        "records": 772,
+        "unnumbered": 772,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 0,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "bible-web-usfx",
+        "records": 59142,
+        "unnumbered": 0,
+        "omitted": 30,
+        "multipleReferences": 58190,
+        "multipleTargets": 5,
+        "fixedChapterVerseUnsupportedReferences": 117351,
+        "fixedExamples": [
+          {
+            "system": "bible-web-layout",
+            "path": [
+              "FRT",
+              "id-1"
+            ],
+            "label": "FRT:id-1"
+          },
+          {
+            "system": "bible-web-layout",
+            "path": [
+              "FRT",
+              "h-2"
+            ],
+            "label": "FRT:h-2"
+          },
+          {
+            "system": "bible-web-layout",
+            "path": [
+              "FRT",
+              "toc-3"
+            ],
+            "label": "FRT:toc-3"
+          }
+        ],
+        "tree": {
+          "groups": 74692,
+          "noncontiguousGroups": 2840,
+          "crossings": [
+            {
+              "first": {
+                "system": "bible-web",
+                "path": [
+                  "GEN",
+                  "1",
+                  "1"
+                ],
+                "interval": [
+                  44,
+                  46
+                ]
+              },
+              "second": {
+                "system": "bible-web-notes",
+                "path": [
+                  "GEN"
+                ],
+                "interval": [
+                  45,
+                  1786
+                ]
+              }
+            },
+            {
+              "first": {
+                "system": "bible-web-layout",
+                "path": [
+                  "GEN",
+                  "p-103"
+                ],
+                "interval": [
+                  178,
+                  185
+                ]
+              },
+              "second": {
+                "system": "bible-web",
+                "path": [
+                  "GEN",
+                  "4",
+                  "23"
+                ],
+                "interval": [
+                  185,
+                  189
+                ]
+              }
+            },
+            {
+              "first": {
+                "system": "bible-web-layout",
+                "path": [
+                  "GEN",
+                  "p-138"
+                ],
+                "interval": [
+                  320,
+                  325
+                ]
+              },
+              "second": {
+                "system": "bible-web",
+                "path": [
+                  "GEN",
+                  "9",
+                  "25"
+                ],
+                "interval": [
+                  325,
+                  327
+                ]
+              }
+            },
+            {
+              "first": {
+                "system": "bible-web",
+                "path": [
+                  "GEN",
+                  "12",
+                  "7"
+                ],
+                "interval": [
+                  406,
+                  408
+                ]
+              },
+              "second": {
+                "system": "bible-web-layout",
+                "path": [
+                  "GEN",
+                  "p-169"
+                ],
+                "interval": [
+                  408,
+                  410
+                ]
+              }
+            },
+            {
+              "first": {
+                "system": "bible-web-layout",
+                "path": [
+                  "GEN",
+                  "p-179"
+                ],
+                "interval": [
+                  458,
+                  461
+                ]
+              },
+              "second": {
+                "system": "bible-web",
+                "path": [
+                  "GEN",
+                  "14",
+                  "20"
+                ],
+                "interval": [
+                  461,
+                  462
+                ]
+              }
+            },
+            {
+              "first": {
+                "system": "bible-web-layout",
+                "path": [
+                  "GEN",
+                  "p-191"
+                ],
+                "interval": [
+                  504,
+                  505
+                ]
+              },
+              "second": {
+                "system": "bible-web",
+                "path": [
+                  "GEN",
+                  "16",
+                  "8"
+                ],
+                "interval": [
+                  505,
+                  506
+                ]
+              }
+            },
+            {
+              "first": {
+                "system": "bible-web-layout",
+                "path": [
+                  "GEN",
+                  "p-203"
+                ],
+                "interval": [
+                  561,
+                  565
+                ]
+              },
+              "second": {
+                "system": "bible-web",
+                "path": [
+                  "GEN",
+                  "18",
+                  "5"
+                ],
+                "interval": [
+                  565,
+                  566
+                ]
+              }
+            },
+            {
+              "first": {
+                "system": "bible-web",
+                "path": [
+                  "GEN",
+                  "18",
+                  "10"
+                ],
+                "interval": [
+                  574,
+                  575
+                ]
+              },
+              "second": {
+                "system": "bible-web-layout",
+                "path": [
+                  "GEN",
+                  "p-209"
+                ],
+                "interval": [
+                  575,
+                  577
+                ]
+              }
+            },
+            {
+              "first": {
+                "system": "bible-web-layout",
+                "path": [
+                  "GEN",
+                  "p-215"
+                ],
+                "interval": [
+                  592,
+                  594
+                ]
+              },
+              "second": {
+                "system": "bible-web",
+                "path": [
+                  "GEN",
+                  "18",
+                  "28"
+                ],
+                "interval": [
+                  594,
+                  595
+                ]
+              }
+            },
+            {
+              "first": {
+                "system": "bible-web-layout",
+                "path": [
+                  "GEN",
+                  "p-226"
+                ],
+                "interval": [
+                  605,
+                  606
+                ]
+              },
+              "second": {
+                "system": "bible-web",
+                "path": [
+                  "GEN",
+                  "19",
+                  "2"
+                ],
+                "interval": [
+                  606,
+                  607
+                ]
+              }
+            },
+            {
+              "first": {
+                "system": "bible-web",
+                "path": [
+                  "GEN",
+                  "19",
+                  "14"
+                ],
+                "interval": [
+                  619,
+                  620
+                ]
+              },
+              "second": {
+                "system": "bible-web-layout",
+                "path": [
+                  "GEN",
+                  "p-233"
+                ],
+                "interval": [
+                  620,
+                  623
+                ]
+              }
+            },
+            {
+              "first": {
+                "system": "bible-web-layout",
+                "path": [
+                  "GEN",
+                  "p-249"
+                ],
+                "interval": [
+                  679,
+                  689
+                ]
+              },
+              "second": {
+                "system": "bible-web",
+                "path": [
+                  "GEN",
+                  "21",
+                  "17"
+                ],
+                "interval": [
+                  689,
+                  690
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "edition": "quran-tanzil-uthmani",
+        "records": 6348,
+        "unnumbered": 112,
+        "omitted": 0,
+        "multipleReferences": 6236,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 37416,
+        "fixedExamples": [
+          {
+            "system": "quran-tanzil-juz",
+            "path": [
+              "1"
+            ],
+            "label": "1"
+          },
+          {
+            "system": "quran-tanzil-hizb-quarter",
+            "path": [
+              "1"
+            ],
+            "label": "1"
+          },
+          {
+            "system": "quran-tanzil-manzil",
+            "path": [
+              "1"
+            ],
+            "label": "1"
+          }
+        ],
+        "tree": {
+          "groups": 7847,
+          "noncontiguousGroups": 176,
+          "crossings": [
+            {
+              "first": {
+                "system": "quran-tanzil-hizb-quarter",
+                "path": [
+                  "1"
+                ],
+                "interval": [
+                  0,
+                  32
+                ]
+              },
+              "second": {
+                "system": "quran-kufan",
+                "path": [
+                  "2"
+                ],
+                "interval": [
+                  8,
+                  293
+                ]
+              }
+            },
+            {
+              "first": {
+                "system": "quran-tanzil-ruku",
+                "path": [
+                  "2"
+                ],
+                "interval": [
+                  8,
+                  14
+                ]
+              },
+              "second": {
+                "system": "quran-tanzil-madani-page",
+                "path": [
+                  "3"
+                ],
+                "interval": [
+                  13,
+                  23
+                ]
+              }
+            },
+            {
+              "first": {
+                "system": "quran-tanzil-madani-page",
+                "path": [
+                  "3"
+                ],
+                "interval": [
+                  13,
+                  23
+                ]
+              },
+              "second": {
+                "system": "quran-tanzil-ruku",
+                "path": [
+                  "3"
+                ],
+                "interval": [
+                  15,
+                  27
+                ]
+              }
+            },
+            {
+              "first": {
+                "system": "quran-tanzil-ruku",
+                "path": [
+                  "3"
+                ],
+                "interval": [
+                  15,
+                  27
+                ]
+              },
+              "second": {
+                "system": "quran-tanzil-madani-page",
+                "path": [
+                  "4"
+                ],
+                "interval": [
+                  24,
+                  31
+                ]
+              }
+            },
+            {
+              "first": {
+                "system": "quran-tanzil-madani-page",
+                "path": [
+                  "4"
+                ],
+                "interval": [
+                  24,
+                  31
+                ]
+              },
+              "second": {
+                "system": "quran-tanzil-ruku",
+                "path": [
+                  "4"
+                ],
+                "interval": [
+                  28,
+                  36
+                ]
+              }
+            },
+            {
+              "first": {
+                "system": "quran-tanzil-madani-page",
+                "path": [
+                  "5"
+                ],
+                "interval": [
+                  32,
+                  36
+                ]
+              },
+              "second": {
+                "system": "quran-tanzil-hizb-quarter",
+                "path": [
+                  "2"
+                ],
+                "interval": [
+                  33,
+                  50
+                ]
+              }
+            },
+            {
+              "first": {
+                "system": "quran-tanzil-ruku",
+                "path": [
+                  "5"
+                ],
+                "interval": [
+                  37,
+                  46
+                ]
+              },
+              "second": {
+                "system": "quran-tanzil-madani-page",
+                "path": [
+                  "7"
+                ],
+                "interval": [
+                  45,
+                  55
+                ]
+              }
+            },
+            {
+              "first": {
+                "system": "quran-tanzil-ruku",
+                "path": [
+                  "6"
+                ],
+                "interval": [
+                  47,
+                  53
+                ]
+              },
+              "second": {
+                "system": "quran-tanzil-hizb-quarter",
+                "path": [
+                  "3"
+                ],
+                "interval": [
+                  51,
+                  66
+                ]
+              }
+            },
+            {
+              "first": {
+                "system": "quran-tanzil-ruku",
+                "path": [
+                  "7"
+                ],
+                "interval": [
+                  54,
+                  66
+                ]
+              },
+              "second": {
+                "system": "quran-tanzil-madani-page",
+                "path": [
+                  "9"
+                ],
+                "interval": [
+                  65,
+                  68
+                ]
+              }
+            },
+            {
+              "first": {
+                "system": "quran-tanzil-madani-page",
+                "path": [
+                  "9"
+                ],
+                "interval": [
+                  65,
+                  68
+                ]
+              },
+              "second": {
+                "system": "quran-tanzil-hizb-quarter",
+                "path": [
+                  "4"
+                ],
+                "interval": [
+                  67,
+                  81
+                ]
+              }
+            },
+            {
+              "first": {
+                "system": "quran-tanzil-ruku",
+                "path": [
+                  "9"
+                ],
+                "interval": [
+                  69,
+                  78
+                ]
+              },
+              "second": {
+                "system": "quran-tanzil-madani-page",
+                "path": [
+                  "11"
+                ],
+                "interval": [
+                  77,
+                  83
+                ]
+              }
+            },
+            {
+              "first": {
+                "system": "quran-tanzil-madani-page",
+                "path": [
+                  "11"
+                ],
+                "interval": [
+                  77,
+                  83
+                ]
+              },
+              "second": {
+                "system": "quran-tanzil-ruku",
+                "path": [
+                  "10"
+                ],
+                "interval": [
+                  79,
+                  89
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "edition": "hebrew-oshb-ruth",
+        "records": 132,
+        "unnumbered": 0,
+        "omitted": 1,
+        "multipleReferences": 97,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 1438,
+        "fixedExamples": [
+          {
+            "system": "bible-mt",
+            "path": [
+              "Ruth",
+              "1",
+              "1"
+            ],
+            "label": "Ruth:1:1"
+          },
+          {
+            "system": "oshb-word",
+            "path": [
+              "08xeN"
+            ],
+            "label": "08xeN",
+            "start": 0,
+            "end": 9
+          },
+          {
+            "system": "oshb-word",
+            "path": [
+              "08Nvk"
+            ],
+            "label": "08Nvk",
+            "start": 10,
+            "end": 19
+          }
+        ],
+        "tree": {
+          "groups": 1443,
+          "noncontiguousGroups": 5,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "ashtavakragita-sarit",
+        "records": 340,
+        "unnumbered": 43,
+        "omitted": 0,
+        "multipleReferences": 297,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 635,
+          "noncontiguousGroups": 2,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "iliad-perseus-book1",
+        "records": 611,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 611,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 630,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "aeneid-perseus-book1",
+        "records": 756,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 756,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 0,
+        "fixedExamples": [],
+        "tree": {
+          "groups": 797,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "diamond-cbeta-t235",
+        "records": 452,
+        "unnumbered": 6,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 446,
+        "fixedExamples": [
+          {
+            "system": "taisho-collection-page-line",
+            "path": [
+              "T",
+              "08",
+              "0235",
+              "0748",
+              "c",
+              "15"
+            ],
+            "label": "T08n0235_p0748c15"
+          },
+          {
+            "system": "taisho-collection-page-line",
+            "path": [
+              "T",
+              "08",
+              "0235",
+              "0748",
+              "c",
+              "16"
+            ],
+            "label": "T08n0235_p0748c16"
+          },
+          {
+            "system": "taisho-collection-page-line",
+            "path": [
+              "T",
+              "08",
+              "0235",
+              "0748",
+              "c",
+              "17"
+            ],
+            "label": "T08n0235_p0748c17"
+          }
+        ],
+        "tree": {
+          "groups": 473,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      },
+      {
+        "edition": "diamond-cbeta-t235-unpunctuated-derived",
+        "records": 342,
+        "unnumbered": 0,
+        "omitted": 0,
+        "multipleReferences": 0,
+        "multipleTargets": 0,
+        "fixedChapterVerseUnsupportedReferences": 342,
+        "fixedExamples": [
+          {
+            "system": "taisho-collection-page-line",
+            "path": [
+              "T",
+              "08",
+              "0235",
+              "0748",
+              "c",
+              "15"
+            ],
+            "label": "T08n0235_p0748c15"
+          },
+          {
+            "system": "taisho-collection-page-line",
+            "path": [
+              "T",
+              "08",
+              "0235",
+              "0748",
+              "c",
+              "16"
+            ],
+            "label": "T08n0235_p0748c16"
+          },
+          {
+            "system": "taisho-collection-page-line",
+            "path": [
+              "T",
+              "08",
+              "0235",
+              "0748",
+              "c",
+              "17"
+            ],
+            "label": "T08n0235_p0748c17"
+          }
+        ],
+        "tree": {
+          "groups": 363,
+          "noncontiguousGroups": 0,
+          "crossings": []
+        }
+      }
+    ]
+  },
+  "gita": {
+    "status": "passed",
+    "datasetsVerified": 110,
+    "recordsVerified": 79676,
+    "sourceAssetsVerified": 823,
+    "jsonDocumentsReconstructed": 756,
+    "sqlTablesReconstructed": {
+      "commentary_authors": 23,
+      "commentary_editions": 30,
+      "commentary_fts": 21121,
+      "commentary_sources": 2,
+      "commentary_unit_chunks": 21675,
+      "commentary_units": 21537,
+      "corpus_versions": 1,
+      "editions": 1,
+      "passage_sources": 1400,
+      "passages": 700,
+      "passages_fts": 700,
+      "reviews": 0,
+      "sources": 3,
+      "text_representations": 2100,
+      "variants": 1,
+      "works": 1
+    },
+    "canonicalRepresentations": {
+      "sanskrit": 700,
+      "iast": 700,
+      "telang": 700
+    },
+    "currentVedicFields": 29,
+    "vedicParatext": 515,
+    "arnold": {
+      "canonicalReferences": 700,
+      "omissions": 16,
+      "groupedRecords": 21,
+      "notes": 37,
+      "chapters": 18
+    },
+    "limits": [
+      "Checks verify preservation and structure, not expert correctness or a new independent human review.",
+      "XML/CSV source bytes are archived; this adapter does not claim generic XML/TEI apparatus semantics.",
+      "Review metadata is preserved exactly; existing machine/model/human labels are not upgraded."
+    ]
+  },
+  "relations": {
+    "targetReferences": 3173,
+    "relationRows": 79399,
+    "pinnedRevisions": 118
+  },
+  "chineseSearch": [
+    {
+      "edition": "diamond-cbeta-t235",
+      "query": "佛",
+      "exactKeysVerified": 69
+    },
+    {
+      "edition": "diamond-cbeta-t235",
+      "query": "菩薩",
+      "exactKeysVerified": 28
+    },
+    {
+      "edition": "diamond-cbeta-t235-unpunctuated-derived",
+      "query": "佛",
+      "exactKeysVerified": 64
+    },
+    {
+      "edition": "diamond-cbeta-t235-unpunctuated-derived",
+      "query": "菩薩",
+      "exactKeysVerified": 28
+    }
+  ],
+  "datasets": [
+    {
+      "edition": "gita-devanagari-gita-1.0.0-rc.1",
+      "records": 700,
+      "references": 700,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.08862500000032014,
+        "p95": 0.11404200000106357,
+        "max": 0.5818749999998545
+      },
+      "search": {
+        "query": "ध",
+        "hitsReturned": 356,
+        "limit": 1000,
+        "milliseconds": 1.4540000000015425,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 125.9564590000009
+    },
+    {
+      "edition": "gita-iast-gita-1.0.0-rc.1",
+      "records": 700,
+      "references": 700,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.0864579999979469,
+        "p95": 0.1088339999987511,
+        "max": 0.4290830000027199
+      },
+      "search": {
+        "query": "d",
+        "hitsReturned": 624,
+        "limit": 1000,
+        "milliseconds": 1.0957080000007409,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 136.97033400000146
+    },
+    {
+      "edition": "gita-english-gita-1.0.0-rc.1",
+      "records": 700,
+      "references": 700,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.08320800000001327,
+        "p95": 0.09929099999862956,
+        "max": 0.44991700000173296
+      },
+      "search": {
+        "query": "W",
+        "hitsReturned": 49,
+        "limit": 1000,
+        "milliseconds": 0.5438749999993888,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 119.93558299999859
+    },
+    {
+      "edition": "gita-variants-gita-1.0.0-rc.1",
+      "records": 2,
+      "references": 2,
+      "exactRoundTrip": true,
+      "navigationSamples": 2,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.10674999999901047,
+        "p95": 0.10674999999901047,
+        "max": 0.10674999999901047
+      },
+      "search": {
+        "query": "अ",
+        "hitsReturned": 1,
+        "limit": 1000,
+        "milliseconds": 0.06408299999748124,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 0.9999580000003334
+    },
+    {
+      "edition": "gita-vedic-source-slok-43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "records": 719,
+      "references": 719,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07616699999925913,
+        "p95": 0.08941600000252947,
+        "max": 0.42433299999902374
+      },
+      "search": {
+        "query": "ध",
+        "hitsReturned": 374,
+        "limit": 1000,
+        "milliseconds": 1.2279159999998228,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 105.37275000000227
+    },
+    {
+      "edition": "gita-vedic-source-transliteration-43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "records": 719,
+      "references": 719,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07849999999962165,
+        "p95": 0.09916700000030687,
+        "max": 0.3577919999988808
+      },
+      "search": {
+        "query": "d",
+        "hitsReturned": 643,
+        "limit": 1000,
+        "milliseconds": 1.031834000001254,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 102.21833300000071
+    },
+    {
+      "edition": "gita-vedic-raw-swami-tejomayananda-ht-43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "records": 719,
+      "references": 719,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07899999999790452,
+        "p95": 0.09629099999801838,
+        "max": 0.4638749999976426
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 482,
+        "limit": 1000,
+        "milliseconds": 1.4109169999974256,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 113.44566699999996
+    },
+    {
+      "edition": "gita-vedic-raw-swami-sivananda-et-43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "records": 719,
+      "references": 719,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07645799999954761,
+        "p95": 0.09304200000042329,
+        "max": 0.37087500000052387
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 483,
+        "limit": 1000,
+        "milliseconds": 0.5972919999985606,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 98.64137500000288
+    },
+    {
+      "edition": "gita-vedic-raw-swami-sivananda-ec-43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "records": 719,
+      "references": 719,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07758400000238908,
+        "p95": 0.0968749999992724,
+        "max": 0.4691670000029262
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 537,
+        "limit": 1000,
+        "milliseconds": 2.1555829999997513,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 120.13183299999946
+    },
+    {
+      "edition": "gita-vedic-raw-purohit-swami-et-43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "records": 719,
+      "references": 719,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07329100000060862,
+        "p95": 0.09258300000146846,
+        "max": 0.38191699999879347
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 480,
+        "limit": 1000,
+        "milliseconds": 0.6367920000011509,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 103.04570800000147
+    },
+    {
+      "edition": "gita-vedic-raw-swami-chinmayananda-hc-43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "records": 719,
+      "references": 719,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.09616699999969569,
+        "p95": 0.13483400000041001,
+        "max": 0.40270800000143936
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 489,
+        "limit": 1000,
+        "milliseconds": 19.235874999998487,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 170.74091599999883
+    },
+    {
+      "edition": "gita-vedic-raw-s-sankaranarayan-et-43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "records": 719,
+      "references": 719,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07308399999965332,
+        "p95": 0.09475000000020373,
+        "max": 0.41404099999999744
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 480,
+        "limit": 1000,
+        "milliseconds": 0.6373749999984284,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 99.66387500000201
+    },
+    {
+      "edition": "gita-vedic-raw-swami-adidevananda-et-43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "records": 719,
+      "references": 719,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07312499999898137,
+        "p95": 0.0921249999992142,
+        "max": 0.38866699999925913
+      },
+      "search": {
+        "query": "7",
+        "hitsReturned": 133,
+        "limit": 1000,
+        "milliseconds": 0.42591600000014296,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 104.65695899999992
+    },
+    {
+      "edition": "gita-vedic-raw-swami-gambirananda-et-43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "records": 719,
+      "references": 719,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07525000000168802,
+        "p95": 0.09762500000215368,
+        "max": 0.4417920000014419
+      },
+      "search": {
+        "query": "3",
+        "hitsReturned": 213,
+        "limit": 1000,
+        "milliseconds": 0.44354200000088895,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 98.43016699999862
+    },
+    {
+      "edition": "gita-vedic-raw-madhvacharya-sc-43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "records": 719,
+      "references": 719,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07979100000011385,
+        "p95": 0.10162499999933061,
+        "max": 0.4188750000030268
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 541,
+        "limit": 1000,
+        "milliseconds": 2.329208999999537,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 116.41145799999867
+    },
+    {
+      "edition": "gita-vedic-raw-anandagiri-sc-43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "records": 719,
+      "references": 719,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.08370800000193412,
+        "p95": 0.14129200000024866,
+        "max": 6.945917000000918
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 482,
+        "limit": 1000,
+        "milliseconds": 5.995750000001863,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 134.7593339999985
+    },
+    {
+      "edition": "gita-vedic-raw-swami-ramsukhdas-ht-43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "records": 719,
+      "references": 719,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07962500000212458,
+        "p95": 0.10041700000147102,
+        "max": 0.5131250000013097
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 485,
+        "limit": 1000,
+        "milliseconds": 1.6566660000025877,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 106.46370900000329
+    },
+    {
+      "edition": "gita-vedic-raw-swami-ramsukhdas-hc-43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "records": 719,
+      "references": 719,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.11695899999904213,
+        "p95": 0.2203750000007858,
+        "max": 3.262416999998095
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 639,
+        "limit": 1000,
+        "milliseconds": 34.97129199999836,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 273.5465829999994
+    },
+    {
+      "edition": "gita-vedic-raw-ramanuja-sc-43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "records": 719,
+      "references": 719,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.08208400000148686,
+        "p95": 0.10187500000029104,
+        "max": 0.421875
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 509,
+        "limit": 1000,
+        "milliseconds": 3.624374999999418,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 114.57724999999846
+    },
+    {
+      "edition": "gita-vedic-raw-ramanuja-et-43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "records": 719,
+      "references": 719,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07862500000192085,
+        "p95": 0.10062500000276486,
+        "max": 0.41899999999805004
+      },
+      "search": {
+        "query": "2",
+        "hitsReturned": 366,
+        "limit": 1000,
+        "milliseconds": 0.9113749999996799,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 112.58254099999976
+    },
+    {
+      "edition": "gita-vedic-raw-abhinavagupta-sc-43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "records": 719,
+      "references": 719,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.0797500000007858,
+        "p95": 0.1007080000017595,
+        "max": 0.41991699999925913
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 504,
+        "limit": 1000,
+        "milliseconds": 3.1874580000003334,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 117.65112500000032
+    },
+    {
+      "edition": "gita-vedic-raw-abhinavagupta-et-43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "records": 719,
+      "references": 719,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07420900000215624,
+        "p95": 0.0873329999994894,
+        "max": 0.3861670000005688
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 503,
+        "limit": 1000,
+        "milliseconds": 0.6365000000005239,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 98.42970799999966
+    },
+    {
+      "edition": "gita-vedic-raw-shankaracharya-ht-43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "records": 719,
+      "references": 719,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.08424999999988358,
+        "p95": 0.11300000000119326,
+        "max": 0.4428329999973357
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 490,
+        "limit": 1000,
+        "milliseconds": 5.518958000000566,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 132.67116700000042
+    },
+    {
+      "edition": "gita-vedic-raw-shankaracharya-sc-43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "records": 719,
+      "references": 719,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.08312500000101863,
+        "p95": 0.10229199999957928,
+        "max": 5.977500000000873
+      },
+      "search": {
+        "query": "2",
+        "hitsReturned": 354,
+        "limit": 1000,
+        "milliseconds": 3.4857090000004973,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 121.80545799999891
+    },
+    {
+      "edition": "gita-vedic-raw-shankaracharya-et-43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "records": 719,
+      "references": 719,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07779200000004494,
+        "p95": 0.09887499999967986,
+        "max": 0.4052499999997963
+      },
+      "search": {
+        "query": "2",
+        "hitsReturned": 367,
+        "limit": 1000,
+        "milliseconds": 1.1103749999965657,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 104.6260829999992
+    },
+    {
+      "edition": "gita-vedic-raw-jayatirtha-sc-43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "records": 719,
+      "references": 719,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07912500000020373,
+        "p95": 0.11295800000152667,
+        "max": 0.44070799999826704
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 557,
+        "limit": 1000,
+        "milliseconds": 4.854541999997309,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 125.77608399999735
+    },
+    {
+      "edition": "gita-vedic-raw-vallabhacharya-sc-43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "records": 719,
+      "references": 719,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.08112500000061118,
+        "p95": 0.10037500000180444,
+        "max": 0.42795899999691756
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 527,
+        "limit": 1000,
+        "milliseconds": 3.2922079999989364,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 117.55641699999978
+    },
+    {
+      "edition": "gita-vedic-raw-madhusudana-sarasvati-sc-43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "records": 719,
+      "references": 719,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.08445800000117742,
+        "p95": 0.12270899999930407,
+        "max": 0.4145410000019183
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 482,
+        "limit": 1000,
+        "milliseconds": 6.422207999999955,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 130.0816249999989
+    },
+    {
+      "edition": "gita-vedic-raw-sridhara-svamin-sc-43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "records": 719,
+      "references": 719,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.0818330000001879,
+        "p95": 0.1005829999994603,
+        "max": 0.4941660000004049
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 482,
+        "limit": 1000,
+        "milliseconds": 2.808666999997513,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 118.91749999999956
+    },
+    {
+      "edition": "gita-vedic-raw-dhanapati-sc-43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "records": 719,
+      "references": 719,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.08416700000088895,
+        "p95": 0.12054100000023027,
+        "max": 0.44066700000257697
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 484,
+        "limit": 1000,
+        "milliseconds": 6.370999999999185,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 133.6944590000021
+    },
+    {
+      "edition": "gita-vedic-raw-vedanta-desika-sc-43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "records": 719,
+      "references": 719,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.09366700000100536,
+        "p95": 0.14654200000222772,
+        "max": 5.823833000002196
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 570,
+        "limit": 1000,
+        "milliseconds": 13.490332999997918,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 162.20966599999883
+    },
+    {
+      "edition": "gita-vedic-raw-purushottama-sc-43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "records": 719,
+      "references": 719,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07912500000020373,
+        "p95": 0.09529199999815319,
+        "max": 0.38066600000092876
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 503,
+        "limit": 1000,
+        "milliseconds": 3.4277079999992566,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 109.56187499999942
+    },
+    {
+      "edition": "gita-vedic-raw-nilakantha-sc-43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "records": 719,
+      "references": 719,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.08212499999717693,
+        "p95": 0.10620900000139954,
+        "max": 0.47533299999849987
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 484,
+        "limit": 1000,
+        "milliseconds": 3.7789170000032755,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 125.70012499999939
+    },
+    {
+      "edition": "gita-vedic-raw-prabhupada-et-43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "records": 700,
+      "references": 700,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07420900000579422,
+        "p95": 0.09083400000235997,
+        "max": 5.915082999999868
+      },
+      "search": {
+        "query": "D",
+        "hitsReturned": 44,
+        "limit": 1000,
+        "milliseconds": 0.4165419999990263,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 101.45991700000377
+    },
+    {
+      "edition": "gita-vedic-raw-prabhupada-ec-43dfc8db815d01e15a347ea294b089334cf2aa17",
+      "records": 700,
+      "references": 700,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07862500000192085,
+        "p95": 0.24637499999516876,
+        "max": 2.3667500000010477
+      },
+      "search": {
+        "query": "B",
+        "hitsReturned": 486,
+        "limit": 1000,
+        "milliseconds": 2.602541000000201,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 131.4632500000007
+    },
+    {
+      "edition": "swami-tejomayananda-ht-gita-commentaries-0.2.1",
+      "records": 719,
+      "references": 1419,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.0806250000023283,
+        "p95": 0.09641600000031758,
+        "max": 5.3075840000019525
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 482,
+        "limit": 1000,
+        "milliseconds": 1.9268750000046566,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 187.16704200000095
+    },
+    {
+      "edition": "swami-sivananda-et-gita-commentaries-0.2.1",
+      "records": 719,
+      "references": 1419,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07795900000201073,
+        "p95": 0.09162500000093132,
+        "max": 6.328084000000672
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 483,
+        "limit": 1000,
+        "milliseconds": 0.6147920000003069,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 171.2890000000043
+    },
+    {
+      "edition": "swami-sivananda-ec-gita-commentaries-0.2.1",
+      "records": 719,
+      "references": 1419,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.08112500000424916,
+        "p95": 0.09949999999662396,
+        "max": 0.381667000001471
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 537,
+        "limit": 1000,
+        "milliseconds": 2.6407909999979893,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 186.93129100000078
+    },
+    {
+      "edition": "purohit-swami-et-gita-commentaries-0.2.1",
+      "records": 719,
+      "references": 1419,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.08000000000174623,
+        "p95": 0.09425000000192085,
+        "max": 0.445040999999037
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 480,
+        "limit": 1000,
+        "milliseconds": 0.6393339999995078,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 174.80199999999604
+    },
+    {
+      "edition": "swami-chinmayananda-hc-gita-commentaries-0.2.1",
+      "records": 719,
+      "references": 1419,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.09870799999771407,
+        "p95": 0.13612499999726424,
+        "max": 4.0080829999933485
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 489,
+        "limit": 1000,
+        "milliseconds": 12.073333000000275,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 254.83070899999439
+    },
+    {
+      "edition": "s-sankaranarayan-et-gita-commentaries-0.2.1",
+      "records": 719,
+      "references": 1419,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07924999999522697,
+        "p95": 0.09570799999346491,
+        "max": 5.292667000001529
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 480,
+        "limit": 1000,
+        "milliseconds": 0.7368329999953858,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 171.03600000000006
+    },
+    {
+      "edition": "swami-adidevananda-et-gita-commentaries-0.2.1",
+      "records": 719,
+      "references": 1419,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07758299999841256,
+        "p95": 0.08974999999918509,
+        "max": 0.4233340000064345
+      },
+      "search": {
+        "query": "7",
+        "hitsReturned": 133,
+        "limit": 1000,
+        "milliseconds": 0.5089169999992009,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 170.6602090000015
+    },
+    {
+      "edition": "swami-gambirananda-et-gita-commentaries-0.2.1",
+      "records": 719,
+      "references": 1419,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07833300000493182,
+        "p95": 0.09200000000419095,
+        "max": 0.42162500000267755
+      },
+      "search": {
+        "query": "3",
+        "hitsReturned": 213,
+        "limit": 1000,
+        "milliseconds": 0.6047080000062124,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 172.11212499999965
+    },
+    {
+      "edition": "madhvacharya-sc-gita-commentaries-0.2.1",
+      "records": 719,
+      "references": 1419,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.08245900000474649,
+        "p95": 0.10599999999976717,
+        "max": 0.409458000001905
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 541,
+        "limit": 1000,
+        "milliseconds": 2.2072919999991427,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 183.5625
+    },
+    {
+      "edition": "anandagiri-sc-gita-commentaries-0.2.1",
+      "records": 719,
+      "references": 1419,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.08833299999969313,
+        "p95": 0.12216700000135461,
+        "max": 4.787124999995285
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 482,
+        "limit": 1000,
+        "milliseconds": 6.100792000004731,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 215.4486670000042
+    },
+    {
+      "edition": "swami-ramsukhdas-ht-gita-commentaries-0.2.1",
+      "records": 719,
+      "references": 1419,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07966700000542914,
+        "p95": 0.09379199999966659,
+        "max": 5.442416000005323
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 485,
+        "limit": 1000,
+        "milliseconds": 1.648416999996698,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 176.03079199999775
+    },
+    {
+      "edition": "swami-ramsukhdas-hc-gita-commentaries-0.2.1",
+      "records": 719,
+      "references": 1419,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.11870900000212714,
+        "p95": 0.21274999999877764,
+        "max": 3.5800410000010743
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 639,
+        "limit": 1000,
+        "milliseconds": 35.104082999998354,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 372.59704200000124
+    },
+    {
+      "edition": "ramanuja-sc-gita-commentaries-0.2.1",
+      "records": 719,
+      "references": 1419,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.08387499999662396,
+        "p95": 0.10250000000087311,
+        "max": 0.43087499999819556
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 509,
+        "limit": 1000,
+        "milliseconds": 3.784917000004498,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 192.17145800000435
+    },
+    {
+      "edition": "ramanuja-et-gita-commentaries-0.2.1",
+      "records": 719,
+      "references": 1419,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.08029100000567269,
+        "p95": 0.09783299999980954,
+        "max": 6.459624999995867
+      },
+      "search": {
+        "query": "2",
+        "hitsReturned": 366,
+        "limit": 1000,
+        "milliseconds": 1.2858330000017304,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 185.38475000000471
+    },
+    {
+      "edition": "abhinavagupta-sc-gita-commentaries-0.2.1",
+      "records": 719,
+      "references": 1419,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.08295799999905284,
+        "p95": 0.10108400000171969,
+        "max": 5.241666000001715
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 504,
+        "limit": 1000,
+        "milliseconds": 3.2914999999993597,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 185.90833399999974
+    },
+    {
+      "edition": "abhinavagupta-et-gita-commentaries-0.2.1",
+      "records": 719,
+      "references": 1419,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07875000000058208,
+        "p95": 0.0959999999977299,
+        "max": 5.968124999999418
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 503,
+        "limit": 1000,
+        "milliseconds": 0.6794999999983702,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 171.22474999999395
+    },
+    {
+      "edition": "shankaracharya-ht-gita-commentaries-0.2.1",
+      "records": 719,
+      "references": 1419,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.08787500000471482,
+        "p95": 0.12379199999850243,
+        "max": 0.5779580000016722
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 490,
+        "limit": 1000,
+        "milliseconds": 5.399166999995941,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 206.49695800000336
+    },
+    {
+      "edition": "shankaracharya-sc-gita-commentaries-0.2.1",
+      "records": 719,
+      "references": 1419,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.085916999996698,
+        "p95": 0.11454199999570847,
+        "max": 0.5220830000034766
+      },
+      "search": {
+        "query": "2",
+        "hitsReturned": 354,
+        "limit": 1000,
+        "milliseconds": 3.9199999999982538,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 200.67725000000064
+    },
+    {
+      "edition": "shankaracharya-et-gita-commentaries-0.2.1",
+      "records": 719,
+      "references": 1419,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.08220799999980954,
+        "p95": 0.09962499999528518,
+        "max": 5.022499999999127
+      },
+      "search": {
+        "query": "2",
+        "hitsReturned": 367,
+        "limit": 1000,
+        "milliseconds": 1.258332999997947,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 187.5288750000036
+    },
+    {
+      "edition": "jayatirtha-sc-gita-commentaries-0.2.1",
+      "records": 719,
+      "references": 1419,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.08399999999528518,
+        "p95": 0.1217499999984284,
+        "max": 4.878541999998561
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 557,
+        "limit": 1000,
+        "milliseconds": 4.976625000002969,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 195.56212500000402
+    },
+    {
+      "edition": "vallabhacharya-sc-gita-commentaries-0.2.1",
+      "records": 719,
+      "references": 1419,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.08391699999629054,
+        "p95": 0.1058329999941634,
+        "max": 0.5056669999976293
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 527,
+        "limit": 1000,
+        "milliseconds": 3.4189580000020214,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 190.51579199999833
+    },
+    {
+      "edition": "madhusudana-sarasvati-sc-gita-commentaries-0.2.1",
+      "records": 719,
+      "references": 1419,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.08937500000320142,
+        "p95": 0.12645799999882001,
+        "max": 0.5496659999989788
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 482,
+        "limit": 1000,
+        "milliseconds": 12.990666000005149,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 222.70837500000198
+    },
+    {
+      "edition": "sridhara-svamin-sc-gita-commentaries-0.2.1",
+      "records": 719,
+      "references": 1419,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.08466699999553384,
+        "p95": 0.10008299999753945,
+        "max": 5.487709000000905
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 482,
+        "limit": 1000,
+        "milliseconds": 2.7727499999964493,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 188.55683300000237
+    },
+    {
+      "edition": "dhanapati-sc-gita-commentaries-0.2.1",
+      "records": 719,
+      "references": 1419,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.0868339999942691,
+        "p95": 0.13399999999819556,
+        "max": 3.09641699999338
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 484,
+        "limit": 1000,
+        "milliseconds": 6.648832999999286,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 223.3976249999978
+    },
+    {
+      "edition": "vedanta-desika-sc-gita-commentaries-0.2.1",
+      "records": 719,
+      "references": 1419,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.09787499999947613,
+        "p95": 0.14391600000089966,
+        "max": 6.051916000003985
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 570,
+        "limit": 1000,
+        "milliseconds": 13.421833000000333,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 256.6826250000013
+    },
+    {
+      "edition": "purushottama-sc-gita-commentaries-0.2.1",
+      "records": 719,
+      "references": 1419,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.08616699999402044,
+        "p95": 0.10770800000318559,
+        "max": 4.963708000002953
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 503,
+        "limit": 1000,
+        "milliseconds": 3.5781669999996666,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 192.70683400000416
+    },
+    {
+      "edition": "nilakantha-sc-gita-commentaries-0.2.1",
+      "records": 719,
+      "references": 1419,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.08508299999812152,
+        "p95": 0.10979099999531172,
+        "max": 0.4404999999969732
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 484,
+        "limit": 1000,
+        "milliseconds": 3.7318749999976717,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 194.18058400000155
+    },
+    {
+      "edition": "prabhupada-et-gita-commentaries-0.2.1",
+      "records": 701,
+      "references": 1400,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07858399999531684,
+        "p95": 0.09316699999908451,
+        "max": 0.45500000000174623
+      },
+      "search": {
+        "query": "D",
+        "hitsReturned": 45,
+        "limit": 1000,
+        "milliseconds": 0.5534590000024764,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 170.36533299999428
+    },
+    {
+      "edition": "prabhupada-ec-gita-commentaries-0.2.1",
+      "records": 701,
+      "references": 1400,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.08012500000040745,
+        "p95": 0.09741699999722186,
+        "max": 4.889250000000175
+      },
+      "search": {
+        "query": "B",
+        "hitsReturned": 487,
+        "limit": 1000,
+        "milliseconds": 2.721958000001905,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 194.06837500000256
+    },
+    {
+      "edition": "edwin-arnold-et-gita-edwin-arnold-1.0.0",
+      "records": 722,
+      "references": 1418,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.08662499999627471,
+        "p95": 0.10150000000430737,
+        "max": 0.47645899999770336
+      },
+      "search": {
+        "query": "H",
+        "hitsReturned": 202,
+        "limit": 1000,
+        "milliseconds": 0.9717080000045826,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 219.28933300000062
+    },
+    {
+      "edition": "gita-arnold-source-structure-gita-edwin-arnold-1.0.0",
+      "records": 114,
+      "references": 73,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.0796249999984866,
+        "p95": 0.11649999999644933,
+        "max": 0.355042000002868
+      },
+      "search": {
+        "query": "T",
+        "hitsReturned": 86,
+        "limit": 1000,
+        "milliseconds": 0.3591660000020056,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 16.853957999999693
+    },
+    {
+      "edition": "madhvacharya-sc-gita-commentaries-0.1.0",
+      "records": 700,
+      "references": 700,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07754199999908451,
+        "p95": 0.09799999999813735,
+        "max": 0.44245800000499
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 540,
+        "limit": 1000,
+        "milliseconds": 2.1249170000010054,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 110.75200000000041
+    },
+    {
+      "edition": "anandagiri-sc-gita-commentaries-0.1.0",
+      "records": 700,
+      "references": 700,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.08341599999403115,
+        "p95": 0.11820900000020629,
+        "max": 6.256375000004482
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 481,
+        "limit": 1000,
+        "milliseconds": 5.890625,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 131.67095900000277
+    },
+    {
+      "edition": "ramanuja-sc-gita-commentaries-0.1.0",
+      "records": 700,
+      "references": 700,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.0793749999938882,
+        "p95": 0.09787500000675209,
+        "max": 0.36458399999537505
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 508,
+        "limit": 1000,
+        "milliseconds": 3.6598339999982272,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 109.77529199999844
+    },
+    {
+      "edition": "abhinavagupta-sc-gita-commentaries-0.1.0",
+      "records": 700,
+      "references": 700,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07987499999580905,
+        "p95": 0.1035829999964335,
+        "max": 0.4693750000005821
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 503,
+        "limit": 1000,
+        "milliseconds": 3.0880830000023707,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 116.02950000000419
+    },
+    {
+      "edition": "shankaracharya-sc-gita-commentaries-0.1.0",
+      "records": 700,
+      "references": 700,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.08179199999722186,
+        "p95": 0.11858400000346592,
+        "max": 6.858625000000757
+      },
+      "search": {
+        "query": "2",
+        "hitsReturned": 354,
+        "limit": 1000,
+        "milliseconds": 3.4397919999973965,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 121.11325000000215
+    },
+    {
+      "edition": "jayatirtha-sc-gita-commentaries-0.1.0",
+      "records": 700,
+      "references": 700,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07904199999757111,
+        "p95": 0.11858399999618996,
+        "max": 0.45137500000419095
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 556,
+        "limit": 1000,
+        "milliseconds": 4.821040999995603,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 117.05762500000128
+    },
+    {
+      "edition": "vallabhacharya-sc-gita-commentaries-0.1.0",
+      "records": 700,
+      "references": 700,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07945800000015879,
+        "p95": 0.09904199999436969,
+        "max": 0.44320799999695737
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 526,
+        "limit": 1000,
+        "milliseconds": 3.3905000000013388,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 116.38604199999827
+    },
+    {
+      "edition": "madhusudana-sarasvati-sc-gita-commentaries-0.1.0",
+      "records": 700,
+      "references": 700,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.08437499999854481,
+        "p95": 0.11841699999786215,
+        "max": 0.4407920000012382
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 481,
+        "limit": 1000,
+        "milliseconds": 6.816916999996465,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 135.79587500000343
+    },
+    {
+      "edition": "sridhara-svamin-sc-gita-commentaries-0.1.0",
+      "records": 700,
+      "references": 700,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.0783750000045984,
+        "p95": 0.09616699999605771,
+        "max": 0.3849160000027041
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 481,
+        "limit": 1000,
+        "milliseconds": 2.534249999996973,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 105.60108400000172
+    },
+    {
+      "edition": "dhanapati-sc-gita-commentaries-0.1.0",
+      "records": 700,
+      "references": 700,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.08408399999461835,
+        "p95": 0.12154200000077253,
+        "max": 0.4752500000031432
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 483,
+        "limit": 1000,
+        "milliseconds": 6.2508749999979045,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 135.21695800000452
+    },
+    {
+      "edition": "vedanta-desika-sc-gita-commentaries-0.1.0",
+      "records": 700,
+      "references": 700,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.09425000000192085,
+        "p95": 0.13916700000117999,
+        "max": 0.5793330000014976
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 569,
+        "limit": 1000,
+        "milliseconds": 13.425125000001572,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 162.5278330000001
+    },
+    {
+      "edition": "purushottama-sc-gita-commentaries-0.1.0",
+      "records": 700,
+      "references": 700,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.08283400000073016,
+        "p95": 0.09850000000005821,
+        "max": 0.39325000000098953
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 502,
+        "limit": 1000,
+        "milliseconds": 3.3903340000033495,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 116.53758299999754
+    },
+    {
+      "edition": "nilakantha-sc-gita-commentaries-0.1.0",
+      "records": 700,
+      "references": 700,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.08087499999965075,
+        "p95": 0.10612500000570435,
+        "max": 0.440708000001905
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 483,
+        "limit": 1000,
+        "milliseconds": 3.6716249999954016,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 111.5542079999941
+    },
+    {
+      "edition": "swami-sivananda-et-gita-commentaries-0.2.0",
+      "records": 700,
+      "references": 700,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07462500000110595,
+        "p95": 0.09012500000244472,
+        "max": 0.41487499999493593
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 482,
+        "limit": 1000,
+        "milliseconds": 0.632791999996698,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 103.96483299999818
+    },
+    {
+      "edition": "swami-sivananda-ec-gita-commentaries-0.2.0",
+      "records": 700,
+      "references": 700,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07895799999823794,
+        "p95": 0.09441700000024866,
+        "max": 0.3899999999994179
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 536,
+        "limit": 1000,
+        "milliseconds": 2.1904579999973066,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 115.56833400000323
+    },
+    {
+      "edition": "purohit-swami-et-gita-commentaries-0.2.0",
+      "records": 700,
+      "references": 700,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07512499999575084,
+        "p95": 0.08941599999525351,
+        "max": 0.40383299999666633
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 479,
+        "limit": 1000,
+        "milliseconds": 0.6855409999989206,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 94.44724999999744
+    },
+    {
+      "edition": "s-sankaranarayan-et-gita-commentaries-0.2.0",
+      "records": 700,
+      "references": 700,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07525000000168802,
+        "p95": 0.09033300000010058,
+        "max": 0.445291999996698
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 479,
+        "limit": 1000,
+        "milliseconds": 0.5457920000044396,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 103.53183300000092
+    },
+    {
+      "edition": "swami-adidevananda-et-gita-commentaries-0.2.0",
+      "records": 700,
+      "references": 700,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07545899999968242,
+        "p95": 0.08816700000170385,
+        "max": 0.45620799999596784
+      },
+      "search": {
+        "query": "7",
+        "hitsReturned": 133,
+        "limit": 1000,
+        "milliseconds": 0.45183299999916926,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 94.7398749999993
+    },
+    {
+      "edition": "swami-gambirananda-et-gita-commentaries-0.2.0",
+      "records": 700,
+      "references": 700,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07583300000260351,
+        "p95": 0.09179199999925913,
+        "max": 0.47416700000030687
+      },
+      "search": {
+        "query": "3",
+        "hitsReturned": 212,
+        "limit": 1000,
+        "milliseconds": 0.5133329999953276,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 104.39691599999787
+    },
+    {
+      "edition": "ramanuja-et-gita-commentaries-0.2.0",
+      "records": 700,
+      "references": 700,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07499999999708962,
+        "p95": 0.09087500000168802,
+        "max": 0.38650000000052387
+      },
+      "search": {
+        "query": "2",
+        "hitsReturned": 366,
+        "limit": 1000,
+        "milliseconds": 0.9725419999958831,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 104.6072920000006
+    },
+    {
+      "edition": "abhinavagupta-et-gita-commentaries-0.2.0",
+      "records": 700,
+      "references": 700,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07604200000059791,
+        "p95": 0.08812500000203727,
+        "max": 0.38812500000494765
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 502,
+        "limit": 1000,
+        "milliseconds": 0.7050000000017462,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 96.98779099999956
+    },
+    {
+      "edition": "shankaracharya-et-gita-commentaries-0.2.0",
+      "records": 700,
+      "references": 700,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07629199999792036,
+        "p95": 0.09412500000325963,
+        "max": 0.4431659999972908
+      },
+      "search": {
+        "query": "2",
+        "hitsReturned": 367,
+        "limit": 1000,
+        "milliseconds": 1.0962500000023283,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 113.83699999999953
+    },
+    {
+      "edition": "prabhupada-et-gita-commentaries-0.2.0",
+      "records": 700,
+      "references": 700,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07570899999700487,
+        "p95": 0.08904199999960838,
+        "max": 0.39720800000213785
+      },
+      "search": {
+        "query": "D",
+        "hitsReturned": 45,
+        "limit": 1000,
+        "milliseconds": 0.45166700000118,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 102.19445799999812
+    },
+    {
+      "edition": "prabhupada-ec-gita-commentaries-0.2.0",
+      "records": 700,
+      "references": 700,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07675000000017462,
+        "p95": 0.09241599999950267,
+        "max": 0.3926249999931315
+      },
+      "search": {
+        "query": "B",
+        "hitsReturned": 486,
+        "limit": 1000,
+        "milliseconds": 3.0962500000023283,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 123.04512499999691
+    },
+    {
+      "edition": "swami-tejomayananda-ht-gita-commentaries-0.2.0",
+      "records": 700,
+      "references": 700,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07304100000328617,
+        "p95": 0.08404100000188919,
+        "max": 0.40629099999932805
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 481,
+        "limit": 1000,
+        "milliseconds": 1.5505000000048312,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 96.85624999999709
+    },
+    {
+      "edition": "swami-chinmayananda-hc-gita-commentaries-0.2.0",
+      "records": 700,
+      "references": 700,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.09708300000056624,
+        "p95": 0.13095899999461835,
+        "max": 0.4445839999971213
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 488,
+        "limit": 1000,
+        "milliseconds": 12.072625000000698,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 166.24720800000068
+    },
+    {
+      "edition": "swami-ramsukhdas-ht-gita-commentaries-0.2.0",
+      "records": 700,
+      "references": 700,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07704100000410108,
+        "p95": 0.0904999999984284,
+        "max": 0.4102080000011483
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 484,
+        "limit": 1000,
+        "milliseconds": 1.8740409999954863,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 105.9722910000055
+    },
+    {
+      "edition": "swami-ramsukhdas-hc-gita-commentaries-0.2.0",
+      "records": 700,
+      "references": 700,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.11841599999752361,
+        "p95": 0.21662500000093132,
+        "max": 0.6625000000058208
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 638,
+        "limit": 1000,
+        "milliseconds": 35.0836249999993,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 263.851542000004
+    },
+    {
+      "edition": "shankaracharya-ht-gita-commentaries-0.2.0",
+      "records": 700,
+      "references": 700,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.08150000000023283,
+        "p95": 0.11149999999906868,
+        "max": 0.39054200000100536
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 489,
+        "limit": 1000,
+        "milliseconds": 5.226083000001381,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 125.44162499999948
+    },
+    {
+      "edition": "madhvacharya-sc-gita-commentaries-0.2.0",
+      "records": 700,
+      "references": 700,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07808300000033341,
+        "p95": 0.10016599999653408,
+        "max": 0.40245799999684095
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 540,
+        "limit": 1000,
+        "milliseconds": 2.078458000003593,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 110.47158299999865
+    },
+    {
+      "edition": "anandagiri-sc-gita-commentaries-0.2.0",
+      "records": 700,
+      "references": 700,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.08212500000081491,
+        "p95": 0.12066599999525351,
+        "max": 0.3916250000038417
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 481,
+        "limit": 1000,
+        "milliseconds": 13.52995799999917,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 132.46812499999942
+    },
+    {
+      "edition": "ramanuja-sc-gita-commentaries-0.2.0",
+      "records": 700,
+      "references": 700,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.08133400000224356,
+        "p95": 0.10062499999912689,
+        "max": 0.40350000000034925
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 508,
+        "limit": 1000,
+        "milliseconds": 3.6571249999979045,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 111.15141700000095
+    },
+    {
+      "edition": "abhinavagupta-sc-gita-commentaries-0.2.0",
+      "records": 700,
+      "references": 700,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07833299999765586,
+        "p95": 0.09775000000081491,
+        "max": 0.4412499999962165
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 503,
+        "limit": 1000,
+        "milliseconds": 3.154040999994322,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 114.59399999999732
+    },
+    {
+      "edition": "shankaracharya-sc-gita-commentaries-0.2.0",
+      "records": 700,
+      "references": 700,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.08087499999965075,
+        "p95": 0.1071250000022701,
+        "max": 6.716666000000259
+      },
+      "search": {
+        "query": "2",
+        "hitsReturned": 354,
+        "limit": 1000,
+        "milliseconds": 3.364832999999635,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 122.48637500000041
+    },
+    {
+      "edition": "jayatirtha-sc-gita-commentaries-0.2.0",
+      "records": 700,
+      "references": 700,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.08041699999739649,
+        "p95": 0.11787500000355067,
+        "max": 0.46095900000364054
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 556,
+        "limit": 1000,
+        "milliseconds": 5.144957999997132,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 119.00866599999426
+    },
+    {
+      "edition": "vallabhacharya-sc-gita-commentaries-0.2.0",
+      "records": 700,
+      "references": 700,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.08049999999639113,
+        "p95": 0.10241700000187848,
+        "max": 0.43533300000126474
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 526,
+        "limit": 1000,
+        "milliseconds": 3.33612500000163,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 118.58083299999998
+    },
+    {
+      "edition": "madhusudana-sarasvati-sc-gita-commentaries-0.2.0",
+      "records": 700,
+      "references": 700,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.08304099999804748,
+        "p95": 0.1200410000019474,
+        "max": 0.41358300000138115
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 481,
+        "limit": 1000,
+        "milliseconds": 6.494790999997349,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 135.0334589999984
+    },
+    {
+      "edition": "sridhara-svamin-sc-gita-commentaries-0.2.0",
+      "records": 700,
+      "references": 700,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07824999999866122,
+        "p95": 0.09362500000133878,
+        "max": 0.4068330000009155
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 481,
+        "limit": 1000,
+        "milliseconds": 2.5273340000057942,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 106.82587500000227
+    },
+    {
+      "edition": "dhanapati-sc-gita-commentaries-0.2.0",
+      "records": 700,
+      "references": 700,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.08454100000381004,
+        "p95": 0.1225410000042757,
+        "max": 0.4272500000006403
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 483,
+        "limit": 1000,
+        "milliseconds": 6.302208000000974,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 135.3966670000009
+    },
+    {
+      "edition": "vedanta-desika-sc-gita-commentaries-0.2.0",
+      "records": 700,
+      "references": 700,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.09237500000017462,
+        "p95": 0.14045900000201073,
+        "max": 0.6367920000047889
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 569,
+        "limit": 1000,
+        "milliseconds": 13.302125000001979,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 162.55216700000165
+    },
+    {
+      "edition": "purushottama-sc-gita-commentaries-0.2.0",
+      "records": 700,
+      "references": 700,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07962500000576256,
+        "p95": 0.09795799999847077,
+        "max": 0.45383399999991525
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 502,
+        "limit": 1000,
+        "milliseconds": 3.4066669999956503,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 114.71516700000211
+    },
+    {
+      "edition": "nilakantha-sc-gita-commentaries-0.2.0",
+      "records": 700,
+      "references": 700,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.08012500000040745,
+        "p95": 0.10320899999351241,
+        "max": 0.3985839999950258
+      },
+      "search": {
+        "query": "1",
+        "hitsReturned": 483,
+        "limit": 1000,
+        "milliseconds": 3.984333999993396,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 118.99795799999993
+    },
+    {
+      "edition": "gita-search-projections-gita-1.0.0-rc.1",
+      "records": 3500,
+      "references": 3500,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.07420799999817973,
+        "p95": 0.08654200000455603,
+        "max": 4.101208000000042
+      },
+      "search": {
+        "query": "ध",
+        "hitsReturned": 356,
+        "limit": 1000,
+        "milliseconds": 1.8508749999964493,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 458.66233400000056
+    },
+    {
+      "edition": "gita-preservation-catalog-v1",
+      "records": 772,
+      "references": 0,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "search": null,
+      "totalMilliseconds": 1834.4760410000017
+    },
+    {
+      "edition": "bible-web-usfx",
+      "records": 59142,
+      "references": 73050,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.08291599999938626,
+        "p95": 0.11537500000122236,
+        "max": 16.716332999996666
+      },
+      "search": {
+        "query": "T",
+        "hitsReturned": 1000,
+        "limit": 1000,
+        "milliseconds": 2.136832999996841,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 9675.775500000003
+    },
+    {
+      "edition": "quran-tanzil-uthmani",
+      "records": 6348,
+      "references": 7733,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.2709580000009737,
+        "p95": 0.41000000000349246,
+        "max": 9.991916000006313
+      },
+      "search": {
+        "query": "ب",
+        "hitsReturned": 1000,
+        "limit": 1000,
+        "milliseconds": 2.9732919999951264,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 2959.553374999996
+    },
+    {
+      "edition": "hebrew-oshb-ruth",
+      "records": 132,
+      "references": 1438,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.09762500000215368,
+        "p95": 0.11904199999844423,
+        "max": 6.598582999999053
+      },
+      "search": {
+        "query": "ו",
+        "hitsReturned": 96,
+        "limit": 1000,
+        "milliseconds": 0.39470799999980954,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 181.60437499999534
+    },
+    {
+      "edition": "ashtavakragita-sarit",
+      "records": 340,
+      "references": 595,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.09454199999890989,
+        "p95": 0.11033299999689916,
+        "max": 0.5531249999985448
+      },
+      "search": {
+        "query": "P",
+        "hitsReturned": 20,
+        "limit": 1000,
+        "milliseconds": 0.26304199999867706,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 74.88187499999913
+    },
+    {
+      "edition": "iliad-perseus-book1",
+      "records": 611,
+      "references": 628,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.0906669999967562,
+        "p95": 0.13187499999912689,
+        "max": 0.6228750000009313
+      },
+      "search": {
+        "query": "μ",
+        "hitsReturned": 443,
+        "limit": 1000,
+        "milliseconds": 0.870958999999857,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 98.58820900000137
+    },
+    {
+      "edition": "aeneid-perseus-book1",
+      "records": 756,
+      "references": 795,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.08416700000088895,
+        "p95": 0.15037500000471482,
+        "max": 5.205500000003667
+      },
+      "search": {
+        "query": "p",
+        "hitsReturned": 464,
+        "limit": 1000,
+        "milliseconds": 0.500333000003593,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 111.42358400000376
+    },
+    {
+      "edition": "diamond-cbeta-t235",
+      "records": 452,
+      "references": 446,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.10587500000110595,
+        "p95": 0.1298330000063288,
+        "max": 4.882333000001381
+      },
+      "search": {
+        "query": "金",
+        "hitsReturned": 4,
+        "limit": 1000,
+        "milliseconds": 0.28004199999850243,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 80.43137500000012
+    },
+    {
+      "edition": "diamond-cbeta-t235-unpunctuated-derived",
+      "records": 342,
+      "references": 342,
+      "exactRoundTrip": true,
+      "navigationSamples": 3,
+      "unknownReferenceRejected": true,
+      "lookupMilliseconds": {
+        "p50": 0.08979199999885168,
+        "p95": 0.105916000000434,
+        "max": 0.2929999999978463
+      },
+      "search": {
+        "query": "金",
+        "hitsReturned": 3,
+        "limit": 1000,
+        "milliseconds": 0.1632499999977881,
+        "mode": "exact source substring; scan baseline"
+      },
+      "totalMilliseconds": 44.723541999999725
+    }
+  ],
+  "verification": {
+    "completeDatasetRoundTrips": true,
+    "allImportedReferencesResolved": true,
+    "perRecordOrderPreserved": true,
+    "portableSecondDatabaseRebuild": true,
+    "foreignKeyCheck": "passed",
+    "sqliteIntegrity": "passed",
+    "savedChineseSearchCheckedAt": "2026-11-14T22:03:49.508Z"
+  },
+  "limitations": [
+    "This is the smallest tested reading core among the explicit candidate families, not a proof of a globally optimal universal scholarly schema.",
+    "Complete imported editions/books have declared coverage; they do not cover every religion, canon, recension, manuscript, or language.",
+    "Source import and structural preservation do not constitute independent expert verification of textual accuracy or new publication rights.",
+    "Search is an exact Unicode substring scan baseline; production language-specific indexes and bounded cursor pagination remain future work.",
+    "Rich manuscript/image/audio/apparatus semantics remain modular future tests; raw source preservation alone does not establish them.",
+    "Local SQLite timings and file sizes do not establish remote PostgreSQL/PlanetScale or D1 performance, quota fit, storage size, or historical serving capacity.",
+    "The existing $5 PlanetScale PostgreSQL database is an allowed storage candidate; this runner does not connect to it or establish its plan limits.",
+    "No production data, app routes, database binding, account plan, or deployment was changed."
+  ]
+}

@@ -1,0 +1,1595 @@
+{
+  "canonicalReferences": 37654,
+  "sourceReferences": 37654,
+  "beforeMismatchCount": 219,
+  "finalMismatchCount": 0,
+  "blockOrQsInsertions": 182,
+  "noteSpaceInsertions": 79,
+  "noteSpaceReferences": 76,
+  "remaining": [],
+  "blockQsInsertions": [
+    {
+      "reference": "NUM/7/13",
+      "kind": "block/qs",
+      "before": "of which was one hundred thirty shekels,",
+      "after": "one silver bowl of seventy shekels, afte"
+    },
+    {
+      "reference": "DEU/32/22",
+      "kind": "block/qs",
+      "before": "that burns to the lowest Sheol,",
+      "after": "devours the earth with its increase,\n"
+    },
+    {
+      "reference": "DEU/33/16",
+      "kind": "block/qs",
+      "before": " good will of him who lived in the bush.",
+      "after": "Let this come on the head of Joseph,\n"
+    },
+    {
+      "reference": "JOB/14/13",
+      "kind": "block/qs",
+      "before": "“Oh that you would hide me in Sheol,",
+      "after": "that you would keep me secret, until you"
+    },
+    {
+      "reference": "JOB/17/16",
+      "kind": "block/qs",
+      "before": "t go down with me to the gates of Sheol,",
+      "after": "or descend together into the dust?”\n"
+    },
+    {
+      "reference": "PSA/3/2",
+      "kind": "block/qs",
+      "before": "“There is no help for him in God.”",
+      "after": "Selah."
+    },
+    {
+      "reference": "PSA/8/5",
+      "kind": "block/qs",
+      "before": "made him a little lower than the angels,",
+      "after": "and crowned him with glory and honor.\n"
+    },
+    {
+      "reference": "PSA/9/17",
+      "kind": "block/qs",
+      "before": "he wicked shall be turned back to Sheol,",
+      "after": "even all the nations that forget God.\n"
+    },
+    {
+      "reference": "PSA/16/10",
+      "kind": "block/qs",
+      "before": "For you will not leave my soul in Sheol,",
+      "after": "neither will you allow your holy one to "
+    },
+    {
+      "reference": "PSA/30/3",
+      "kind": "block/qs",
+      "before": " you have brought up my soul from Sheol.",
+      "after": "You have kept me alive, that I should no"
+    },
+    {
+      "reference": "PSA/44/23",
+      "kind": "block/qs",
+      "before": "Why do you sleep, Lord?",
+      "after": "Arise!\n"
+    },
+    {
+      "reference": "PSA/49/14",
+      "kind": "block/qs",
+      "before": "They are appointed as a flock for Sheol.",
+      "after": "Death shall be their shepherd.\n"
+    },
+    {
+      "reference": "PSA/49/14",
+      "kind": "block/qs",
+      "before": "Their beauty shall decay in Sheol,",
+      "after": "far from their mansion.\n"
+    },
+    {
+      "reference": "PSA/49/15",
+      "kind": "block/qs",
+      "before": " redeem my soul from the power of Sheol,",
+      "after": "for he will receive me.\nSelah."
+    },
+    {
+      "reference": "PSA/55/15",
+      "kind": "block/qs",
+      "before": "Let them go down alive into Sheol.",
+      "after": "For wickedness is among them, in their d"
+    },
+    {
+      "reference": "PSA/55/19",
+      "kind": "block/qs",
+      "before": "will hear, and answer them.\nSelah.",
+      "after": "They never change,\n"
+    },
+    {
+      "reference": "PSA/57/3",
+      "kind": "block/qs",
+      "before": "bukes the one who is pursuing me.\nSelah.",
+      "after": "God will send out his loving kindness an"
+    },
+    {
+      "reference": "PSA/89/48",
+      "kind": "block/qs",
+      "before": "eliver his soul from the power of Sheol?",
+      "after": "Selah."
+    },
+    {
+      "reference": "PSA/90/13",
+      "kind": "block/qs",
+      "before": "Relent, Yahweh!",
+      "after": "How long?\n"
+    },
+    {
+      "reference": "PSA/107/11",
+      "kind": "block/qs",
+      "before": " they rebelled against the words of God,",
+      "after": "and condemned the counsel of the Most Hi"
+    },
+    {
+      "reference": "PSA/111/1",
+      "kind": "block/qs",
+      "before": "Praise Yah!",
+      "after": "I will give thanks to Yahweh with my who"
+    },
+    {
+      "reference": "PSA/112/1",
+      "kind": "block/qs",
+      "before": "Praise Yah!",
+      "after": "Blessed is the man who fears Yahweh,\n"
+    },
+    {
+      "reference": "PRO/1/12",
+      "kind": "block/qs",
+      "before": "Let’s swallow them up alive like Sheol,",
+      "after": "and whole, like those who go down into t"
+    },
+    {
+      "reference": "PRO/7/27",
+      "kind": "block/qs",
+      "before": "Her house is the way to Sheol,",
+      "after": "going down to the rooms of death.\n"
+    },
+    {
+      "reference": "PRO/30/16",
+      "kind": "block/qs",
+      "before": "Sheol,",
+      "after": "the barren womb;\n"
+    },
+    {
+      "reference": "SNG/8/6",
+      "kind": "block/qs",
+      "before": "Jealousy is as cruel as Sheol.",
+      "after": "Its flashes are flashes of fire,\n"
+    },
+    {
+      "reference": "ISA/5/10",
+      "kind": "block/qs",
+      "before": " of vineyard shall yield one bath,",
+      "after": "and a homer"
+    },
+    {
+      "reference": "ISA/38/10",
+      "kind": "block/qs",
+      "before": "of my life I go into the gates of Sheol.",
+      "after": "I am deprived of the residue of my years"
+    },
+    {
+      "reference": "ISA/44/3",
+      "kind": "block/qs",
+      "before": "will pour my Spirit on your descendants,",
+      "after": "and my blessing on your offspring:\n"
+    },
+    {
+      "reference": "ISA/53/10",
+      "kind": "block/qs",
+      "before": "he will see his offspring.",
+      "after": "He will prolong his days,\n"
+    },
+    {
+      "reference": "ISA/62/4",
+      "kind": "block/qs",
+      "before": "but you will be called Hephzibah,",
+      "after": "and your land Beulah;"
+    },
+    {
+      "reference": "ISA/62/4",
+      "kind": "block/qs",
+      "before": "and your land Beulah;",
+      "after": "for Yahweh delights in you,\n"
+    },
+    {
+      "reference": "JER/22/28",
+      "kind": "block/qs",
+      "before": "are they cast out, he and his offspring,",
+      "after": "and cast into a land which they don’t kn"
+    },
+    {
+      "reference": "HOS/2/1",
+      "kind": "block/qs",
+      "before": "“Say to your brothers, ‘My people!’",
+      "after": "and to your sisters, ‘My loved one!’"
+    },
+    {
+      "reference": "HOS/13/14",
+      "kind": "block/qs",
+      "before": "ill ransom them from the power of Sheol.",
+      "after": "I will redeem them from death!\n"
+    },
+    {
+      "reference": "JOL/1/13",
+      "kind": "block/qs",
+      "before": "t in sackcloth, you ministers of my God,",
+      "after": "for the meal offering and the drink offe"
+    },
+    {
+      "reference": "HAB/3/3",
+      "kind": "block/qs",
+      "before": "the Holy One from Mount Paran.\nSelah.",
+      "after": "His glory covered the heavens,\n"
+    },
+    {
+      "reference": "HAB/3/9",
+      "kind": "block/qs",
+      "before": "You called for your sworn arrows.\nSelah.",
+      "after": "You split the earth with rivers.\n"
+    },
+    {
+      "reference": "WIS/15/6",
+      "kind": "block/qs",
+      "before": "ings, and worthy of such hopes\nas these,",
+      "after": "Are both those who do, and those who des"
+    },
+    {
+      "reference": "SIR/1/28",
+      "kind": "block/qs",
+      "before": "Disobey not the fear of the Lord;",
+      "after": "And come not to him with a double heart."
+    },
+    {
+      "reference": "SIR/20/14",
+      "kind": "block/qs",
+      "before": "The gift of a fool will not profit you;",
+      "after": "For his eyes are many instead of one.\n"
+    },
+    {
+      "reference": "MAT/5/3",
+      "kind": "block/qs",
+      "before": "“Blessed are the poor in spirit,",
+      "after": "for theirs is the Kingdom of Heaven."
+    },
+    {
+      "reference": "MAT/5/4",
+      "kind": "block/qs",
+      "before": "Blessed are those who mourn,",
+      "after": "for they shall be comforted."
+    },
+    {
+      "reference": "MAT/5/5",
+      "kind": "block/qs",
+      "before": "Blessed are the gentle,",
+      "after": "for they shall inherit the earth."
+    },
+    {
+      "reference": "MAT/5/7",
+      "kind": "block/qs",
+      "before": "Blessed are the merciful,",
+      "after": "for they shall obtain mercy."
+    },
+    {
+      "reference": "MAT/5/8",
+      "kind": "block/qs",
+      "before": "Blessed are the pure in heart,",
+      "after": "for they shall see God."
+    },
+    {
+      "reference": "MAT/5/9",
+      "kind": "block/qs",
+      "before": "Blessed are the peacemakers,",
+      "after": "for they shall be called children of God"
+    },
+    {
+      "reference": "MAT/8/32",
+      "kind": "block/qs",
+      "before": "He said to them,\n“Go!”",
+      "after": "They came out, and went into the herd of"
+    },
+    {
+      "reference": "MAT/9/24",
+      "kind": "block/qs",
+      "before": "ause the girl isn’t dead, but sleeping.”",
+      "after": "They were ridiculing him.\n"
+    },
+    {
+      "reference": "MAT/9/28",
+      "kind": "block/qs",
+      "before": " you believe that I am able to do this?”",
+      "after": "They told him, “Yes, Lord.”\n"
+    },
+    {
+      "reference": "MAT/13/14",
+      "kind": "block/qs",
+      "before": "‘By hearing you will hear,",
+      "after": "and will in no way understand;"
+    },
+    {
+      "reference": "MAT/13/14",
+      "kind": "block/qs",
+      "before": "and will in no way understand;",
+      "after": "Seeing you will see,"
+    },
+    {
+      "reference": "MAT/13/14",
+      "kind": "block/qs",
+      "before": "Seeing you will see,",
+      "after": "and will in no way perceive:"
+    },
+    {
+      "reference": "MAT/13/15",
+      "kind": "block/qs",
+      "before": "r this people’s heart has grown callous,",
+      "after": "their ears are dull of hearing,"
+    },
+    {
+      "reference": "MAT/13/15",
+      "kind": "block/qs",
+      "before": "their ears are dull of hearing,",
+      "after": "they have closed their eyes;"
+    },
+    {
+      "reference": "MAT/13/15",
+      "kind": "block/qs",
+      "before": "they have closed their eyes;",
+      "after": "or else perhaps they might perceive with"
+    },
+    {
+      "reference": "MAT/13/15",
+      "kind": "block/qs",
+      "before": "aps they might perceive with their eyes,",
+      "after": "hear with their ears,"
+    },
+    {
+      "reference": "MAT/13/15",
+      "kind": "block/qs",
+      "before": "hear with their ears,",
+      "after": "understand with their heart,"
+    },
+    {
+      "reference": "MAT/13/15",
+      "kind": "block/qs",
+      "before": "understand with their heart,",
+      "after": "and would turn again;"
+    },
+    {
+      "reference": "MAT/13/15",
+      "kind": "block/qs",
+      "before": "and would turn again;",
+      "after": "and I would heal them.’"
+    },
+    {
+      "reference": "MAT/13/28",
+      "kind": "block/qs",
+      "before": " said to them, ‘An enemy has done this.’",
+      "after": "“The servants asked him, ‘Do you want us"
+    },
+    {
+      "reference": "MAT/14/29",
+      "kind": "block/qs",
+      "before": "He said,\n“Come!”",
+      "after": "Peter stepped down from the boat, and wa"
+    },
+    {
+      "reference": "MAT/15/8",
+      "kind": "block/qs",
+      "before": "people draw near to me with their mouth,",
+      "after": "and honor me with their lips;"
+    },
+    {
+      "reference": "MAT/15/8",
+      "kind": "block/qs",
+      "before": "and honor me with their lips;",
+      "after": "but their heart is far from me."
+    },
+    {
+      "reference": "MAT/15/9",
+      "kind": "block/qs",
+      "before": "And in vain do they worship me,",
+      "after": "teaching as doctrine rules made by men.’"
+    },
+    {
+      "reference": "MAT/15/34",
+      "kind": "block/qs",
+      "before": " to them,\n“How many loaves do you have?”",
+      "after": "They said, “Seven, and a few small fish."
+    },
+    {
+      "reference": "MAT/16/4",
+      "kind": "block/qs",
+      "before": ", except the sign of the prophet Jonah.”",
+      "after": "He left them, and departed.\n"
+    },
+    {
+      "reference": "MAT/20/7",
+      "kind": "block/qs",
+      "before": "d to him, ‘Because no one has hired us.’",
+      "after": "“He said to them, ‘You also go into the "
+    },
+    {
+      "reference": "MAT/20/21",
+      "kind": "block/qs",
+      "before": "He said to her,\n“What do you want?”",
+      "after": "She said to him, “Command that these, my"
+    },
+    {
+      "reference": "MAT/20/22",
+      "kind": "block/qs",
+      "before": "th the baptism that I am baptized with?”",
+      "after": "They said to him, “We are able.”\n"
+    },
+    {
+      "reference": "MAT/21/31",
+      "kind": "block/qs",
+      "before": " of the two did the will of his father?”",
+      "after": "They said to him, “The first.”\n"
+    },
+    {
+      "reference": "MAT/21/42",
+      "kind": "block/qs",
+      "before": "‘The stone which the builders rejected,",
+      "after": "the same was made the head of the corner"
+    },
+    {
+      "reference": "MAT/21/42",
+      "kind": "block/qs",
+      "before": "he same was made the head of the corner.",
+      "after": "This was from the Lord."
+    },
+    {
+      "reference": "MAT/21/42",
+      "kind": "block/qs",
+      "before": "This was from the Lord.",
+      "after": "It is marvelous in our eyes?’"
+    },
+    {
+      "reference": "MAT/22/19",
+      "kind": "block/qs",
+      "before": "Show me the tax money.”",
+      "after": "They brought to him a denarius.\n"
+    },
+    {
+      "reference": "MAT/22/44",
+      "kind": "block/qs",
+      "before": "‘The Lord said to my Lord,",
+      "after": "sit on my right hand,"
+    },
+    {
+      "reference": "MAT/22/44",
+      "kind": "block/qs",
+      "before": "sit on my right hand,",
+      "after": "until I make your enemies a footstool fo"
+    },
+    {
+      "reference": "MAT/26/56",
+      "kind": "block/qs",
+      "before": "res of the prophets might be fulfilled.”",
+      "after": "Then all the disciples left him, and fle"
+    },
+    {
+      "reference": "MAT/28/9",
+      "kind": "block/qs",
+      "before": "hold, Jesus met them, saying,\n“Rejoice!”",
+      "after": "They came and took hold of his feet, and"
+    },
+    {
+      "reference": "MRK/5/9",
+      "kind": "block/qs",
+      "before": "He asked him,\n“What is your name?”",
+      "after": "He said to him, “My name is Legion, for "
+    },
+    {
+      "reference": "MRK/6/37",
+      "kind": "block/qs",
+      "before": " them,\n“You give them something to eat.”",
+      "after": "They asked him, “Shall we go and buy two"
+    },
+    {
+      "reference": "MRK/6/38",
+      "kind": "block/qs",
+      "before": ",\n“How many loaves do you have? Go see.”",
+      "after": "When they knew, they said, “Five, and tw"
+    },
+    {
+      "reference": "MRK/7/6",
+      "kind": "block/qs",
+      "before": "esy of you hypocrites, as it is written,",
+      "after": "‘This people honors me with their lips,"
+    },
+    {
+      "reference": "MRK/7/6",
+      "kind": "block/qs",
+      "before": "‘This people honors me with their lips,",
+      "after": "but their heart is far from me."
+    },
+    {
+      "reference": "MRK/7/7",
+      "kind": "block/qs",
+      "before": "But they worship me in vain,",
+      "after": "teaching as doctrines the commandments o"
+    },
+    {
+      "reference": "MRK/8/5",
+      "kind": "block/qs",
+      "before": "ked them,\n“How many loaves do you have?”",
+      "after": "They said, “Seven.”\n"
+    },
+    {
+      "reference": "MRK/8/19",
+      "kind": "block/qs",
+      "before": " full of broken pieces did you take up?”",
+      "after": "They told him, “Twelve.”\n"
+    },
+    {
+      "reference": "MRK/8/20",
+      "kind": "block/qs",
+      "before": " full of broken pieces did you take up?”",
+      "after": "They told him, “Seven.”\n"
+    },
+    {
+      "reference": "MRK/8/29",
+      "kind": "block/qs",
+      "before": "to them,\n“But who do you say that I am?”",
+      "after": "Peter answered, “You are the Christ.”\n"
+    },
+    {
+      "reference": "MRK/9/21",
+      "kind": "block/qs",
+      "before": "has it been since this has come to him?”",
+      "after": "He said, “From childhood.\n"
+    },
+    {
+      "reference": "MRK/10/49",
+      "kind": "block/qs",
+      "before": "Jesus stood still, and said,\n“Call him.”",
+      "after": "They called the blind man, saying to him"
+    },
+    {
+      "reference": "MRK/10/51",
+      "kind": "block/qs",
+      "before": "im,\n“What do you want me to do for you?”",
+      "after": "The blind man said to him, “Rabboni,"
+    },
+    {
+      "reference": "MRK/12/10",
+      "kind": "block/qs",
+      "before": "Haven’t you even read this Scripture:",
+      "after": "‘The stone which the builders rejected,"
+    },
+    {
+      "reference": "MRK/12/10",
+      "kind": "block/qs",
+      "before": "‘The stone which the builders rejected,",
+      "after": "the same was made the head of the corner"
+    },
+    {
+      "reference": "MRK/12/11",
+      "kind": "block/qs",
+      "before": "This was from the Lord,",
+      "after": "it is marvelous in our eyes’?”"
+    },
+    {
+      "reference": "MRK/12/16",
+      "kind": "block/qs",
+      "before": ",\n“Whose is this image and inscription?”",
+      "after": "They said to him, “Caesar’s.”\n"
+    },
+    {
+      "reference": "MRK/12/17",
+      "kind": "block/qs",
+      "before": ", and to God the things that are God’s.”",
+      "after": "They marveled greatly at him.\n"
+    },
+    {
+      "reference": "MRK/12/34",
+      "kind": "block/qs",
+      "before": "m,\n“You are not far from God’s Kingdom.”",
+      "after": "No one dared ask him any question after "
+    },
+    {
+      "reference": "MRK/12/36",
+      "kind": "block/qs",
+      "before": "r David himself said in the Holy Spirit,",
+      "after": "‘The Lord said to my Lord,"
+    },
+    {
+      "reference": "MRK/12/36",
+      "kind": "block/qs",
+      "before": "‘The Lord said to my Lord,",
+      "after": "“Sit at my right hand,"
+    },
+    {
+      "reference": "MRK/12/36",
+      "kind": "block/qs",
+      "before": "“Sit at my right hand,",
+      "after": "until I make your enemies the footstool "
+    },
+    {
+      "reference": "MRK/13/23",
+      "kind": "block/qs",
+      "before": "But you watch.",
+      "after": "“Behold, I have told you all things befo"
+    },
+    {
+      "reference": "LUK/4/18",
+      "kind": "block/qs",
+      "before": "“The Spirit of the Lord is on me,",
+      "after": "because he has anointed me to preach goo"
+    },
+    {
+      "reference": "LUK/4/18",
+      "kind": "block/qs",
+      "before": "nted me to preach good news to the poor.",
+      "after": "He has sent me to heal the broken hearte"
+    },
+    {
+      "reference": "LUK/4/18",
+      "kind": "block/qs",
+      "before": " has sent me to heal the broken hearted,",
+      "after": "to proclaim release to the captives,"
+    },
+    {
+      "reference": "LUK/4/18",
+      "kind": "block/qs",
+      "before": "to proclaim release to the captives,",
+      "after": "recovering of sight to the blind,"
+    },
+    {
+      "reference": "LUK/4/18",
+      "kind": "block/qs",
+      "before": "recovering of sight to the blind,",
+      "after": "to deliver those who are crushed,"
+    },
+    {
+      "reference": "LUK/5/13",
+      "kind": "block/qs",
+      "before": "him, saying,\n“I want to. Be made clean.”",
+      "after": "Immediately the leprosy left him.\n"
+    },
+    {
+      "reference": "LUK/6/20",
+      "kind": "block/qs",
+      "before": "“Blessed are you who are poor,",
+      "after": "God’s Kingdom is yours."
+    },
+    {
+      "reference": "LUK/6/21",
+      "kind": "block/qs",
+      "before": "Blessed are you who hunger now,",
+      "after": "for you will be filled."
+    },
+    {
+      "reference": "LUK/6/21",
+      "kind": "block/qs",
+      "before": "for you will be filled.",
+      "after": "Blessed are you who weep now,"
+    },
+    {
+      "reference": "LUK/6/21",
+      "kind": "block/qs",
+      "before": "Blessed are you who weep now,",
+      "after": "for you will laugh."
+    },
+    {
+      "reference": "LUK/6/24",
+      "kind": "block/qs",
+      "before": "“But woe to you who are rich!",
+      "after": "For you have received your consolation."
+    },
+    {
+      "reference": "LUK/6/25",
+      "kind": "block/qs",
+      "before": "Woe to you, you who are full now,",
+      "after": "for you will be hungry."
+    },
+    {
+      "reference": "LUK/6/25",
+      "kind": "block/qs",
+      "before": "for you will be hungry.",
+      "after": "Woe to you who laugh now,"
+    },
+    {
+      "reference": "LUK/6/25",
+      "kind": "block/qs",
+      "before": "Woe to you who laugh now,",
+      "after": "for you will mourn and weep."
+    },
+    {
+      "reference": "LUK/6/26",
+      "kind": "block/qs",
+      "before": "men speak well of you,",
+      "after": "for their fathers did the same thing to "
+    },
+    {
+      "reference": "LUK/6/36",
+      "kind": "block/qs",
+      "before": "“Therefore be merciful,",
+      "after": "even as your Father is also merciful."
+    },
+    {
+      "reference": "LUK/6/37",
+      "kind": "block/qs",
+      "before": "Don’t judge,",
+      "after": "and you won’t be judged."
+    },
+    {
+      "reference": "LUK/6/37",
+      "kind": "block/qs",
+      "before": "and you won’t be judged.",
+      "after": "Don’t condemn,"
+    },
+    {
+      "reference": "LUK/6/37",
+      "kind": "block/qs",
+      "before": "Don’t condemn,",
+      "after": "and you won’t be condemned."
+    },
+    {
+      "reference": "LUK/6/37",
+      "kind": "block/qs",
+      "before": "and you won’t be condemned.",
+      "after": "Set free,"
+    },
+    {
+      "reference": "LUK/6/37",
+      "kind": "block/qs",
+      "before": "Set free,",
+      "after": "and you will be set free."
+    },
+    {
+      "reference": "LUK/7/27",
+      "kind": "block/qs",
+      "before": "This is he of whom it is written,",
+      "after": "‘Behold, I send my messenger before your"
+    },
+    {
+      "reference": "LUK/7/27",
+      "kind": "block/qs",
+      "before": "d, I send my messenger before your face,",
+      "after": "who will prepare your way before you.’"
+    },
+    {
+      "reference": "LUK/8/30",
+      "kind": "block/qs",
+      "before": "Jesus asked him,\n“What is your name?”",
+      "after": "He said, “Legion,” for many demons had e"
+    },
+    {
+      "reference": "LUK/8/45",
+      "kind": "block/qs",
+      "before": "Jesus said,\n“Who touched me?”",
+      "after": "When all denied it, Peter and those with"
+    },
+    {
+      "reference": "LUK/9/13",
+      "kind": "block/qs",
+      "before": " them,\n“You give them something to eat.”",
+      "after": "They said, “We have no more than five lo"
+    },
+    {
+      "reference": "LUK/9/20",
+      "kind": "block/qs",
+      "before": "to them,\n“But who do you say that I am?”",
+      "after": "Peter answered, “The Christ of God.”\n"
+    },
+    {
+      "reference": "LUK/9/56",
+      "kind": "block/qs",
+      "before": " destroy men’s lives, but to save them.”",
+      "after": "They went to another village.\n"
+    },
+    {
+      "reference": "LUK/9/59",
+      "kind": "block/qs",
+      "before": "He said to another,\n“Follow me!”",
+      "after": "But he said, “Lord, allow me first to go"
+    },
+    {
+      "reference": "LUK/11/2",
+      "kind": "block/qs",
+      "before": "He said to them,\n“When you pray, say,",
+      "after": "‘Our Father in heaven,"
+    },
+    {
+      "reference": "LUK/11/2",
+      "kind": "block/qs",
+      "before": "‘Our Father in heaven,",
+      "after": "may your name be kept holy."
+    },
+    {
+      "reference": "LUK/11/2",
+      "kind": "block/qs",
+      "before": "may your name be kept holy.",
+      "after": "May your Kingdom come."
+    },
+    {
+      "reference": "LUK/11/2",
+      "kind": "block/qs",
+      "before": "May your Kingdom come.",
+      "after": "May your will be done on earth, as it is"
+    },
+    {
+      "reference": "LUK/11/4",
+      "kind": "block/qs",
+      "before": "Forgive us our sins,",
+      "after": "for we ourselves also forgive everyone w"
+    },
+    {
+      "reference": "LUK/11/4",
+      "kind": "block/qs",
+      "before": "Bring us not into temptation,",
+      "after": "but deliver us from the evil one.’”"
+    },
+    {
+      "reference": "LUK/14/18",
+      "kind": "block/qs",
+      "before": "They all as one began to make excuses.",
+      "after": "“The first said to him, ‘I have bought a"
+    },
+    {
+      "reference": "LUK/18/41",
+      "kind": "block/qs",
+      "before": "“What do you want me to do?”",
+      "after": "He said, “Lord, that I may see again.”\n"
+    },
+    {
+      "reference": "LUK/20/16",
+      "kind": "block/qs",
+      "before": ", and will give the vineyard to others.”",
+      "after": "When they heard it, they said, “May it n"
+    },
+    {
+      "reference": "LUK/20/17",
+      "kind": "block/qs",
+      "before": "aid,\n“Then what is this that is written,",
+      "after": "‘The stone which the builders rejected,"
+    },
+    {
+      "reference": "LUK/20/17",
+      "kind": "block/qs",
+      "before": "‘The stone which the builders rejected,",
+      "after": "the same was made the chief cornerstone?"
+    },
+    {
+      "reference": "LUK/20/42",
+      "kind": "block/qs",
+      "before": "avid himself says in the book of Psalms,",
+      "after": "‘The Lord said to my Lord,"
+    },
+    {
+      "reference": "LUK/20/42",
+      "kind": "block/qs",
+      "before": "‘The Lord said to my Lord,",
+      "after": "“Sit at my right hand,"
+    },
+    {
+      "reference": "LUK/22/35",
+      "kind": "block/qs",
+      "before": "llet, and shoes, did you lack anything?”",
+      "after": "They said, “Nothing.”\n"
+    },
+    {
+      "reference": "LUK/23/34",
+      "kind": "block/qs",
+      "before": "or they don’t know what they are doing.”",
+      "after": "Dividing his garments among them, they c"
+    },
+    {
+      "reference": "LUK/24/19",
+      "kind": "block/qs",
+      "before": "He said to them,\n“What things?”",
+      "after": "They said to him, “The things concerning"
+    },
+    {
+      "reference": "JHN/1/38",
+      "kind": "block/qs",
+      "before": "aid to them,\n“What are you looking for?”",
+      "after": "They said to him, “Rabbi” (which is to s"
+    },
+    {
+      "reference": "JHN/1/39",
+      "kind": "block/qs",
+      "before": "He said to them,\n“Come, and see.”",
+      "after": "They came and saw where he was staying, "
+    },
+    {
+      "reference": "JHN/8/41",
+      "kind": "block/qs",
+      "before": "You do the works of your father.”",
+      "after": "They said to him, “We were not born of s"
+    },
+    {
+      "reference": "JHN/11/34",
+      "kind": "block/qs",
+      "before": "and said,\n“Where have you laid him?”",
+      "after": "They told him, “Lord, come and see.”\n"
+    },
+    {
+      "reference": "JHN/11/39",
+      "kind": "block/qs",
+      "before": "Jesus said,\n“Take away the stone.”",
+      "after": "Martha, the sister of him who was dead, "
+    },
+    {
+      "reference": "JHN/12/28",
+      "kind": "block/qs",
+      "before": "Father, glorify your name!”",
+      "after": "Then there came a voice out of the sky, "
+    },
+    {
+      "reference": "JHN/18/5",
+      "kind": "block/qs",
+      "before": "Jesus said to them,\n“I am he.”",
+      "after": "Judas also, who betrayed him, was standi"
+    },
+    {
+      "reference": "JHN/18/7",
+      "kind": "block/qs",
+      "before": "e asked them,\n“Who are you looking for?”",
+      "after": "They said, “Jesus of Nazareth.”\n"
+    },
+    {
+      "reference": "JHN/19/24",
+      "kind": "block/qs",
+      "before": "For my cloak they cast lots.”",
+      "after": "Therefore the soldiers did these things."
+    },
+    {
+      "reference": "JHN/20/15",
+      "kind": "block/qs",
+      "before": "e you weeping? Who are you looking for?”",
+      "after": "She, supposing him to be the gardener, s"
+    },
+    {
+      "reference": "JHN/20/16",
+      "kind": "block/qs",
+      "before": "Jesus said to her,\n“Mary.”",
+      "after": "She turned and said to him, “Rabboni!”"
+    },
+    {
+      "reference": "JHN/21/6",
+      "kind": "block/qs",
+      "before": "de of the boat, and you will find some.”",
+      "after": "They cast it therefore, and now they wer"
+    },
+    {
+      "reference": "JHN/21/12",
+      "kind": "block/qs",
+      "before": " said to them,\n“Come and eat breakfast.”",
+      "after": "None of the disciples dared inquire of h"
+    },
+    {
+      "reference": "JHN/21/15",
+      "kind": "block/qs",
+      "before": " Jonah, do you love me more than these?”",
+      "after": "He said to him, “Yes, Lord; you know tha"
+    },
+    {
+      "reference": "JHN/21/16",
+      "kind": "block/qs",
+      "before": ",\n“Simon, son of Jonah, do you love me?”",
+      "after": "He said to him, “Yes, Lord; you know tha"
+    },
+    {
+      "reference": "JHN/21/17",
+      "kind": "block/qs",
+      "before": "of Jonah, do you have affection for me?”",
+      "after": "Peter was grieved because he asked him t"
+    },
+    {
+      "reference": "ACT/1/20",
+      "kind": "block/qs",
+      "before": "Let no one dwell therein;’",
+      "after": "and,\n"
+    },
+    {
+      "reference": "ACT/2/27",
+      "kind": "block/qs",
+      "before": "use you will not leave my soul in Hades,",
+      "after": "neither will you allow your Holy One to "
+    },
+    {
+      "reference": "ACT/9/10",
+      "kind": "block/qs",
+      "before": "Lord said to him in a vision,\n“Ananias!”",
+      "after": "He said, “Behold, it’s me, Lord.”\n"
+    },
+    {
+      "reference": "ROM/3/13",
+      "kind": "block/qs",
+      "before": "th their tongues they have used deceit.”",
+      "after": "“The poison of vipers is under their lip"
+    },
+    {
+      "reference": "2CO/6/2",
+      "kind": "block/qs",
+      "before": "in a day of salvation I helped you.”",
+      "after": "Behold, now is the acceptable time. Beho"
+    },
+    {
+      "reference": "HEB/1/5",
+      "kind": "block/qs",
+      "before": "Today I have become your father?”",
+      "after": "and again,\n"
+    },
+    {
+      "reference": "HEB/2/8",
+      "kind": "block/qs",
+      "before": "ll things in subjection under his feet.”",
+      "after": "For in that he subjected all things to h"
+    },
+    {
+      "reference": "HEB/8/11",
+      "kind": "block/qs",
+      "before": " not teach every man his fellow citizen,",
+      "after": "and every man his brother, saying, ‘Know"
+    },
+    {
+      "reference": "HEB/10/16",
+      "kind": "block/qs",
+      "before": "I will also write them on their mind;’”",
+      "after": "then he says,\n"
+    },
+    {
+      "reference": "1PE/1/25",
+      "kind": "block/qs",
+      "before": "but the Lord’s word endures forever.”",
+      "after": "This is the word of Good News which was "
+    },
+    {
+      "reference": "1PE/2/8",
+      "kind": "block/qs",
+      "before": "ne of stumbling, and a rock of offense.”",
+      "after": "For they stumble at the word, being diso"
+    },
+    {
+      "reference": "REV/2/1",
+      "kind": "block/qs",
+      "before": " angel of the assembly in Ephesus write:",
+      "after": "“He who holds the seven stars in his rig"
+    },
+    {
+      "reference": "REV/2/8",
+      "kind": "block/qs",
+      "before": "e angel of the assembly in Smyrna write:",
+      "after": "“The first and the last, who was dead, a"
+    },
+    {
+      "reference": "REV/2/12",
+      "kind": "block/qs",
+      "before": "angel of the assembly in Pergamum write:",
+      "after": "“He who has the sharp two-edged sword sa"
+    },
+    {
+      "reference": "REV/2/18",
+      "kind": "block/qs",
+      "before": "angel of the assembly in Thyatira write:",
+      "after": "“The Son of God, who has his eyes like a"
+    },
+    {
+      "reference": "REV/3/1",
+      "kind": "block/qs",
+      "before": "e angel of the assembly in Sardis write:",
+      "after": "“He who has the seven Spirits of God, an"
+    },
+    {
+      "reference": "REV/3/1",
+      "kind": "block/qs",
+      "before": ", and the seven stars says these things:",
+      "after": "“I know your works, that you have a repu"
+    },
+    {
+      "reference": "REV/3/7",
+      "kind": "block/qs",
+      "before": "l of the assembly in Philadelphia write:",
+      "after": "“He who is holy, he who is true, he who "
+    },
+    {
+      "reference": "REV/3/14",
+      "kind": "block/qs",
+      "before": "angel of the assembly in Laodicea write:",
+      "after": "“The Amen, the Faithful and True Witness"
+    }
+  ],
+  "noteInsertions": [
+    {
+      "reference": "MAT/4/10",
+      "kind": "intervening-note",
+      "before": "Then Jesus said to him,\n“Get behind me,",
+      "after": "Satan! For it is written, ‘You shall wor"
+    },
+    {
+      "reference": "MAT/5/18",
+      "kind": "intervening-note",
+      "before": " pass away, not even one smallest letter",
+      "after": "or one tiny pen stroke"
+    },
+    {
+      "reference": "MAT/5/18",
+      "kind": "intervening-note",
+      "before": "or one tiny pen stroke",
+      "after": "shall in any way pass away from the law,"
+    },
+    {
+      "reference": "MAT/5/21",
+      "kind": "intervening-note",
+      "before": "he ancient ones, ‘You shall not murder;’",
+      "after": "and ‘Whoever murders will be in danger o"
+    },
+    {
+      "reference": "MAT/5/47",
+      "kind": "intervening-note",
+      "before": "an others? Don’t even the tax collectors",
+      "after": "do the same?\n"
+    },
+    {
+      "reference": "MAT/6/27",
+      "kind": "intervening-note",
+      "before": "ou, by being anxious, can add one moment",
+      "after": "to his lifespan?\n"
+    },
+    {
+      "reference": "MAT/7/14",
+      "kind": "intervening-note",
+      "before": "How",
+      "after": "narrow is the gate, and restricted is th"
+    },
+    {
+      "reference": "MAT/9/13",
+      "kind": "intervening-note",
+      "before": "ns: ‘I desire mercy, and not sacrifice,’",
+      "after": "for I came not to call the righteous, bu"
+    },
+    {
+      "reference": "MAT/10/8",
+      "kind": "intervening-note",
+      "before": "Heal the sick, cleanse the lepers,",
+      "after": "and cast out demons. Freely you received"
+    },
+    {
+      "reference": "MAT/10/25",
+      "kind": "intervening-note",
+      "before": "alled the master of the house Beelzebul,",
+      "after": "how much more those of his household!\n"
+    },
+    {
+      "reference": "MAT/10/29",
+      "kind": "intervening-note",
+      "before": " two sparrows sold for an assarion coin?",
+      "after": "Not one of them falls on the ground apar"
+    },
+    {
+      "reference": "MAT/11/5",
+      "kind": "intervening-note",
+      "before": " the lepers are cleansed, the deaf hear,",
+      "after": "the dead are raised up, and the poor hav"
+    },
+    {
+      "reference": "MAT/12/7",
+      "kind": "intervening-note",
+      "before": "ns, ‘I desire mercy, and not sacrifice,’",
+      "after": "you wouldn’t have condemned the guiltles"
+    },
+    {
+      "reference": "MAT/12/35",
+      "kind": "intervening-note",
+      "before": "nd the evil man out of his evil treasure",
+      "after": "brings out evil things.\n"
+    },
+    {
+      "reference": "MAT/13/25",
+      "kind": "intervening-note",
+      "before": "t, his enemy came and sowed darnel weeds",
+      "after": "also among the wheat, and went away.\n"
+    },
+    {
+      "reference": "MAT/13/33",
+      "kind": "intervening-note",
+      "before": " a woman took, and hid in three measures",
+      "after": "of meal, until it was all leavened.”"
+    },
+    {
+      "reference": "MAT/15/4",
+      "kind": "intervening-note",
+      "before": "ed, ‘Honor your father and your mother,’",
+      "after": "and, ‘He who speaks evil of father or mo"
+    },
+    {
+      "reference": "MAT/16/18",
+      "kind": "intervening-note",
+      "before": "I also tell you that you are Peter,",
+      "after": "and on this rock\n"
+    },
+    {
+      "reference": "MAT/16/18",
+      "kind": "intervening-note",
+      "before": "uild my assembly, and the gates of Hades",
+      "after": "will not prevail against it.\n"
+    },
+    {
+      "reference": "MAT/17/27",
+      "kind": "intervening-note",
+      "before": " its mouth, you will find a stater coin.",
+      "after": "Take that, and give it to them for me an"
+    },
+    {
+      "reference": "MAT/18/9",
+      "kind": "intervening-note",
+      "before": "ing two eyes to be cast into the Gehenna",
+      "after": "of fire.\n"
+    },
+    {
+      "reference": "MAT/18/28",
+      "kind": "intervening-note",
+      "before": "vants, who owed him one hundred denarii,",
+      "after": "and he grabbed him, and took him by the "
+    },
+    {
+      "reference": "MAT/19/17",
+      "kind": "intervening-note",
+      "before": "e said to him,\n“Why do you call me good?",
+      "after": "No one is good but one, that is, God. Bu"
+    },
+    {
+      "reference": "MAT/19/19",
+      "kind": "intervening-note",
+      "before": "‘Honor your father and your mother.’",
+      "after": "And, ‘You shall love your neighbor as yo"
+    },
+    {
+      "reference": "MAT/20/2",
+      "kind": "intervening-note",
+      "before": " agreed with the laborers for a denarius",
+      "after": "a day, he sent them into his vineyard.\n"
+    },
+    {
+      "reference": "MAT/20/3",
+      "kind": "intervening-note",
+      "before": "He went out about the third hour,",
+      "after": "and saw others standing idle in the mark"
+    },
+    {
+      "reference": "MAT/20/5",
+      "kind": "intervening-note",
+      "before": " out about the sixth and the ninth hour,",
+      "after": "and did likewise.\n"
+    },
+    {
+      "reference": "MAT/20/6",
+      "kind": "intervening-note",
+      "before": "About the eleventh hour",
+      "after": "he went out, and found others standing i"
+    },
+    {
+      "reference": "MAT/20/26",
+      "kind": "intervening-note",
+      "before": "sires to become great among you shall be",
+      "after": "your servant.\n"
+    },
+    {
+      "reference": "MAT/21/13",
+      "kind": "intervening-note",
+      "before": "ouse shall be called a house of prayer,’",
+      "after": "but you have made it a den of robbers!”"
+    },
+    {
+      "reference": "MAT/22/32",
+      "kind": "intervening-note",
+      "before": "the God of Isaac, and the God of Jacob?’",
+      "after": "God is not the God of the dead, but of t"
+    },
+    {
+      "reference": "MAT/23/5",
+      "kind": "intervening-note",
+      "before": "broad, enlarge the fringes",
+      "after": "of their garments,\n"
+    },
+    {
+      "reference": "MAT/23/15",
+      "kind": "intervening-note",
+      "before": " make him twice as much a son of Gehenna",
+      "after": "as yourselves.\n"
+    },
+    {
+      "reference": "MAT/23/21",
+      "kind": "intervening-note",
+      "before": "rs by it, and by him who has been living",
+      "after": "in it.\n"
+    },
+    {
+      "reference": "MAT/23/23",
+      "kind": "intervening-note",
+      "before": "es! For you tithe mint, dill, and cumin,",
+      "after": "and have left undone the weightier matte"
+    },
+    {
+      "reference": "MAT/24/15",
+      "kind": "intervening-note",
+      "before": ", you see the abomination of desolation,",
+      "after": "which was spoken of through Daniel the p"
+    },
+    {
+      "reference": "MAT/24/28",
+      "kind": "intervening-note",
+      "before": "e carcass is, that is where the vultures",
+      "after": "gather together.\n"
+    },
+    {
+      "reference": "MAT/24/34",
+      "kind": "intervening-note",
+      "before": "st certainly I tell you, this generation",
+      "after": "will not pass away, until all these thin"
+    },
+    {
+      "reference": "MAT/24/36",
+      "kind": "intervening-note",
+      "before": "and hour, not even the angels of heaven,",
+      "after": "but my Father only."
+    },
+    {
+      "reference": "MAT/27/46",
+      "kind": "intervening-note",
+      "before": "th a loud voice, saying,\n“Eli, Eli, lima",
+      "after": "sabachthani?”\n That is,\n“My God, my God,"
+    },
+    {
+      "reference": "MAT/28/19",
+      "kind": "intervening-note",
+      "before": "Go",
+      "after": "and make disciples of all nations, bapti"
+    },
+    {
+      "reference": "MRK/4/4",
+      "kind": "intervening-note",
+      "before": "ome seed fell by the road, and the birds",
+      "after": "came and devoured it.\n"
+    },
+    {
+      "reference": "MRK/6/50",
+      "kind": "intervening-note",
+      "before": "m, and said to them,\n“Cheer up! It is I!",
+      "after": "Don’t be afraid.”"
+    },
+    {
+      "reference": "MRK/7/10",
+      "kind": "intervening-note",
+      "before": "id, ‘Honor your father and your mother;’",
+      "after": "and, ‘He who speaks evil of father or mo"
+    },
+    {
+      "reference": "MRK/9/47",
+      "kind": "intervening-note",
+      "before": "ing two eyes to be cast into the Gehenna",
+      "after": "of fire,\n"
+    },
+    {
+      "reference": "MRK/10/8",
+      "kind": "intervening-note",
+      "before": "and the two will become one flesh,",
+      "after": "so that they are no longer two, but one "
+    },
+    {
+      "reference": "MRK/11/17",
+      "kind": "intervening-note",
+      "before": " a house of prayer for all the nations?’",
+      "after": "But you have made it a den of robbers!”"
+    },
+    {
+      "reference": "MRK/12/30",
+      "kind": "intervening-note",
+      "before": " your mind, and with all your strength.’",
+      "after": "This is the first commandment.\n"
+    },
+    {
+      "reference": "MRK/12/31",
+      "kind": "intervening-note",
+      "before": "u shall love your neighbor as yourself.’",
+      "after": "There is no other commandment greater th"
+    },
+    {
+      "reference": "MRK/13/6",
+      "kind": "intervening-note",
+      "before": "will come in my name, saying, ‘I am he!’",
+      "after": "and will lead many astray."
+    },
+    {
+      "reference": "MRK/13/14",
+      "kind": "intervening-note",
+      "before": "n you see the abomination of desolation,",
+      "after": "spoken of by Daniel the prophet, standin"
+    },
+    {
+      "reference": "MRK/13/30",
+      "kind": "intervening-note",
+      "before": " certainly I say to you, this generation",
+      "after": "will not pass away until all these thing"
+    },
+    {
+      "reference": "LUK/6/26",
+      "kind": "intervening-note",
+      "before": "Woe,",
+      "after": "when"
+    },
+    {
+      "reference": "LUK/6/26",
+      "kind": "intervening-note",
+      "before": "when",
+      "after": "men speak well of you,"
+    },
+    {
+      "reference": "LUK/6/38",
+      "kind": "intervening-note",
+      "before": " and running over, will be given to you.",
+      "after": "For with the same measure you measure it"
+    },
+    {
+      "reference": "LUK/9/23",
+      "kind": "intervening-note",
+      "before": "let him deny himself, take up his cross,",
+      "after": "and follow me.\n"
+    },
+    {
+      "reference": "LUK/12/5",
+      "kind": "intervening-note",
+      "before": " killed, has power to cast into Gehenna.",
+      "after": "Yes, I tell you, fear him."
+    },
+    {
+      "reference": "LUK/14/5",
+      "kind": "intervening-note",
+      "before": "nswered them,\n“Which of you, if your son",
+      "after": "or an ox fell into a well, wouldn’t imme"
+    },
+    {
+      "reference": "LUK/14/26",
+      "kind": "intervening-note",
+      "before": "nyone comes to me, and doesn’t disregard",
+      "after": "his own father, mother, wife, children, "
+    },
+    {
+      "reference": "LUK/15/8",
+      "kind": "intervening-note",
+      "before": "Or what woman, if she had ten drachma",
+      "after": "coins, if she lost one drachma coin, wou"
+    },
+    {
+      "reference": "LUK/22/37",
+      "kind": "intervening-note",
+      "before": "me: ‘He was counted with transgressors.’",
+      "after": "For that which concerns me has an end.”"
+    },
+    {
+      "reference": "JHN/3/8",
+      "kind": "intervening-note",
+      "before": "The wind",
+      "after": "blows where it wants to, and you hear it"
+    },
+    {
+      "reference": "JHN/6/20",
+      "kind": "intervening-note",
+      "before": "But he said to them,\n“It is I.",
+      "after": "Don’t be afraid.”"
+    },
+    {
+      "reference": "JHN/8/12",
+      "kind": "intervening-note",
+      "before": "m, saying,\n“I am the light of the world.",
+      "after": "He who follows me will not walk in the d"
+    },
+    {
+      "reference": "JHN/8/24",
+      "kind": "intervening-note",
+      "before": "r sins; for unless you believe that I am",
+      "after": "he, you will die in your sins.”\n"
+    },
+    {
+      "reference": "JHN/10/11",
+      "kind": "intervening-note",
+      "before": "I am the good shepherd.",
+      "after": "The good shepherd lays down his life for"
+    },
+    {
+      "reference": "JHN/10/16",
+      "kind": "intervening-note",
+      "before": "other sheep, which are not of this fold.",
+      "after": "I must bring them also, and they will he"
+    },
+    {
+      "reference": "JHN/15/20",
+      "kind": "intervening-note",
+      "before": "A servant is not greater than his lord.’",
+      "after": "If they persecuted me, they will also pe"
+    },
+    {
+      "reference": "JHN/15/26",
+      "kind": "intervening-note",
+      "before": "“When the Counselor",
+      "after": "has come, whom I will send to you from t"
+    },
+    {
+      "reference": "JHN/16/3",
+      "kind": "intervening-note",
+      "before": "They will do these things",
+      "after": "because they have not known the Father, "
+    },
+    {
+      "reference": "JHN/16/15",
+      "kind": "intervening-note",
+      "before": "are mine; therefore I said that he takes",
+      "after": "of mine, and will declare it to you.\n"
+    },
+    {
+      "reference": "JHN/20/29",
+      "kind": "intervening-note",
+      "before": " said to him,\n“Because you have seen me,",
+      "after": "you have believed. Blessed are those who"
+    },
+    {
+      "reference": "ACT/9/6",
+      "kind": "intervening-note",
+      "before": "But",
+      "after": "rise up, and enter into the city, and yo"
+    },
+    {
+      "reference": "ACT/9/11",
+      "kind": "intervening-note",
+      "before": "aight, and inquire in the house of Judah",
+      "after": "for one named Saul, a man of Tarsus. For"
+    },
+    {
+      "reference": "REV/1/8",
+      "kind": "intervening-note",
+      "before": "” says the Lord God,",
+      "after": "“who is and who was and who is to come, "
+    },
+    {
+      "reference": "REV/1/20",
+      "kind": "intervening-note",
+      "before": "p stands. The seven stars are the angels",
+      "after": "of the seven assemblies. The seven lamp "
+    },
+    {
+      "reference": "REV/2/20",
+      "kind": "intervening-note",
+      "before": "this against you, that you tolerate your",
+      "after": "woman, Jezebel, who calls herself a prop"
+    },
+    {
+      "reference": "REV/2/27",
+      "kind": "intervening-note",
+      "before": "of iron, shattering them like clay pots;",
+      "after": "as I also have received of my Father:\n"
+    },
+    {
+      "reference": "REV/22/14",
+      "kind": "intervening-note",
+      "before": "essed are those who do his commandments,",
+      "after": "that they may have the right to the tree"
+    }
+  ],
+  "schemaVersion": 1,
+  "status": "passed",
+  "date": "2026-11-15",
+  "scope": "Independent raw source body comparison for every frozen WEB reference against the proposed display-only source-block, Selah and intervening-note spacing policy.",
+  "sourceFile": "work/corpus-model/sources/abrahamic/web.usfx.xml",
+  "sourceSha256": "5ffa2626f170a109a4a96afc90775c06f0821cb4ba81ed34e63663e085708d68",
+  "rules": [
+    "Only insert a separator when both adjacent stored body boundaries have no whitespace.",
+    "Insert a newline on changed nonempty source metadata.block, or either side source qs span.",
+    "Otherwise insert one space only if a note with the same canonical reference has ordinal strictly between the adjacent body unit ordinals, and the next body starts with Unicode letter, number, or initial quotation punctuation Pi.",
+    "Do not insert before closing quotation punctuation Pf; no stored body, note or frozen source is changed."
+  ],
+  "originalLetterNumberOnlyRemainder": "REV/1/8 requires initial quotation punctuation Pi because the next body starts “who is and who was... after an intervening note.",
+  "browserUsed": false,
+  "databaseWrites": false
+}

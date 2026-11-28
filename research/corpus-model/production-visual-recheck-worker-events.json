@@ -1,0 +1,30 @@
+{
+  "method": "Brief read-only wrangler tail correlated with final independent browser retries; no additional HTTP requests initiated by root",
+  "limits": "Only recovered successful requests captured; does not explain earlier 1102 or read fallbacks",
+  "events": [
+    {
+      "outcome": "ok",
+      "eventTimestamp": 1794809683522,
+      "url": "https://openartha.rittmang.xyz/quran/112",
+      "cpuTimeMs": 67,
+      "wallTimeMs": 2607,
+      "exceptions": []
+    },
+    {
+      "outcome": "ok",
+      "eventTimestamp": 1794809685518,
+      "url": "https://openartha.rittmang.xyz/bible/PSA/3",
+      "cpuTimeMs": 78,
+      "wallTimeMs": 3156,
+      "exceptions": []
+    },
+    {
+      "outcome": "ok",
+      "eventTimestamp": 1794809722356,
+      "url": "https://openartha.rittmang.xyz/quran/2/282",
+      "cpuTimeMs": 80,
+      "wallTimeMs": 3217,
+      "exceptions": []
+    }
+  ]
+}

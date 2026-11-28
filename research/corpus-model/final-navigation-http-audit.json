@@ -1,0 +1,667 @@
+{
+  "method": "Independent Python stdlib HTTP plus read-only SQLite; no API/repository/importer imports",
+  "auditorSha256": "bc3bda44f0de4069d7f5ffeeb305d98ba51bfd158a943d01e4914b44b03991e3",
+  "releases": {
+    "public": {
+      "id": "release_f73556effb0546f8dd7e4be56d6ca7301e44b26a69475b482931e22a7cc68d53",
+      "checksum": "da411b27690f98d11ad41d41490257ed39b963432388b9438e26adff49ae07eb"
+    },
+    "research": {
+      "id": "release_c2f07b8560108d6260cf9878b2f7c93459e1e9e4300164245badc5a9e1a92ffa",
+      "checksum": "7a5819bdd5c5534f7d3168e01681cf38e9fc4575819c6be3a7579756bd6b8c0a"
+    }
+  },
+  "fullAuditReceiptSha256": "914da4c9c61980f97095b5355fec076ad069b81d519d402f60d677c839893ba6",
+  "implementationSha256": {
+    "app/lib/v3/api.ts": "267f027eee2cabd9456c479935efd37e903186665c233bc5d83f60bf4f1aecb6",
+    "app/lib/v3/http.ts": "206ad36e008d215498a54312d8f19643b9a97555ae23df010595a169a51dd46d"
+  },
+  "navigation": [
+    {
+      "kanda": 1,
+      "system": "manas-source-block",
+      "path": [
+        "1",
+        "1"
+      ],
+      "version": "ramcharitmanas-balkanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 1,
+      "system": "manas-source-block",
+      "path": [
+        "1",
+        "361"
+      ],
+      "version": "ramcharitmanas-balkanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 1,
+      "system": "manas-source-chaupai-line",
+      "path": [
+        "1",
+        "1",
+        "1",
+        "1"
+      ],
+      "version": "ramcharitmanas-balkanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 1,
+      "system": "manas-source-chaupai-line",
+      "path": [
+        "1",
+        "361",
+        "1",
+        "8"
+      ],
+      "version": "ramcharitmanas-balkanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 1,
+      "system": "manas-source-meter-block",
+      "path": [
+        "1",
+        "1",
+        "चौपाई",
+        "1"
+      ],
+      "version": "ramcharitmanas-balkanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 1,
+      "system": "manas-source-meter-block",
+      "path": [
+        "1",
+        "361",
+        "चौपाई",
+        "1"
+      ],
+      "version": "ramcharitmanas-balkanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 1,
+      "system": "manas-source-doha-or-soratha",
+      "path": [
+        "1",
+        "1"
+      ],
+      "version": "ramcharitmanas-balkanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 1,
+      "system": "manas-source-doha-or-soratha",
+      "path": [
+        "1",
+        "360"
+      ],
+      "version": "ramcharitmanas-balkanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 2,
+      "system": "manas-source-block",
+      "path": [
+        "2",
+        "1"
+      ],
+      "version": "ramcharitmanas-ayodhyakanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 2,
+      "system": "manas-source-block",
+      "path": [
+        "2",
+        "326"
+      ],
+      "version": "ramcharitmanas-ayodhyakanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 2,
+      "system": "manas-source-chaupai-line",
+      "path": [
+        "2",
+        "1",
+        "1",
+        "1"
+      ],
+      "version": "ramcharitmanas-ayodhyakanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 2,
+      "system": "manas-source-chaupai-line",
+      "path": [
+        "2",
+        "326",
+        "1",
+        "8"
+      ],
+      "version": "ramcharitmanas-ayodhyakanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 2,
+      "system": "manas-source-meter-block",
+      "path": [
+        "2",
+        "1",
+        "चौपाई",
+        "1"
+      ],
+      "version": "ramcharitmanas-ayodhyakanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 2,
+      "system": "manas-source-meter-block",
+      "path": [
+        "2",
+        "326",
+        "चौपाई",
+        "1"
+      ],
+      "version": "ramcharitmanas-ayodhyakanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 2,
+      "system": "manas-source-doha-or-soratha",
+      "path": [
+        "2",
+        "1"
+      ],
+      "version": "ramcharitmanas-ayodhyakanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 2,
+      "system": "manas-source-doha-or-soratha",
+      "path": [
+        "2",
+        "325"
+      ],
+      "version": "ramcharitmanas-ayodhyakanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 3,
+      "system": "manas-source-block",
+      "path": [
+        "3",
+        "1"
+      ],
+      "version": "ramcharitmanas-aranyakanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 3,
+      "system": "manas-source-block",
+      "path": [
+        "3",
+        "46"
+      ],
+      "version": "ramcharitmanas-aranyakanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 3,
+      "system": "manas-source-chaupai-line",
+      "path": [
+        "3",
+        "1",
+        "1",
+        "1"
+      ],
+      "version": "ramcharitmanas-aranyakanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 3,
+      "system": "manas-source-chaupai-line",
+      "path": [
+        "3",
+        "46",
+        "1",
+        "8"
+      ],
+      "version": "ramcharitmanas-aranyakanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 3,
+      "system": "manas-source-meter-block",
+      "path": [
+        "3",
+        "1",
+        "चौपाई",
+        "1"
+      ],
+      "version": "ramcharitmanas-aranyakanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 3,
+      "system": "manas-source-meter-block",
+      "path": [
+        "3",
+        "46",
+        "चौपाई",
+        "1"
+      ],
+      "version": "ramcharitmanas-aranyakanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 3,
+      "system": "manas-source-doha-or-soratha",
+      "path": [
+        "3",
+        "1"
+      ],
+      "version": "ramcharitmanas-aranyakanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 3,
+      "system": "manas-source-doha-or-soratha",
+      "path": [
+        "3",
+        "45"
+      ],
+      "version": "ramcharitmanas-aranyakanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 4,
+      "system": "manas-source-block",
+      "path": [
+        "4",
+        "1"
+      ],
+      "version": "ramcharitmanas-kishkindhakanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 4,
+      "system": "manas-source-block",
+      "path": [
+        "4",
+        "30"
+      ],
+      "version": "ramcharitmanas-kishkindhakanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 4,
+      "system": "manas-source-chaupai-line",
+      "path": [
+        "4",
+        "1",
+        "1",
+        "1"
+      ],
+      "version": "ramcharitmanas-kishkindhakanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 4,
+      "system": "manas-source-chaupai-line",
+      "path": [
+        "4",
+        "30",
+        "1",
+        "12"
+      ],
+      "version": "ramcharitmanas-kishkindhakanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 4,
+      "system": "manas-source-meter-block",
+      "path": [
+        "4",
+        "1",
+        "चौपाई",
+        "1"
+      ],
+      "version": "ramcharitmanas-kishkindhakanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 4,
+      "system": "manas-source-meter-block",
+      "path": [
+        "4",
+        "30",
+        "दोहा/सोरठा",
+        "3"
+      ],
+      "version": "ramcharitmanas-kishkindhakanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 4,
+      "system": "manas-source-doha-or-soratha",
+      "path": [
+        "4",
+        "1"
+      ],
+      "version": "ramcharitmanas-kishkindhakanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 4,
+      "system": "manas-source-doha-or-soratha",
+      "path": [
+        "4",
+        "30(ख)"
+      ],
+      "version": "ramcharitmanas-kishkindhakanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 5,
+      "system": "manas-source-block",
+      "path": [
+        "5",
+        "1"
+      ],
+      "version": "ramcharitmanas-sundarkanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 5,
+      "system": "manas-source-block",
+      "path": [
+        "5",
+        "60"
+      ],
+      "version": "ramcharitmanas-sundarkanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 5,
+      "system": "manas-source-chaupai-line",
+      "path": [
+        "5",
+        "1",
+        "1",
+        "1"
+      ],
+      "version": "ramcharitmanas-sundarkanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 5,
+      "system": "manas-source-chaupai-line",
+      "path": [
+        "5",
+        "60",
+        "1",
+        "8"
+      ],
+      "version": "ramcharitmanas-sundarkanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 5,
+      "system": "manas-source-meter-block",
+      "path": [
+        "5",
+        "1",
+        "चौपाई",
+        "1"
+      ],
+      "version": "ramcharitmanas-sundarkanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 5,
+      "system": "manas-source-meter-block",
+      "path": [
+        "5",
+        "60",
+        "दोहा/सोरठा",
+        "3"
+      ],
+      "version": "ramcharitmanas-sundarkanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 5,
+      "system": "manas-source-doha-or-soratha",
+      "path": [
+        "5",
+        "1"
+      ],
+      "version": "ramcharitmanas-sundarkanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 5,
+      "system": "manas-source-doha-or-soratha",
+      "path": [
+        "5",
+        "60"
+      ],
+      "version": "ramcharitmanas-sundarkanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 6,
+      "system": "manas-source-block",
+      "path": [
+        "6",
+        "1"
+      ],
+      "version": "ramcharitmanas-lankakanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 6,
+      "system": "manas-source-block",
+      "path": [
+        "6",
+        "121"
+      ],
+      "version": "ramcharitmanas-lankakanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 6,
+      "system": "manas-source-chaupai-line",
+      "path": [
+        "6",
+        "1",
+        "1",
+        "1"
+      ],
+      "version": "ramcharitmanas-lankakanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 6,
+      "system": "manas-source-chaupai-line",
+      "path": [
+        "6",
+        "121",
+        "1",
+        "12"
+      ],
+      "version": "ramcharitmanas-lankakanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 6,
+      "system": "manas-source-meter-block",
+      "path": [
+        "6",
+        "1",
+        "चौपाई",
+        "1"
+      ],
+      "version": "ramcharitmanas-lankakanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 6,
+      "system": "manas-source-meter-block",
+      "path": [
+        "6",
+        "121",
+        "चौपाई",
+        "1"
+      ],
+      "version": "ramcharitmanas-lankakanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 6,
+      "system": "manas-source-doha-or-soratha",
+      "path": [
+        "6",
+        "1"
+      ],
+      "version": "ramcharitmanas-lankakanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 6,
+      "system": "manas-source-doha-or-soratha",
+      "path": [
+        "6",
+        "119(ख)"
+      ],
+      "version": "ramcharitmanas-lankakanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 7,
+      "system": "manas-source-block",
+      "path": [
+        "7",
+        "1"
+      ],
+      "version": "ramcharitmanas-uttarakanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 7,
+      "system": "manas-source-block",
+      "path": [
+        "7",
+        "130"
+      ],
+      "version": "ramcharitmanas-uttarakanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 7,
+      "system": "manas-source-chaupai-line",
+      "path": [
+        "7",
+        "1",
+        "1",
+        "1"
+      ],
+      "version": "ramcharitmanas-uttarakanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 7,
+      "system": "manas-source-chaupai-line",
+      "path": [
+        "7",
+        "130",
+        "1",
+        "8"
+      ],
+      "version": "ramcharitmanas-uttarakanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 7,
+      "system": "manas-source-meter-block",
+      "path": [
+        "7",
+        "1",
+        "चौपाई",
+        "1"
+      ],
+      "version": "ramcharitmanas-uttarakanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 7,
+      "system": "manas-source-meter-block",
+      "path": [
+        "7",
+        "130",
+        "श्लोक",
+        "4"
+      ],
+      "version": "ramcharitmanas-uttarakanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 7,
+      "system": "manas-source-doha-or-soratha",
+      "path": [
+        "7",
+        "13(क)"
+      ],
+      "version": "ramcharitmanas-uttarakanda-check",
+      "parts": 1
+    },
+    {
+      "kanda": 7,
+      "system": "manas-source-doha-or-soratha",
+      "path": [
+        "7",
+        "130(ख)"
+      ],
+      "version": "ramcharitmanas-uttarakanda-check",
+      "parts": 1
+    }
+  ],
+  "cache": [
+    {
+      "profile": "public",
+      "pinned": false,
+      "policy": "public, max-age=60",
+      "conditionalStatus": 304
+    },
+    {
+      "profile": "public",
+      "pinned": true,
+      "policy": "public, max-age=31536000, immutable",
+      "conditionalStatus": 304
+    },
+    {
+      "profile": "local-research",
+      "pinned": false,
+      "policy": "private, no-store",
+      "conditionalStatus": 304
+    },
+    {
+      "profile": "local-research",
+      "pinned": true,
+      "policy": "private, no-store",
+      "conditionalStatus": 304
+    }
+  ],
+  "status": "passed",
+  "checks": 967,
+  "httpRequests": 123,
+  "completedAt": "2026-11-15T05:07:02.085685+00:00"
+}

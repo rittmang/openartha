@@ -1,8 +1,177 @@
 # Generalized multicultural corpus model plan
 
-Status: second adversarial revision; ready for architectural spike, not frozen for production
+Historical implementation/import record. Current production architecture and setup are maintained only in [the architecture guide](../../architecture.md). Bundled Gita bodies and request-time D1 reading are retired by the Backblaze publication migration; retain historical source and rollback evidence.
 
-Last updated: 2026-08-31
+
+Current scope update (2026-11-15): standalone `hebrew-bible` / Ruth and `ashtavakragita` were explicitly removed, including stored data and exclusive sources. Bible’s Ruth and its shared Hebrew witness remain. See [removal milestone](remove-research-texts.md), which supersedes the historical preservation and publication scope below.
+
+Status: verified PlanetScale expanded corpus and local V3 reading API complete; local review/deployment pending; V1/V2 remain on D1
+
+Last updated: 2026-11-14 (expanded hosted import, committed read-only verification, complete cross-text audits and V3 checks; earlier milestones retained below as history)
+
+## Authorized expanded corpus import — November 14, 2026
+
+The user selected **the tested World English Bible** in response to the edition question. This is the pinned public-domain WEB mirror with its declared 84-book inventory, not a claim of one universally authoritative Christian canon. Tanzil is the exact Uthmani 1.1 Arabic snapshot with Kufan numbering; its notice and Arabic text must remain unchanged.
+
+Source review completed: six additional datasets are public candidates with their source conditions; ten (CBETA ×2, GRETIL Valmiki, supplied Manas ×7) remain private under the current publication policy. All 16 are included in the authorized private preservation import. Full declared scopes and rights evidence: [source review](../../research/corpus-model/expanded-source-review.md).
+
+Frozen additive package prepared: **482,100 additional rows**, **87,958 additional units** in 16 revisions across nine works. Exact union: **743,824 rows / 126 revisions / ten works**. Union portable SHA-256 `9aef5b200bf21720117abe65052240543b46ab4d296ffbad1d2802995faf867a`; original Gita subset checksum remains `e1dc8fbafcc88f09f9ea7bc2c8d2e9ecda6f6bad89f06cd813d17583882f0cee`. All 126 dataset checksums and original/reparsed Ramayana reconstruction passed before hosted writes. Complete evidence files remain immutable under ignored `work/corpus-postgres/expanded/`.
+
+Read-only destination discovery confirmed PostgreSQL 18.7, existing bootstrap markers/shape and 350,484,159 database bytes. The official public pricing SQL catalogue (linked by `https://planetscale.com/pricing.md`, retrieved November 14) reports the user's stated $5 PS-5 single-node class with a 10 GiB included starting network volume. The operator uses an explicit **2 GiB operational budget**, checking current database bytes + four times delta portable bytes + 256 MiB reserve. This is conservative import headroom, not a claim to have read account allocation/autoscaling or a guarantee about unrelated future activity. No storage, autoscaling, subscription or billing setting will change.
+
+The user requested importing the Bible, Qur'an and **all works exercised in the local experiments**, ensuring the new structure and API work with their complete declared editions. This authorizes additive imports into the existing isolated `openartha` schema on the shared PlanetScale PostgreSQL database, preserving all Gita rows, old releases, D1 and Unspammed. No schema redesign, unrelated-table writes, paid plan change, push or deployment is included. Resolve source/edition authority honestly: no single Bible canon or translation is authoritative across all Christian traditions. The user selected the tested WEB edition; do not describe it or another research edition/translation as universally definitive.
+
+- [x] Audit source pins, completeness, authority/canon metadata, rights and publication restrictions for every previously tested work and edition.
+- [x] Prepare immutable complete import packages and a collision-refusing, transactional additive operator; rehearse exact comparison, rollback/rerun and Gita/unrelated-data preservation locally.
+- [x] Import the approved source packages into PostgreSQL with verified TLS, destination pinning, capacity checks and exact returned-row comparison; preserve the original bootstrap marker/release.
+- [x] Extend V3 discovery/reference catalogues without bundling enormous catalogues in the Worker; verify all newly selected editions through actual local HTTP, source checks, multilingual/section/navigation/search/pagination and failure cases.
+- [x] Record hosted receipts, rights/publication limitations, independent reviews, tests/types/lint/build and local review instructions before any push/deployment.
+
+Source scope includes WEB Bible, Tanzil Uthmani Qur'an, Hebrew Ruth, SARIT Aṣṭāvakragītā, Perseus Iliad Book 1 and Aeneid Book 1, CBETA Diamond Sutra and its explicitly derived unpunctuated representation, GRETIL Valmiki Ramayana and seven supplied Ramcharitmanas kāṇḍa datasets. A full selected work/edition must be distinguished from a source that only supplied Book 1, a particular recension, or incomplete opening matter. Research-only or noncommercial sources require an explicit compatible publication decision; user import authorization is not a license grant. Retain source assets/notices and edition limitations independently of public API allowlisting.
+
+Complete local API verification passed: **923,669 independent assertions / 4,331 requests** compare all 87,958 additional units and complete public/research reference catalogues, plus independent raw-source checks. A focused final-handler audit passed 967 assertions / 123 requests for all seven Manas sections' links and cache behavior. Project checks pass 64 tests, types, lint, strict schemas/OpenAPI and production build; the built Worker passes its contract and expanded-edition checks. See [expanded HTTP evidence](../../research/corpus-model/expanded-http-audit.md).
+
+The authorized additive transaction **committed successfully** after exact full-target and separate Gita comparisons. [Hosted receipt](../../research/corpus-model/planetscale-expanded-import.json): 743,824 total rows, unchanged original Gita checksum/schema/markers/catalogues, and 705,590,975 whole-database bytes after commit. The [committed-state read-only rerun](../../research/corpus-model/planetscale-expanded-readonly.json) reproduced every field/hash and retained catalogue/marker fingerprints. Returned-data reconstruction passed all 126 revisions, all original Gita JSON/SQL data and reparsed Ramayana sources; a separate raw-source rerun passed 135,311 assertions. No D1 access, Unspammed mutation, paid change or app cutover.
+
+[Hosted V3 verification](../../research/corpus-model/expanded-hosted-http.json) passed 35 bounded requests using the actual verified-TLS pooled reader across all six new public editions, old Gita release and private-work exclusions. Hosted findings led to a 15-second TCP/TLS connection budget (four-second SQL limit retained) and a query-only catalogue optimization that exposes revision cardinalities to the planner while preserving ordered anchor semantics. Project checks and 75 built-Worker requests pass after those changes. The complete local cross-text audit passed again with 923,669 assertions / 4,331 requests in 352.07 seconds, followed by 967 final navigation/cache assertions / 123 requests. Milestone complete; [report and review instructions](../../research/corpus-model/expanded-import.md). No push/deployment, production V3 secret or V1/V2 cutover.
+
+## Authorized V3 reading API implementation — November 14, 2026
+
+The user requested the new API version after the successful PostgreSQL bootstrap. Implement `/api/v3` over the verified six-table corpus with PostgreSQL-backed reads, a documented shared contract, immutable release/revision selection, bounded pagination, reference and section reading, navigation, related translations/commentaries, search, source/review metadata, and JSON/Markdown HTTP behavior. Keep V1/V2 and their D1 configuration unchanged. Do not mutate either production database or deploy/push before the user's required local review. Use local PostgreSQL/HTTP checks without a browser; any hosted verification is narrowly read-only.
+
+- [x] Define the concrete V3 contract and release manifest, including published revision selection and reference-system navigation metadata.
+- [x] Implement schema-qualified, parameterized PostgreSQL reads and the V3 routes with bounded responses and explicit availability errors.
+- [x] Verify actual local HTTP responses, cross-tradition/reference edge cases, checksums, pagination, negotiated formats and database-failure behavior; obtain independent review.
+- [x] Complete tests, types, lint and build; document setup and present the completed implementation for local review before any push/deployment.
+
+This milestone creates the new reading API, not a replacement for V1/V2 or a change to corpus editorial/review claims. The archive and advanced scholarly modules remain separate capabilities. Record implementation decisions, evidence and remaining publication limitations here.
+
+**Implemented locally:** `/api/v3` now provides the shared reading contract `3.0.0-preview.1` over PostgreSQL: work/version/revision discovery, source/rights/review metadata, declared reference systems, citation and section reads, source-unit navigation, paginated realization/target descriptors, related translations/commentaries and exact Unicode substring search. Seventeen OpenAPI resource paths share JSON/Markdown envelopes, bounded pages, immutable release/revision selection, UTF-16 spans, SHA-256 checksums, ETags/HEAD/CORS and RFC9457 errors. The adapter uses verified remote TLS, per-request read-only repeatable-read transactions, qualified parameterized SQL and bounded timeouts. Missing/unavailable/inconsistent corpus reads fail503; there is no D1 fallback.
+
+The explicit public manifest selects **33 current editions / 75 total reading revisions**; raw/preservation/search records remain retained in storage but cannot bypass the public allowlist. Public release ID `release_c011b22330af97a6d9b1489612a5a14f974dbd28abb6558062a58c3d950f6d28` covers the entire manifest, including publication policy, defaults and navigation; its checksum is `be8f3b24b0b7063c434366a7a9b2a512284632429ed083e29b5929037d205658`. Citation sections return mapped descendants, and source-order units retain unnumbered text. Direct mappings precede relation fallback; shared relation bodies are explicitly partial. Full-resolution state is computed before pagination, and slices receive their own returned-text checksum.
+
+**Evidence:** the independent source HTTP audit matched **all 53,037 units in all 75 published Gita revisions**, including current/historical translations/commentaries, metadata, Arnold grouping/omissions and source numbering. A separate contract review resolved cursor-null handling, whole-manifest release identity, partial section state, revision-detail query validation and required schema fields. Strict JSON Schema checks cover actual HTTP responses and Gita/Bible/Qur'an examples; OpenAPI 3.1.2 passes Redocly 2.78.0 spec lint. The built local Cloudflare Worker passes the HTTP contract suite, including external-origin CORS. Vinext's dev-only external-origin restriction was distinguished from the built Worker behavior without weakening development protections.
+
+Cross-text HTTP checks additionally pass **1,200 real imported source units / 10 revisions / 9 works**, including complete Genesis 1 and Qur'an surah 1 within bounded excerpts, Hebrew word slices, collection-scoped Classical Chinese, Aṣṭāvakragītā, Greek/Latin, Valmiki Ramayana and Ramcharitmanas. Synthetic fixtures separately exercise split/omitted/unmapped/partial states, shared targets, component-prefix isolation and emoji spans. These fixtures were imported into and removed with a separate disposable local PostgreSQL database; they are not newly approved public editions. SQL timeout, connection refusal and missing revision return sanitized 503; attempted local writes were rejected and an unrelated sentinel stayed unchanged. The suite now has **61 passing tests**, plus clean TypeScript, ESLint, whitespace and production build checks.
+
+Setup, contract and receipts: [V3 documentation](../api/v3/README.md), [source HTTP audit](../../research/corpus-model/v3-source-http-audit.json), [contract review](../../research/corpus-model/v3-contract-audit.md), [cross-text HTTP evidence](../../research/corpus-model/v3-cross-text-http.json), [read-only/failure evidence](../../research/corpus-model/v3-readonly-failures.json). No production database/D1 access, schema mutation, credential provisioning, app cutover, push, deployment or billing change occurred during this API milestone. Only a disposable loopback credential was used for local Worker verification. Production needs the server-only `OPENARTHA_DATABASE_URL` configured when deployment is authorized. Local user review under `AGENTS.md` remains required before push/deployment; hosted latency/capacity, archive backup/retention, CI contract compatibility and broader licensed publication remain separate gates to stable status.
+
+## Authorized PlanetScale Gita setup — November 14, 2026
+
+The user explicitly authorized creating the new-format corpus storage and importing the Gita into the existing PlanetScale PostgreSQL database shared with Unspammed. **Keep the original D1 database alive and untouched**, retain existing app routing/bindings, and make no changes to Unspammed data or tables. This extends the earlier local-only experiment authorization; no app cutover, deployment, push, subscription change, or increased spending is included.
+
+- [x] Inspect shared-database identity, existing schemas, permissions, and connection settings without exposing credentials.
+- [x] Prepare a Gita-only immutable export and additive six-table migration in an isolated `openartha` schema. No `public` tables, global role/database settings, extensions, destructive SQL, or Unspammed migration commands.
+- [x] Rehearse creation/import/verification locally, including unrelated-table sentinel checks, collision refusal, atomic rollback, and exact Gita reconstruction.
+- [x] Apply the authorized additive schema and import to the existing PlanetScale database with explicit schema-qualified queries and bounded resource use.
+- [x] Verify imported rows/checksums and Gita preservation, record receipts and the application/D1 rollback state.
+
+Existing locally verified Gita source files, public releases, translations/commentaries, metadata and historical records form the import baseline. D1 will not be queried or written under this instruction, so any live-only edits cannot be reconciled by this run. Preserve the validated source archive and manifests separately from the read-model tables. Authoritative imported-content publication and reader/API migration remain separate decisions.
+
+Implementation and evidence are maintained in this plan and the concrete migration report. Destination identity, reserved namespace and outside-schema catalogue were verified before the additive import.
+
+Read-only discovery found the saved Unspammed runtime credential connects to the existing PostgreSQL database but originally had `CREATE` only within Unspammed's schema, not database-level `CREATE`. Discovery made no remote writes. The user explicitly authorized browser login and setup on November 14 ("login via browser here, create it yourself i can log in"); this is a task-specific exception to the earlier browser restriction for PlanetScale administration. App/browser testing remains out of scope. No billing change or new database instance was authorized or performed.
+
+The user completed login. The provider console then created only the `openartha` namespace, owned by `postgres`, with schema-specific `USAGE, CREATE` granted to the existing Unspammed runtime role. No database-level permission or existing role membership was changed, and no new permanent credential was created. Production web-console access was enabled briefly for this operation and restored to **disabled** immediately afterward. The exact restricted-role workflow passed a disposable local PostgreSQL rehearsal, including failed-import rollback to an empty reserved namespace, full row comparison before commit, and read-only rerun.
+
+Two slow pooled-endpoint transfers rolled back before commit (one controlled cancellation, one statement timeout). A read-only check through the provider's direct endpoint confirmed the exact original outside-schema catalogue and the empty reserved namespace. The successful attempt explicitly pinned that direct endpoint, retained certificate/hostname verification, and used longer bounded local timeouts. No database/provider defaults were changed.
+
+**Completed:** all **261,724 rows / 110 Gita revisions** were compared field for field before commit into the isolated six-table `openartha` namespace on PostgreSQL 18.7. A separate immutable read-only rerun verified the committed portable export exactly. Reconstruction from that remote export recovered **756 JSON/JSONL documents**, all rows of all **16 logical legacy SQL tables**, all 700 Sanskrit/IAST/Telang passages, translations/commentaries, Vedic paratext, Arnold grouping/omissions/notes, metadata and history. Hosted reference/navigation/related-reading/omission examples passed. The original outside-schema catalogue fingerprint matched after console provisioning, import and final verification; no Unspammed tables were written. **D1 was never accessed, and the app still uses its original D1 binding.** No push/deployment or app cutover occurred. The source archive remains local; hosted backup/restore and the PostgreSQL reader/API remain separate milestones. See [hosted import report and receipts](../../research/corpus-model/planetscale-gita-import.md).
+
+## Authorized local import experiment — November 14, 2026
+
+The user requested an actual local trial of a unifying long-term storage model, including importing other traditions, checking which structure works, preserving all current Gita data (including translations/commentaries and their metadata), and using subagents for independent verification as needed. The user subsequently confirmed that an existing $5 PlanetScale PostgreSQL database is available: D1 is not a required destination, and its free quota must not dictate the logical model. Evaluate PostgreSQL locally as a production candidate; no live database connection, import, subscription change, or extra spending is authorized by this experiment.
+
+### Scope and success criteria
+
+- Work locally only: no remote database writes, production migration, push, deployment, new paid storage, or browser use. The existing $5 PlanetScale PostgreSQL service is an allowed architectural candidate. Keep any remaining D1 usage on Workers Free.
+- Import complete, pinned, machine-readable editions or explicitly identified complete works from the planned structural families: Hindu/Indic, Christian Bible, Qur'an/Islamic, Jewish/Hebrew, Greek, Latin, and Buddhist/Chinese. Record source URLs, upstream revisions where available, raw SHA-256, rights evidence, exact import coverage, and limitations. These are research imports, not publication approval or expert verification of every passage.
+- Preserve the existing Gita root corpus, every supplied representation, every current translation/commentary record and paratext, identifiers, order, sources, licenses, checksums, alignment/omission/span distinctions, variants, and separate review states. Check both semantic queryability and exact reconstruction; retaining opaque backups alone does not establish support.
+- Compare at least the current fixed chapter/verse model, a single hierarchy, and a compact ordered-content/reference/alignment model. Minimize necessary concepts and joins while requiring successful reference lookup, navigation, related readings, reconstruction, and alternate/overlapping references.
+- Keep raw source artifacts authoritative and immutable; use deterministic portable records and disposable local SQLite/PostgreSQL read models. Test reversibility, integrity, multilingual fidelity, invalid references, range/omission cases, and repeat builds. PostgreSQL compatibility must be distinguished from a PlanetScale-specific connection, performance, or cost test.
+- Distinguish real imported evidence from synthetic adversarial fixtures. The existing full fixture matrix remains the boundary for a universal scholarly-support claim. A finite experiment can identify the simplest tested effective model, not prove mathematical optimality among every possible design.
+- Independent subagents may implement isolated import/preservation modules and challenge the completed experiment. Parent integration and independent verification must inspect actual saved artifacts.
+
+### Work checklist
+
+- [x] Pin source selections and implement reproducible local acquisition/imports for each structural family.
+- [x] Inventory and round-trip all current Gita data without modifying the app's corpus or database.
+- [x] Implement and compare candidate structures against real imports and hard structural cases.
+- [x] Run independent verification and resolve findings; explicitly record pending production capabilities.
+- [x] Record measured results, recommended minimal structure, limitations, and the next production decision.
+
+Implementation artifacts will live under `scripts/corpus-lab/` and `research/corpus-model/`; bulky acquired inputs and rebuildable databases may live under ignored `work/corpus-model/`. Maintain this milestone plan rather than creating a duplicate plan.
+
+### Measured result and revised implementation direction
+
+The combined local experiment passed on November 14, 2026: **118 immutable datasets/revisions, 8 work IDs, 147,799 units, 90,397 references, 266,422 realization rows, and 79,399 relations**. Real imports cover the complete selected WEB Bible edition and Tanzil Qur'an, complete Hebrew Ruth and SARIT Aṣṭāvakragītā, complete Book 1 of the Iliad and Aeneid, and the complete CBETA Diamond Sutra plus an explicitly derived unpunctuated body. The existing Gita contributes all current content and the historical/raw/proof records described in the report.
+
+Every dataset and imported reference round-tripped through the six-table model. Gita reconstruction recovered **756 JSON/JSONL documents and all rows of all 16 logical SQL tables**, checking **823 original source assets**, all translations/commentaries, paratext, chunk boundaries, historical releases, rights, provenance, and distinct review states. A second SQLite database rebuilt from the compressed portable export reproduced all revision checksums. Current app data, routes, and migrations were not changed.
+
+The recommended first implementation is now the tested **six-table reading core** (`works`, `revisions`, `units`, `reference_entries`, `realizations`, `relations`) with immutable original assets and a checksummed release manifest. This replaces the richer foundation slice below as the required initial build scope. The earlier architecture and adversarial matrix remain a catalogue of optional modules and acceptance gates for claims beyond the tested reading core; they are not all prerequisites for ordinary multi-text reading. Add tables only when a real imported feature and a supported query require them.
+
+Fixed numeric chapter/verse fails variable-depth and nonnumeric coordinates. One hierarchy owning all text fails actual crossing Qur'an juz/surah and Bible paragraph/verse intervals. Independent references and relations preserve those cases without forcing text into one tradition's hierarchy. This is the simplest successful structure among the explicit tested candidates, not a proof of global optimality or full scholarly semantics.
+
+Measured sizes: full SQLite **602,480,640 bytes**, portable JSONL **501,333,287 bytes**, gzip export **105,885,241 bytes**, current-reading SQLite **306,667,520 bytes** for 43 selected datasets. Original source assets are additional. No production capacity or hosted latency conclusion follows from these local sizes.
+
+The existing **$5 PlanetScale PostgreSQL** service is the next production adapter candidate, subject to measured plan capacity, connectivity, backup/restore, and query requirements. The actual **local PostgreSQL 16.6 trial passed all 584,143 rows**, with exact field equality and matching per-table hashes after export, invalid-write constraint tests, and reading/navigation/related-reading/omission/Chinese-search examples. Its database measured **524,997,091 bytes**; the isolated server was stopped. This is not a hosted capacity or cost test. D1 is optional and must stay Free while used. No live connection or migration, subscription change, or increased spending is included. The older D1-specific implementation details below are historical alternatives, not a requirement to keep D1.
+
+Two independent audits passed. The source audit derived expectations directly from raw XML and direct read-only SQL (**135,311 assertions**); the model audit additionally re-executed all original migrations and checked current/historical Gita fields, source assets, archive hashes, and synthetic attacks. Concrete findings about bookkeeping-field collisions, partial coverage, historical revision identity, restore error handling, and the skipped Classical Chinese fixture were fixed and rechecked. Generic section selection remains a declared production capability to implement. The project suite passes **53 tests**, alongside focused lint, Python syntax, source-specific negative checks, and whitespace checks.
+
+Explicit Gita source acquisition and a complete import using that isolated clone were also exercised without changing the original cache. Byte-identical release checksums currently assume the same local evidence-path layout; replace those paths with storage-independent source locators before freezing the production format. No experiment blocker remains. The broader fixture matrix and production milestones remain open, with no claim of a universally optimal or complete scholarly schema.
+
+Results and reproduction: [experiment report](../../research/corpus-model/README.md), [machine-readable results](../../research/corpus-model/results.json), [source catalogue](../../research/corpus-model/source-catalog.json). Independent reviews and PostgreSQL results will be linked from that report.
+
+### Valmiki Ramayana / Ramcharitmanas confirmation — November 14, 2026
+
+The user requested explicit confirmation that both works fit. A separate local experiment imported the complete supplied GRETIL critical-edition Ramayana body (**18,761 verse groups, 38,043 addressed lines, seven kāṇḍas**) and every supplied pinned Ramcharitmanas JSON block (**1,074 blocks across seven kāṇḍas**). All eight datasets and all imported references round-tripped using the unchanged six-table schema; all seven original Ramcharitmanas arrays reconstructed exactly as parsed. Actual chaupai/doha-or-soratha/chhand/shloka spans and lettered labels `3(क)` / `3(ख)` remain independently addressable without flattening the ordered text.
+
+Both works fit the reading core. The Valmiki count describes one critical-edition e-text, not all recensions or a 24,000-verse vulgate. The Ramcharitmanas source contains 106 repeated numeric IDs and lacks opening invocations; use stable source-order identities and preserve original labels, not the defective numeric IDs as canonical citations. This is source-structural evidence, not a complete-edition certification, new independent scholarly audit, or publication authorization. Select authoritative publishable editions and verify their numbering when implementing the reader; no schema blocker was found. Translation/commentary revisions use the existing relation mechanism; no new translated or commented edition of these works was imported here.
+
+See [fit report and reproduction](../../research/corpus-model/ramayana-fit.md) and [machine-readable follow-up results](../../research/corpus-model/ramayana-results.json). The original 118-dataset artifacts and production data remain unchanged; the follow-up database lives under ignored `work/corpus-model/`.
+
+### Next production milestone (not performed by this experiment)
+
+1. Define the stable V3 reading contract over the tested core, with bounded reads and explicit revision/reference selection. Implement declared section selection and verify Gita chapter, Bible book/chapter, and Qur'an surah reads; the experiment's `resolveReference` resolves explicit entries and does not infer ancestor references from leaf paths.
+2. Implement PostgreSQL and immutable-bundle repository contracts; snapshot and reconcile live data, then compare V1/V2 Gita payloads, metadata, JSON/Markdown, checksums, ETags, and existing search behavior before endpoint migration. This local experiment's SQL baseline comes from checked-in migrations, not a live D1 export.
+3. Check actual PlanetScale plan limits and backup/restore, then benchmark hosted reads without changing the existing spending commitment. Local PostgreSQL parity is not a hosted plan test.
+4. Select publishable editions and retain required notices; CBETA fixtures remain local research inputs under their source restrictions.
+5. Add language-appropriate search and only the demanded scholarly modules, using the outstanding fixture matrix as their gates.
+6. Obtain local user review before any push or deployment of a user-facing change. Browser verification remains prohibited.
+
+The dated status recaps and broad proposal below are retained as decision history. This measured direction and the user's PostgreSQL allowance take precedence where they differ.
+
+## Status confirmation — November 14, 2026
+
+The user asked whether a transition accommodating other religious texts is planned. Yes: this document remains the maintained proposal for that transition. Static inspection reconfirmed that `db/schema.ts` still requires numeric `chapter` and `verse`, `app/lib/works.ts` registers only the Gita, and `app/api/` contains V1/V2 routes but no V3 implementation.
+
+The intended change is a shared corpus model: collections and works, editions/translations/commentaries with immutable revisions, ordered content, and named reference systems mapping citations onto that content. Gita chapter/sloka, Bible book/chapter/verse and alternative canons, Qur'an surah/ayah and counting systems, and Buddhist/Chinese collection coordinates must retain their own structures. Split or omitted passages, unnumbered content, overlapping divisions, and commentary spanning several passages are explicit cases in the existing fixture matrix.
+
+The next planned deliverable remains the first local implementation slice below: a documented V3 contract, lossless Gita conversion, cross-tradition fixtures, and identical repository behavior for D1 and generated bundles, with V1/V2 compatibility. This is a logical/schema/API transition; it does not select a replacement database service, require renaming the current D1 database, or select the next corpus for publication. The roadmap's “V3 — BYOK curator” milestone label is separate from the `/api/v3` contract version proposed here.
+
+No implementation, import, production migration, or deployment was performed for this status confirmation. Source selection, redistribution rights, independent review, architectural acceptance gates, and Workers Free constraints remain in force.
+
+## Public API decision — October 20, 2026
+
+The user explicitly allows a new API version for broader book support and requires a consistent public interface that can withstand independent scrutiny. Use `/api/v3` as the boundary for the generalized model. Preserving V1/V2's Gita-specific payload shapes is a compatibility obligation for those endpoints, not a constraint on V3's design.
+
+V3 must give clients one documented workflow across corpora: discover works and supported capabilities, select a version and reference system, resolve a reference, retrieve its passage, and follow navigation or related-reading links. A client must not choose a different response parser or storage-dependent behavior for the Gita, Bible, Qur'an, or an individual author. Corpus-specific terms, reference grammars, canons, and supported modules are declared metadata.
+
+The next deliverable is a reviewable public contract and a small local implementation proving it. The route inventory below is a design inventory, not a promise that every advanced scholarly endpoint ships in the first release. The initial supported surface is catalog/discovery, references, passage reading, navigation, bounded related readings, search, and release/source metadata. Manuscript, apparatus, recitation, and contextual-resolution modules become public only after their own implementations, schemas, and tests exist.
+
+A narrowly scoped V3 reading API can become stable when its advertised core passes these public-contract gates and the applicable cross-tradition fixtures. It does not require implementing every optional scholarly module. The broader “architecturally durable” claim and full schema freeze still require the complete fixture matrix below; later internal schema changes must preserve a stable public core.
+
+Publication requires the contract and verification gates under “Public contract and release gates” below. The proposed logical model alone does not establish public API readiness. No new endpoints or production migrations have been implemented in this planning update.
+
+## Current decision and implementation status — October 19, 2026
+
+The recorded direction is a multi-text OpenArtha, with the Gita as its first corpus and a shared model that preserves each tradition's reference systems, versions, sources, and rights. The architecture below remains a proposal ready for an implementation spike; the schema has not been frozen for production.
+
+- Current implementation: the work-neutral OpenArtha shell and work-scoped V1/V2 routes exist, but `app/lib/works.ts` registers only the Gita. The production corpus model still stores numeric chapter/verse fields. No Bible or Qur'an corpus, generalized schema, or V3 route has been implemented.
+- Proposed next milestone: implement the first foundation slice below; round-trip the existing Gita, add boundary-split Bible/Qur'an and collection-scoped Chinese fixtures, and prove storage-adapter parity and V1/V2 compatibility before production cutover.
+- Real imports require explicit source/edition selection, redistribution rights, reproducible provenance, and independent review. The plan does not yet select a Bible canon/translation or Qur'anic text/reading/translation for publication.
+- The account owner confirmed Workers Free and requires zero D1 charges. Any implementation must retain that cost constraint; this design does not authorize a paid plan or assume unlimited database capacity. The proposed bundled adapter must share the same corpus contracts across authors/works and must not reintroduce the removed Arnold-specific runtime content path.
+- This status recap changes no implementation scope, deploys no corpus, and does not authorize a production cutover. The adversarial fixtures and acceptance criteria below remain the gates for accepting the architecture.
 
 ## Outcome
 
@@ -663,10 +832,40 @@ Released rows are append-only. The manifest is canonical and signed/checksummed;
 
 Every read is release-resolvable. `release` may be omitted only as an explicit request for the current release.
 
+### Public contract and release gates
+
+These requirements apply to every implemented V3 endpoint and supersede any implication that the route sketches below are already complete contracts.
+
+**Contract artifacts and common shapes.** Publish a versioned OpenAPI document, reusable JSON Schemas, and executable request/response examples before calling V3 stable. Pin the chosen specification dialect rather than tracking an unversioned latest schema. [OpenAPI 3.1.2](https://spec.openapis.org/oas/v3.1.2.html) is a supported design reference, not a claim that it is the latest OpenAPI release. Validate requests, response examples, and actual HTTP responses against the same documented schemas. Successful JSON responses share `data`, `meta`, and `links`; the schema declares object versus list cardinality for each operation. `meta` identifies the API contract and resolved immutable corpus release, keeping API version, corpus release, version identity, and immutable version revision distinct. Optional specialized bodies use declared, discriminated schemas. A missing field, explicit null, empty list, omitted passage, and unsupported capability must have distinct documented meanings.
+
+**Discovery and references.** Add `GET /api/v3` for capabilities/current-release discovery, `GET /api/v3/works` for paginated work discovery, and paginated reference-entry listing to the initial core. Work/version metadata declares available reference systems, defaults where permitted, projections, languages, reading profiles, search modes, and optional modules. Clients discover identifiers and follow returned links. Names and slugs are labels/aliases; stable IDs remain opaque. Passage reads use an explicitly selected version and reference system or a returned, documented default; abstract reference resolution does not silently select an edition. Keep the same route and body schemas across books. Freeze parameter grammar, URL encoding, duplicate/unknown query handling, normalization, and validation rules in the OpenAPI contract.
+
+**Release selection and reproducibility.** An omitted `release` resolves to one immutable release exactly once per request; return that release ID and a link that pins it. Every navigation, continuation, source, related-reading, and historical-data link stays within that snapshot. Pin all version/revision/projection selections and reject combinations outside the selected release. Historical content and result ordering must be reproducible under a pinned release and documented search profile. The current-release discovery pointer remains explicitly mutable; volatile request diagnostics are not part of an immutable corpus checksum. Freeze which headers/body fields belong to each reproducibility guarantee. Do not promise permanent historical serving beyond what the selected storage design can actually retain and serve within the zero-cost constraint.
+
+**Order, pagination, and bounded work.** All lists have a documented total order and a stable tie-breaker; reference and source order use stored ordinals rather than lexicographic IDs or labels. Cross-work order declares its collection/assembly context. Every potentially growing list, including references, revisions, related readings, realizations, and search hits, has a bounded page size. Opaque cursors pin the release, filters, ordering/search profile, and continuation position; changing the current release between pages cannot skip or duplicate items. Reject mismatched/malformed cursors. Define default/max page size, query length, reference/range size, allowed expansions, response-size limits, and timeout behavior before implementation. Avoid mandatory full-result counts or unbounded joins.
+
+**Errors and availability.** Use [RFC 9457 Problem Details](https://www.rfc-editor.org/rfc/rfc9457.html) for V3 JSON errors, with stable problem types/codes and documented status mappings. Keep normal reference states such as `omitted`, `split`, `partial`, `unmapped`, and `ambiguous` explicitly represented by resolution data; the schema must distinguish successful resolution reporting candidates from an operation that requires one unambiguous textual realization and fails. Unknown resources, invalid selections, unsupported projections, invalid cursors, malformed queries, and unavailable capabilities receive explicit documented responses. Origin-controlled database/quota failures return a documented availability error (503 for temporary service unavailability), never a successful empty list or a false “not found.” Use 429 for implemented client request throttling and `Retry-After` when a retry time is known. Provider-generated Worker failures may bypass origin error formatting; document that boundary and retain such failures in audit evidence. Remaining on Workers Free takes precedence over avoiding a quota-related outage.
+
+**HTTP representations and integrity.** Define content negotiation, query-format overrides, unsupported media behavior, CORS/OPTIONS, HEAD, conditional requests, ETags, and cache policy in one shared HTTP contract following [HTTP Semantics](https://www.rfc-editor.org/rfc/rfc9110.html). JSON is the machine contract; Markdown follows the same selection, reference, source, status, and order semantics. Advertise additional source formats only when implemented and lossless for the selected resource. Cache keys/`Vary` and ETags distinguish negotiated representations and release selection; availability errors must not receive the successful public cache policy. Define exactly which UTF-8 bytes or canonical serialized fields each checksum covers. A full-record checksum must never accompany an undisclosed truncated chunk. Position/offset units and normalization policy are explicit and tied to the selected immutable projection, with multilingual round-trip tests.
+
+**Evidence and editorial claims.** Every published body and alignment carries source/edition identity, redistribution rights, provenance, checksum, and evidence-backed review state. Model review, human review, machine validation, and pending review remain distinct. Capabilities and documentation describe implemented behavior, including corpus coverage and limitations; extension points do not constitute support for every canon, reading, manuscript, or recitation tradition. Real publication pilots require licensed source selection and independent review; synthetic fixtures test the contract but do not justify a broad corpus-support claim.
+
+**Verification before publication.** The following gates remain pending:
+
+- [ ] Produce and lint the core OpenAPI/JSON Schema contract, publish examples for the same operations across Gita, Bible, and Qur'an, and check breaking schema/behavior changes in CI.
+- [ ] Use independent local/CI HTTP tests with expectations derived from pinned source/release artifacts, without importing handlers/repository code into the independent auditor. Verify payloads, ordering, full text/checksums, error statuses, cache/Accept behavior, pagination across a current-release change, invalid/mismatched selections, and unavailable-database behavior.
+- [ ] Encode split/omitted verses, alternative canons/counting, unnumbered content, grouped commentary, overlapping navigation, Arabic/Hebrew/Indic Unicode, and collection-scoped Chinese references. Validate every advertised initial capability and explicitly defer unimplemented modules.
+- [ ] Reconcile all 700 Gita references, 414 current author chapters, and 21,000 reading records against the existing V1/V2 contract and source evidence; preserve all current text, ordering, provenance, rights, and review distinctions. V1/V2 may continue to serve only their existing Gita scope while V3 adds corpora.
+- [ ] Benchmark bounded reading/search/navigation and failure behavior within Workers Free/D1 constraints using local tooling. No paid upgrade, uncontrolled remote quota-exhaustion test, or chargeable storage assumption is authorized.
+- [ ] Document the initial supported surface, limits, release retention, compatibility/deprecation policy, and reproducible local verification commands. Breaking V3 semantic/schema changes require a new major API version once stable; additional optional fields/capabilities still undergo compatibility review. V1/V2 have no retirement date from this plan.
+- [ ] Complete local tests/types/lint/build and the independent contract audit, then present the concrete implementation for the user's local review before push/deployment. Follow `AGENTS.md`: no browser verification or post-deployment checks.
+
 ### Catalog and identity
 
 ```text
+GET /api/v3
 GET /api/v3/collections?release=...
+GET /api/v3/works?release=...
 GET /api/v3/works/{work}?release=...
 GET /api/v3/works/{work}/versions?release=...
 GET /api/v3/works/{work}/versions/{version}/revisions
@@ -679,6 +878,7 @@ GET /api/v3/releases/{release}
 
 ```text
 GET /api/v3/reference-systems/{system}?release=...
+GET /api/v3/reference-systems/{system}/entries?parent=...&release=...
 GET /api/v3/reference-systems/{system}/entries/{ref}?release=...
 GET /api/v3/reference-systems/{system}/entries/{ref}/realizations
     ?version=...&revision=...&release=...
@@ -770,7 +970,7 @@ Search never mutates diplomatic text. Results include projection, anchor, refere
 - Existing `chapter/verse` parameters become a Gita reference lookup; legacy `gita.x.y` IDs resolve through the identifier registry.
 - D1 and bundled fallback implement one repository interface.
 
-Stable errors add:
+Candidate stable error codes for failed operations add the following. Their problem types, HTTP status mapping, and distinction from successful resolution-state data must be frozen in OpenAPI before implementation:
 
 - `REFERENCE_NOT_REALIZED`
 - `REFERENCE_AMBIGUOUS`
@@ -961,6 +1161,7 @@ The model is not accepted because diagrams appear general. Tests must encode rea
 ### Phase 0 — contract freeze and falsifying fixtures
 
 - Snapshot current Gita V1/V2 payloads, counts, search behavior, source links, rights, checksums, and ETags.
+- Specify and validate the initial V3 OpenAPI/JSON Schemas, common envelopes, capability discovery, release selection, pagination, errors, and HTTP behavior against the public-contract gates above. API V3 is permitted to differ from V1/V2 while preserving those existing endpoints.
 - Encode the smallest fixture from each tradition before finalizing SQL.
 - Define TypeScript contracts and validators for revisions, references, anchors, assertions, assemblies, and releases.
 - Benchmark the common passage path and relation-overlap query on fixture-scale D1.

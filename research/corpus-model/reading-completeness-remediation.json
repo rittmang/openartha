@@ -1,0 +1,31 @@
+{
+  "status": "passed",
+  "manifest": "reading-layers-a700bf362891e483384ec96e",
+  "nodeTests": 80,
+  "pythonTests": 48,
+  "typeScript": "passed",
+  "eslint": "passed",
+  "productionBuild": "passed",
+  "httpAssertions": 434751,
+  "httpRequests": 458,
+  "fontMissingGlyphs": 0,
+  "localImportRunsPassed": 2,
+  "remoteAccess": false,
+  "browserUsed": false,
+  "hostedWrites": false,
+  "oldD1Changed": false,
+  "receipts": {
+    "reading-completeness-final-verification.json": "1efb31404beaa8867341d4f0747fcc969aa1976720ead2a17574fbeee4d34f41",
+    "reading-layers-local-import.json": "7236d7f8ee702e37db0c6be01b7f7c8dab23228185fba6e51f16656c3b4883c6",
+    "bible-transliteration-repair.json": "20cdefdaa777267ce9d7349205caed280660debfc7836de0ca84707ab2d38a43",
+    "bible-lxx-independent-review.json": "5f429c47a27598a2930df56e7af65cbd83b604640e3a69b18681c65edac0af33",
+    "bible-lxx-boundary-second-review.json": "8a18aaa3c8cc59f94b0c6529e2c9a64b13378337525c749071fd30c2a94b5b82",
+    "bible-witness-recovery-verification.json": "cc32acb9894fb36f1d3019b2c84e50cd8114caa7b220478088b2c250e0d0f6dc",
+    "bensly-independent-review.json": "c69176db9d59c05d7137b954de6852f5065fb1c336ef2082ed2b3097bc8656e8",
+    "bible-web-recovery-verification.json": "f8cf3bab41ae29d0ee35721f92cf507fae26f94dd2312089463226d4c310eef7",
+    "quran-reading-repair-verification.json": "8e7ae3c503ebec08164bf61fb58f898786380f1b099a903281152e739162a094",
+    "hebrew-font-verification.json": "5384f4e44f9267d8eb64140f9b14ecacdd90aba584b5d859685f6a6882443b45",
+    "bible-display-spacing-independent-review.json": "31e40509352b1fb826c8ad90c5946c54ea9076999745f5ce0147080e0e7c9384",
+    "reading-completeness-tablet-access.json": "4a12a57be206b83a3110f5a303977c60fe9b816def67d838473c1f689c513971"
+  }
+}

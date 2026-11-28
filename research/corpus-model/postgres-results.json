@@ -1,0 +1,149 @@
+{
+  "status": "passed",
+  "runtime": {
+    "postgres": "postgres (PostgreSQL) 16.6 (Postgres.app)",
+    "python": "3.14.7"
+  },
+  "input": {
+    "path": "work/corpus-model/reading.jsonl",
+    "sha256": "b3fc73840820e719a76cc519fdd07a5409b3a7666cab2fffb09a9dfd18e15ec9",
+    "bytes": 501333287
+  },
+  "counts": {
+    "works": 8,
+    "revisions": 118,
+    "units": 147799,
+    "reference_entries": 90397,
+    "realizations": 266422,
+    "relations": 79399
+  },
+  "rowsCompared": 584143,
+  "tables": {
+    "works": {
+      "rows": 8,
+      "sourceCanonicalSha256": "c4f657bcf2c47b3c05246f95b865b56f6ddfa4e342af91bfb0e327c1e231deaa",
+      "postgresCanonicalSha256": "c4f657bcf2c47b3c05246f95b865b56f6ddfa4e342af91bfb0e327c1e231deaa",
+      "totalRelationBytes": 32768
+    },
+    "revisions": {
+      "rows": 118,
+      "sourceCanonicalSha256": "15142ea970e71d39493ec42d67082657e643f1696b600389b67e80436334241c",
+      "postgresCanonicalSha256": "15142ea970e71d39493ec42d67082657e643f1696b600389b67e80436334241c",
+      "totalRelationBytes": 860160
+    },
+    "units": {
+      "rows": 147799,
+      "sourceCanonicalSha256": "4ed10844e5b42d96a5695b41fe762e4857b3d41a34cc0e6d176bd94ce2340585",
+      "postgresCanonicalSha256": "4ed10844e5b42d96a5695b41fe762e4857b3d41a34cc0e6d176bd94ce2340585",
+      "totalRelationBytes": 271007744
+    },
+    "reference_entries": {
+      "rows": 90397,
+      "sourceCanonicalSha256": "28ed856ac5477bdfa66a5bf2f031c25af26a8d3e72717ddaf73a24f1b4c5ada9",
+      "postgresCanonicalSha256": "28ed856ac5477bdfa66a5bf2f031c25af26a8d3e72717ddaf73a24f1b4c5ada9",
+      "totalRelationBytes": 28794880
+    },
+    "realizations": {
+      "rows": 266422,
+      "sourceCanonicalSha256": "3fe23cc713a4b9a7a027f550c3f498111206ab7cef7f69849a8b765aed4f846e",
+      "postgresCanonicalSha256": "3fe23cc713a4b9a7a027f550c3f498111206ab7cef7f69849a8b765aed4f846e",
+      "totalRelationBytes": 167485440
+    },
+    "relations": {
+      "rows": 79399,
+      "sourceCanonicalSha256": "8654dfaf3226208446cac63e8a1db1c4204c027410a2ab327166bccbc4b4f62b",
+      "postgresCanonicalSha256": "8654dfaf3226208446cac63e8a1db1c4204c027410a2ab327166bccbc4b4f62b",
+      "totalRelationBytes": 48603136
+    }
+  },
+  "checks": {
+    "allRowsExactlyEqual": true,
+    "countsEqual": true,
+    "foreignKeysEnforced": true,
+    "crossRevisionInvariant": "zero violations; invalid write rejected",
+    "jsonValidityEnforced": true,
+    "transactionalImport": true
+  },
+  "examples": {
+    "passage": {
+      "sourceKey": "gita.1.1",
+      "nextSourceKey": "gita.1.2"
+    },
+    "relatedReadings": {
+      "count": 31,
+      "examples": [
+        {
+          "edition_id": "abhinavagupta-et-gita-commentaries-0.2.1",
+          "predicate": "translation_of",
+          "source_key": "abhinavagupta-et:source:1.1",
+          "kind": "text"
+        },
+        {
+          "edition_id": "abhinavagupta-sc-gita-commentaries-0.2.1",
+          "predicate": "commentary_on",
+          "source_key": "abhinavagupta-sc:source:1.1",
+          "kind": "text"
+        },
+        {
+          "edition_id": "anandagiri-sc-gita-commentaries-0.2.1",
+          "predicate": "commentary_on",
+          "source_key": "anandagiri-sc:source:1.1",
+          "kind": "text"
+        },
+        {
+          "edition_id": "dhanapati-sc-gita-commentaries-0.2.1",
+          "predicate": "commentary_on",
+          "source_key": "dhanapati-sc:source:1.1",
+          "kind": "text"
+        },
+        {
+          "edition_id": "edwin-arnold-et-gita-edwin-arnold-1.0.0",
+          "predicate": "translation_of",
+          "source_key": "edwin-arnold-et:gita.1.1",
+          "kind": "text"
+        }
+      ]
+    },
+    "arnoldExplicitOmissions": 16,
+    "chineseSubstringSearch": {
+      "matches": 56,
+      "revisions": 2
+    }
+  },
+  "timings": {
+    "prepareSeconds": 8.568206124939024,
+    "importAndAnalyzeSeconds": 13.33601541700773,
+    "passageIncludingPsqlStartupMilliseconds": 12.309166952036321,
+    "chineseSearchIncludingPsqlStartupMilliseconds": 16.56975003425032,
+    "totalSeconds": 54.63268212496769
+  },
+  "storage": {
+    "postgresDatabaseBytes": 524997091,
+    "sqliteDatabaseBytes": 602480640,
+    "postgresToSqliteRatio": 0.8713924666525384
+  },
+  "locality": {
+    "listenAddresses": "",
+    "socketDirectories": "/Users/ritomgupta/Desktop/Others/openartha/work/corpus-model/pg/s-b2powwl_",
+    "serverAddress": null,
+    "fsync": "on",
+    "synchronousCommit": "on",
+    "encoding": "UTF8",
+    "inheritedPGEnvironmentRemoved": true,
+    "credentialAndServiceFilesDisabled": true,
+    "clusterPath": "work/corpus-model/pg/run-s2w2m7l0/data",
+    "socketPath": "work/corpus-model/pg/s-b2powwl_",
+    "serverStopped": true
+  },
+  "decisions": [
+    "JSON remains TEXT with ::json validity checks to preserve every original JSON string exactly, including key order/escape spelling. A future query projection may add jsonb separately.",
+    "Offsets remain explicit UTF-16 code units. PostgreSQL substring counts Unicode code points; slice offsets in the application instead.",
+    "The composite realization foreign key makes the same-revision integrity invariant an enforced write constraint without adding a logical table."
+  ],
+  "limitations": [
+    "Local PostgreSQL 16.6 compatibility and exact row parity; no connection to or verification of PlanetScale service limits, extensions, pooling or backups.",
+    "Timings include CLI startup where stated, are one-machine measurements and are not a production load benchmark.",
+    "No application driver, production migration, remote write, deployment, billing or subscription change.",
+    "PostgreSQL TEXT cannot store actual U+0000; this imported corpus contains none. Future binary/NUL-bearing sources need an explicit encoding or byte asset."
+  ]
+}

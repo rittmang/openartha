@@ -1,0 +1,21 @@
+{
+  "source": "https://planetscale.com/pricing.md",
+  "method": "Public read-only pricing SQL catalogue linked by official pricing page; bounded SELECT, verified TLS",
+  "retrieved": "2026-11-14",
+  "sku": {
+    "product": "Postgres",
+    "machine_sku": "PS-5",
+    "provider": "AWS",
+    "region": "us-east-1",
+    "replication_factor": 1,
+    "disk_sku": "",
+    "price": 5,
+    "nas_volume_size_gib": 10,
+    "network_transfer_gb": 10
+  },
+  "accountConfigurationInspected": false,
+  "userReportedPlan": "Existing $5 PlanetScale database shared with Unspammed",
+  "operationalMaxDatabaseBytes": 2147483648,
+  "includedStartingVolumeGiB": 10,
+  "billingOrCapacitySettingsChanged": false
+}

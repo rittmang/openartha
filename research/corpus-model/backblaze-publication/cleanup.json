@@ -1,0 +1,387 @@
+{
+  "status": "complete",
+  "recordedAt": "2026-11-17T04:26:56.715460+00:00",
+  "scope": "Local temporary and duplicate generated data only",
+  "removed": [
+    {
+      "path": "work/corpus-postgres/rehearsal-065147ac",
+      "reason": "Stopped disposable PostgreSQL rehearsal, corrupt fixtures and duplicate rerun exports",
+      "files": 1052,
+      "bytes": 2013085247,
+      "allocatedFileBytes": 2013196288
+    },
+    {
+      "path": "work/corpus-postgres/rehearsal-54lmxu9c",
+      "reason": "Stopped disposable PostgreSQL rehearsal, corrupt fixtures and duplicate rerun exports",
+      "files": 1016,
+      "bytes": 74661143,
+      "allocatedFileBytes": 74731520
+    },
+    {
+      "path": "work/corpus-postgres/rehearsal-syiau8ap",
+      "reason": "Stopped disposable PostgreSQL rehearsal, corrupt fixtures and duplicate rerun exports",
+      "files": 1027,
+      "bytes": 2006861204,
+      "allocatedFileBytes": 2006990848
+    },
+    {
+      "path": "work/corpus-postgres/rehearsal-uk6mds4p",
+      "reason": "Stopped disposable PostgreSQL rehearsal, corrupt fixtures and duplicate rerun exports",
+      "files": 1052,
+      "bytes": 2013085248,
+      "allocatedFileBytes": 2013196288
+    },
+    {
+      "path": "work/corpus-postgres/rehearsal-vhob2tcj",
+      "reason": "Stopped disposable PostgreSQL rehearsal, corrupt fixtures and duplicate rerun exports",
+      "files": 1027,
+      "bytes": 2006861204,
+      "allocatedFileBytes": 2006990848
+    },
+    {
+      "path": "work/corpus-postgres/rehearsal-w72f8ilt",
+      "reason": "Stopped disposable PostgreSQL rehearsal, corrupt fixtures and duplicate rerun exports",
+      "files": 1052,
+      "bytes": 2013085320,
+      "allocatedFileBytes": 2013196288
+    },
+    {
+      "path": "work/corpus-postgres/planetscale-direct-import-20261114",
+      "reason": "Duplicate hosted readback; frozen source package and durable receipts retained",
+      "files": 10,
+      "bytes": 655200373,
+      "allocatedFileBytes": 655220736
+    },
+    {
+      "path": "work/corpus-postgres/planetscale-committed-verify-20261114",
+      "reason": "Duplicate hosted readback; frozen source package and durable receipts retained",
+      "files": 11,
+      "bytes": 1072502066,
+      "allocatedFileBytes": 1074479104
+    },
+    {
+      "path": "work/scale-1000",
+      "reason": "Generated capacity fixtures; durable scale report and verification receipts retained",
+      "files": 26,
+      "bytes": 573762506,
+      "allocatedFileBytes": 573792256
+    },
+    {
+      "path": "work/publication/reading-aecd91acec5163159674edd0",
+      "reason": "Superseded local publication trial, never activated",
+      "files": 4818,
+      "bytes": 103744268,
+      "allocatedFileBytes": 115560448
+    },
+    {
+      "path": "work/publication/reading-d525699bf77b44afea31cbbb",
+      "reason": "Partial failed local publication trial, never activated",
+      "files": 4964,
+      "bytes": 71894090,
+      "allocatedFileBytes": 83046400
+    },
+    {
+      "path": "work/publication/reading-9a0174a548719120aa139a1c/objects",
+      "reason": "Duplicate compressed local objects; complete immutable B2 release and local manifests retained",
+      "files": 95977,
+      "bytes": 650127999,
+      "allocatedFileBytes": 866574336
+    },
+    {
+      "path": "work/publication/reading-972254d26834a904d37869cb/objects",
+      "reason": "Duplicate compressed local objects; complete immutable B2 release and local manifests retained",
+      "files": 5641,
+      "bytes": 117871942,
+      "allocatedFileBytes": 131395584
+    },
+    {
+      "path": "work/publication/cache",
+      "reason": "Reconstructible compiler query cache",
+      "files": 1675,
+      "bytes": 54104461,
+      "allocatedFileBytes": 57556992
+    },
+    {
+      "path": "work/publication/source",
+      "reason": "Generated Gita reconstruction; frozen preservation packages and master retained",
+      "files": 2,
+      "bytes": 241269448,
+      "allocatedFileBytes": 241274880
+    },
+    {
+      "path": "work/publication/render.mjs",
+      "reason": "Generated offline renderer bundle",
+      "files": 1,
+      "bytes": 5622728,
+      "allocatedFileBytes": 5623808
+    },
+    {
+      "path": "work/publication/edge-check.mjs",
+      "reason": "Generated workerd verification bundle; source and durable result retained",
+      "files": 1,
+      "bytes": 10903,
+      "allocatedFileBytes": 12288
+    },
+    {
+      "path": "work/publication/gzip-cache-check.mjs",
+      "reason": "Generated workerd verification bundle; source and durable result retained",
+      "files": 1,
+      "bytes": 10919,
+      "allocatedFileBytes": 12288
+    },
+    {
+      "path": "work/corpus-postgres/expanded/prepared-reconstructed.sqlite",
+      "reason": "Reconstructed scratch SQLite; exact frozen union and verification report retained",
+      "files": 1,
+      "bytes": 665321472,
+      "allocatedFileBytes": 665321472
+    },
+    {
+      "path": "work/corpus-postgres/expanded/union.sqlite",
+      "reason": "Redundant reconstructed scratch SQLite; frozen union import records retained",
+      "files": 1,
+      "bytes": 664948736,
+      "allocatedFileBytes": 664948736
+    },
+    {
+      "path": "work/corpus-postgres/gita/frozen-verified.sqlite",
+      "reason": "Reconstructed scratch SQLite; frozen bootstrap archive, portable data and verification retained",
+      "files": 1,
+      "bytes": 417300480,
+      "allocatedFileBytes": 418721792
+    },
+    {
+      "path": "work/publication/b2-worker-sample.headers",
+      "reason": "Temporary HTTP samples; durable verification results retained",
+      "files": 1,
+      "bytes": 392,
+      "allocatedFileBytes": 4096
+    },
+    {
+      "path": "work/publication/b2-worker-sample.html",
+      "reason": "Temporary HTTP samples; durable verification results retained",
+      "files": 1,
+      "bytes": 43235,
+      "allocatedFileBytes": 45056
+    },
+    {
+      "path": "work/publication/cache-fixed.headers",
+      "reason": "Temporary HTTP samples; durable verification results retained",
+      "files": 1,
+      "bytes": 392,
+      "allocatedFileBytes": 4096
+    },
+    {
+      "path": "work/publication/cache-fixed.html",
+      "reason": "Temporary HTTP samples; durable verification results retained",
+      "files": 1,
+      "bytes": 0,
+      "allocatedFileBytes": 0
+    },
+    {
+      "path": "work/publication/cache-sample.body",
+      "reason": "Temporary HTTP samples; durable verification results retained",
+      "files": 1,
+      "bytes": 9397,
+      "allocatedFileBytes": 12288
+    },
+    {
+      "path": "work/publication/cache-sample.headers",
+      "reason": "Temporary HTTP samples; durable verification results retained",
+      "files": 1,
+      "bytes": 422,
+      "allocatedFileBytes": 4096
+    }
+  ],
+  "retainedSmallEvidence": [
+    {
+      "path": "research/corpus-model/backblaze-publication/cleanup-evidence/corpus-postgres/rehearsal-065147ac/postgres.log",
+      "bytes": 1658,
+      "sha256": "d98f84ade22ddadf558d280c8d451229430ca00117df0188a98548628d94d8e9"
+    },
+    {
+      "path": "research/corpus-model/backblaze-publication/cleanup-evidence/corpus-postgres/rehearsal-065147ac/success/schema-catalog.json",
+      "bytes": 11413,
+      "sha256": "97168e67f151c2aea6d13069d6c228c199e4cbc94b15b37aab0111390ba70b26"
+    },
+    {
+      "path": "research/corpus-model/backblaze-publication/cleanup-evidence/corpus-postgres/rehearsal-065147ac/success/receipt.json",
+      "bytes": 922,
+      "sha256": "b5492b09e70535b1b2fddd6b43e2121d13a3844ad8c4d21174b0c3e9256cf922"
+    },
+    {
+      "path": "research/corpus-model/backblaze-publication/cleanup-evidence/corpus-postgres/rehearsal-065147ac/rerun/schema-catalog.json",
+      "bytes": 11413,
+      "sha256": "97168e67f151c2aea6d13069d6c228c199e4cbc94b15b37aab0111390ba70b26"
+    },
+    {
+      "path": "research/corpus-model/backblaze-publication/cleanup-evidence/corpus-postgres/rehearsal-065147ac/rerun/receipt.json",
+      "bytes": 933,
+      "sha256": "230ef6b5cf69580ac84c47ba59439abe2b567660e54b7ae2c9e24a79ab77436b"
+    },
+    {
+      "path": "research/corpus-model/backblaze-publication/cleanup-evidence/corpus-postgres/rehearsal-54lmxu9c/postgres.log",
+      "bytes": 5425,
+      "sha256": "2d89edec67a868277df8bd9b177ea88e2f3f4bf5c2cd3209192ed00ec39aeee2"
+    },
+    {
+      "path": "research/corpus-model/backblaze-publication/cleanup-evidence/corpus-postgres/rehearsal-syiau8ap/postgres.log",
+      "bytes": 1655,
+      "sha256": "fb6a4ee7803ecdc245856f087259eed95d4b727e4fe746be41a08c5485c2da50"
+    },
+    {
+      "path": "research/corpus-model/backblaze-publication/cleanup-evidence/corpus-postgres/rehearsal-syiau8ap/success/schema-catalog.json",
+      "bytes": 11342,
+      "sha256": "62c598ec53684c767805a492877e74faac9966f32e58d0357b582c966504bea1"
+    },
+    {
+      "path": "research/corpus-model/backblaze-publication/cleanup-evidence/corpus-postgres/rehearsal-syiau8ap/success/receipt.json",
+      "bytes": 884,
+      "sha256": "df0a57e7fdee20194606dc5f448a39eb4007f8401282a9e8151f95433c83f24e"
+    },
+    {
+      "path": "research/corpus-model/backblaze-publication/cleanup-evidence/corpus-postgres/rehearsal-syiau8ap/rerun/schema-catalog.json",
+      "bytes": 11342,
+      "sha256": "62c598ec53684c767805a492877e74faac9966f32e58d0357b582c966504bea1"
+    },
+    {
+      "path": "research/corpus-model/backblaze-publication/cleanup-evidence/corpus-postgres/rehearsal-syiau8ap/rerun/receipt.json",
+      "bytes": 893,
+      "sha256": "4baf4ce1a5acb8bb43f72ca5bfa1f1c6788933f1991b6af0dfa76860d40f90cd"
+    },
+    {
+      "path": "research/corpus-model/backblaze-publication/cleanup-evidence/corpus-postgres/rehearsal-uk6mds4p/postgres.log",
+      "bytes": 1658,
+      "sha256": "d75f42926f94a400db81a720a9468043a7058c39136cb33091ba847798ad20ba"
+    },
+    {
+      "path": "research/corpus-model/backblaze-publication/cleanup-evidence/corpus-postgres/rehearsal-uk6mds4p/success/schema-catalog.json",
+      "bytes": 11413,
+      "sha256": "97168e67f151c2aea6d13069d6c228c199e4cbc94b15b37aab0111390ba70b26"
+    },
+    {
+      "path": "research/corpus-model/backblaze-publication/cleanup-evidence/corpus-postgres/rehearsal-uk6mds4p/success/receipt.json",
+      "bytes": 923,
+      "sha256": "9238bf6b8e6395dbfeb1fc387c393324ddba5a1d3e6d7e089badbf6afec617b1"
+    },
+    {
+      "path": "research/corpus-model/backblaze-publication/cleanup-evidence/corpus-postgres/rehearsal-uk6mds4p/rerun/schema-catalog.json",
+      "bytes": 11413,
+      "sha256": "97168e67f151c2aea6d13069d6c228c199e4cbc94b15b37aab0111390ba70b26"
+    },
+    {
+      "path": "research/corpus-model/backblaze-publication/cleanup-evidence/corpus-postgres/rehearsal-uk6mds4p/rerun/receipt.json",
+      "bytes": 933,
+      "sha256": "5a16a96b757d713aec3b03e3aef32345baac66c5be64b80a5c8c7dca79d97a35"
+    },
+    {
+      "path": "research/corpus-model/backblaze-publication/cleanup-evidence/corpus-postgres/rehearsal-vhob2tcj/postgres.log",
+      "bytes": 1655,
+      "sha256": "7e3c57f98af8f475777266bbd0f823d75b7c7d9bdba8eb47ea9ba34c24d7500d"
+    },
+    {
+      "path": "research/corpus-model/backblaze-publication/cleanup-evidence/corpus-postgres/rehearsal-vhob2tcj/success/schema-catalog.json",
+      "bytes": 11342,
+      "sha256": "62c598ec53684c767805a492877e74faac9966f32e58d0357b582c966504bea1"
+    },
+    {
+      "path": "research/corpus-model/backblaze-publication/cleanup-evidence/corpus-postgres/rehearsal-vhob2tcj/success/receipt.json",
+      "bytes": 884,
+      "sha256": "d66db3266cb7927710e34a093bd2323b326f145c2fa809e456fcfa8fcd6447df"
+    },
+    {
+      "path": "research/corpus-model/backblaze-publication/cleanup-evidence/corpus-postgres/rehearsal-vhob2tcj/rerun/schema-catalog.json",
+      "bytes": 11342,
+      "sha256": "62c598ec53684c767805a492877e74faac9966f32e58d0357b582c966504bea1"
+    },
+    {
+      "path": "research/corpus-model/backblaze-publication/cleanup-evidence/corpus-postgres/rehearsal-vhob2tcj/rerun/receipt.json",
+      "bytes": 893,
+      "sha256": "78d2a2e4394013b3567f0d279d299ba94d194f74d5e106e80a892caaee1a42fe"
+    },
+    {
+      "path": "research/corpus-model/backblaze-publication/cleanup-evidence/corpus-postgres/rehearsal-w72f8ilt/postgres.log",
+      "bytes": 1844,
+      "sha256": "52c0cb5f317f70884366dbce05060ac83f749430de80e4aa2ef15ac146a8cb60"
+    },
+    {
+      "path": "research/corpus-model/backblaze-publication/cleanup-evidence/corpus-postgres/rehearsal-w72f8ilt/success/schema-catalog.json",
+      "bytes": 11356,
+      "sha256": "b8ecda89318a247f23b74c15888e21fa252d49d001f58caca26890dc52c006de"
+    },
+    {
+      "path": "research/corpus-model/backblaze-publication/cleanup-evidence/corpus-postgres/rehearsal-w72f8ilt/success/receipt.json",
+      "bytes": 923,
+      "sha256": "5f2ef401f93faaf52864ca6de13991d9c5f283f820bc338b6f4468a193a8f063"
+    },
+    {
+      "path": "research/corpus-model/backblaze-publication/cleanup-evidence/corpus-postgres/rehearsal-w72f8ilt/rerun/schema-catalog.json",
+      "bytes": 11356,
+      "sha256": "b8ecda89318a247f23b74c15888e21fa252d49d001f58caca26890dc52c006de"
+    },
+    {
+      "path": "research/corpus-model/backblaze-publication/cleanup-evidence/corpus-postgres/rehearsal-w72f8ilt/rerun/receipt.json",
+      "bytes": 933,
+      "sha256": "75ec19ffb68bb4a5d788cc96fd372dbd05d94f6ed20459ee2b6862660aa11f4b"
+    },
+    {
+      "path": "research/corpus-model/backblaze-publication/cleanup-evidence/corpus-postgres/planetscale-direct-import-20261114/schema-catalog.json",
+      "bytes": 11460,
+      "sha256": "d808471ae48e22ae2b238117c352b47769e73bd50f755afc1ec7781523e5f3c2"
+    },
+    {
+      "path": "research/corpus-model/backblaze-publication/cleanup-evidence/corpus-postgres/planetscale-direct-import-20261114/receipt.json",
+      "bytes": 984,
+      "sha256": "179ffa7cf19122abf512993aac21e0f9e8af292b7417094389daf3ac8ac90e90"
+    },
+    {
+      "path": "research/corpus-model/backblaze-publication/cleanup-evidence/corpus-postgres/planetscale-committed-verify-20261114/reconstructed.sqlite.verification.json",
+      "bytes": 1204,
+      "sha256": "62e8010140de54f0e995b80e6aeff61ec843d5c463506f95ed7ad3424dbe75d8"
+    },
+    {
+      "path": "research/corpus-model/backblaze-publication/cleanup-evidence/corpus-postgres/planetscale-committed-verify-20261114/schema-catalog.json",
+      "bytes": 11460,
+      "sha256": "d808471ae48e22ae2b238117c352b47769e73bd50f755afc1ec7781523e5f3c2"
+    },
+    {
+      "path": "research/corpus-model/backblaze-publication/cleanup-evidence/corpus-postgres/planetscale-committed-verify-20261114/receipt.json",
+      "bytes": 993,
+      "sha256": "36c5620e3875d65ea9dfc177d640c41bbb227f4809da9c60561eaa02a41a13d9"
+    },
+    {
+      "path": "research/corpus-model/backblaze-publication/cleanup-evidence/scale-1000/bible/fixture.json",
+      "bytes": 736,
+      "sha256": "1c6915f9056cc39ef11464fd678bf965cc21d2b0c76cd0218eb90a7d1f130fa8"
+    },
+    {
+      "path": "research/corpus-model/backblaze-publication/cleanup-evidence/publication/reading-aecd91acec5163159674edd0/independent-output-verification.json",
+      "bytes": 350,
+      "sha256": "b62e6795d8e75858ff57888bd5c48fd2c5520fe7b8f19e45c34bac2c215de42c"
+    },
+    {
+      "path": "research/corpus-model/backblaze-publication/cleanup-evidence/publication/reading-aecd91acec5163159674edd0/pin.json",
+      "bytes": 310,
+      "sha256": "87830687716acb7a6d4b3446ce51fdd5418aee51f1b8e2ba8767516e3194e7bb"
+    },
+    {
+      "path": "research/corpus-model/backblaze-publication/cleanup-evidence/publication/reading-aecd91acec5163159674edd0/verification.json",
+      "bytes": 1148,
+      "sha256": "60098e05bcb47bc4ee63a44c3f24602631a14da85fa9e504f9d61474c0013bb6"
+    },
+    {
+      "path": "research/corpus-model/backblaze-publication/cleanup-evidence/publication/reading-aecd91acec5163159674edd0/routes.json",
+      "bytes": 33643,
+      "sha256": "171d02015f3fd7116f31ac70ab8b64604d5062abb4e68192cb261194704ae806"
+    }
+  ],
+  "removedFileBytes": 15421385595,
+  "removedAllocatedFileBytes": 15681912832,
+  "removedFiles": 119362,
+  "hostedDatabaseWrites": false,
+  "d1Changed": false,
+  "remoteObjectsDeleted": false,
+  "sourcePackagesRetained": true,
+  "activeB2ReleasesRetained": true,
+  "localDevelopmentDatabaseRetained": true
+}
