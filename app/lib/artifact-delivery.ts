@@ -1,6 +1,7 @@
 import { createHash } from 'node:crypto';
 import pin from '../../corpus/publication/active.json' with { type: 'json' };
 import { wantsMarkdown, publicHeaders } from './http.ts';
+import { sharedSocialImageVersion } from './shared-social-image.ts';
 
 const digest = (value: unknown) => createHash('sha256').update(JSON.stringify(value)).digest('hex');
 export function artifactFor(request: Request): { key: string; api: boolean; work?: string } | undefined {
@@ -41,7 +42,7 @@ export function artifactFor(request: Request): { key: string; api: boolean; work
   return { key: `html/${digest([path, entries.sort(([a],[b]) => a.localeCompare(b))])}.html`, api: false, work: path.split('/')[1] || undefined };
 }
 
-export function createArtifactDelivery(options: { origin?: string; release?: string; fetch?: typeof fetch; cache?: Cache; waitUntil?: (promise: Promise<unknown>) => void } = {}) {
+export function createArtifactDelivery(options: { origin?: string; release?: string; fetch?: typeof fetch; cache?: Cache; waitUntil?: (promise: Promise<unknown>) => void; rewriteHtml?: (response: Response) => Response } = {}) {
   const origin = options.origin || pin.origin;
   const get = options.fetch || fetch;
   return async (request: Request): Promise<Response | undefined> => {
@@ -53,7 +54,8 @@ export function createArtifactDelivery(options: { origin?: string; release?: str
     const workPins: Record<string,string> = pin.workReleases;
     const release = options.release || (selected.work && Object.hasOwn(workPins, selected.work) && workPins[selected.work]) || pin.release;
     const source = `${origin}/pub/${release}/${selected.key}`;
-    const cacheKey = new Request(source + '?delivery=decoded-stream-v2', { method: 'GET' });
+    const rewriteHtml = selected.key.startsWith('html/') ? options.rewriteHtml : undefined;
+    const cacheKey = new Request(source + '?delivery=decoded-stream-v2' + (rewriteHtml ? `&html=${sharedSocialImageVersion}` : ''), { method: 'GET' });
     let response: Response | undefined;
     try { response = await options.cache?.match(cacheKey); } catch { /* A cache outage still permits an origin read. */ }
     if (!response) {
@@ -61,11 +63,12 @@ export function createArtifactDelivery(options: { origin?: string; release?: str
       catch { return failure(request, 503, selected.api); }
       if (!response.ok) return failure(request, response.status === 404 ? 404 : 503, selected.api);
       if (Number(response.headers.get('content-length')) > pin.maxObjectBytes) return failure(request, 503, selected.api);
+      const sourceEtag = response.headers.get('x-bz-info-sha256') ? `"${response.headers.get('x-bz-info-sha256')}"` : response.headers.get('etag') || `"${release}-${selected.key.split('/').at(-1)}"`;
       const stored = new Response(response.body, { headers: { 'Content-Type': response.headers.get('content-type') || 'application/octet-stream',
-        ETag: response.headers.get('x-bz-info-sha256') ? `"${response.headers.get('x-bz-info-sha256')}"` : response.headers.get('etag') || `"${release}-${selected.key.split('/').at(-1)}"`,
+        ETag: rewriteHtml ? `W/${sourceEtag.replace(/^W\//, '').replace(/"$/, `-${sharedSocialImageVersion}"`)}` : sourceEtag,
         'Cache-Control': 'public, max-age=31536000, immutable', 'X-Content-Type-Options': 'nosniff' } });
-      response = stored;
-      if (options.cache && options.waitUntil) options.waitUntil(options.cache.put(cacheKey, stored.clone()).catch(() => {}));
+      response = rewriteHtml ? rewriteHtml(stored) : stored;
+      if (options.cache && options.waitUntil) options.waitUntil(options.cache.put(cacheKey, response.clone()).catch(() => {}));
     }
     const headers = new Headers(response.headers);
     // Fetch exposes a decoded stream even when the origin headers describe
@@ -79,7 +82,7 @@ export function createArtifactDelivery(options: { origin?: string; release?: str
     headers.set('X-Publication', release);
     if (/^\/api\/v[12]\//.test(new URL(request.url).pathname)) { for (const [key,value] of Object.entries(publicHeaders)) if (key.startsWith('x-')) headers.set(key,value); }
     if (selected.api) { headers.set('Access-Control-Allow-Origin', '*'); headers.set('Vary', 'Accept'); headers.set('Access-Control-Expose-Headers', 'ETag, X-Publication'); }
-    const matches = request.headers.get('if-none-match')?.split(',').some(v => v.trim() === '*' || v.trim().replace(/^W\//,'') === headers.get('etag'));
+    const matches = request.headers.get('if-none-match')?.split(',').some(v => v.trim() === '*' || v.trim().replace(/^W\//,'') === headers.get('etag')?.replace(/^W\//,''));
     return new Response(matches || request.method === 'HEAD' ? null : response.body, { status: matches ? 304 : 200, headers });
   };
 }
