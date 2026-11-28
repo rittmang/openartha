@@ -1,17 +1,16 @@
 {
   "status": "deployed",
-  "recordedAt": "2026-11-28T21:33:48.333111+00:00",
+  "recordedAt": "2026-11-28T22:45:50.581581+00:00",
   "worker": "openartha",
   "sourceCommit": "636504ac301fa6f3e2989c87ad4efe2eb2d471ea",
   "pullRequest": "https://github.com/rittmang/openartha/pull/2",
   "validatedPrHead": "4059766da99dbb0f331376bbc6f5efb5c601f47a",
   "mergedTreeMatchesValidatedHead": true,
-  "method": "Local Cloudflare OAuth login after GitHub deployment token rejection",
+  "method": "GitHub Actions deploy.yml, retry after Cloudflare deployment credential replacement",
   "command": "pnpm exec vinext-cloudflare deploy --skip-build",
-  "versionId": "8345b2e1-de9c-41ad-a96e-2d06133a3d0b",
+  "versionId": "deff2b8b-a07b-4784-8fca-8c2b4cb1809b",
   "url": "https://openartha.rittmang.xyz",
   "legacyAlias": "https://gita.rittmang.xyz",
-  "localBuildEntrySha256": "c45bb893f900d80c5abb737ec996ec9b032150f56523e8cbfb98f86933469997",
   "publicationPin": {
     "release": "reading-62e7ee080cfe44ff25252ddc",
     "workReleases": {
@@ -23,10 +22,16 @@
     "maxObjectBytes": 8388608
   },
   "githubDeployment": {
-    "url": "https://github.com/rittmang/openartha/actions/runs/46191905247",
-    "status": "failed-before-upload",
-    "reason": "CLOUDFLARE_API_TOKEN rejected: authentication error 10000 / invalid access token 9109",
-    "repair": "A replacement Cloudflare Workers deployment API token is required for GitHub automation."
+    "url": "https://github.com/rittmang/openartha/actions/runs/46191905247/attempts/2",
+    "status": "deployed",
+    "runAttempt": 2,
+    "sourceCommit": "636504ac301fa6f3e2989c87ad4efe2eb2d471ea",
+    "completedAt": "2026-11-28T22:44:27Z",
+    "versionId": "deff2b8b-a07b-4784-8fca-8c2b4cb1809b",
+    "initialAttempt": {
+      "status": "failed-before-upload",
+      "reason": "CLOUDFLARE_API_TOKEN rejected: authentication error 10000 / invalid access token 9109"
+    }
   },
   "validation": {
     "tests": 88,
@@ -37,12 +42,42 @@
     "productionBuild": "passed",
     "githubPrCheck": "passed"
   },
-  "authorization": "User requested PR, merge and deployment, then asked to continue.",
-  "browserUsed": false,
+  "authorization": "User authorized PR, merge and deployment, then explicitly requested Cloudflare credential-console automation and continuation.",
+  "browserUsed": true,
   "postDeploymentApplicationChecks": false,
   "databaseWrites": false,
   "d1Changed": false,
   "bucketObjectsChanged": false,
   "billingChanged": false,
-  "notes": "The deployment receipt comes from the deployment command, not a production HTTP verification. Source/import tooling and evidence are now merged in GitHub; existing generated publications remain in Backblaze."
+  "notes": "The initial local deployment and successful GitHub deployment are both recorded. Evidence comes from deployment command output and workflow status; no production application checks were performed. Generated publications and database/billing configuration are unchanged.",
+  "initialLocalDeployment": {
+    "recordedAt": "2026-11-28T21:33:48.333111+00:00",
+    "versionId": "8345b2e1-de9c-41ad-a96e-2d06133a3d0b",
+    "method": "Local Cloudflare OAuth login after GitHub deployment token rejection",
+    "command": "pnpm exec vinext-cloudflare deploy --skip-build",
+    "localBuildEntrySha256": "c45bb893f900d80c5abb737ec996ec9b032150f56523e8cbfb98f86933469997"
+  },
+  "credentialRepair": {
+    "status": "complete",
+    "tokenName": "OpenArtha GitHub deployment",
+    "accountId": "9fc12763bfcbe072adc2ce40e27dc889",
+    "zone": "rittmang.xyz",
+    "permissions": [
+      "Workers Routes Edit",
+      "Workers Scripts Edit",
+      "Account Settings Read",
+      "Workers Observability Edit",
+      "User Details Read",
+      "Memberships Read"
+    ],
+    "expiration": "none",
+    "githubSecretsUpdated": [
+      "CLOUDFLARE_API_TOKEN",
+      "CLOUDFLARE_ACCOUNT_ID"
+    ],
+    "temporarySecretTransportFileRemoved": true,
+    "browserPurpose": "User-authorized Cloudflare API-token creation and scoping only",
+    "secretValueRecorded": false
+  },
+  "applicationBrowserUsed": false
 }

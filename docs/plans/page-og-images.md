@@ -1,6 +1,6 @@
 # Page Open Graph images
 
-Status: GitHub reconciliation, PR merge and deployment complete. GitHub automatic deployment is blocked by an invalid Cloudflare token; the release used the working local OAuth login. Per-page cards were explored and then dropped.
+Status: GitHub reconciliation, PR merge and deployment complete. The Cloudflare credential is repaired and deployment through GitHub Actions succeeds. Per-page cards were explored and then dropped.
 
 ## Decision
 
@@ -32,4 +32,15 @@ The user authorized “ok so pr merge deploy”, then “pr merge deploy necessa
 
 CI now runs TypeScript and lint alongside corpus validation, tests and build. Deployment uses `--skip-build` to upload the artifact built by that same workflow.
 
-The [GitHub deployment run](https://github.com/rittmang/openartha/actions/runs/46191905247) passed validation and build, then failed before upload: its stored `CLOUDFLARE_API_TOKEN` was rejected with Cloudflare authentication codes `10000` / `9109`. The local Cloudflare OAuth login remained valid for the existing account. Deploying the already-tested local build with `--skip-build` succeeded as version `8345b2e1-de9c-41ad-a96e-2d06133a3d0b` for both existing custom domains. The merged source tree exactly matches the validated PR head. No browser or post-deployment application checks, database writes, bucket changes or billing changes were made. GitHub automation needs a replacement deployment API token; an expiring local OAuth credential is not a suitable replacement.
+The first attempt of the [GitHub deployment run](https://github.com/rittmang/openartha/actions/runs/46191905247) passed validation and build, then failed before upload: its stored `CLOUDFLARE_API_TOKEN` was rejected with Cloudflare authentication codes `10000` / `9109`. The local Cloudflare OAuth login remained valid for the existing account. Deploying the already-tested local build with `--skip-build` succeeded as version `8345b2e1-de9c-41ad-a96e-2d06133a3d0b` for both existing custom domains. The merged source tree exactly matches the validated PR head. That initial release used no browser or post-deployment application checks, database writes, bucket changes or billing changes. The subsequent credential repair below restores GitHub automation with a dedicated API token.
+
+## Cloudflare credential repair
+
+The user explicitly authorized creating the replacement token in the open Cloudflare console (“page is open do it yourself”, then “continue”). Created `OpenArtha GitHub deployment`, restricted to the existing account and `rittmang.xyz`. Its permissions are Workers Scripts Edit, Workers Observability Edit, Account Settings Read, zone Workers Routes Edit, User Details Read and Memberships Read. Unrelated storage, Pages, containers, agents, builds and tail permissions were removed from the template. The token uses the default no-expiration setting for ongoing GitHub deployments.
+
+Saved the new value in GitHub Actions' `CLOUDFLARE_API_TOKEN`, set `CLOUDFLARE_ACCOUNT_ID` to the existing configured account, removed the temporary secret transport file, and retried the failed deployment job. Credential-console automation is separate from application verification; the public reader has not been inspected in a browser or checked after deployment.
+
+- [x] Create and securely install the replacement Cloudflare deployment credential.
+- [x] Complete the GitHub deployment retry and record its version.
+
+[Attempt 2](https://github.com/rittmang/openartha/actions/runs/46191905247/attempts/2) passed all 88 tests, corpus/TEI validation, TypeScript, lint and production build, then deployed merged commit `636504ac301fa6f3e2989c87ad4efe2eb2d471ea` as version `deff2b8b-a07b-4784-8fca-8c2b4cb1809b`. The successful deployment command and workflow status are recorded in the existing deployment receipt. The public application was not checked after deployment. No database, bucket, subscription or billing changes were made.
