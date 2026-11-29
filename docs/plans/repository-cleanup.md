@@ -1,6 +1,6 @@
 # Repository cleanup and corpus standards
 
-Status: PR #3 completed and deployed. The requested second repository-wide audit is complete with additional fixes validated and committed locally on `chore/repository-audit-followup`; those follow-up changes have not been pushed or deployed. The user confirmed local review and authorized the original PR creation, merge and deployment with “pr merge deploy” on November 28, 2026.
+Status: PR #3 completed and deployed. The requested second repository-wide audit is complete with additional fixes validated and committed locally on `chore/repository-audit-followup`; those follow-up changes are now authorized for PR, merge and deployment, together with the shared-page neutrality milestone. The user confirmed local review and authorized the original PR creation, merge and deployment with “pr merge deploy” on November 28, 2026.
 
 ## Goal and agreed architecture
 
@@ -105,3 +105,11 @@ Detailed audit reports and logs are in ignored `work/repository-cleanup/second-a
 Supported immutable V3 releases retain their original Gita reference inventories; new works must use database-backed reference systems, and the new guard enforces that distinction. Per-run receipts may repeat schema/metadata bytes because the separate run context is evidence. Copyright/license notices, public API specifications, public rights metadata and installed contributor skills are maintained assets, not corpus-output junk. Historical bootstrap/replay operators remain isolated recovery/audit tools with current guidance distinguishing them from onboarding future works. Ignored source caches and frozen import packages were not pruned.
 
 No confirmed cleanup finding remains open in this audit of the current tracked tree. Static analysis, tests and source comparisons establish the checks listed above; they do not prove that no future maintainer will find another simplification or that arbitrary new code can never bypass a boundary. The first sweep missed real items; an absolute “100% nothing left” claim would exceed this evidence.
+
+### Follow-up publication authorization
+
+The user confirmed local review with “ok pr merge deploy” on November 28, 2026. Publish the second audit and library-neutrality changes together. Rebuild all three works and shared HTML, verify master parity read-only, stage the existing `openartha` B2 bucket, and activate the reviewed immutable pin through a checked PR and Cloudflare deployment. No browser or post-deployment application checks are authorized or planned. Publication and deployment receipts remain pending.
+
+Publication validation found a stale chapter-cache entry retaining the Quran tafsir source-lock path from before the folder migration. The cache key used the unchanged layer release ID; it now includes the complete layer-manifest checksum. The SQL-backed exact-reading assertion refused the stale build before upload. Regeneration must preserve every reading byte except the reviewed source-lock path relocation in source metadata.
+
+Follow-up publication is ready for PR: `reading-6fa606dc520a5e9b84e6f24e` rebuilds every work and shared page. All 96,806 objects were staged and independently inventoried in the existing `openartha` bucket. The local pin is installed; corpus validation, 87 JavaScript tests, TypeScript, ESLint, production build and repository guards pass. The independent output audit verified 589,201 text hashes, preserved original downloads and neutral navigation on all 46,834 HTML pages. The source-lock path relocation is the only reading-JSON metadata difference. See the [website milestone](multi-text-website.md) for the complete publication receipt. Merge and Cloudflare deployment are pending.
