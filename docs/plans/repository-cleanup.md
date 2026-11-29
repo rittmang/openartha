@@ -126,4 +126,3 @@ The first validation run on `07e7464` failed because 22 historical Quran screens
 - Active site, Gita, Bible and Quran publication: `reading-6fa606dc520a5e9b84e6f24e`. All 96,806 immutable objects were staged and verified before activation. This includes the rebuilt homepage, shared pages, interpretations hub and shared navigation inside every reading page.
 - Deployment completion is established by workflow status and deployment logs. No browser or post-deployment application requests were performed, per `AGENTS.md`. Hosted databases, billing and subscriptions were unchanged. Local workflow JSON/logs and publication receipts remain under ignored `work/library-neutrality/` and `work/publication/reading-6fa606dc520a5e9b84e6f24e/`.
 - This documentation-only receipt is committed with `[skip ci]` to avoid another deployment.
-
