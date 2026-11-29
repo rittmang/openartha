@@ -14,8 +14,8 @@
     "deploy": "vinext-cloudflare deploy",
     "cf-typegen": "wrangler types",
     "lint": "eslint . --ignore-pattern dist --ignore-pattern .next",
-    "corpus:validate": "pnpm corpus:derive && node scripts/corpus/validate-layout.mjs && node scripts/validate-corpus.mjs && node scripts/validate-commentaries.mjs && node scripts/validate-tei.mjs",
-    "commentaries:validate": "node scripts/validate-commentaries.mjs",
+    "corpus:validate": "pnpm repository:validate && pnpm corpus:derive && node scripts/corpus/validate-layout.mjs && node scripts/corpus/validate-gita.mjs && node scripts/corpus/validate-gita-commentaries.mjs && node scripts/corpus/validate-gita-tei.mjs",
+    "commentaries:validate": "node scripts/corpus/validate-gita-commentaries.mjs",
     "test": "node --test tests/*.test.mjs",
     "v3:contract": "node scripts/v3/build-contract.mjs",
     "v3:verify": "node scripts/v3/verify-local.mjs",
@@ -27,7 +27,8 @@
     "pretest": "pnpm corpus:derive",
     "corpus:restore-downloads": "node scripts/corpus/downloads.mjs restore",
     "corpus:restore-legacy": "node scripts/corpus/restore-legacy.mjs",
-    "corpus:index-inputs": "node scripts/corpus/validate-layout.mjs --update"
+    "corpus:index-inputs": "node scripts/corpus/validate-layout.mjs --update",
+    "repository:validate": "node scripts/corpus/validate-repository.mjs"
   },
   "dependencies": {
     "next": "16.2.6",

@@ -1,6 +1,6 @@
 import type { SearchRange } from '@/app/lib/search';
 
-export function excerptAroundMatch(text: string, ranges: SearchRange[], maximumLength = 220) {
+function excerptAroundMatch(text: string, ranges: SearchRange[], maximumLength = 220) {
   const firstRange = ranges[0];
   if (!firstRange || text.length <= maximumLength) return { text, ranges, prefix: false, suffix: false };
   let start = Math.max(0, firstRange.start - Math.floor(maximumLength * .34));

@@ -122,7 +122,7 @@ class Corpus:
 
     def raw_ramayana(self):
         directory = ROOT / 'work/corpus-model/sources/ramayana-check'
-        locks = json.loads((ROOT / 'scripts/corpus/ramayana-sources.lock.json').read_text())
+        locks = json.loads((ROOT / 'research/corpus-model/ramayana-sources.lock.json').read_text())
         evidence = {}
         for lock in locks:
             body = (directory / lock['file']).read_bytes()

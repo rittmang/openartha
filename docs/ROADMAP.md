@@ -1,5 +1,11 @@
 # OpenArtha roadmap
 
+Current storage, delivery and contributor standards are defined in [the architecture](architecture.md) and [CONTRIBUTING.md](../CONTRIBUTING.md). Future proposals below do not authorize implementation, inference spending or infrastructure changes.
+
+## Current — multi-text reading and V3 API
+
+Gita, Bible and Quran use the same per-work corpus input contract. PostgreSQL owns the corpus; ordinary reading pages and JSON stream from immutable B2 publications through Cloudflare. The bounded V3 API supports edition/revision discovery, source-order reading and advanced queries. Dynamic selections and searches use read-only PostgreSQL. D1 and Drizzle have been retired from the active repository.
+
 ## V1 — raw corpus and reader
 
 The stable release candidate contains the versioned corpus, provenance, downloads, unified search, read-only APIs, and the minimal public reader. The Bhagavad Gita is available at `/gita` within the OpenArtha multi-text shell.
@@ -10,11 +16,11 @@ The deployed `gita-commentaries-0.2.1` research preview contains all 29 supplied
 
 The maintained implementation plan expands this milestone to the full multilingual, 22-author source dataset and unified search: [`docs/plans/v2-commentaries.md`](plans/v2-commentaries.md).
 
-## V3 — BYOK curator
+## Future — BYOK curator
 
-Add a grounded curator on Cloudflare Agents using OpenRouter OAuth PKCE. Retrieval remains corpus-bound through D1 FTS5. Provider keys and conversations are session-only and never logged or stored. Owner-funded inference, Vectorize, Workers AI, and AI Search remain excluded by default. Add a read-only remote MCP interface only in this phase.
+Add a grounded curator on Cloudflare Agents using OpenRouter OAuth PKCE. Retrieval must use the existing corpus publication and bounded read-only PostgreSQL API; any new search index needs a separately reviewed design. Provider keys and conversations are session-only and never logged or stored. Owner-funded inference, Vectorize, Workers AI, and AI Search remain excluded by default. Add a read-only remote MCP interface only in this phase.
 
-## V4 — comparative model experiment
+## Future — comparative model experiment
 
 This phase requires separate authorization and explicit manual cost approval. It must never run automatically.
 

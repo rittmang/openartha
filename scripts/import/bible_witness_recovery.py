@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Recover securely attributed surviving Latin witness gaps, offline.
 
-The adjacent lock pins the 19 source-page scans and the reviewed transcription.
+The work's source lock pins the 19 source-page scans and the reviewed transcription.
 This creates a separate supplemental artifact and never touches a database.
 """
 import argparse
@@ -19,7 +19,9 @@ import urllib.request
 ROOT = Path(__file__).resolve().parents[2]
 CACHE = ROOT / 'work/reading-layers/bible-witnesses'
 LOCK = (ROOT / 'corpus/works/bible/sources/bible-witness-recovery.lock.json')
-TRANSCRIPT = ROOT / 'research/corpus-model/sources/bensly-1875-fragment.tsv'
+# The lock retains its original transcription file name as provenance; the work
+# inventory records the current physical location without changing pinned bytes.
+TRANSCRIPT = LOCK.parent / 'bensly-1875-fragment.tsv'
 OUT = ROOT / 'corpus/works/bible/records/bible-witness-recovery.json'
 REPORT = ROOT / 'research/corpus-model/bible-witness-recovery-verification.json'
 IDENTIFIER = 'missingfragmento00bensuoft'

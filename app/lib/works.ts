@@ -1,7 +1,7 @@
 import { corpus } from '@/app/lib/gita';
 import { commentarySource } from '@/app/lib/commentaries';
 
-export type WorkRecord = {
+type WorkRecord = {
   id: string;
   title: string;
   originalTitle: string;

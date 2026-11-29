@@ -31,8 +31,8 @@ QuranEnc attribution, XML versions, transcript metadata and republication terms 
 
 Source details and reproduction instructions:
 
-- [Bible and Ruth](../../scripts/reading-layers/bible.md), including the pinned 104-input lock and withheld mappings.
-- [Qur’an](../../corpus/reading-layers/quran.md), including publisher identity, terms, source versions and all-ayah verification.
+- [Bible and Ruth](https://github.com/rittmang/openartha/blob/db6e4ee0caa3ca2476e74a29ff45207671b04bec/scripts/reading-layers/bible.md), including the pinned 104-input lock and withheld mappings.
+- [Qur’an](https://github.com/rittmang/openartha/blob/db6e4ee0caa3ca2476e74a29ff45207671b04bec/corpus/reading-layers/quran.md), including publisher identity, terms, source versions and all-ayah verification.
 
 ## Storage and preservation
 

@@ -2,10 +2,12 @@ import assert from 'node:assert/strict';
 import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
-import { arnoldAlignmentFingerprint, reviewStatistics, sha256, validateArnoldChapterReview } from './lib/arnold-review.mjs';
+import { parseArgs } from 'node:util';
+import { arnoldAlignmentFingerprint, reviewStatistics, sha256, validateArnoldChapterReview } from './arnold-review.mjs';
 
-const root = fileURLToPath(new URL('../', import.meta.url));
-const directory = path.join(root, 'research/arnold-first-review');
+const root = fileURLToPath(new URL('../../../', import.meta.url));
+const { values } = parseArgs({ options: { directory: { type: 'string', default: 'research/arnold-first-review' }, assemble: { type: 'boolean', default: false } } });
+const directory = path.resolve(root, values.directory);
 const manifest = JSON.parse(await readFile(path.join(directory, 'input-manifest.json'), 'utf8'));
 const execution = JSON.parse(await readFile(path.join(directory, 'execution.json'), 'utf8'));
 const translation = JSON.parse(await readFile(path.join(root, 'corpus/works/gita/records/edwin-arnold.json'), 'utf8'));
@@ -45,7 +47,7 @@ const result = {
   chapterFindings,
   reviews,
 };
-if (process.argv.includes('--assemble')) {
+if (values.assemble) {
   assert.ok(execution.rounds.filter((round) => round.round === 1).every((round) => round.status === 'completed'), 'All delegated review tasks must actually complete before assembling approval data');
   await writeFile(path.join(directory, 'first-review.json'), JSON.stringify(result, null, 2) + '\n');
 }

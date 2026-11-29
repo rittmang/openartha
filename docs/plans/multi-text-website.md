@@ -1,6 +1,8 @@
 # Multi-text website
 
-Historical implementation/import record. Current production architecture and setup are maintained only in [the architecture guide](../../architecture.md). Bundled Gita bodies and request-time D1 reading are retired by the Backblaze publication migration; retain historical source and rollback evidence.
+Current disposition — November 28, 2026: The Gita/Bible/Quran website is deployed. Later removal and B2 publication milestones supersede the original availability list and request-time delivery below. See [current architecture](../architecture.md) and [the cleanup deployment](repository-cleanup.md#publication).
+
+Historical implementation/import record. Current production architecture and setup are maintained only in [the architecture guide](../architecture.md). Bundled Gita bodies and request-time D1 reading are retired by the Backblaze publication migration; retain historical source and rollback evidence.
 
 
 Current scope update (2026-11-15): standalone `hebrew-bible` / Ruth and `ashtavakragita` were explicitly removed, including stored data and exclusive sources. Bible’s Ruth and its shared Hebrew witness remain. See [removal milestone](remove-research-texts.md), which supersedes the historical preservation and publication scope below.
@@ -30,7 +32,7 @@ Completed 2026-11-14 local time (2026-11-15 UTC). TypeScript, lint, production b
 
 Independent review found and resolved repeated-query handling, surah-opening basmala omission and missing displayed bibliographic credits. Only fixed, parameterized SELECT queries were added; public release and database structure are unchanged. No browser, remote database access or D1 query was used for this website milestone. Generated client JavaScript contains no PostgreSQL URL or database binding name.
 
-Evidence: [website report](../reports/multi-text-website.md), [independent HTTP receipt](../../research/corpus-model/reader-pages.json), [verification script](../../scripts/corpus-lab/verify-reader-pages.py). Earlier corpus/API receipts remain historical and are not represented as website verification.
+Evidence: [website report](../reports/multi-text-website.md), [independent HTTP receipt](../../research/corpus-model/reader-pages.json), [verification script](../../scripts/corpus/verify-reader-pages.py). Earlier corpus/API receipts remain historical and are not represented as website verification.
 
 ## Initial completion (historical)
 

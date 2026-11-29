@@ -7,7 +7,7 @@ import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[2]
 DIRECTORY = ROOT / 'work/corpus-model/sources/ramayana-check'
-LOCK = json.loads((ROOT / 'scripts/corpus/ramayana-sources.lock.json').read_text())
+LOCK = json.loads((ROOT / 'research/corpus-model/ramayana-sources.lock.json').read_text())
 NS = {'t': 'http://www.tei-c.org/ns/1.0'}
 XML_ID = '{http://www.w3.org/XML/1998/namespace}id'
 

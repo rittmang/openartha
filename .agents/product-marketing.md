@@ -2,13 +2,13 @@
 
 ## Product
 
-OpenArtha is an open, source-aware library for finding meaning in primary texts by reading the text, comparing interpretations, and following every reading to its source. Artha (AR-tha) means meaning, purpose, or sense in Sanskrit. The Bhagavad Gita is the first work.
+OpenArtha is an open, source-aware library for finding meaning in primary texts by reading the text, comparing interpretations, and following every reading to its source. Artha (AR-tha) means meaning, purpose, or sense in Sanskrit. Available readers cover the Gita, Bible and Quran.
 
-The current product contains the 700-verse Gita reader, unified text and commentary search, 29 supplied translation/commentary fields from 22 authors, source and rights records, versioned downloads, and read-only APIs. It does not contain AI analysis or a curator chatbot.
+The current product contains the 700-verse Gita reader with 29 supplied translation/commentary fields from 22 authors, Bible and Quran readers with source-specific reading aids and interpretations, search, source and rights records, versioned Gita downloads, and read-only APIs. The Bible prefers KJV where available and retains WEB comparisons. It does not contain AI analysis or a curator chatbot.
 
 ## Audiences
 
-- Readers who want the Sanskrit, transliteration, and English together.
+- Readers who want original-script text, Roman reading aids, and translations together.
 - Readers and students who want to compare translations and commentaries verse by verse.
 - Researchers who need provenance, review state, variants, and stable versions.
 - Developers who want open downloads and a read-only API.
@@ -26,9 +26,9 @@ Core promise: Find meaning. Follow it to the source.
 
 Positioning statement: OpenArtha helps people find meaning in primary texts by keeping the text, its interpretations, and the evidence together.
 
-Proof points: 700 verses, 18 chapters, Devanagari, IAST, English, 29 supplied translations and commentaries from 22 authors, source locators, checksums, visible review status, versioned downloads, and open access.
+Proof points: Gita, Bible and Quran readers; 700 Gita verses across 18 chapters; source-specific original scripts, Roman aids and English; 29 supplied Gita translations and commentaries from 22 authors; source locators, checksums, visible review status, versioned Gita downloads, and open access.
 
-Primary action: Read the Gita.
+Primary action: Choose a text and start reading.
 
 ## Voice and constraints
 

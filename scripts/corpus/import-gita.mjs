@@ -139,7 +139,7 @@ function sourceInfo(localPath, bytes, options = {}) {
 }
 
 /**
- * Complete offline Gita preservation adapter for the corpus-lab contract.
+ * Complete offline Gita preservation adapter for the shared corpus contract.
  * The common model receives all text as records, never opaque JSON text bodies.
  * Preservation templates are migration evidence, not another proposed storage model.
  */

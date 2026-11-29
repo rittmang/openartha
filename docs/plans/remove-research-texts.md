@@ -1,5 +1,7 @@
 # Remove standalone Hebrew Bible and Aṣṭāvakragītā
 
+Current disposition — November 28, 2026: The scoped removals and resulting website/API release were subsequently deployed. The original local-review handoff below is historical; the removed works remain excluded. See [current architecture](../architecture.md) and [the cleanup deployment](repository-cleanup.md#publication).
+
 Status: complete locally and in hosted storage, 2026-11-15. Website/API code is locally verified and awaits user review before any push or deployment.
 
 The user explicitly requested removing both entries, then clarified that their stored data and sources must also be deleted. This supersedes the earlier preservation decision for these two works. Scope is the standalone `hebrew-bible` / `hebrew-oshb-ruth` dataset and `ashtavakragita` / `ashtavakragita-sarit`, including their companion revisions, local source copies and packaged database copies, and their rows in the hosted OpenArtha schema.

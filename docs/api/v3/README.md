@@ -1,6 +1,6 @@
 # OpenArtha reading API V3
 
-Contract `3.0.0-preview.1`. The authoritative reading model is the six-table PostgreSQL corpus. Ordinary website reads are being migrated to verified publications in Backblaze B2; advanced API selections and search retain the bounded read-only PostgreSQL implementation. See the [canonical architecture](../../architecture.md) for setup, deployment and rollback. This document defines the API contract, not a separate storage architecture.
+Contract `3.0.0-preview.1`. The authoritative reading model is the six-table PostgreSQL corpus. Ordinary website reads stream verified publications from Backblaze B2 through Cloudflare; advanced API selections and search retain the bounded read-only PostgreSQL implementation. See the [canonical architecture](../../architecture.md) for setup, deployment and rollback. This document defines the API contract, not a separate storage architecture.
 
 The public release contains the Gita, tested World English Bible, Tanzil Qur’an, and historical Iliad/Aeneid structural fixtures. The website lists only Gita, Bible and Qur’an as available readers. Standalone Hebrew Ruth and Aṣṭāvakragītā were removed, including their exclusive stored data and sources. Publication-pending Ramayana, Manas and Diamond Sutra inputs are excluded from public API discovery by policy.
 
@@ -86,4 +86,4 @@ The predecessor Gita-only source auditor assumes the original default release. T
 
 To verify the built Cloudflare Worker, use `pnpm build`, `pnpm preview --port 5175`, then `OPENARTHA_V3_BASE_URL=http://localhost:5175 pnpm v3:verify`. Vinext's development server intentionally rejects external-origin requests before the route; the built Worker preview exercises the API's CORS behavior. Same-shape Gita/Bible/Qur’an response examples are retained in [examples.json](examples.json); use discovery for current release and revision identifiers.
 
-V3 retains its preview contract label. The November 15 hosted release is historical; the current Backblaze migration awaits local review before activation under `AGENTS.md`. Dynamic queries remain subject to measured hosted CPU and latency constraints. This implementation does not upgrade D1, change billing or touch Unspammed.
+V3 retains its preview contract label. The Backblaze reading path is active; current pins and deployment rules are documented in [the architecture](../../architecture.md). The [November 14 local verification report](../../reports/v3-local-verification.md) records that earlier milestone. Dynamic queries remain subject to measured hosted CPU and latency constraints. This implementation does not upgrade D1, change billing or touch Unspammed.

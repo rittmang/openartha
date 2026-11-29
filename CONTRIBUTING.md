@@ -13,7 +13,7 @@ pnpm lint
 pnpm build
 ```
 
-These checks need no hosted database credentials or corpus download restoration. Corpus validation derives the Gita search index and TEI into ignored scratch output; TEI schema validation may download the TEI schema into `.cache/` on the first run. Normal local reading uses the pinned public artifacts. Dynamic PostgreSQL features need server-only `OPENARTHA_DATABASE_URL` configuration.
+These checks need no hosted database credentials or corpus download restoration. Corpus validation also checks repository boundaries and maintained documentation links. It derives the Gita search index and TEI into ignored scratch output; TEI schema validation may download the schema into ignored `work/cache/tei/` on the first run and reuses it afterward. Normal local reading uses the pinned public artifacts. Dynamic PostgreSQL features need server-only `OPENARTHA_DATABASE_URL` configuration in an ignored `.env*` or `.dev.vars*` file.
 
 Source-backed Python checks additionally require the pinned source cache and offline reference snapshot. Run `python3 -m unittest discover -s scripts/import -p 'test_*.py'`. The default reference snapshot is `work/corpus-postgres/expanded/union.sqlite`; `OPENARTHA_REFERENCE_SQLITE` can explicitly select an equivalent frozen SQLite reference snapshot. Missing inputs must fail; do not replace independent source checks with generated expectations.
 
@@ -42,6 +42,8 @@ No import or deployment may upgrade Workers/D1, enable paid overages, alter the 
 | `scripts/import/` | Source-specific companion adapters, shared package preparation and verified companion import |
 | `scripts/corpus-postgres/` | PostgreSQL schema, guarded operators and disposable import rehearsals |
 | `scripts/publication/` | Offline compilation, integrity verification, B2 staging and artifact preview |
+| `scripts/review/<work-id>/` | Source parsers, alignment and independent review tools; generated packets stay in `work/` |
+| `scripts/api/`, `scripts/v3/` | Compatibility audits and the current API contract/fixtures |
 | `tests/` | Automated regression and architecture boundaries |
 | `research/`, `docs/reports/` | Source/review evidence and historical receipts |
 | `docs/plans/` | Maintained milestone decisions and completion state |

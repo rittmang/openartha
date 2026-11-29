@@ -1,5 +1,7 @@
 # OpenArtha rebrand and text-scoped API plan
 
+Current disposition — November 28, 2026: The project is OpenArtha. D1 has since been retired from the runtime; the historical remote-rename blocker below does not authorize a new D1 migration. Leave the hosted legacy database untouched. See [current architecture](../architecture.md).
+
 Status: complete
 
 Last updated: 2026-11-13

@@ -13,7 +13,7 @@ import { sourceEditionTitle, textDirection, textHref, type TextInfo } from '@/ap
 import { PRIMARY_BIBLE_SOURCE } from '@/app/lib/verse-layers';
 import { adjacentHref, nextPageHref, readingLanguage, referenceLabel, sectionsFor, sectionFor, type TextSection } from '@/app/lib/text-navigation';
 
-export type ReaderSearch = { q?: string; cursor?: string; invalid?: boolean };
+type ReaderSearch = { q?: string; cursor?: string; invalid?: boolean };
 export type ReaderSearchInput = { q?: string | string[]; cursor?: string | string[] };
 export function normalizeReaderSearch(input: ReaderSearchInput): ReaderSearch {
   return { q: typeof input.q === 'string' ? input.q : '', cursor: typeof input.cursor === 'string' ? input.cursor : undefined, invalid: Array.isArray(input.q) || Array.isArray(input.cursor) };

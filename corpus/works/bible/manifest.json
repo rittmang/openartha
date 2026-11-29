@@ -42,6 +42,12 @@
       "sha256": "fb2cd881e013d34ce86e20e4c5f28ddb725820a4747eaa12e27afc601a3d6ae2"
     },
     {
+      "path": "sources/bensly-1875-fragment.tsv",
+      "role": "sources",
+      "bytes": 9869,
+      "sha256": "4334c26cd216a8dd33262f6f66221a012a8fb5606c5ce45f3cb272f8057054e4"
+    },
+    {
       "path": "sources/bible-sources.lock.json",
       "role": "sources",
       "bytes": 29495,

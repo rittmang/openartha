@@ -4,8 +4,8 @@ import publishedRelease from '../../../corpus/catalogs/releases/expanded-public.
 import type { Release } from './types.ts';
 
 export const CONTRACT = '3.0.0-preview.1';
-export const MAX_PAGE = 100;
-export const DEFAULT_PAGE = 20;
+const MAX_PAGE = 100;
+const DEFAULT_PAGE = 20;
 export const MAX_RESPONSE = 1024 * 1024;
 export const MAX_SECTION_REFERENCES = 10000;
 export const bootstrapRelease: Release = previousRelease;

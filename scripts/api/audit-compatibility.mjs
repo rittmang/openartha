@@ -1,6 +1,6 @@
 /**
  * Independent HTTP checks against pinned public exports, with no app imports.
- * pnpm exec node scripts/audit-public-api.mjs --base-url http://localhost:3100 --output /tmp/api-local.json
+ * pnpm exec node scripts/api/audit-compatibility.mjs --base-url http://localhost:3100 --output /tmp/api-local.json
  * A failing contract produces exit code 1 after all checks finish.
  */
 import assert from 'node:assert/strict';
@@ -19,7 +19,7 @@ if (!['http:', 'https:'].includes(origin.protocol)) throw new Error('Use an HTTP
 const concurrency = Number(values.concurrency);
 assert.ok(Number.isInteger(concurrency) && concurrency >= 1 && concurrency <= 8, 'concurrency must be 1–8');
 const startedAt = new Date().toISOString();
-const root = new URL('../', import.meta.url);
+const root = new URL('../../', import.meta.url);
 const load = async (path) => JSON.parse(await readFile(new URL(path, root), 'utf8'));
 const jsonl = async (path) => (await readFile(new URL(path, root), 'utf8')).trim().split('\n').map((line) => JSON.parse(line));
 const sha256 = (bytes) => createHash('sha256').update(bytes).digest('hex');

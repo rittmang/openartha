@@ -7,7 +7,6 @@ are compared exactly; this does not certify pronunciation, theology, layout or
 the correctness of a source's translation or editorial versification mapping.
 """
 import argparse
-from collections import OrderedDict
 from datetime import datetime, timezone
 import hashlib
 from html.parser import HTMLParser

@@ -341,11 +341,7 @@ code { border-radius: 5px; background: color-mix(in srgb, var(--line) 45%, trans
 .author-card h3 { margin: 12px 0; font-family: Iowan Old Style, Georgia, serif; font-size: 29px; font-weight: 500; }
 .author-card p { min-height: 62px; color: var(--muted); font-size: 13px; }
 .metadata-authors { padding-top: 82px; }
-.metadata-author-list { border-top: 1px solid var(--line); }
-.metadata-author-list article { display: grid; grid-template-columns: .45fr 1fr; gap: 32px; padding: 22px 0; border-bottom: 1px solid var(--line); }
-.metadata-author-list h3 { margin: 0; font-family: Iowan Old Style, Georgia, serif; font-size: 21px; font-weight: 500; }
-.metadata-author-list span { color: var(--muted); font-size: 10px; letter-spacing: .08em; }
-.metadata-author-list p, .author-rights p { margin: 0; color: var(--muted); font-size: 13px; }
+.author-rights p { margin: 0; color: var(--muted); font-size: 13px; }
 .author-rights { margin-top: 48px; padding: 28px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
 .author-rights p { margin-top: 8px; }
 .commentary-chapter-page { max-width: 1040px; }
@@ -443,7 +439,7 @@ code { border-radius: 5px; background: color-mix(in srgb, var(--line) 45%, trans
   .witness-meta { gap: 14px; }
   .witness-meta a { white-space: normal; }
   .author-grid { grid-template-columns: 1fr; }
-  .metadata-author-list article, .source-author-table article { grid-template-columns: 1fr; gap: 8px; }
+  .source-author-table article { grid-template-columns: 1fr; gap: 8px; }
   .method-steps article { grid-template-columns: 32px 1fr; }
   .method-steps p { grid-column: 2; }
   .release-heading { align-items: flex-start; flex-direction: column; }

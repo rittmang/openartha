@@ -2,9 +2,9 @@ import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import test from 'node:test';
-import { parseGutenbergTranslation } from '../scripts/lib/parse-gutenberg-translation.mjs';
-import { alignArnoldTranslation } from '../scripts/lib/align-arnold-translation.mjs';
-import { attachArnoldFirstReview } from '../scripts/lib/arnold-review.mjs';
+import { parseGutenbergTranslation } from '../scripts/review/gita/parse-gutenberg-translation.mjs';
+import { alignArnoldTranslation } from '../scripts/review/gita/align-arnold-translation.mjs';
+import { attachArnoldFirstReview } from '../scripts/review/gita/arnold-review.mjs';
 
 const corpusDir = new URL('../corpus/works/gita/sources/edwin-arnold/', import.meta.url);
 const translation = JSON.parse(await readFile(new URL('../corpus/works/gita/records/edwin-arnold.json', import.meta.url), 'utf8'));
