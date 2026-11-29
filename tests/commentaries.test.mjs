@@ -1,10 +1,11 @@
+import { createHash } from 'node:crypto';
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { readFile } from 'node:fs/promises';
 
 const root = new URL('../', import.meta.url);
-const authors = JSON.parse(await readFile(new URL('corpus/gita-commentaries/authors.json', root), 'utf8'));
-const alignment = JSON.parse(await readFile(new URL('corpus/gita-commentaries/alignment-report.json', root), 'utf8'));
+const authors = JSON.parse(await readFile(new URL('corpus/works/gita/sources/commentaries/authors.json', root), 'utf8'));
+const alignment = JSON.parse(await readFile(new URL('corpus/works/gita/sources/commentaries/alignment-report.json', root), 'utf8'));
 
 test('registers and publishes all authors from the GPL-3.0 source snapshot', () => {
   assert.equal(authors.length, 22);
@@ -19,21 +20,12 @@ test('aligns all 29 public fields without changing the 700-verse canon', () => {
   assert.equal(alignment.paratextUnits, 515);
 });
 
-test('the corrected release changes review labels while retaining every historic reading and checksum', async () => {
-  const source = JSON.parse(await readFile(new URL('corpus/gita-commentaries/source.json', root), 'utf8'));
-  assert.equal(source.corpusVersion, 'gita-commentaries-0.2.1');
-  assert.equal(alignment.status, 'machine-validated; human review pending');
+test('current commentary inputs retain every checksum and pending review status', async () => {
   for (const lang of ['en', 'hi', 'sa']) {
-    const parse = (text) => text.trim().split('\n').map((line) => JSON.parse(line));
-    const before = parse(await readFile(new URL(`public/data/gita-commentaries-0.2.0/commentaries-${lang}.jsonl`, root), 'utf8'));
-    const after = parse(await readFile(new URL(`public/data/${source.corpusVersion}/commentaries-${lang}.jsonl`, root), 'utf8'));
-    assert.equal(after.length, before.length);
-    for (let index = 0; index < before.length; index++) {
-      const { alignmentStatus: originalStatus, ...oldReading } = before[index];
-      const { alignmentStatus, ...newReading } = after[index];
-      assert.ok(originalStatus);
-      assert.equal(alignmentStatus, 'machine-validated; human review pending');
-      assert.deepEqual(newReading, oldReading);
+    const body = await readFile(new URL(`corpus/works/gita/records/commentaries/${lang}.jsonl`, root), 'utf8');
+    for (const record of body.trim().split('\n').map(JSON.parse)) {
+      assert.equal(record.alignmentStatus, 'machine-validated; human review pending');
+      assert.equal(createHash('sha256').update(record.content).digest('hex'), record.checksum);
     }
   }
 });

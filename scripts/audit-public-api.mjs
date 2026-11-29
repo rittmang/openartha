@@ -23,13 +23,13 @@ const root = new URL('../', import.meta.url);
 const load = async (path) => JSON.parse(await readFile(new URL(path, root), 'utf8'));
 const jsonl = async (path) => (await readFile(new URL(path, root), 'utf8')).trim().split('\n').map((line) => JSON.parse(line));
 const sha256 = (bytes) => createHash('sha256').update(bytes).digest('hex');
-const commentaryRelease = await load('corpus/gita-commentaries/source.json');
+const commentaryRelease = await load('corpus/works/gita/sources/commentaries/source.json');
 const [passages, imported, arnold, authors, manifest] = await Promise.all([
-  jsonl('public/data/gita-1.0.0-rc.1/gita.jsonl'),
-  Promise.all(['en', 'hi', 'sa'].map((lang) => jsonl(`public/data/${commentaryRelease.corpusVersion}/commentaries-${lang}.jsonl`))).then((lists) => lists.flat().map((record) => ({ ...record, corpusVersion: commentaryRelease.corpusVersion }))),
-  jsonl('public/data/gita-edwin-arnold-1.0.0/verses.jsonl'),
-  load('corpus/gita-commentaries/authors.json'),
-  load('public/data/gita-1.0.0-rc.1/manifest.json'),
+  jsonl('work/archives/gita-downloads/gita-1.0.0-rc.1/gita.jsonl'),
+  Promise.all(['en', 'hi', 'sa'].map((lang) => jsonl(`work/archives/gita-downloads/${commentaryRelease.corpusVersion}/commentaries-${lang}.jsonl`))).then((lists) => lists.flat().map((record) => ({ ...record, corpusVersion: commentaryRelease.corpusVersion }))),
+  jsonl('work/archives/gita-downloads/gita-edwin-arnold-1.0.0/verses.jsonl'),
+  load('corpus/works/gita/sources/commentaries/authors.json'),
+  load('work/archives/gita-downloads/gita-1.0.0-rc.1/manifest.json'),
 ]);
 const records = [...imported, ...arnold];
 const recordById = new Map(records.map((record) => [record.id, record]));
@@ -329,7 +329,7 @@ for (const accept of ['application/json, text/markdown;q=0', 'application/json;q
 
 console.log('Verifying the actual published download bytes against pinned release manifests');
 for (const version of ['gita-1.0.0-rc.1', commentaryRelease.corpusVersion, 'gita-edwin-arnold-1.0.0']) {
-  const expected = await load(`public/data/${version}/manifest.json`);
+  const expected = await load(`work/archives/gita-downloads/${version}/manifest.json`);
   const published = await request(`/data/${version}/manifest.json`);
   check('download-manifests', version, () => assert.deepEqual(published.body, expected));
   await pool(expected.files, async (file) => {

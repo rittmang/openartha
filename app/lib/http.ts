@@ -1,4 +1,4 @@
-import commentarySource from '../../corpus/gita-commentaries/source.json' with { type: 'json' };
+import commentarySource from '../../corpus/catalogs/gita-commentary-source.json' with { type: 'json' };
 
 function quality(accept: string, type: string) {
   const [major] = type.split('/');

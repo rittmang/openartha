@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { StatusPill } from '@/components/status-pill';
-import { getPassage } from '@/app/lib/corpus';
+import { getPassage } from '@/app/lib/gita';
 import { TextLibrary } from '@/components/text-library';
 import { readingTexts } from '@/app/lib/text-catalog';
 export const metadata: Metadata = {

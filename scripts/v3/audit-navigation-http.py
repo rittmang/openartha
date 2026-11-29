@@ -12,7 +12,7 @@ import urllib.request
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 DB = sqlite3.connect((ROOT / 'work/corpus-postgres/expanded/union.sqlite').as_uri() + '?mode=ro', uri=True)
 DB.row_factory = sqlite3.Row
-PUBLIC = json.loads((ROOT / 'corpus/releases/expanded-public.json').read_text())
+PUBLIC = json.loads((ROOT / 'corpus/catalogs/releases/expanded-public.json').read_text())
 RESEARCH = json.loads((ROOT / 'work/v3/expanded-research-release.json').read_text())
 CHECKS = 0
 REQUESTS = 0

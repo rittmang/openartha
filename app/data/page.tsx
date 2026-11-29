@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
-import manifest from '@/public/data/gita-1.0.0-rc.1/manifest.json';
-import commentaryManifest from '@/public/data/gita-commentaries-0.2.1/manifest.json';
-import translationManifest from '@/public/data/gita-edwin-arnold-1.0.0/manifest.json';
-import { corpus } from '@/app/lib/corpus';
+import manifest from '@/corpus/catalogs/downloads/gita-1.0.0-rc.1.json';
+import commentaryManifest from '@/corpus/catalogs/downloads/gita-commentaries-0.2.1.json';
+import translationManifest from '@/corpus/catalogs/downloads/gita-edwin-arnold-1.0.0.json';
+import { corpus } from '@/app/lib/gita';
 import { StatusPill } from '@/components/status-pill';
 import { texts, readingTexts } from '@/app/lib/text-catalog';
 export const metadata: Metadata = {
@@ -50,7 +50,7 @@ export default function DataPage() {
           ))}
         </div>
         <div className="manifest-links">
-          <a href={`/data/${manifest.corpusVersion}/manifest.json`}>Manifest.json</a>
+          <a href={`/data/${manifest.corpusVersion}.json`}>Manifest.json</a>
           <a href={`/data/${manifest.corpusVersion}/checksums.sha256`}>SHA-256 checksums</a>
           <a href="/corpus-rights.json">Rights manifest</a>
         </div>
@@ -58,12 +58,12 @@ export default function DataPage() {
       <section className="release-card commentary-release" aria-labelledby="commentary-release-title">
         <div className="release-heading"><div><span>Commentary research preview</span><h2 id="commentary-release-title">{commentaryManifest.corpusVersion}</h2></div><span>{commentaryManifest.commentaryRecords.toLocaleString()} records · {commentaryManifest.publicEditions} public witnesses</span></div>
         <div className="download-list">{commentaryManifest.files.map((file) => <a key={file.name} href={`/data/${commentaryManifest.corpusVersion}/${file.name}`} download><span className="file-type">{file.name.split('.').at(-1)?.toUpperCase()}</span><span><strong>{file.name}</strong><small>{commentaryFormatNote(file.name)} · {fileSize(file.bytes)}</small></span><span aria-hidden="true">↓</span></a>)}</div>
-        <div className="manifest-links"><a href={`/data/${commentaryManifest.corpusVersion}/manifest.json`}>Manifest.json</a><a href={`/data/${commentaryManifest.corpusVersion}/checksums.sha256`}>SHA-256 checksums</a><a href="/api/v2/commentaries/authors">Author registry API</a></div>
+        <div className="manifest-links"><a href={`/data/${commentaryManifest.corpusVersion}.json`}>Manifest.json</a><a href={`/data/${commentaryManifest.corpusVersion}/checksums.sha256`}>SHA-256 checksums</a><a href="/api/v2/commentaries/authors">Author registry API</a></div>
       </section>
       <section className="release-card commentary-release" aria-labelledby="translation-release-title">
         <div className="release-heading"><div><span>Edwin Arnold · The Song Celestial</span><h2 id="translation-release-title">Verse-aligned English translation</h2></div><span>{translationManifest.canonicalPassages} records · {translationManifest.chapters} chapters</span></div>
         <div className="download-list">{translationManifest.files.map((file) => <a key={file.name} href={`/data/${translationManifest.corpusVersion}/${file.name}`} download><span className="file-type">{file.name.split('.').at(-1)?.toUpperCase()}</span><span><strong>{file.name}</strong><small>{file.name === 'translation.json' ? 'Verse alignments, original chapters, and all translator notes' : file.name === 'pg2388.txt' ? 'Unchanged Gutenberg source, credits, and full license' : file.name === 'verses.jsonl' ? 'One alignment record per canonical verse; omissions identified' : file.name === 'alignment-report.json' ? 'Exact source spans, shared renderings, omissions, and review provenance' : 'Source-specific rights and attribution'} · {fileSize(file.bytes)}</small></span><span aria-hidden="true">↓</span></a>)}</div>
-        <div className="manifest-links"><a href={`/data/${translationManifest.corpusVersion}/manifest.json`}>Manifest.json</a><a href={`/data/${translationManifest.corpusVersion}/checksums.sha256`}>SHA-256 checksums</a><a href="/gita/commentaries/edwin-arnold">Read the translation</a></div>
+        <div className="manifest-links"><a href={`/data/${translationManifest.corpusVersion}.json`}>Manifest.json</a><a href={`/data/${translationManifest.corpusVersion}/checksums.sha256`}>SHA-256 checksums</a><a href="/gita/commentaries/edwin-arnold">Read the translation</a></div>
       </section>
       <section className="data-notice">
         <div><span className="eyebrow">Release gate</span><h2>Structured does not mean verified.</h2></div>

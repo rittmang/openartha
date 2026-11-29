@@ -6,10 +6,8 @@ import path from 'node:path';
 
 const root = process.cwd();
 const expectedCounts = [47, 72, 43, 42, 29, 47, 30, 28, 34, 42, 55, 20, 34, 27, 20, 24, 28, 78];
-const corpus = JSON.parse(await readFile(path.join(root, 'corpus/gita/gita.json'), 'utf8'));
-const versionDir = path.join(root, 'public/data', corpus.corpusVersion);
-const manifest = JSON.parse(await readFile(path.join(versionDir, 'manifest.json'), 'utf8'));
-const rights = JSON.parse(await readFile(path.join(root, 'corpus/gita/rights.json'), 'utf8'));
+const corpus = JSON.parse(await readFile(path.join(root, 'corpus/works/gita/records/root.json'), 'utf8'));
+const rights = JSON.parse(await readFile(path.join(root, 'corpus/works/gita/sources/root/rights.json'), 'utf8'));
 const sha256 = (value) => createHash('sha256').update(value).digest('hex');
 
 assert.equal(corpus.verses.length, 700, 'The corpus must contain exactly 700 passages');
@@ -47,28 +45,17 @@ for (let chapter = 1; chapter <= 18; chapter += 1) {
   });
 }
 
-const jsonl = await readFile(path.join(versionDir, 'gita.jsonl'), 'utf8');
-const jsonlPassages = jsonl.trim().split('\n').map((line) => JSON.parse(line));
-assert.equal(jsonlPassages.length, 700, 'JSONL must contain one record per passage');
-assert.deepEqual(jsonlPassages.map((verse) => verse.checksum), corpus.verses.map((verse) => verse.checksum));
-
-for (const file of manifest.files) {
-  const body = await readFile(path.join(versionDir, file.name));
-  assert.equal(body.byteLength, file.bytes, `${file.name} byte length`);
-  assert.equal(sha256(body), file.sha256, `${file.name} manifest checksum`);
-}
-
 assert.equal(rights.project.code, 'MIT');
 assert.equal(rights.project.metadataAndResearchAnnotations, 'CC BY 4.0');
 for (const source of rights.sources) {
   assert.ok(source.id && source.url && source.rights && source.role, `Complete rights metadata for ${source.id ?? 'unknown source'}`);
 }
 
-const teiPath = path.join(root, 'corpus/gita/tei/gita.xml');
+const teiPath = path.join(root, 'work/derived/gita.xml');
 const tei = await readFile(teiPath, 'utf8');
 assert.match(tei, /<TEI xmlns="http:\/\/www\.tei-c\.org\/ns\/1\.0"/);
 assert.equal((tei.match(/<div type="verse"/g) ?? []).length, 700, 'TEI must contain 700 verse divisions');
 const xmlLint = spawnSync('xmllint', ['--noout', teiPath], { encoding: 'utf8' });
 if (xmlLint.error?.code !== 'ENOENT') assert.equal(xmlLint.status, 0, xmlLint.stderr || 'TEI must be well formed XML');
 
-console.log(`Validated ${corpus.corpusVersion}: 18 chapters, 700 passages, ${manifest.files.length} checked exports.`);
+console.log(`Validated ${corpus.corpusVersion}: 18 chapters, 700 passages, checksums and derived TEI.`);

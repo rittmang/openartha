@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { gitaSources } from '@/app/lib/sources';
 import { datasetCommentaryAuthors, commentaryFieldLabels, commentarySource } from '@/app/lib/commentaries';
 import { sourceEditionTitle, texts, textHref } from '@/app/lib/text-catalog';
-import { readingRevision } from '@/app/lib/reader-data';
+import { readingRevision } from '@/app/lib/reading-assembler';
 import { readingSources } from '@/app/lib/reading-layers';
 export const metadata: Metadata = {
   title: 'Sources and rights',

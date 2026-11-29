@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import { chapterTitles, corpus } from '@/app/lib/corpus';
+import { chapterTitles, corpus } from '@/app/lib/gita';
 import { commentaryAuthors, commentaryFieldLabels } from '@/app/lib/commentaries';
 import { Breadcrumbs } from '@/components/breadcrumbs';
 type Props = { params: Promise<{ author: string }> };

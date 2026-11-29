@@ -8,7 +8,7 @@ const root = fileURLToPath(new URL('../', import.meta.url));
 const directory = path.join(root, 'research/arnold-first-review');
 const manifest = JSON.parse(await readFile(path.join(directory, 'input-manifest.json'), 'utf8'));
 const execution = JSON.parse(await readFile(path.join(directory, 'execution.json'), 'utf8'));
-const translation = JSON.parse(await readFile(path.join(root, 'corpus/gita-translations/edwin-arnold/translation.json'), 'utf8'));
+const translation = JSON.parse(await readFile(path.join(root, 'corpus/works/gita/records/edwin-arnold.json'), 'utf8'));
 const current = new Map(translation.verses.map((verse) => [verse.canonicalRef, verse]));
 const reviews = [];
 const chapterFindings = [];

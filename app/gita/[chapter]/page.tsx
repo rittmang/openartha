@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import { chapterTitles, corpus, getChapter } from '@/app/lib/corpus';
+import { chapterTitles, corpus, getChapter } from '@/app/lib/gita';
 import { Breadcrumbs } from '@/components/breadcrumbs';
 import { PassageCard } from '@/components/passage-card';
 type Props = { params: Promise<{ chapter: string }> };

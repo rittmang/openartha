@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 
-const corpus = JSON.parse(await readFile(new URL('../corpus/gita/gita.json', import.meta.url), 'utf8'));
+const corpus = JSON.parse(await readFile(new URL('../corpus/works/gita/records/root.json', import.meta.url), 'utf8'));
 
 test('publishes the standard 700-passage structure', () => {
   assert.equal(corpus.verses.length, 700);

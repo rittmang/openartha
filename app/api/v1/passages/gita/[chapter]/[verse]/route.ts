@@ -1,4 +1,4 @@
-import { getPassage, passageAsMarkdown, publicPassage } from '@/app/lib/corpus';
+import { getPassage, passageAsMarkdown, publicPassage } from '@/app/lib/gita';
 import { jsonResponse, markdownResponse, wantsMarkdown } from '@/app/lib/http';
 
 export async function GET(request: Request, { params }: { params: Promise<{ chapter: string; verse: string }> }) {

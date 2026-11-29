@@ -14,11 +14,11 @@ import * as Library from '../../app/texts/page';
 import * as Data from '../../app/data/page';
 import * as Sources from '../../app/sources/page';
 import * as Methodology from '../../app/methodology/page';
-import { toCommentary } from '../../app/lib/commentary-repository';
+import { toCommentary } from '../../app/lib/commentary-record';
 import { readingMetadataById } from './offline-translations';
 export { context, key } from './offline-context';
 export { toCommentary, readingMetadataById };
-export { publicPassage, passageAsMarkdown } from '../../app/lib/corpus';
+export { publicPassage, passageAsMarkdown } from '../../app/lib/gita';
 export { publicCommentaryAuthors } from '../../app/lib/commentaries';
 export async function render(pathname: string, search: Record<string,string>, css: string) {
  const p=pathname.split('/').filter(Boolean);

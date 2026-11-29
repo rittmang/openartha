@@ -17,7 +17,7 @@ OUT = ROOT / 'work/corpus-postgres/expanded'
 TABLES = ['works', 'revisions', 'units', 'reference_entries', 'realizations', 'relations']
 ORDER = dict.fromkeys(TABLES, 'id') | {'realizations': 'unit_id, ref_ordinal'}
 PUBLIC = {'bible-web-usfx', 'quran-tanzil-uthmani', 'iliad-perseus-book1', 'aeneid-perseus-book1'}
-spec = importlib.util.spec_from_file_location('proof', ROOT / 'scripts/corpus-lab/verify-postgres.py')
+spec = importlib.util.spec_from_file_location('proof', ROOT / 'scripts/corpus/verify-postgres.py')
 proof = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(proof)
 

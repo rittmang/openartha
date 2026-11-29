@@ -122,7 +122,7 @@ class Corpus:
 
     def raw_ramayana(self):
         directory = ROOT / 'work/corpus-model/sources/ramayana-check'
-        locks = json.loads((ROOT / 'scripts/corpus-lab/ramayana-sources.lock.json').read_text())
+        locks = json.loads((ROOT / 'scripts/corpus/ramayana-sources.lock.json').read_text())
         evidence = {}
         for lock in locks:
             body = (directory / lock['file']).read_bytes()
@@ -481,7 +481,7 @@ def main():
     parser.add_argument('--database', default=str(ROOT / 'work/corpus-postgres/expanded/union.sqlite'))
     parser.add_argument('--public-base', default='http://127.0.0.1:4317/api/v3')
     parser.add_argument('--research-base', required=True)
-    parser.add_argument('--public-manifest', default=str(ROOT / 'corpus/releases/expanded-public.json'))
+    parser.add_argument('--public-manifest', default=str(ROOT / 'corpus/catalogs/releases/expanded-public.json'))
     parser.add_argument('--research-manifest', default=str(ROOT / 'work/v3/expanded-research-release.json'))
     parser.add_argument('--output', default=str(ROOT / 'research/corpus-model/expanded-http-audit.json'))
     args = parser.parse_args()
@@ -492,7 +492,7 @@ def main():
                               'Every non-Gita unit and every reference catalog entry is compared; passage endpoints are tested on source-specific edge cases and representative exact/section selections.'],
               'auditorSha256': sha(pathlib.Path(__file__).read_bytes()), 'databaseSha256': sha(corpus.path.read_bytes())}
     try:
-        raw = subprocess.run([sys.executable, str(ROOT / 'scripts/corpus-lab/audit-sources-independent.py'), str(corpus.path)],
+        raw = subprocess.run([sys.executable, str(ROOT / 'scripts/corpus/audit-sources-independent.py'), str(corpus.path)],
                              check=True, capture_output=True, text=True)
         report['rawSourceAudit'] = json.loads(raw.stdout)
         report['ramayanaRawAudit'] = corpus.raw_ramayana()

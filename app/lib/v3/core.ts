@@ -1,6 +1,6 @@
 import { createHash } from 'node:crypto';
-import previousRelease from '../../../corpus/releases/gita-bootstrap.json' with { type: 'json' };
-import publishedRelease from '../../../corpus/releases/expanded-public.json' with { type: 'json' };
+import previousRelease from '../../../corpus/catalogs/releases/gita-bootstrap.json' with { type: 'json' };
+import publishedRelease from '../../../corpus/catalogs/releases/expanded-public.json' with { type: 'json' };
 import type { Release } from './types.ts';
 
 export const CONTRACT = '3.0.0-preview.1';

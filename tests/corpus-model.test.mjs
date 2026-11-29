@@ -3,9 +3,9 @@ import test from 'node:test';
 import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
-import { canonical, counts, createStore, exportDataset, importDatasets, navigate, relatedReadings, resolveReference, searchSubstring, sha256 } from '../scripts/corpus-lab/model.mjs';
-import { compressPortable, exportPortable, importPortable } from '../scripts/corpus-lab/portable.mjs';
-import { verifyChineseSearch } from '../scripts/corpus-lab/verify.mjs';
+import { canonical, counts, createStore, exportDataset, importDatasets, navigate, relatedReadings, resolveReference, searchSubstring, sha256 } from '../scripts/corpus/model.mjs';
+import { compressPortable, exportPortable, importPortable } from '../scripts/corpus/portable.mjs';
+import { verifyChineseSearch } from '../scripts/corpus/verify.mjs';
 
 const ref = (path, system = 'standard') => ({ system, path, label: path.join(':') });
 function fixture(records, extra = {}) {

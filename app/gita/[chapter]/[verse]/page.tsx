@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import { chapterTitles, getAdjacentPassages, getPassage } from '@/app/lib/corpus';
+import { chapterTitles, getAdjacentPassages, getPassage } from '@/app/lib/gita';
 import { getPassageCommentaries } from '@/app/lib/commentaries';
 import { Breadcrumbs } from '@/components/breadcrumbs';
 import { CommentaryWitnesses } from '@/components/commentary-witnesses';

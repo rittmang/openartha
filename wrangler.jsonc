@@ -21,14 +21,6 @@
     "not_found_handling": "none",
     "binding": "ASSETS"
   },
-  "d1_databases": [
-    {
-      "binding": "DB",
-      "database_name": "agentic-gita",
-      "database_id": "24054012-b616-4d15-af0b-51e3ff061df7",
-      "migrations_dir": "drizzle"
-    }
-  ],
   "observability": {
     "enabled": true
   }

@@ -2,6 +2,8 @@
 
 Historical implementation/import record. Current production architecture and setup are maintained only in [the architecture guide](../../docs/architecture.md). Bundled Gita bodies and request-time D1 reading are retired by the Backblaze publication migration; retain historical source and rollback evidence.
 
+Current source organization and adding future texts are documented in [CONTRIBUTING.md](../../CONTRIBUTING.md). D1 migrations/download duplicates are no longer checked in. Historical preservation replay uses `pnpm corpus:restore-legacy` and the isolated `work/legacy-gita/` input tree; normal publication never uses D1. Shared hosted-import safeguards are in `safety.py`; the completed work-removal operation has been retired.
+
 This imports the verified six-table Gita projection into **`openartha`**, inside the existing database shared with Unspammed. It does not change app routing, D1 bindings, D1 data, Unspammed tables, database defaults, role memberships, subscriptions, or deployments.
 
 Requires Python 3, Node >=22.13, and Postgres.app `psql` (the binary path is explicit in `operate.py`). Use a Node executable matching the project's engine. Some pnpm versions consume a script's `--env-file` flag themselves; invoke the Node executable directly for the hosted operation.
@@ -119,7 +121,7 @@ The full-package socket-only rehearsal checks corrupt COPY rollback, a real seco
 
 ## Reviewed reading companions
 
-`scripts/reading-layers/import-hosted.py` publishes only the pinned reviewed Bible/Quran companion manifest. It checks frozen COPY hashes, the exact hosted target and bootstrap shape, encrypted `verify-full` client connection, absence of triggers/rules/external foreign keys, the explicit storage budget, and the previous hosted corpus fingerprint. All persistent statements insert missing rows into the existing `openartha.revisions`, `units` and `relations` tables. Every staged field, retained complete-row fingerprint, schema/grant and outside-schema catalog must agree before commit. Old D1 and unrelated application rows are never accessed.
+`scripts/import/import-hosted.py` publishes only the pinned reviewed Bible/Quran companion manifest. It checks frozen COPY hashes, the exact hosted target and bootstrap shape, encrypted `verify-full` client connection, absence of triggers/rules/external foreign keys, the explicit storage budget, and the previous hosted corpus fingerprint. All persistent statements insert missing rows into the existing `openartha.revisions`, `units` and `relations` tables. Every staged field, retained complete-row fingerprint, schema/grant and outside-schema catalog must agree before commit. Old D1 and unrelated application rows are never accessed.
 
 The hosted proxy dropped COPY transfers with TLS record errors using both Postgres.app 16.6 and current libpq, including bounded COPY attempts. No permanent inserts had run, and read-only reconciliation confirmed all prior rows unchanged. A current private operator dependency and parameter-bound SQL batches avoid the COPY protocol:
 

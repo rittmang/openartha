@@ -169,7 +169,7 @@ export function evaluateVerse(passage) {
 }
 
 if (process.argv[1] && process.argv[1].endsWith('evaluate-first-review.mjs')) {
-  const corpus = JSON.parse(readFileSync(path.join(root, 'corpus/gita/gita.json'), 'utf8'));
+  const corpus = JSON.parse(readFileSync(path.join(root, 'corpus/works/gita/records/root.json'), 'utf8'));
   console.log('Evaluating all 700 verses...');
   const results = corpus.verses.map(evaluateVerse);
   const confidences = results.map(r => r.confidence);

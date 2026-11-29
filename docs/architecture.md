@@ -4,6 +4,8 @@ This is the current architecture decision, approved November 16, 2026. PostgreSQ
 
 This setup is live at `https://openartha.rittmang.xyz`. The [publication report](reports/backblaze-publication.md) records the initial migration and cleanup; the [KJV and clean-reader report](reports/bible-primary-kjv.md) records the current releases and deployment receipt.
 
+The [corpus contract](../corpus/README.md) defines the repository layout for every work. The [contributor guide](../CONTRIBUTING.md) defines the import, review and publication workflow for future texts. Historical reports describe earlier implementations; they do not override this architecture.
+
 ```mermaid
 flowchart LR
   Sources[Reviewed sources] --> PG[PlanetScale PostgreSQL master]
@@ -44,9 +46,17 @@ The high limit is 1,000 Bible-sized works. Measured lossless PostgreSQL storage 
 
 Workers Free currently has a 10 ms CPU limit and 100,000 Worker requests/day. Streaming avoids corpus assembly CPU but does not remove the request quota. This architecture scales storage and bounded reads to the stated corpus size; it cannot promise unlimited traffic on a free plan. Keep Workers/D1 Free. Do not enable paid overages, upgrade subscriptions, or change billing automatically. Backblaze storage/operation costs use the existing account's terms; no new subscription is authorized by this migration.
 
+## Repository and request boundaries
+
+Every work's frozen inputs live under `corpus/works/<work-id>/{records,sources}`, inventoried by the same `manifest.json` contract. Source acquisition and normalization stay offline. These snapshots support import review; corrections still go through PostgreSQL. Small runtime projections live in `corpus/catalogs/`; the deployment pin lives in `corpus/publication/active.json`. The app cannot import full text snapshots, archives or scratch output; automated checks enforce that boundary.
+
+`worker.ts` calls `app/lib/artifact-delivery.ts` before the application router. It maps ordinary page, reading API, Gita V1/V2 and download URLs to immutable B2 objects, applies streaming HTML metadata, and streams through the Cloudflare cache. `app/lib/publication.ts` provides bounded JSON fetching for application routes; `app/lib/reader.ts` selects published passage objects. Neither needs a database for a normal reading.
+
+`app/lib/reading-assembler.ts`, `reading-layers.ts` and `reading-groups.ts` assemble source units and companions during offline publication. Explicit source-order, search and advanced selection paths reuse that logic with the bounded read-only PostgreSQL implementation in `app/lib/v3/`. `app/lib/gita.ts` names the Gita-specific compatibility interface explicitly; it is not the shared corpus model. That model lives in PostgreSQL and the offline tools under `scripts/corpus/`.
+
 ## Legacy retirement and rollback
 
-D1 and bundled Gita JSON were the former production read path. Retain the existing D1 database and historical migrations for rollback; do not migrate, delete, rename, or write it for this publication. Its old name is an infrastructure rollback identifier, not the project name. The old R2 capacity prototype is an experiment, not a production dependency. Historical plans/reports record what was done; this document supersedes their setup and architecture guidance. Do not erase provenance or validation history while retiring obsolete setup instructions.
+D1 and bundled Gita JSON were the former production read path. The runtime binding, Drizzle dependency/schema, generated SQL seeds, old export builders, duplicate download bodies and R2/streaming capacity prototype have been retired from the active repository. The hosted D1 database is untouched; do not migrate, delete, rename or write it. Its old name is an infrastructure rollback identifier. A normal rollback restores the preceding application and publication pin. A deeper historical audit can restore the pre-cleanup inputs from pinned Git history into ignored scratch space with `pnpm corpus:restore-legacy`; it never executes remote D1 operations. Source rights and unique review/validation evidence remain versioned.
 
 Deployment is gated by local user review under [AGENTS.md](../AGENTS.md). Perform non-browser local validation, stage the B2 objects, present the concrete review result, then wait for confirmation before the user-facing push/deploy. The repository default excludes post-deployment checks; an explicit user request can authorize them. For the November 16 activation, the user explicitly requested deployment and verification; HTTP checks were authorized and no browser was used.
 
@@ -57,6 +67,8 @@ The publisher requires the verified offline PostgreSQL replica recorded in `work
 ```sh
 pnpm publication:verify-master
 pnpm build
+# Only needed when compiling Gita/download artifacts; verifies immutable bytes:
+pnpm corpus:restore-downloads
 pnpm publication:build
 # Incremental rebuild example (same compiler, one selected work):
 pnpm exec node scripts/publication/build.mjs --work gita
@@ -68,13 +80,13 @@ pnpm exec node scripts/publication/verify-output.mjs
 
 `work/publication/current-build.json` records the output directory. The output contains `verification.json`, `independent-output-verification.json`, `routes.json`, `upload-manifest.json`, immutable compressed objects and a proposed `pin.json`. The release ID is derived from sorted object keys, decoded content checksums and MIME types. Full reading objects are capped at 8 MiB; archival downloads have a separate 64 MiB cap and are streamed. This is separate from the existing V3 response limit of 1 MiB.
 
-After a successful verified activation, duplicate local object bodies and compiler caches may be pruned. The current local output has `localObjectsPresent: false`; manifests and receipts remain, and both complete immutable releases stay in B2. Regenerate or restore the local bodies before offline artifact preview or re-upload. The ordinary `pnpm preview` still reads the active public B2 releases. Keep frozen preservation/import packages and authoritative source evidence through any cleanup.
+After a successful verified activation, duplicate local object bodies and compiler caches may be pruned. Manifests and receipts remain, and complete immutable releases stay in B2. Regenerate or restore local bodies before offline artifact preview or re-upload. `pnpm corpus:restore-downloads` checks the archive index in `corpus/archives/` and writes only to `work/archives/`. The ordinary `pnpm preview` still reads the active public B2 releases. Keep frozen preservation/import packages and authoritative source evidence through any cleanup.
 
 Stage with `python3 scripts/publication/b2.py upload --directory work/publication/<release>`. The bucket operator is fixed to `openartha`, verifies upload checksums, reuses HTTPS connections and records resumable acknowledgements. It does not update the active site. Credentials default to the existing private `../ror-php/.env`; do not print or commit them. All uploads must succeed before activation; a proposed pin can be installed locally while staging for pre-deployment checks. `pnpm publication:preview work/publication/<release>` runs a no-database artifact preview; `PORT=5177` changes its default port.
 
 The layered JSON endpoint is `/api/reader/bible/GEN/1/1` or `/api/reader/quran/2/255`; chapter URLs omit the last component and accept the generated `cursor`. Other work shapes can select `scope=exact` or `scope=section` explicitly. These bounded responses include the assembled reading, its original parts, all layers and their source evidence. Gita V1/V2 passage and V2 author/chapter JSON and Markdown preserve their existing URLs and envelopes. Arbitrary V3 requests, source-order views and searches retain their separate dynamic path in this migration; the lightweight publication endpoint does not change the V3 contract.
 
-Copy the proposed pin into `corpus/publication/active.json` **locally**, then run tests, type/lint checks, build and non-browser HTTP verification. `pnpm build` prunes old corpus downloads from deployed static assets; the originals remain checked in as evidence. `pnpm preview --host 0.0.0.0 --port 5178` exercises the actual local Cloudflare Worker against staged B2. Preserve the approved pin and validation reports for review. Obtain the required local confirmation, then deploy the unchanged reviewed build using `pnpm exec vinext-cloudflare deploy --skip-build`. Follow the default post-deployment restriction unless the user explicitly requests verification.
+Copy the proposed pin into `corpus/publication/active.json` **locally**, then run tests, type/lint checks, build and non-browser HTTP verification. Corpus download bodies are absent from `public/`; the build needs no pruning workaround. `pnpm preview --host 0.0.0.0 --port 5178` exercises the actual local Cloudflare Worker against staged B2. Preserve the approved pin and validation reports for review. Obtain the required local confirmation, then deploy the unchanged reviewed build using `pnpm exec vinext-cloudflare deploy --skip-build`. Follow the default post-deployment restriction unless the user explicitly requests verification.
 
 ## Bible translation preference
 

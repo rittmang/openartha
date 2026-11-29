@@ -1,4 +1,4 @@
-import { corpus, publicPassage, searchCorpusDetailed } from '@/app/lib/corpus';
+import { corpus, publicPassage, searchCorpusDetailed } from '@/app/lib/gita';
 import { commentarySource, searchCommentaries } from '@/app/lib/commentaries';
 import { jsonResponse, markdownResponse, wantsMarkdown } from '@/app/lib/http';
 

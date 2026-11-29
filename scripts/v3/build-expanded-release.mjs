@@ -1,9 +1,9 @@
 // Offline publication projection over already verified, immutable local imports.
 import { DatabaseSync } from 'node:sqlite';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
-import { canonical, sha256 } from '../corpus-lab/model.mjs';
+import { canonical, sha256 } from '../corpus/model.mjs';
 
-const previous = JSON.parse(await readFile('corpus/releases/gita-bootstrap.json', 'utf8'));
+const previous = JSON.parse(await readFile('corpus/catalogs/releases/gita-bootstrap.json', 'utf8'));
 const prepared = JSON.parse(await readFile('work/corpus-postgres/expanded/release.json', 'utf8'));
 if (prepared.baselinePortableSha256 !== previous.corpusChecksum) throw new Error('Expanded package has a different baseline');
 const publicDatasets = new Set(['bible-web-usfx', 'quran-tanzil-uthmani', 'iliad-perseus-book1', 'aeneid-perseus-book1']);
@@ -88,6 +88,6 @@ try {
       dynamicSystems: release.works.flatMap((w) => w.referenceSystems).filter((s) => s.storage === 'database').length }));
   }
   await mkdir('work/v3', { recursive: true });
-  await publish('public', datasets.filter((d) => publicDatasets.has(d.row.edition_id)), 'corpus/releases/expanded-public.json');
+  await publish('public', datasets.filter((d) => publicDatasets.has(d.row.edition_id)), 'corpus/catalogs/releases/expanded-public.json');
   await publish('local-research', datasets, 'work/v3/expanded-research-release.json');
 } finally { for (const db of connections) db.close(); }

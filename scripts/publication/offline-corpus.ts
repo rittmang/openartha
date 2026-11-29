@@ -1,7 +1,11 @@
-import corpusJson from '@/corpus/gita/gita.json';
-import searchIndex from '@/corpus/gita/search-index.json';
+import corpusJson from '@/corpus/works/gita/records/root.json';
+import { readFileSync } from 'node:fs';
 import { searchPassages, type PassageSearchIndex } from '@/app/lib/search';
 export type { CorpusSearchResults, PassageSearchResult, SearchHit, SearchMatchKind } from '@/app/lib/search';
+
+// Scratch output is loaded only when running the offline renderer. Type checks
+// and ordinary app builds do not require a populated compiler cache.
+const searchIndex = JSON.parse(readFileSync('work/derived/gita-search-index.json', 'utf8')) as { passages: PassageSearchIndex };
 
 export type Source = {
   id: string;

@@ -1,10 +1,11 @@
+import { verifyDownloads, downloadDirectory } from '../corpus/downloads.mjs';
 // Offline compiler. A parity-verified, SELECT-only local replica is mandatory.
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, existsSync, renameSync } from 'node:fs';
 import { gzipSync, gunzipSync } from 'node:zlib';
 import pg from 'pg';
-import { createWebsiteReader } from '../../app/lib/reader-data.ts';
+import { createWebsiteReader } from '../../app/lib/reading-assembler.ts';
 import { currentRelease } from '../../app/lib/v3/core.ts';
 import { sectionsFor } from '../../app/lib/text-navigation.ts';
 import { getText } from '../../app/lib/text-catalog.ts';
@@ -90,11 +91,14 @@ try{
  }
  for(const path of ['/','/texts','/gita','/bible','/quran','/gita/commentaries','/data','/sources','/methodology','/valmiki-ramayana','/ramcharitmanas','/diamond-sutra'])await html(path);
  for(const group of new Set(sectionsFor(getText('bible')).map(s=>s.group)))if(group)await html('/bible/'+group);
- if(selectedWorks.includes('gita')) object('gita/search-index.json',readFileSync('corpus/gita/search-index.json','utf8'),'application/json; charset=utf-8');
+ if(selectedWorks.includes('gita')) object('gita/search-index.json',readFileSync('work/derived/gita-search-index.json','utf8'),'application/json; charset=utf-8');
  if(selectedWorks.includes('gita')) object('gita/core.json',corpus,'application/json; charset=utf-8');
- // All preserved Gita assets and source downloads move off the app asset bundle.
- function visit(path){for(const e of readdirSync(path,{withFileTypes:true})){const f=path+'/'+e.name;if(e.isDirectory())visit(f);else if(path.startsWith('public/data'))object('downloads/'+f.slice(7),readFileSync(f).toString('utf8'),({'json':'application/json','jsonl':'application/x-ndjson','xml':'application/xml','csv':'text/csv'}[e.name.split('.').at(-1)]||'text/plain')+'; charset=utf-8');}}
- if(selectedWorks.includes('gita')) visit('public/data');
+ // Restore/verify archival bytes explicitly before publication; URLs stay stable.
+ if(selectedWorks.includes('gita')) for(const file of await verifyDownloads()) {
+  const path=downloadDirectory+'/'+file.path.slice(5);
+  const contentType=({'json':'application/json','jsonl':'application/x-ndjson','xml':'application/xml','csv':'text/csv'}[file.path.split('.').at(-1)]||'text/plain')+'; charset=utf-8';
+  object('downloads/'+file.path,readFileSync(path).toString('utf8'),contentType);
+ }
  const metadata={...corpus};delete metadata.verses;object('gita/metadata.json',metadata,'application/json; charset=utf-8');
  if(selectedWorks.includes('gita'))assert.equal(counts.gita,700);if(selectedWorks.includes('bible')){assert.equal(counts.bible,37654);assert.equal(counts.psalmHeadings,138);assert.equal(counts.explicitOmissions,30);}if(selectedWorks.includes('quran')){assert.equal(counts.quran,6236);assert.equal(counts.openingBasmalas,112);}
  const finalRelease='reading-'+sha(JSON.stringify(objects.map(o=>[o.key.replace(`pub/${release}/`,''),o.decodedSha256,o.contentType]).sort(([a],[b])=>a.localeCompare(b)))).slice(0,24);
@@ -103,7 +107,7 @@ try{
  writeFileSync(directory+'/verification.json',JSON.stringify(report,null,2)+'\n');
  writeFileSync(directory+'/routes.json',JSON.stringify(routes));
  writeFileSync(directory+'/upload-manifest.json',JSON.stringify({release,objects}));
- mkdirSync('corpus/publication',{recursive:true});writeFileSync('corpus/publication/gita-metadata.json',JSON.stringify(metadata));
+ mkdirSync('corpus/publication',{recursive:true});writeFileSync('corpus/catalogs/gita-metadata.json',JSON.stringify(metadata));
  const priorPin=JSON.parse(readFileSync('corpus/publication/active.json','utf8'));const workReleases={...priorPin.workReleases,...Object.fromEntries(selectedWorks.map(w=>[w,release]))};
  writeFileSync(directory+'/pin.json',JSON.stringify({release,workReleases,origin:'https://f000.backblazeb2.com/file/openartha',maxObjectBytes:8*1024*1024},null,2)+'\n');
  writeFileSync('work/publication/current-build.json',JSON.stringify({directory}));

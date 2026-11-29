@@ -74,7 +74,7 @@ class Audit:
         check(not parsed.username and not parsed.password and not parsed.query and not parsed.fragment,
               "Credentials, query strings, and fragments are not accepted")
         self.base = base_url.rstrip("/")
-        self.manifest_path = ROOT / "corpus/releases/gita-bootstrap.json"
+        self.manifest_path = ROOT / "corpus/catalogs/releases/gita-bootstrap.json"
         self.manifest_bytes = self.manifest_path.read_bytes()
         self.manifest = json.loads(self.manifest_bytes)
         self.release = {key: self.manifest[key] for key in ("id", "checksum")}
@@ -83,11 +83,11 @@ class Audit:
                      "expectedErrors": []}
         self.results = []
         self.failures = []
-        self.root = read_json(ROOT / "corpus/gita/gita.json")
+        self.root = read_json(ROOT / "corpus/works/gita/records/root.json")
         self.root_by_id = {verse["id"]: verse for verse in self.root["verses"]}
-        self.arnold = read_json(ROOT / "corpus/gita-translations/edwin-arnold/translation.json")
+        self.arnold = read_json(ROOT / "corpus/works/gita/records/edwin-arnold.json")
         self.arnold_by_id = {verse["id"]: verse for verse in self.arnold["verses"]}
-        authors = read_json(ROOT / "corpus/gita-commentaries/authors.json")
+        authors = read_json(ROOT / "corpus/works/gita/sources/commentaries/authors.json")
         self.fields = {author["id"] + "-" + field: (author, field)
                        for author in authors for field in author["publicFields"]}
         check(len(self.fields) == 29, "Expected 29 public Vedic fields")
@@ -108,7 +108,7 @@ class Audit:
         check(digest == SOURCE_DIGEST, "Pinned raw source bytes changed")
         self.history = collections.defaultdict(list)
         self.history_files = {}
-        for path in sorted((ROOT / "public/data").glob("gita-commentaries-*/*.jsonl")):
+        for path in sorted((ROOT / "work/archives/gita-downloads").glob("gita-commentaries-*/*.jsonl")):
             if path.parent.name not in ("gita-commentaries-0.1.0", "gita-commentaries-0.2.0"):
                 continue
             for line in path.read_text().splitlines():
@@ -116,8 +116,8 @@ class Audit:
                 key = (value.get("editionId", value["id"].split(":")[0]), path.parent.name)
                 self.history[key].append(value)
                 self.history_files[key] = path
-        original_files = [ROOT / "corpus/gita/gita.json",
-                          ROOT / "corpus/gita-translations/edwin-arnold/translation.json",
+        original_files = [ROOT / "corpus/works/gita/records/root.json",
+                          ROOT / "corpus/works/gita/records/edwin-arnold.json",
                           *sorted(set(self.history_files.values()))]
         self.source_evidence = {
             "rawSourceCommit": commit, "rawSourceFiles": len(files), "rawSourceFilesSha256": digest,
@@ -195,7 +195,7 @@ class Audit:
                 for key, value in old.items():
                     if key not in ("representations", "variants"):
                         check(unit["metadata"][key] == value, "Root source metadata " + key)
-            source_path = ROOT / "corpus/gita/gita.json"
+            source_path = ROOT / "corpus/works/gita/records/root.json"
         elif not revision["current"]:
             corpus_version = revision["datasetId"][len(version) + 1:]
             expected = self.history[(version, corpus_version)]
@@ -237,7 +237,7 @@ class Audit:
                 check(unit["kind"] == ("text" if canonical else "paratext"), "Source unit kind")
                 check(metadata["alignment_status"] == ("machine-validated; human review pending"
                       if canonical else "paratext-preserved"), "Inherited Vedic review status")
-            source_path = ROOT / "corpus/gita-commentaries/source.json"
+            source_path = ROOT / "corpus/works/gita/sources/commentaries/source.json"
         elif version == "edwin-arnold-et":
             by_key = {unit["sourceKey"]: unit for unit in units}
             for key, old in self.arnold_by_id.items():
@@ -249,7 +249,7 @@ class Audit:
                       "Arnold omission kind")
             check(sum(unit["kind"] == "omission" for unit in units) == 16, "Arnold omissions")
             check(sum(unit["kind"] == "paratext" for unit in units) == 22, "Arnold paratext")
-            source_path = ROOT / "corpus/gita-translations/edwin-arnold/source/pg2388.txt"
+            source_path = ROOT / "corpus/works/gita/sources/edwin-arnold/source/pg2388.txt"
         else:
             raise AssertionError("Unexpected published version " + version)
 
@@ -260,7 +260,7 @@ class Audit:
         check(detail["metadata"]["role"] == ("current-reading-edition" if revision["current"]
                                               else "historical-reading-edition"), "Wrong publication role")
         if version in REPRESENTATIONS:
-            check(detail["metadata"]["rights"] == read_json(ROOT / "corpus/gita/rights.json"), "Root rights metadata")
+            check(detail["metadata"]["rights"] == read_json(ROOT / "corpus/works/gita/sources/root/rights.json"), "Root rights metadata")
         elif revision["current"]:
             edition = detail["metadata"]["edition"]
             check(edition["public_text"] == 1 and edition["rights_status"] == "full-text-allowed", "Edition publication policy")

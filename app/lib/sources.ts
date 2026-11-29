@@ -1,4 +1,4 @@
-import { corpus, type Source } from '@/app/lib/corpus';
+import { corpus, type Source } from '@/app/lib/gita';
 import { translations } from '@/app/lib/translations';
 
 export const gitaSources: Source[] = [

@@ -7,7 +7,7 @@ import { createHash } from 'node:crypto';
 
 const base = process.env.OPENARTHA_V3_BASE_URL || 'http://localhost:5175';
 assert.ok(['localhost', '127.0.0.1', '[::1]'].includes(new URL(base).hostname));
-const release = JSON.parse(await readFile('corpus/releases/expanded-public.json', 'utf8'));
+const release = JSON.parse(await readFile('corpus/catalogs/releases/expanded-public.json', 'utf8'));
 const db = new DatabaseSync('work/corpus-postgres/expanded/union.sqlite', { readOnly: true });
 const calls = [];
 async function get(path, status = 200) {

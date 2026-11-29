@@ -1,13 +1,13 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { createWebsiteReader, readingRevision } from '../app/lib/reader-data.ts';
+import { createWebsiteReader, readingRevision } from '../app/lib/reading-assembler.ts';
 import { currentRelease, hash } from '../app/lib/v3/core.ts';
 import { texts } from '../app/lib/text-catalog.ts';
 import { canonicalReadingReferences, groupReadings } from '../app/lib/reading-groups.ts';
 
 test('website section navigation matches every default public edition and its reference inventory', async () => {
-  const index = JSON.parse(await readFile('corpus/reader-navigation.json', 'utf8'));
+  const index = JSON.parse(await readFile('corpus/catalogs/reader-navigation.json', 'utf8'));
   assert.equal(index.release, currentRelease.id);
   assert.deepEqual(Object.keys(index.works), currentRelease.works.filter((work) => work.id !== 'gita').map((work) => work.id));
   for (const [id, navigation] of Object.entries(index.works)) {

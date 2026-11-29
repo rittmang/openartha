@@ -9,9 +9,9 @@ import { arnoldAlignmentProposal, arnoldAlignmentFingerprint, sha256 } from './l
 const root = fileURLToPath(new URL('../', import.meta.url));
 const outputDirectory = path.join(root, 'research/arnold-first-review');
 assert.ok(!existsSync(path.join(outputDirectory, 'input-manifest.json')), 'Pinned review inputs already exist. Preserve them and prepare a separate directory for any new review round.');
-const translation = JSON.parse(await readFile(path.join(root, 'corpus/gita-translations/edwin-arnold/translation.json'), 'utf8'));
-const canonical = JSON.parse(await readFile(path.join(root, 'corpus/gita/gita.json'), 'utf8'));
-const witnesses = (await readFile(path.join(root, 'public/data/gita-commentaries-0.2.0/commentaries-en.jsonl'), 'utf8')).trim().split('\n').map((line) => JSON.parse(line));
+const translation = JSON.parse(await readFile(path.join(root, 'corpus/works/gita/records/edwin-arnold.json'), 'utf8'));
+const canonical = JSON.parse(await readFile(path.join(root, 'corpus/works/gita/records/root.json'), 'utf8'));
+const witnesses = (await readFile(path.join(root, 'corpus/works/gita/records/commentaries/en.jsonl'), 'utf8')).trim().split('\n').map((line) => JSON.parse(line));
 const selected = new Set(['swami-sivananda', 'purohit-swami', 'swami-gambirananda']);
 const reviewedCommit = execFileSync('git', ['rev-parse', 'HEAD'], { cwd: root, encoding: 'utf8' }).trim();
 const directory = path.join(root, 'research/arnold-first-review/inputs');

@@ -1,4 +1,4 @@
-import manifestData from '../../corpus/reading-layers/manifest.json' with { type: 'json' };
+import manifestData from '../../corpus/catalogs/reading-layers.json' with { type: 'json' };
 import { currentRelease, requireValue } from './v3/core.ts';
 import { unit as checkedUnit } from './v3/repository.ts';
 import type { Reader } from './v3/types.ts';

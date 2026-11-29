@@ -5,8 +5,8 @@ import test from 'node:test';
 import { buildPassageSearchIndex, searchPassages, findSearchTerm, findSearchTerms } from '../app/lib/search.ts';
 
 const root = new URL('../', import.meta.url);
-const corpus = JSON.parse(await readFile(new URL('corpus/gita/gita.json', root), 'utf8'));
-const index = JSON.parse(await readFile(new URL('corpus/gita/search-index.json', root), 'utf8'));
+const corpus = JSON.parse(await readFile(new URL('corpus/works/gita/records/root.json', root), 'utf8'));
+const index = JSON.parse(await readFile(new URL('work/derived/gita-search-index.json', root), 'utf8'));
 
 test('the shipped search index is bound to every current passage and normalized representation', () => {
   assert.equal(index.corpusVersion, corpus.corpusVersion);

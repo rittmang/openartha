@@ -1,4 +1,4 @@
-import { getPassage, publicPassage } from '@/app/lib/corpus';
+import { getPassage, publicPassage } from '@/app/lib/gita';
 import { getPassageCommentaries } from '@/app/lib/commentaries';
 import { jsonResponse, markdownResponse, wantsMarkdown } from '@/app/lib/http';
 

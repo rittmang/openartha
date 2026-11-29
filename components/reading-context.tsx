@@ -1,4 +1,4 @@
-import type { ReadingItem } from '@/app/lib/reader-data';
+import type { ReadingItem } from '@/app/lib/reading-assembler';
 import { verseLayers } from '@/app/lib/verse-layers';
 import { textDirection, textHref, type TextInfo } from '@/app/lib/text-catalog';
 
