@@ -1,4 +1,4 @@
-import type { Passage, PassageSearchResult, SearchHit } from '@/app/lib/corpus';
+import type { Passage, PassageSearchResult, SearchHit } from '@/app/lib/gita';
 import { HighlightedExcerpt as SearchHighlightedExcerpt } from '@/components/highlighted-excerpt';
 
 function HighlightedExcerpt({ hit }: { hit: SearchHit }) {

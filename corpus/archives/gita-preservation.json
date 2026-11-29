@@ -1,0 +1,2287 @@
+{
+  "schemaVersion": 1,
+  "baselineCommit": "db6e4ee0caa3ca2476e74a29ff45207671b04bec",
+  "files": {
+    "corpus/gita-commentaries/alignment-report.json": {
+      "semanticSha256": "4796d41b35f5a33371036558eae44303118259773f8ed0f9eb581b041facd672",
+      "localPath": "corpus/works/gita/sources/commentaries/alignment-report.json"
+    },
+    "corpus/gita-commentaries/authors.json": {
+      "semanticSha256": "4b8b98fd4c85d55c320856173c4291e57fc9db4f4400abc7e858b5f1e4aa9b12",
+      "localPath": "corpus/works/gita/sources/commentaries/authors.json"
+    },
+    "corpus/gita-commentaries/rights.json": {
+      "semanticSha256": "95219e48056f0da3bb3588914eb395dc0ecb7bb8fa45a35c50c7400039a8cc93",
+      "localPath": "corpus/works/gita/sources/commentaries/rights.json"
+    },
+    "corpus/gita-commentaries/source.json": {
+      "semanticSha256": "d8fb9b854b59a67a42b52550b18fedf55b7eeeff52f4f09da810530ab3ae4643",
+      "localPath": "corpus/works/gita/sources/commentaries/source.json"
+    },
+    "corpus/gita-commentaries/staging-report.json": {
+      "semanticSha256": "bcde611285ed7fe5445ba1dca3abcaae9ab8164351351954269c75e4734fdb46",
+      "localPath": "corpus/works/gita/sources/commentaries/staging-report.json"
+    },
+    "corpus/gita-translations/edwin-arnold/alignment.json": {
+      "semanticSha256": "3e2377b9179b77942336b5e308b33d65787253560df9e8956527c3dfea6e942f",
+      "localPath": "corpus/works/gita/sources/edwin-arnold/alignment.json"
+    },
+    "corpus/gita-translations/edwin-arnold/source.json": {
+      "semanticSha256": "abccf9b321077b84f619cacbd513c8385794a3d44898cf1ac1489a43fa18f393",
+      "localPath": "corpus/works/gita/sources/edwin-arnold/source.json"
+    },
+    "corpus/gita-translations/edwin-arnold/translation.json": {
+      "semanticSha256": "ee9bb23c192cf90c61c0f4a912e2b14a4ce14561d693bfebf50715a7d5fd083f",
+      "localPath": "corpus/works/gita/records/edwin-arnold.json"
+    },
+    "corpus/gita/gita.json": {
+      "semanticSha256": "49df30a368f7d57e4ec99568a87ed966d2e3ec4ec72536ac32c53456bc5cd256",
+      "localPath": "corpus/works/gita/records/root.json"
+    },
+    "corpus/gita/rights.json": {
+      "semanticSha256": "7a3953ff9036a5c844a03d6351b37f0676d7098c45c336eaced19c02a5438137",
+      "localPath": "corpus/works/gita/sources/root/rights.json"
+    },
+    "corpus/gita/search-index.json": {
+      "semanticSha256": "668149c2a0d2402f79a77f03269fe47352429a17290e19b212949a71355178a8"
+    },
+    "public/data/gita-1.0.0-rc.1/gita.jsonl": {
+      "semanticSha256": "e648a3e91f05f834cbdda66b5df3cf5f430360a9dd66121edc7784b73d459160"
+    },
+    "public/data/gita-1.0.0-rc.1/manifest.json": {
+      "semanticSha256": "160c4cd660fa7ba1a4eac7243336605353bd89b0a4683783b95585bf6ed07587"
+    },
+    "public/data/gita-commentaries-0.1.0/alignment-report.json": {
+      "semanticSha256": "a45c6cc14545d80bd62bb4242e0c22f7c8b11f50394119f7677a1ec4f3095226"
+    },
+    "public/data/gita-commentaries-0.1.0/commentaries.jsonl": {
+      "semanticSha256": "e186df262290c3e45ce1e4e7c7dad714699f9946e1e85d3d484095f544d2b9d1"
+    },
+    "public/data/gita-commentaries-0.1.0/manifest.json": {
+      "semanticSha256": "d17a89efd2d52e76e023dccd1ef0a0f7e8d996fed3500eef2706f46a26951923"
+    },
+    "public/data/gita-commentaries-0.1.0/rights.json": {
+      "semanticSha256": "c07c4d5db2cdad6e5218a8709b66e6595a3fb0636e69500cbf7b69c6817a6ce3"
+    },
+    "public/data/gita-commentaries-0.2.0/alignment-report.json": {
+      "semanticSha256": "bff148b6ed3d52eb9ffaeb2c4f0129395c869b5bdca1735f394adebda8061c42"
+    },
+    "public/data/gita-commentaries-0.2.0/commentaries-en.jsonl": {
+      "semanticSha256": "0aba728eb7eae67743b85734b64e62059c11425f068ed6389f67e8cfc36ef99c"
+    },
+    "public/data/gita-commentaries-0.2.0/commentaries-hi.jsonl": {
+      "semanticSha256": "70cbc02b24a337dd765716c42b62ced44760bba9c33f20f8e0c1789d14d65c15"
+    },
+    "public/data/gita-commentaries-0.2.0/commentaries-sa.jsonl": {
+      "semanticSha256": "1cb29cda0b528441ba973cc2997ed43a63ae482921fe2c719027f900c05e5513"
+    },
+    "public/data/gita-commentaries-0.2.0/manifest.json": {
+      "semanticSha256": "f76fd937db10c23d19ac8708a604d9a47a53afd4cdeb0b5c82a76bf85f5f1138"
+    },
+    "public/data/gita-commentaries-0.2.0/rights.json": {
+      "semanticSha256": "7289ff0ba470d3e44a9dec32e1f73668e395118c9d9f0130ee9e824c5ae83453"
+    },
+    "public/data/gita-commentaries-0.2.1/alignment-report.json": {
+      "semanticSha256": "4796d41b35f5a33371036558eae44303118259773f8ed0f9eb581b041facd672"
+    },
+    "public/data/gita-commentaries-0.2.1/commentaries-en.jsonl": {
+      "semanticSha256": "a73f3f660fe13fe2da2fd7762b9a790d2fc7003b83dff404d0349340b5abe6ab",
+      "localPath": "corpus/works/gita/records/commentaries/en.jsonl"
+    },
+    "public/data/gita-commentaries-0.2.1/commentaries-hi.jsonl": {
+      "semanticSha256": "17fb61afdc4eeb777da91d73aba2add3811bba84fbd4aa8174ad527f11624e4b",
+      "localPath": "corpus/works/gita/records/commentaries/hi.jsonl"
+    },
+    "public/data/gita-commentaries-0.2.1/commentaries-sa.jsonl": {
+      "semanticSha256": "169f35ccfcfd01f14ce4ab9e89a16eda6c4a6bd7b0c442e873ed735156400196",
+      "localPath": "corpus/works/gita/records/commentaries/sa.jsonl"
+    },
+    "public/data/gita-commentaries-0.2.1/manifest.json": {
+      "semanticSha256": "96703fa95b4b0f3761253bbd5ee942e8bc9385fb32f03ac3337e6eb505761269"
+    },
+    "public/data/gita-commentaries-0.2.1/rights.json": {
+      "semanticSha256": "95219e48056f0da3bb3588914eb395dc0ecb7bb8fa45a35c50c7400039a8cc93"
+    },
+    "public/data/gita-edwin-arnold-1.0.0/alignment-report.json": {
+      "semanticSha256": "12d9dc545b57a6d2be508fb2f5214ae4d0678a5cf0e3ef7b01711ae2cd533928"
+    },
+    "public/data/gita-edwin-arnold-1.0.0/first-review.json": {
+      "semanticSha256": "d9ec4fc1e4a3cf5e4034fb85719a327c50120b9ac3ed6b5bf6d56d9cab904318"
+    },
+    "public/data/gita-edwin-arnold-1.0.0/manifest.json": {
+      "semanticSha256": "5973e840389447bba2d83f1f8a18bce959003a26f6faa1a55c7ff081fffbe839"
+    },
+    "public/data/gita-edwin-arnold-1.0.0/rights.json": {
+      "semanticSha256": "b715441962f976a1dd2ec92842d9bbc50c4b4d986f0ae6155d023a17fc5deb69"
+    },
+    "public/data/gita-edwin-arnold-1.0.0/translation.json": {
+      "semanticSha256": "ee9bb23c192cf90c61c0f4a912e2b14a4ce14561d693bfebf50715a7d5fd083f"
+    },
+    "public/data/gita-edwin-arnold-1.0.0/verses.jsonl": {
+      "semanticSha256": "30c6d5747064bf038e7cc105ee641f1d92e9ba8935fe3ba53ada1b424efac8d3"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_8_slok_14.json": {
+      "semanticSha256": "91ede52fc9b158c4cfc530446dac7f4ba9e4eeb4a30e12fd4d7055ef38b5df7c"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_3_slok_43.json": {
+      "semanticSha256": "b11d56f32ed9e5078000403504240dee211fb0ba0480381e3c1b2f58e3f6e02b"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_17_slok_5.json": {
+      "semanticSha256": "1801b9489ad03301f75d32115ea1a78ade145977b34fcdfc605d35f5f5cda220"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_16_slok_11.json": {
+      "semanticSha256": "b6137dfcee819915f6ab145b2de98fd62aee5c4f07ecfc2aa855b78980b433dc"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_40.json": {
+      "semanticSha256": "161c7de100440e15b8ca8630c6377662b6e0c5d184c04f979f2d87fd9251a5f5"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_13_slok_6.json": {
+      "semanticSha256": "eb7f350af7c02f0f58e3fa4dcea2d784767712e8119efcf06950023c12b4a24b"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_25.json": {
+      "semanticSha256": "edc9bb54b2d4f66bfd46455768d7adaea490f4455fff4b73c2e8c561ccfbe8e8"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_42.json": {
+      "semanticSha256": "44944d6b2a25fc42de139f30a5740842076fad233490e314e56cd573bc509d3b"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_16_slok_7.json": {
+      "semanticSha256": "7abb6fab9036eae508e1a5f013272327ee318ec3d73bd0a926d73a68fd96472e"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_16.json": {
+      "semanticSha256": "d051b38cb886f23ddd3558f46ff9b11f8429c29f18b5eb8e2d3d4b71cd41de74"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_47.json": {
+      "semanticSha256": "e04e06f5f74420f4ccc0d2ceed27edd4880756bf993db270a9b2552862945411"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_33.json": {
+      "semanticSha256": "dd306377fdd5aa1ad04636f8c0dc5825e278b6230a30118ce319a90513bdaa76"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_24.json": {
+      "semanticSha256": "ee8bf0a411b11f19f060c9eb68c3ef019fd0020500fd8b288e6c376f5562393e"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_5_slok_27.json": {
+      "semanticSha256": "5c0737e7f0c503fd73bc2c458431f07f32cb5136b8e95f2cfdb7d59eed6fc68c"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_8_slok_1.json": {
+      "semanticSha256": "86a34d18624422c1da532298fd5f12bc75b07e4835485d1b15a643248d187296"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_16_slok_22.json": {
+      "semanticSha256": "93c7a97077cf93646ef1abca94b18c80b7244eaddf83bde790bf83162e362ca2"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_13_slok_7.json": {
+      "semanticSha256": "41d6f459b7e66277739bf20f567c8ce858a62f1e802872a059816adafb2d4c23"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_9_slok_8.json": {
+      "semanticSha256": "ba0286b1ff4a9be2a93c381a930dbb92cc854c8bbbb6c2e9b02c76e5c85503c5"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_41.json": {
+      "semanticSha256": "d0ba8b1f5e723fc30ce8fc032bca0820d67fcfac2b61f24ae75a568c187dd8b8"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_14_slok_15.json": {
+      "semanticSha256": "5866f820d25b1201b5991e72bb6c7b998c2bea2b3ed7b9a2e0d54a9f485a9b27"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_2.json": {
+      "semanticSha256": "6d57d8de70e56041a82130e423f876d37bd9b9b1096312b43f0d8b073e6c6678"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_16_slok_20.json": {
+      "semanticSha256": "4bd791db42b5e76f00032317e53c7e87e577771ebf030f1c955e51297ad773d2"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_3_slok_3.json": {
+      "semanticSha256": "2df48880c1037ed8d9af2b5c78e98768c9a6bcf41b1d24a78fa239f1c20511f2"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_9.json": {
+      "semanticSha256": "1e520b9b4bc3ae320e54f1dc1b1141120c71f7b3a3c6f788a6b91e3e00c2e0b6"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_36.json": {
+      "semanticSha256": "336e2e8e3bae6540e614a22061bb6932099f4d6fb0e588929e96ccfca2a3babb"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_13_slok_32.json": {
+      "semanticSha256": "7007e7755943c7ca98ca99410a0db5cb39fa0a92d9ff6f3300a6c85e895e1718"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_12_slok_10.json": {
+      "semanticSha256": "ddd92c5e1f55edeb19340167fb838d9c005c74e79abf73cd2956b94befec5122"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_4.json": {
+      "semanticSha256": "f7012e19673c80fcf99a65765edb73063ae6a3eefd7079a997f6bc03adcf131c"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_7.json": {
+      "semanticSha256": "12e935d27106b4d4376b341f2126d6d5d331d4594bec8840bbd5111544f982c6"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_4_slok_40.json": {
+      "semanticSha256": "e55c390d1c99d11cb3f4960c4a0d0241a972903fff3095c7ab18927b58e68fa5"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_4_slok_21.json": {
+      "semanticSha256": "35db5c2acdf5961db04ee1cb7bb79167b380282d081adeba6a6f2ac0b81a4b1d"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_7_slok_31.json": {
+      "semanticSha256": "85261477dda266d9b4e584715f01b36b3831a93e93002fe2d5e6aea30831d966"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_9_slok_17.json": {
+      "semanticSha256": "9625f7819401ba4aaa13d5fe5be1b121112032ec4e7cc147ea0efde401e3380b"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_7_slok_14.json": {
+      "semanticSha256": "b8562da995c10998b6e04706493a8cb8e625a1b76186e456ce1ede39fd6f23be"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_9_slok_35.json": {
+      "semanticSha256": "a6c7bdf7af6e4b4689aa30462be4dd59b624eef108891d8d33302585e3c796ce"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_14_slok_10.json": {
+      "semanticSha256": "d64b1c6d6f9999ea25b1788976ad79334c70734e049575c8402ed170a49cdbd0"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_5_slok_4.json": {
+      "semanticSha256": "dd2723e5903de0021d7eba1131a827274c0f653b1b05697311cd36ea65769aa8"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_14_slok_28.json": {
+      "semanticSha256": "20e2d0cfdee2e2cb819220d1dc12721fea0acd98b129130fbe550079dfbf6678"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_7_slok_21.json": {
+      "semanticSha256": "4e83fb1550ee3f1c021b491b670c06f7f27b84d7d959a00f798c8530236c6a7a"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_18.json": {
+      "semanticSha256": "acfb1818f4ba45220b070a2c13952cecbc229958a0cf2959eafda9bf71e14187"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_9_slok_3.json": {
+      "semanticSha256": "915c2ef14aa2651b2cc6cd403eeae665e189b3d6c7c6798c2078f544269fa43d"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_48.json": {
+      "semanticSha256": "b0119112772df726822fc27d86213ad4beffb6dcf34cad4e7680c63efc832566"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_8_slok_10.json": {
+      "semanticSha256": "1bf469a641fbe763b5aa2ce5b251b1bc29327a24ff8d8f4b916defabfa543f9f"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_11.json": {
+      "semanticSha256": "365be6fb4a893c20e92351efd24b6e0c94e68dceb8574f40d22cd6bf56dee597"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_13_slok_33.json": {
+      "semanticSha256": "437421ff26f7ceec5f01225782b94bee4b357d80522281dcce3e14ed45acaa2b"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_61.json": {
+      "semanticSha256": "d791fa762bc5ccc6262ce80af6e4e145b006f93af3e898cfb9a92edfa16b80fd"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_28.json": {
+      "semanticSha256": "cad5fe473223ec121d2ad601469d2894af20b6dfd8da713915ba4ae088727a29"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_3_slok_38.json": {
+      "semanticSha256": "c31d2e02443be02c69bafda6029ceda18df4472e9cf98453408d48e7ec449dfd"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_12.json": {
+      "semanticSha256": "0d4b1116718dc0ab6b307865827bc6a07d70d94e5760dbaec85141bde6fb1700"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_20.json": {
+      "semanticSha256": "44f88de8de9cb45e67cdf637131f5f548c0f8375de1e1c3e6a0ab74be7ea881b"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_17_slok_22.json": {
+      "semanticSha256": "77e95e875dd266c6b8297f584b1cb177ecd441f10c8b597ee5822b9dd17468c0"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_9_slok_24.json": {
+      "semanticSha256": "2da71a19915ce8d120e2dd7cf7375c4e2c6b25c61828c4ff2793e58afca4b0bf"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_9_slok_12.json": {
+      "semanticSha256": "fefe96b0ad2fb9ed3abf57c2a7d29f079b564ce8df19dbecb4a9a1821439b0cf"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_25.json": {
+      "semanticSha256": "d0e05fa3a803bb00ea42315bd20bb6e290ccb8ca6c054a62868e737b46da6e95"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_74.json": {
+      "semanticSha256": "55b3eb2c954ff97564d3637e0b2534af4f56c3ce53aaa9eacf62d4dd950234f2"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_9_slok_26.json": {
+      "semanticSha256": "61881145bf522f24d35eae5361a4f3375f334a9e4552333abbc4e00e8724a8d1"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_3_slok_32.json": {
+      "semanticSha256": "aabf4b420c827b7a8450d01c134a00f96df911cb1bc85ea4ee5e087e0b1827f6"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_5_slok_9.json": {
+      "semanticSha256": "7f998afac49e26c71bb629d903718ac3d033abbffdd2a53f62035a046b2e2b87"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_4_slok_31.json": {
+      "semanticSha256": "80ed3cfb7a55ffcfd68bb6f78a42641a7ca2061d8157918289db55ed328ecda5"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_3_slok_2.json": {
+      "semanticSha256": "deafb971c3ef394ad6118ef891ac38cd9bbccbb93c332e632c065f5eb9aabc7c"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_22.json": {
+      "semanticSha256": "201496cba2685c348a7188f18bc73bc89a1d3ab28f2762e5b628d3c135464cdc"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_6.json": {
+      "semanticSha256": "bd5a9c68308d6270048b0e03355828ccb9799eff12ca495e8cd58aee991f804d"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_14.json": {
+      "semanticSha256": "28bbbfa9e31494e5fbd8a78ccf907c1515c433413d8d4299cd47913171d411bf"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_22.json": {
+      "semanticSha256": "e24f77ff0c5db5704305341fffef8a76725002f272c7d90f56bcc1fa0b0950a6"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_37.json": {
+      "semanticSha256": "fac37a201f835aed6edc0e4866ff78988c30352d2d5c469a13a71cb97ce9c12d"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_24.json": {
+      "semanticSha256": "c10a5d67fb68ef0316c12c97611b8aaa654355459c682b434a8894e2c4445838"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_20.json": {
+      "semanticSha256": "97d6f39678afd820b63ba5e98b47e7423fe4d14d5f7d42c44373d3205373e31b"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_45.json": {
+      "semanticSha256": "978c4738a1aaf0f5b5e6b85861822688b7ca58ed9d2b5f3ab3e04d01f8c66814"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_13_slok_36.json": {
+      "semanticSha256": "f6d563e570cad05df1774a8eb7e770b54f0840dee072a5fadbc5b0e813ead40f"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_57.json": {
+      "semanticSha256": "f4719f93cd6cf58cbef71190421cf9a6ca5b6295de1ecffdefdaa5c6fb1cfe40"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_13_slok_18.json": {
+      "semanticSha256": "b5fc7ef876f2411640b461c3998e3d496befbb1b2cce156e95aa509f68a84671"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_3_slok_28.json": {
+      "semanticSha256": "92c7c177f98356283759a5416911f55d5e3741bfd8287d9a577b21cdb6fca52d"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_31.json": {
+      "semanticSha256": "84b6c174e325530c003399bf6924a333297d03c9a42d41927cd111ef3940bef2"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_13_slok_24.json": {
+      "semanticSha256": "98fe63c2e99c3c7b78dceb32ece00e9a765cf0e4c9d11f28eb1c74105a9b447e"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_10_slok_10.json": {
+      "semanticSha256": "4e32fce8053ce87c9c64ee10478729e0a362f279fd6879e844dc83b19609e2f0"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_13_slok_17.json": {
+      "semanticSha256": "f9d4f7928d49a032fc0dfb171ced59e6390de49f7a776900fa0e6b59ed2976ed"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_13_slok_29.json": {
+      "semanticSha256": "da0abbc0ffd4c89da953ccc4f09b2d10f0455d20b83c8ef36c55422e916f3d63"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_9_slok_1.json": {
+      "semanticSha256": "0eb2c86df4f39bfcdb35e8c43fbdc5ee41cefce0185bc380924556b47a288ea8"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_10_slok_20.json": {
+      "semanticSha256": "436274acc42d579b68afa76b65a3f3bdf8e30bd4c07c0b7776b4834ece049a96"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_25.json": {
+      "semanticSha256": "596edf075ed04e549ec32d30434133152ead450ac5be7dcefee8bf13e706846c"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_16_slok_3.json": {
+      "semanticSha256": "0800e91cee896a5343239c50b5dfc737a77317c965b6298c0418068dda31d3e8"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_32.json": {
+      "semanticSha256": "7597630b8e80cfe9b12eaab086ec62c8c22e83f199810d2ca70f23ab43851af2"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_14_slok_2.json": {
+      "semanticSha256": "107a4071b1cb051a97b38fe33c16c55a48b9764c2a2490d52381d4101fd8ff71"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_19.json": {
+      "semanticSha256": "9a7dc9c3c822a389712cd774eeb69717ef8fc48314a05e0d3b47bbd1955d9102"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_5_slok_20.json": {
+      "semanticSha256": "d4689b9c4ae239c385c446d5d7c5e321a7c95b5a11443b92b55537e3e2ec4dbf"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_12_slok_1.json": {
+      "semanticSha256": "648c7f567f07e25371590005d43e15d2865283079cd7f37c2c6e4e17d063dd04"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_29.json": {
+      "semanticSha256": "6c0dee02994018614f4a84001e65ee866e2e7a4aedd0b66634501b561116b5a7"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_40.json": {
+      "semanticSha256": "d87791ced4111ded10b3a7da0b7082b3c217b98ce1cc3b31beb264ccaff993ab"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_59.json": {
+      "semanticSha256": "cd7cb883ecf9d4f2e9f2f0361534eb62bd03bc73fe63a122e6541e9cc50f2097"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_16_slok_21.json": {
+      "semanticSha256": "a258af2750230593440dfe4c8255a04b44cf1a8aa56c84ea1dd9e101c5f68508"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_79.json": {
+      "semanticSha256": "557d2cea1674db3a094639458aa23c5d4f37d73d032d683618427d2e798e7c07"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_6.json": {
+      "semanticSha256": "2dfa923fcee1d01baeb1c5cc70880d71e806b7e5e4aa885306c55efff7d8c949"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_31.json": {
+      "semanticSha256": "dfbf1bc3c4da4929c8d1ba0a8c4f004f8bc7a89382c48ba2c0f4b60bfdf7dcb6"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_43.json": {
+      "semanticSha256": "de87f724196b71255eaa3c038fd63268411663e46c58d735ed58ad31bf286c7c"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_8_slok_24.json": {
+      "semanticSha256": "ed18a4334f9abf82c8cd31dbaab9e891c1a7402e5e9d1ba41204129cac4e0de6"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_14_slok_7.json": {
+      "semanticSha256": "af1027fd61300a880850dc758c9f341b8471cf3229b7a4bcb83fd3e5290c34c2"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_4_slok_11.json": {
+      "semanticSha256": "b2ad7d12a7fc3009b07ddf92d5f817b5e05271af938991ecfdec0d2a8c7a94b7"
+    },
+    "drizzle/meta/_journal.json": {
+      "semanticSha256": "99eac49316b811b072954cf88b97a1974c8b017460d23e5915c1999ce41c69bc"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_1.json": {
+      "semanticSha256": "ac4dc55de57bd4646367b8fcdef3032c5530804809ac45b13b91659f4c7306c8"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_33.json": {
+      "semanticSha256": "1bea37c76b53bb9644d652b5f0ec37433baeaf832e4b41212e82fbe3475acfe9"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_38.json": {
+      "semanticSha256": "1fe4d75507a81b539c2666cb33dbb16164d3cceda152c731399b2d31f8a295a4"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_10_slok_34.json": {
+      "semanticSha256": "8d9beecad3e937e2168af6ed4f571dd20328a6a5ea79aeb5a5101b2ee5f383dd"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_7_slok_15.json": {
+      "semanticSha256": "2b2c6e71500094633449c7b0e8cc31b4f1e0367e9ec59bff2cdba21cd8ec1daa"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_9_slok_16.json": {
+      "semanticSha256": "320d6c22837906d78e2aef7c95ab559e75a431bb68420415dc74a1f7a8846be5"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_50.json": {
+      "semanticSha256": "bc2dc4c8deb14b5526d91d1b6b5cbeafe3b3521ec80c7c1291eeb9802f06d80d"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_8_slok_22.json": {
+      "semanticSha256": "9d6e6d770827f892474329178e161b438a6c3152800ebd870c144eee1e651b52"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_45.json": {
+      "semanticSha256": "251c7335783d87c5c2660cc2879e983cf3b62f64ed77435d9a1b91632355bbf1"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_34.json": {
+      "semanticSha256": "633253d530e091d33eb2fe2e5679a68165a6e04b8620f4b846224d415ed56166"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_16_slok_25.json": {
+      "semanticSha256": "8b741bef5c8ca9f79b9ad5afb5d31fca9e7fb0c8a3d62b7c63ddf7d8cae71448"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_3.json": {
+      "semanticSha256": "7427a90e2d6051b3546ffd92608e55a7f793b2f7d7d1a7cd492f6cbd0873b0e4"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_26.json": {
+      "semanticSha256": "5542df77c0286021e112c817611686e5ba437e6115f34db760854cf9bc2c3856"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_10_slok_17.json": {
+      "semanticSha256": "b76bcd54d594960c65513a2815d6d614b86b0e629efbb7795a0fd94b4080b7c2"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_8_slok_12.json": {
+      "semanticSha256": "60802fd0f570e7effa41675b38cbd2c97d7e6abc7f09d900a620c6cf592691af"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_8.json": {
+      "semanticSha256": "73467a7c9a8c8e0dfd86302a55a2054540ba3039da04d5b54d8201652440f50a"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_4_slok_17.json": {
+      "semanticSha256": "9fd6be0afab7b9ebd9bf3b9da5adb40b1d60216298a57af2b6e1c04cd8455385"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_24.json": {
+      "semanticSha256": "8e018d5787f54108886cf0f009e57d137dead2f0e5f211eafed8ef1b0b090508"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_16_slok_12.json": {
+      "semanticSha256": "61cdda8e4399aa0fabfd2462377561a70272cf2e14f7e2a2f5cc83cd7c75c3b9"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_76.json": {
+      "semanticSha256": "39920406b4eacbd30808e91b6a9759c3206e4f8ad61419336c9f8af48cf63347"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_8_slok_29.json": {
+      "semanticSha256": "39dc24757d0436aa3c48af575fcfda0ce4541c2426f4a1238afff4c59c05c23b"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_13_slok_31.json": {
+      "semanticSha256": "ccdc9203461374edd864547a5bd0ede149ffe940e82e870985378ae6ce9ba681"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_15_slok_16.json": {
+      "semanticSha256": "e69f6a34172372f2c0b9fdbe1ce92ac58f710e6f99ed1cedb8b83949b9bf98dd"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_69.json": {
+      "semanticSha256": "791415087539103148565318f24c145a5b1209647a08dc002065e82946f8dace"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_8_slok_16.json": {
+      "semanticSha256": "7f35cb0327ce20f056635ea83e98c840fb1d9f8601d89b068f6e550beae385b6"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_78.json": {
+      "semanticSha256": "ffdbc29006971ac37068f9b08496b4b7a7130f9f11285946eac5327623a6c065"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_15_slok_19.json": {
+      "semanticSha256": "7e770e81dc31ac548e0f1e99db659a4eeec6305089dffdb03f9de7d7fff67b45"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_5.json": {
+      "semanticSha256": "b1cb7c8afe9ce6632e175f05b5fe7c1b0c585bec1f6a9793638a561593edc47f"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_13.json": {
+      "semanticSha256": "b2c289a6a4abe1e7610e1c80b9a77188cbb46dc6b384574790b0028dccea1b84"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_10_slok_42.json": {
+      "semanticSha256": "8a3a60c2203d194aea8d0f43d23bac72e47869921b405ddeebf9ba10e1500222"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_9_slok_33.json": {
+      "semanticSha256": "3d8cba15c5c61d9af11cf9022da13963769aca3eef11c9e6c5fac6db403ae18e"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_38.json": {
+      "semanticSha256": "62aa4b06305d992bfb98a56024550909aa3b314a12bc04555e2c8d3421b529c9"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_9_slok_2.json": {
+      "semanticSha256": "81a87c8883b98346a7dca5860609a811325db180e10cf18afc51b278be8c8d5c"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_68.json": {
+      "semanticSha256": "21ea5e79e8e4ab3595557354cbdf0ffb4d544b7b7e8c36dffabc7bfd16f2194d"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_4.json": {
+      "semanticSha256": "aa0c56e408b1aba1e7bba0314b523676b9bd25875d7f1fb7f09691278ba250ee"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_17_slok_16.json": {
+      "semanticSha256": "05dfe8f61d0acde01bae4e8008786f427ebd85fc4ec3153ddd0cb27d9f4dc688"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_3_slok_5.json": {
+      "semanticSha256": "3fe0211d7ed63e8fe0755fb7dd89f9b072486e6daf12a7b9db42b4b85d47088d"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_13_slok_13.json": {
+      "semanticSha256": "749d9e87b60f5523e2e51989a32a9eaaa8839e2cbf7be86835ec53e61c43a86c"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_13_slok_9.json": {
+      "semanticSha256": "44e71ead94942aff7e88cbe4ea2d1b9bb8c6908a997f96346e00b6f2b8dcc581"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_10_slok_30.json": {
+      "semanticSha256": "9f84af46021a9388f466967d6529bd3a52025b78901d690e7131753d945b54c0"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_7.json": {
+      "semanticSha256": "a81dbb990a92a3ee34b9f90e32cd77dcd6d27e199f1147ecfeb8cda2018b7bd3"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_3_slok_40.json": {
+      "semanticSha256": "5f2183c947ea5b5f2c8a51dbce750bf8fbeac11822695ea67eccc610a9524bd9"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_4_slok_27.json": {
+      "semanticSha256": "14424a045635c01bfb979b8808ddde507af23fefcfb7d8564d8f61e7d181ed8c"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_44.json": {
+      "semanticSha256": "bea45c02e919b2cf0ca4cdc8639fd222d1f5eb4a7cdae113fb75c9751f02d3bc"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_15_slok_3.json": {
+      "semanticSha256": "e646dbe9604fb0b08d93bf5752e2dbe951ede5a846673ef6bd116f0bd5a25e8c"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_4_slok_37.json": {
+      "semanticSha256": "6baef369da1530cf734c10a7f881e4cb0c4e098b58d7c71ed6835c0da5c4eed4"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_47.json": {
+      "semanticSha256": "fe94cf20ff551944212ffd9caf40d76486e5624e5159598ae0eb5d4b55ff7d40"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_7_slok_10.json": {
+      "semanticSha256": "ae26ca40b034d5f64145590c6033ce0202bf363ac2debabe6522d0a2184b6419"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_14_slok_8.json": {
+      "semanticSha256": "d19bbaf9fbd983c3ecda7ac379a78e4a89b8f0b00d96445d2336fabd9dab4dfc"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_9_slok_7.json": {
+      "semanticSha256": "c7f69ab1184969645e10a2141b63b0af4c1e6d94a90098afeb30d97ab134066b"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_5_slok_25.json": {
+      "semanticSha256": "61177873642c8ebb0e8fa2a936f0ed8c84a360bfc0d05b85edb1117adda89f51"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_34.json": {
+      "semanticSha256": "9cba646474fc76cb727480408fb2fdbd366d6d1a50d6cf4a25c9f88ef3596e7f"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_28.json": {
+      "semanticSha256": "b9d22d6b4ebcef1d3a0b8a3c05268c2a28f4cfa076196b8d6291cc0af12c0762"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_22.json": {
+      "semanticSha256": "1873aa514ea900d924f76497ffd79a19f76814165bf1b2156ffbbc82dc0c138f"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_47.json": {
+      "semanticSha256": "3c42bf7f067040d6694a08d6ba9e122461bec1b0594471387ede8928207bf57b"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_12.json": {
+      "semanticSha256": "e5778809b69db81f64b128b6f5823e171ac03d7edd98c9a3e5f7c35153ebfae5"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_5_slok_26.json": {
+      "semanticSha256": "359568722ba9437f6c1fd588b8c14277af6bbb7951cd08ca606acacbd64d7eb4"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_5_slok_29.json": {
+      "semanticSha256": "3f58f5545ced0d8aebd0548301fefeeffcd472516605196458d71a80b2eef4bb"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_10_slok_14.json": {
+      "semanticSha256": "282194af2873d124fbe835920dc466fe950ed89317c1d4417d8745df8792922c"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_7_slok_25.json": {
+      "semanticSha256": "4547fb6387c34d9f09315414286c11eef636465b02e7605074475b7c673053b5"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_14_slok_23.json": {
+      "semanticSha256": "4432034f51cf0bd26fc426a89cd8844e492d73285546a5a970040cb0e594fab0"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_14_slok_20.json": {
+      "semanticSha256": "41a5efe4bee2c3665da664a39568d7b2bcb53d82a4b194ae43c069dbaa515b22"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_15.json": {
+      "semanticSha256": "6ddf09bcc948cef2579b7960917ebe43cec659698cca9425303e251c73350f19"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_71.json": {
+      "semanticSha256": "3eab66958645eb95e4d11b51dcb5cffccbfac9dd62a309083fec5a547b1b8251"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_7_slok_17.json": {
+      "semanticSha256": "e8a6ce4813e1befbfe305c51563e46c7c9b7632127d6dc5157216fb3d07c2497"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_39.json": {
+      "semanticSha256": "1c6c2f2c8ecd470960f6447773cc9bc5bed7f2e37198c4d25042ca830ba4287c"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_44.json": {
+      "semanticSha256": "f37110b7525f93759bcc9a90bca5d064ee18332b6e489f7c0f2fe449047a231d"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_17_slok_10.json": {
+      "semanticSha256": "aad8cc28f020a42ad5c8b528df76d0b7fabbba2700deb07e4a780d74bdbb1a16"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_13.json": {
+      "semanticSha256": "830d97eaf96cca7ad1fd398f0ecfc9a07f689adc4e49027bf41252465efbaeb2"
+    },
+    "drizzle/meta/0000_snapshot.json": {
+      "semanticSha256": "17c069ad6f1fe7a0d3e85b89a82bc7d385e74de8b19e54c6ba34a973e5c8ca12"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_8.json": {
+      "semanticSha256": "856b86b9c51a1fa8a3746df31a55188535a7e1a7861cfbe257b1585f39cc619d"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_28.json": {
+      "semanticSha256": "f284dca1da316c1696e275596cdf9901931d5e30f26d4cb40180b8a8bb473ba0"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_67.json": {
+      "semanticSha256": "c5ff4228b391a121ae35f15f6ad6f8c27c013713018343af8f3da78dc4b9eabe"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_16_slok_5.json": {
+      "semanticSha256": "b52b278cb0d224a8d454bb9edfac514956d9384a0bfe6b62e52c9044f49c6779"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_4_slok_30.json": {
+      "semanticSha256": "d5cc1b204a176ffcb8efff338d0a3d0cf519b9c9b915f68b25c6c0804cd543a2"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_60.json": {
+      "semanticSha256": "b6f7d508d1feef8e6333ab7fd158790bc3103abbfe8b05aaf2fd321e9c928e4e"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_4_slok_29.json": {
+      "semanticSha256": "f1a80468021da24809f256babfc11f89528f9be876fc5edb8156970ad1960fc3"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_13_slok_26.json": {
+      "semanticSha256": "44893f9d65d8b788273799d0fe93502a00f5053b28e8b862e46bf671e2c67f44"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_15.json": {
+      "semanticSha256": "cd04e77aebec43dde15dd5ce99f7bbe6257f53916fd16601376773367b11f41a"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_35.json": {
+      "semanticSha256": "fdd1a8e99feb6eb6b4898ec24a7139a5ad7ceb0e9e5e75ae5cfe5d625cb02774"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_3_slok_10.json": {
+      "semanticSha256": "d3450494a2906752c64d4f0316a929964c9af4aed2bd3ba85630752f082d1a3c"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_17_slok_6.json": {
+      "semanticSha256": "34cb20f49b6c21c733e1eb2b23afade151b08c619cb4ccedd3213c3379c0cdbd"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_23.json": {
+      "semanticSha256": "7cbbacf66b82e5b392d2ec01898871121ad7349a792abe881ea4352dd634c223"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_15.json": {
+      "semanticSha256": "dbbc9089d64a81fc997b58db8d6c510cf71d89f0282b8d66da6051856eba046e"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_16_slok_9.json": {
+      "semanticSha256": "ff499e444580654f941ff312a2c45150c7c252323af5305da8895411c923863d"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_63.json": {
+      "semanticSha256": "396d1b625c06d647b4fe89e95f3106ed68f56ebd750750642aea9dec79b7face"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_17_slok_12.json": {
+      "semanticSha256": "c4be15a2f70dc10114b53e3feb5316e10a0efd713a0fdd3a993774933a2e0784"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_46.json": {
+      "semanticSha256": "da30e0ebfe61b8ceb98660ad99c70b5dfbd208cf021766e71e89518d9fe4f0aa"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_8_slok_3.json": {
+      "semanticSha256": "0c666dd6b339fe9b96e03cc3d47b191ffce3ae63fcf5a916f193df21c317509f"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_12_slok_4.json": {
+      "semanticSha256": "4a2854cd9dfc0f103d03dcc3f15de2cfc24da17d19a63e86142af647080f5d4b"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_4_slok_38.json": {
+      "semanticSha256": "b9a34310217bb2d94e756c886dac82766154eb19fc7e70678f032ed0bb08ec86"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_13_slok_27.json": {
+      "semanticSha256": "e5e70f566854a4191658a93fc9ca8c28036a7bebcc6b421d094c1ec5daaacd04"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_3_slok_16.json": {
+      "semanticSha256": "105b8f78d6f713145ebe0fd921c4859e0a1bc24675b08e2cf219f927939e0f65"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_9_slok_4.json": {
+      "semanticSha256": "be0e403f1fa315c10a373bd8db9643b1b1fa9f2470ebd6f71c33f33efe3b2ecd"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_16.json": {
+      "semanticSha256": "4e6bb532be8fb00564912dccb44492c815a5d1af54a8edde7607a3132d099452"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_14_slok_22.json": {
+      "semanticSha256": "b40fbf252761c2e588983b242bb90cea5a91afda0e7b2497377e0b92ede70cdb"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_17_slok_21.json": {
+      "semanticSha256": "952497fb8aa03ca5837177663cd83a25a567d8997d656cf0091613d9bdb2ad61"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_73.json": {
+      "semanticSha256": "61230eeb733ef2c8583ca9a1eda9ec83364df89cf084c532deacbb6700476790"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_1.json": {
+      "semanticSha256": "f2416bdcab3b5a2f607349bf99fc915d77f5ac286520649d839ae9a56d4373aa"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_6.json": {
+      "semanticSha256": "30fed80264be3b9a444c7ea97b9177382918947bbf5c94f910f563c2d00aa685"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_9_slok_6.json": {
+      "semanticSha256": "539a9c77f7ffa12eeb81b1ef3f8208519ff3cf636300a8a85fc07b888b94c1b1"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_9_slok_30.json": {
+      "semanticSha256": "866304a3f2c2ce0f45f83e427faa98c471eeb23953ab3b59c37832287e99e42e"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_50.json": {
+      "semanticSha256": "d9afcbe96ac8fecf646cbddd8a8694546b3370b793194519b4a8e131397d3318"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_4_slok_5.json": {
+      "semanticSha256": "d610b64e40affef9e3bf68e6339e460350c55b3aee18028a81e0b3575fed14fc"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_27.json": {
+      "semanticSha256": "30068911234e1ad48e024f5c603c1428f962593a74b4aa62c6d3e6af73690d99"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_9_slok_29.json": {
+      "semanticSha256": "b7f699db76930041a63a036fcdb843db0f325de87705d1df84f77eebea227ce3"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_46.json": {
+      "semanticSha256": "4f32bbb046bc50f1d13701eedc74acd354520285711b9ccebb4c2f35da90e6f4"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_39.json": {
+      "semanticSha256": "f1b271bbf1178bfb6d55c434c073f4120033e1d060ef0407176e1382830da53c"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_10_slok_11.json": {
+      "semanticSha256": "ba1072bd50f7fb236ae47615b5314e30ad41316d9e30335c85391142752d11e2"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_3_slok_30.json": {
+      "semanticSha256": "eb2e3f3236e8952019d52641836f3c0e7e75c24eeb0402debdf58323de708211"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_14_slok_25.json": {
+      "semanticSha256": "fbbb010f40ef8abfd6a3ba8ce60eff1a145289adf3bbdbc66d7f5504f7d9fbfa"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_16.json": {
+      "semanticSha256": "57daa9f947bca384fb6c0f612c6041a0ce9a8d8f27c6ac7c970499a930f41066"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_17_slok_15.json": {
+      "semanticSha256": "737b86971514f1bcb067d5c56d7416078340b32a08b83da0f3054e7eb4aaa3cf"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_16_slok_4.json": {
+      "semanticSha256": "0b38731bc1dd459fc605e9d245e9a5b457dfaf0252465db7bd1239c305aea666"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_4_slok_8.json": {
+      "semanticSha256": "7c317bd21c68ea92af367c3c329a06c71c1ad5ee2feaad35a978a5eb83cb9c50"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_5_slok_28.json": {
+      "semanticSha256": "e6f48c46d41c5131c5ee62cb37a05c0c6022c6cb99bb4b1cf5eadd9eefd6b2c5"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_5_slok_14.json": {
+      "semanticSha256": "1bcfedc525e02959aad9c7466b46bd73bdf2b0cc097ecde3d1fde069066e574f"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_4_slok_9.json": {
+      "semanticSha256": "eb5ab1c1b9e892fd08ed074e59ba0b0b624a1af04783c66b380fa3938571972f"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_4_slok_7.json": {
+      "semanticSha256": "e1bef18ca91d5288a0ab4318b666b5742fbe9c42acc7f4ce39aa8778273f2cd4"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_10_slok_26.json": {
+      "semanticSha256": "e437a3bfb745c6a7d358a241ab050cb7a5b5bdba6e033f360b7559caa2111914"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_33.json": {
+      "semanticSha256": "25c20e19f55552c260e019bed1e8c7411e56e5d12666b93e4b633dc04eecfbb9"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_58.json": {
+      "semanticSha256": "70de9fe976dbeafcfd0d62026cd10ac4f4eb58c08fca6f5072fb2b15caf2cd8e"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_48.json": {
+      "semanticSha256": "6de7a851a386dc2cac712f8dac5859340a7cdca332dc1ac8957c365856b1b6e7"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_42.json": {
+      "semanticSha256": "517a4a4615df283dbe72a4766d89430de804d2e685c3b1b9502c613696f9ef0d"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_3_slok_42.json": {
+      "semanticSha256": "e5101335b4db0792b0c2afe52c85a7fe663198f96d4655a127dd0d2430a9d960"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_45.json": {
+      "semanticSha256": "d82759621c7e366d918fbec8d301d1b851aac3f79cf40d6791dad2ef5a8f2ed7"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_20.json": {
+      "semanticSha256": "1731d95b8ad13c460d99b8029e2e5caba9320c818e463e8a2c7b5820198b20df"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_23.json": {
+      "semanticSha256": "2b12d530582d615ab42ed9326ee26d2a972c803461203c4cfe457a73f0ef96c2"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_10.json": {
+      "semanticSha256": "7850e8be801d26acdc4b87e8d7a1da3ed2c83117f02c7e8d7c725b7f0b66a980"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_17.json": {
+      "semanticSha256": "93507a7c440738fa8504cc81ad929889670023545edbc50fec1cee4027d6b512"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_66.json": {
+      "semanticSha256": "003d50b8e9ea8b7b0b1044289c6a0cb1e21f2f7f3281759c731945d64ac2a9c3"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_3_slok_22.json": {
+      "semanticSha256": "405f575c6f1a0b0eda07b4214c3a5eb0e2c0f7e0c6ee78d9e714920eec007a3c"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_46.json": {
+      "semanticSha256": "53415a09dba906306249ffda04eed6a34ee9ea30e38efe2b02495db95b39047b"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_73.json": {
+      "semanticSha256": "802f4328f8b63f4634b2380830c288ff374006bb00e92d6dc8b24c5150fce6b7"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_55.json": {
+      "semanticSha256": "f74084e8669131697e101b00966b20c0cdf4b0bfa10d841bc997c5775e12cf25"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_3.json": {
+      "semanticSha256": "7c929272158d557e918327d9477216181312bd85dd817f9fd6e176a6cbf65b23"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_12.json": {
+      "semanticSha256": "183b017e6565abc9e03ae0a1a4a1f201c34f5a1cc16160a4cc8bb50f8961cbfa"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_14.json": {
+      "semanticSha256": "0abdbcb60e010d0819a3ac246340602033327b2f253adf5a16c878c0adf2604a"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_5_slok_6.json": {
+      "semanticSha256": "9bc3c63fe827230e1e67984f66d14b21fe6606902b0d2a8a1f5d2dc79ac72fcf"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_44.json": {
+      "semanticSha256": "a88026ea7998f8c7b0c20cc731209b81fcdd718250522ea180743e3c3f6aa366"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_3_slok_31.json": {
+      "semanticSha256": "5af9c8611b091269b031634fc41a4a30b3cc6966750ac1cfc3873ef96553590b"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_5_slok_1.json": {
+      "semanticSha256": "539963c819f1f6e55a8b45f234e27f64e318507c4db7592b9de16e224a4ae4dc"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_17_slok_19.json": {
+      "semanticSha256": "bbd6124d690ef23e2a18595a4545e11704d5eddff0826e5a2e7241b05c2f4023"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_37.json": {
+      "semanticSha256": "83d77c93aab86a1922e17ad220c0f151e8c10d19dc28edd1c4d934b6bd840a40"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_27.json": {
+      "semanticSha256": "0b351406c82a0f20f30a0e779ca6133907373c122cbc7ad78c078001e4a8af10"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_5_slok_22.json": {
+      "semanticSha256": "b08d5c1ec3f7393e7a6f9d1e11f98a33581cc319bc328c2ed928d4943701765c"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_8.json": {
+      "semanticSha256": "9cabe77dec985af404ad118a987f7ddd5fd5928926c70ab8125105ab647479b5"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_14_slok_26.json": {
+      "semanticSha256": "b0c049f10ffdbdbbc1e3220b1f30a7e7beb8e20ceab6e5c7932f283c317cbddc"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_7_slok_12.json": {
+      "semanticSha256": "2ce49dd5d545a6456434dc4d5f47d57753b28b139d7e643b3fb4ca09e1217903"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_8_slok_7.json": {
+      "semanticSha256": "784b97bbd82b91821aa0fe76431211ad885192d5e25418718830507254b5ebea"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_29.json": {
+      "semanticSha256": "4912e448ef45f8a5e618d0edff38337117d3b1c7ccf5102fb24494097a6c2f17"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_3_slok_8.json": {
+      "semanticSha256": "676d4335688fcac8ccc38672851ae0aab4e7dd938d97c0a567abfb862768e6a9"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_10_slok_4.json": {
+      "semanticSha256": "849f8d77397ec9b2bd72d1640802bfad4ea7e2b0d436205bfd42da7c8124ac76"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_4_slok_20.json": {
+      "semanticSha256": "d8a30a287a7955f69d2cc4bbc48b169fe2f72b40956ee00406062fbfe4a93bc0"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_17_slok_9.json": {
+      "semanticSha256": "4f3584e42da421600990e7a543370dfcd3c75e1a15817f84df47e0e6f972ab7f"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_4_slok_6.json": {
+      "semanticSha256": "5ac8a254c28888ceaeb558cd323fa6200f93c9927a5df6dc6a8682d3c2da4016"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_3_slok_24.json": {
+      "semanticSha256": "1c4bac2b56c4a946eaf7b7dc94c7ed23e6715bc8e6e8c7a9e5f048bb315baced"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_3_slok_7.json": {
+      "semanticSha256": "b86a7d2996f7c5715ec56ff1699e6b765ebca68cd0baeec1eb41ae90c1c365e9"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_29.json": {
+      "semanticSha256": "7ff4686f61820d863126b3c07bdc1988eec99ed4ef70f94b4595c320ffa899da"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_46.json": {
+      "semanticSha256": "ef909a281daaa7af7364442d1ec7d7df05ed535d57b8c0d7ad80f7562e600532"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_32.json": {
+      "semanticSha256": "5ef7df925f0da3e8e72df7cee2d965505f46afef2c0e2176730d16d59465feeb"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_14_slok_18.json": {
+      "semanticSha256": "396dc24a00a4b4b95a89e14ae055311b1b358ee2d0d9379bb0bc9427bdec5929"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_20.json": {
+      "semanticSha256": "a74bcc61502b76a85951a5b3d06a81c5ac59d9f5993dc0428bb5f379d83860b2"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_13_slok_10.json": {
+      "semanticSha256": "2369d32708f29d2bda41d0cbbec36fc37cac203ebd782a4a15d668afedfe6586"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_10.json": {
+      "semanticSha256": "f2ac1c27480b1a23834a1fa8c6039731984a3127f2fa90fc0328a31dcc8679c9"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_10_slok_1.json": {
+      "semanticSha256": "4c82b01ae9771d6ffec70a5ad212fc22892d22bc939dd81fb6d466b2a85c3e4b"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_12_slok_6.json": {
+      "semanticSha256": "6283058d312887a725d022d41cfc0eea00f332bbd15cf16e9f47c99687549351"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_54.json": {
+      "semanticSha256": "9608e0e7f26f6332a2be7cc939b22430ccd505d2ebdc4cbc1f448a9d3359a25d"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_13_slok_20.json": {
+      "semanticSha256": "83f83389ad319c1a85b43dde90841c3d51dc37225b412302c1ce9af4be2d7830"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_42.json": {
+      "semanticSha256": "0a87e0e2cb34cec0b5f8b9c89224848c406b111d1598b8a60fa894039867c7db"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_15_slok_9.json": {
+      "semanticSha256": "c933e449de77460d5c58362f5dc1ba1996ef68f5726ee499b0fda43b39731779"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_31.json": {
+      "semanticSha256": "e1b560b991f12329b5add730596848b01eeb995653852175ce6aeda439d9dd2b"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_9_slok_11.json": {
+      "semanticSha256": "3c4030c941c8a6515520e6816c49c8249c62b2ba07ce036e30c57b0b912a9a1c"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_13_slok_25.json": {
+      "semanticSha256": "11138d1863eec3fc55b409aa50883a5b2ca50a9f9ce5c9894fa682808a1dbc50"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_41.json": {
+      "semanticSha256": "170ceaa5bf831bc117afbcf599bca602a92502ae9a525033fab2c860f946c461"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_8_slok_15.json": {
+      "semanticSha256": "a4bc906c08c055973dc34f3d1286439aa2477e3f622bc4d77cc2a7529b665bc8"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_14_slok_6.json": {
+      "semanticSha256": "8a6dc8ce16e4e0d45a9af5ac5317ed055d6e6fecd1b2c026431cac33b86f2549"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_16_slok_1.json": {
+      "semanticSha256": "23b33f3388d9d126e70f9b6e72624b6d521c98eea4d1e45ed3dc6f6c1d038e41"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_30.json": {
+      "semanticSha256": "81e2ab9fa286602611fe65dc24f2feaa60ca0c256aee76e06544f66f754670f0"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_12_slok_17.json": {
+      "semanticSha256": "3486cf69ec69af376d2d68d121504d752526cee9f3a17a88597300b790bdf2a6"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_7_slok_13.json": {
+      "semanticSha256": "f7e9eb5daa35af61ee80fdb30c039b5c39624acf0e6b906e4d641101742ff28a"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_1.json": {
+      "semanticSha256": "9cc04406358ba7409ac4d1d437d7facc63ccde20a076537f3d36a1f12488c0ca"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_51.json": {
+      "semanticSha256": "f0e113ff43d735b281c7500d2d9ec03d3c0211a19914b12a25f33bf927c3ab4e"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_9_slok_23.json": {
+      "semanticSha256": "aef9c246ec08e6784594548b471e9a0b1d57fe9e1d21a1904f174b62ba9b638a"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_7_slok_18.json": {
+      "semanticSha256": "d5bc9c36e18d84c91fac48b0ca8a342a7273b9551e3f31e5eba813d9755d50cd"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_44.json": {
+      "semanticSha256": "2117f771cda447124ca516e89c23d4d308f066d29cf243d8ff081a435464cab1"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_5.json": {
+      "semanticSha256": "62ae423a7f570aaf21dd202b4062f7b6ff66bd88857231e843eb6c25d8abdaf4"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_30.json": {
+      "semanticSha256": "98ddd2a0c94e2ec38a2885dcfca6c1453cbf06f6e2f567c2704f956f47f7c834"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_12_slok_19.json": {
+      "semanticSha256": "66f6e7c8ece5bcc46438baa486878aa44d601cb6eef604484d5ddc2718e71bfd"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_56.json": {
+      "semanticSha256": "f2fd4e3d71e31cffd44257f41b634b33fbfaf613b0482eb7f25c4e8bba0bdec8"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_34.json": {
+      "semanticSha256": "4627b413aed73d301c6d9c0bedaa83eeb82f2003a1248edb0a66b8ec62218fe7"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_4_slok_34.json": {
+      "semanticSha256": "8b782dde398e78b0624beb827738b735f09946b15a12571cf05511d980c78b52"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_64.json": {
+      "semanticSha256": "0c6128c59da84a09d0c34805fcfb168c4b284bec621f18139404beaf3d33b1b6"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_12_slok_13.json": {
+      "semanticSha256": "1d2f24ac639c20f222f01fc0b02a87e33df3add8a3d4d58641c5e06e0d7723ad"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_17_slok_13.json": {
+      "semanticSha256": "32335c7781825f8ccbd22515c3936cb999e25386fa9c5e3770616484df55dd7c"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_18.json": {
+      "semanticSha256": "8f704630db494e42e6bf91f297d661df84a84257305ddf0dd48655acbebe21e1"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_69.json": {
+      "semanticSha256": "34f8c0db8c2e9b57f5f0ada4418ae64ae0b001b3af2070107dcf27f036ae4452"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_9_slok_9.json": {
+      "semanticSha256": "6b1651af4e3e87cf47e9f2b529e519dce7a66ff85fc26ec5c36b51f459bb7ba9"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_9_slok_25.json": {
+      "semanticSha256": "c7422c70b2791424ba878911e82d9a84cef322baa3bb23dd41e0a041295c25da"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_9_slok_18.json": {
+      "semanticSha256": "20fa0b80025169f9617b070db80ecdfd326a9044a1fc6c1ed59ac079bd036bd3"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_10_slok_2.json": {
+      "semanticSha256": "2321adc5d62ca23f4f2b1a7bb897afe750a617969e1e5ad6f38191baa1e92f97"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_7_slok_30.json": {
+      "semanticSha256": "71fa515dbb6b8531cc2b8837bad2f14c915df3a53ced3e8d661a3731a2291a37"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_17_slok_28.json": {
+      "semanticSha256": "3fa8ab8f3514e4a5d5f707744a201602b0afa031eb57bb5442cb9c908b680c85"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_4_slok_19.json": {
+      "semanticSha256": "99b316933b8e8b33d9e794228b32a028518f27427f9ba371551e2dd97419f3ca"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_17_slok_11.json": {
+      "semanticSha256": "fb3a007c49679c979d79ac21a400790d102ca212db92f54d48f43afa1307bbf8"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_41.json": {
+      "semanticSha256": "0d357802e8d32881f5b17e00e4cb17a991b85b5f46f4c5e5703aa3e27c113d9b"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_13_slok_11.json": {
+      "semanticSha256": "45131dbc39d41f401446fb3f63b5036fc9d2319fc73a6fce5a0c113dce542e90"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_3_slok_33.json": {
+      "semanticSha256": "b6d9ef341358fe1426bc29cffbac384547b578c326dcf05c82a345752a39e020"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_17.json": {
+      "semanticSha256": "948fbfb6397fd74bec71c1e7b3f1030b2fb31d4a0e045229fe8feabe8471cb96"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_13_slok_5.json": {
+      "semanticSha256": "f012ec007aaf91a1e673563785a8768cca8f3ed592efd66ccf0e8cececdd7bb1"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_4_slok_42.json": {
+      "semanticSha256": "510f7e3185f111f6487dc8b50b2f71a66988df4609190e3af6648f9e6bebfe3d"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_58.json": {
+      "semanticSha256": "1a4c40ea26e33b0328c5fe8bcf27e339555f1b89f4b31985127a00489930aa18"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_3_slok_9.json": {
+      "semanticSha256": "6e64445c97bbb017c107638449f492b174f9e91cd8bfd24b7cebfec39a50a488"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_14_slok_21.json": {
+      "semanticSha256": "d4fe1e473826893bb354c0494e862edb42cd8c4218ea307975de877730e05903"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_9_slok_28.json": {
+      "semanticSha256": "dbc57d8e22a94fe5f63386e0c52cafc2764e63336eda6867686ac848bbd5764d"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_10_slok_41.json": {
+      "semanticSha256": "bf76d7297f46ed05d184bd4454f89e8787f435528b13cd0ccf9551802f332329"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_70.json": {
+      "semanticSha256": "861ea789e4a52aeaaca3319ad41e0fb98c22db2a69e33d6a6ebb889cbffa0a48"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_43.json": {
+      "semanticSha256": "bc9fa5789c2c500c191deab0a6c6b59fba4e82b25506e64c34a0fe72551b19a9"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_10_slok_33.json": {
+      "semanticSha256": "5e347529e21afaaba8288df19e5bbb43d8def8f46c1aeb0a56c3e00dbf1dd516"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_12_slok_2.json": {
+      "semanticSha256": "fd18d91191e200ab4134c19436759d8b949609fdcfd093d8c8cd8184f24c3fc1"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_54.json": {
+      "semanticSha256": "0babd9427e5d2c08d5fa0ef21f9c17e651bbc2f49fda8b7188ea9688ea91f5ce"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_18.json": {
+      "semanticSha256": "5a9e1f501775b556aa91af36d229a5e22a183e4d07676f6c0d73af0abff2687f"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_15.json": {
+      "semanticSha256": "46f04f1e1a01676d811d4a2d3fffc8439a95c8ec2119a15be0f1d377ec675db0"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_56.json": {
+      "semanticSha256": "5e3185888fd68364f72892dcc957e826299f6ad4f82dabde72ae688f66d10b39"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_10_slok_21.json": {
+      "semanticSha256": "c2dacc4daba8938a45c586741edae391e771d067d382315da2bf42c29b395d5f"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_2.json": {
+      "semanticSha256": "edf79b7c2ff13479928d16fcad18e0acaa3ec36cf2868897074e1d4acee16d40"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_30.json": {
+      "semanticSha256": "f661138fff42e5bb769b4ebc0022040c2e39c10d23bc2fb40782fbe42826fbfb"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_3_slok_34.json": {
+      "semanticSha256": "59b5a9106a43d5144120feddc1763ea4ba628a91d1959150d59d29e1af1a2558"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_53.json": {
+      "semanticSha256": "3d6ebd04e7e20fecabfdcf130d8ef04f5711dcb13fff85ff2aa85618cb0f9f86"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_16_slok_2.json": {
+      "semanticSha256": "db53c875ba4be4587dfd07cb11ac66b151c9a7de0427f49bd9069c698418a458"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_8_slok_21.json": {
+      "semanticSha256": "13a5c13e2f0e71b27a09340d1db8d6564cebfd9ad41748e7db3e66548e3c73f0"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_9_slok_5.json": {
+      "semanticSha256": "45c324d0741462d52ff5defd9954c0efdb709d03f29193e92897bc7cc3c480de"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_3_slok_37.json": {
+      "semanticSha256": "3d7c793e1332ff3f6544e5cb5a6f735e825f3b07237d5b37b3cbc40916949f2d"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_5_slok_8.json": {
+      "semanticSha256": "1098141ccdfc14576bf9f2e0358d77b600c236b2459fc6dd14c4abfbb7e962d0"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_40.json": {
+      "semanticSha256": "ff254cc5c9d7dd3b12438a78cc005fec763eb35c8f29430de1512ce89bad7136"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_30.json": {
+      "semanticSha256": "bba8f8a35e5a3bac0a59c4626e9aa63bbc3a090ec2b80283ff7e1aef62addcb5"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_3_slok_20.json": {
+      "semanticSha256": "e3babb54e5f1f44ee23d6bbcc748be866d839cacb39157cedb93aea7dd78060e"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_9.json": {
+      "semanticSha256": "ff0d3edfa1d408d25072371a79f96be2bdf9948bcc90e63fcbad86bf72504a3a"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_3_slok_35.json": {
+      "semanticSha256": "7480b28297a90b2ff57ad2d517ccda14c66574be45564e634fff93d266dff1e8"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_4_slok_12.json": {
+      "semanticSha256": "4a29a0aa6ea5c06d839ffb980f2d4a1e29261b4001b42e80f10e6c644e91f32a"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_3_slok_44.json": {
+      "semanticSha256": "31ded50ecaef5d5d81fd9a0fed9b41989be368ca27546a97398a91c5c2909458"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_16.json": {
+      "semanticSha256": "e2ed01959bbe8cfa5ad81456c2d48862cb2121591b66124f46eada9aacd7bec1"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_38.json": {
+      "semanticSha256": "ad9c63f573a880397d12bc81ba33adf2685f7721a944e4549f0616eb1548c83c"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_15_slok_15.json": {
+      "semanticSha256": "030108f192f9828c743bb1cba809a901319c797042b2086dd1468826099399e2"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_10_slok_6.json": {
+      "semanticSha256": "04bea6ea5eb6031134279c74691a0d6a8cca72fd8687941ac5a75ca16b268b6f"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_14_slok_16.json": {
+      "semanticSha256": "942f8ddbdef042c2cb4c0efc410f24b355093d963583537cd1943e2383dc52cf"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_4_slok_24.json": {
+      "semanticSha256": "70b10dba91e685683f1bb25f7e43f3ba0cf647ff59522c88fbeb1197b69b4a07"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_15_slok_14.json": {
+      "semanticSha256": "f48008062b2ab82c4c2c125bea7cf58e3712d1ea897df8a3214b5db73691f1ff"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_4_slok_36.json": {
+      "semanticSha256": "eed57e468334800988c2a25af59d9d3679715d66ddeb67f57b6451694260e281"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_7_slok_1.json": {
+      "semanticSha256": "7c3ac3af92bbc6ad553afdbb38a59defa49e785f0fb888b99b2d00b33981215d"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_10_slok_8.json": {
+      "semanticSha256": "4b339bc97a2e3406b08d2330ab00f2c200c108184a61ee2b17c29a4b7b57f447"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_3_slok_14.json": {
+      "semanticSha256": "eac20b650975194d53ed78fc92ec8962a662fa50a6bb63aa08458d02b55c5133"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_13_slok_23.json": {
+      "semanticSha256": "22ea73315e5a2f35fe25011848ffb51bbaf3736259ca33215369aaedef35e8ba"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_7_slok_11.json": {
+      "semanticSha256": "1a96500c70f385d263f19bc190155e3dca72c3010cfb910f5d8bc46e0caf02b3"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_62.json": {
+      "semanticSha256": "3dd5dfaf02867cfed303125cc5e48053536ad14eae580c14159032648124f7fd"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_2.json": {
+      "semanticSha256": "408d77eb6acebfbf23d2829989245e13b4ea1fc206023728268bc53245085fe1"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_10_slok_31.json": {
+      "semanticSha256": "29a90d7bcf0dd691db834f0f995ad84805c2d30820146a4eead9ed1591b41f7e"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_27.json": {
+      "semanticSha256": "2065b5233d47f4c1cbf04535de0b6956915d07c43f4338899b999eaeb5b6eddf"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_5_slok_21.json": {
+      "semanticSha256": "6a8167af16ef9b803d569185bd73c5f19d6f0e7a032b334966144158f912e148"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_34.json": {
+      "semanticSha256": "1f36996d0832a1c467b3368e0be1729a6358c258ce2fdf27c09a48369390d792"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_8_slok_25.json": {
+      "semanticSha256": "c37c8b80c98353945befce305a69f07905c4677a74ceb4136c19652e6b683107"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_3_slok_12.json": {
+      "semanticSha256": "11215451c486fdc1e2b2619f4309f35bc394a8ce5966b9aaf1f1fc8861b9d047"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_16_slok_19.json": {
+      "semanticSha256": "33afd8b119f9ec665c5b2a40ef4784b0bdb1712da23ab9249a612c2c67fc1eaf"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_10_slok_3.json": {
+      "semanticSha256": "7150f5c6750b761f2fac4f4b8112ecbdc210c50a55ef738cf8d7495645fad597"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_8_slok_6.json": {
+      "semanticSha256": "fa0d26d405e87aae5e512409e771b864bfecd59c99823f45d2d1d63437efb9e1"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_5.json": {
+      "semanticSha256": "6487b88907ebbc9b1ed8d0adaab28ab4eaf2887f4dca1e590abdf316b8b27a2b"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_4_slok_22.json": {
+      "semanticSha256": "a8019ca3796b58d1d781dd14a717c1d7b67dc6988bb012e5088e72ef29d4c3cf"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_16_slok_14.json": {
+      "semanticSha256": "2eb0a07c76a094d7954f191320c7c1e39632bf8fe00a4ac141d1b83fece424c8"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_4_slok_13.json": {
+      "semanticSha256": "b7364ec037041e5ac89072144a7a60b54959f890153f35be75c32ced8485279f"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_9.json": {
+      "semanticSha256": "6cab70c507692cfa71cf10031b891da6a96ff9a091da743d3033be0b2a288be6"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_13_slok_12.json": {
+      "semanticSha256": "3ec866a5bc32204db99525085dfbdf721123794b85597b209969d2b835361d5e"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_16_slok_23.json": {
+      "semanticSha256": "6d12789cc45fb9f48f1ced17222faab74c75e53bb8c80fff4b61d09122ac12f9"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_4_slok_10.json": {
+      "semanticSha256": "c85f4cba2f7d29238bc89ad88c96b9ba070d5321321516a401f577df28154e2c"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_15_slok_20.json": {
+      "semanticSha256": "5da51ee8fcfb2511f13ab96705bf7b4796dedf808b9a9ca7ef7c80079c712d5b"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_14_slok_11.json": {
+      "semanticSha256": "82304b39c67899c8ae2ed681134826bb6f0670b6d6dd7b3a271e60cbf497970b"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_7_slok_9.json": {
+      "semanticSha256": "3f8d1d12f1d354dabb5b8aa43414f19146d380d26731e795b2276f9e44afefe0"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_49.json": {
+      "semanticSha256": "836e5c0b40cbc99402fb0ac5fecec08f80e13078eaa08407173aefb7a4e19826"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_11.json": {
+      "semanticSha256": "47a6948e5ba938ff0039c34300096f67ac73651dc5328eb2afe612aae95d262e"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_24.json": {
+      "semanticSha256": "6bdd6d8341003e07fe07001c400c1dce19c9611336b6222b2102d50816bf7daa"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_12_slok_21.json": {
+      "semanticSha256": "9bc4ceb2673d47a6aa7feb612df2bc4c77862b54a41578d069306f97c1360b95"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_7_slok_23.json": {
+      "semanticSha256": "94a4edb1dec3e8ac552c385d829b11ede3b38112ae0c84feec4fa26b5a091860"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_10_slok_25.json": {
+      "semanticSha256": "731a9463a21e6e154393a2d7ecdc68b918a5233ea784cc3a5dc6402bf324c933"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_1.json": {
+      "semanticSha256": "c4c96c777262a132050eaab09bf7ef924acdfedef143e7326da7b1a69d90114f"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_10_slok_27.json": {
+      "semanticSha256": "f3d391f7d83d9a18bcdb59dbe4b04784ca4cde431e3bac0f229fe421fa4fba12"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_14_slok_1.json": {
+      "semanticSha256": "854f8a6525ae009fdc9fb7950f26a42348ffe3bf47a7dcb6925d95f5411310ab"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_9_slok_21.json": {
+      "semanticSha256": "192a5a48ed6a0788f498e69adc8b8f41a8fa41d22f2ad4a5f517ea18d882e88a"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_8_slok_17.json": {
+      "semanticSha256": "5751528f62a39f6d2a5303ecebe18b066ab3450e9614aa84dc0a52413ab268ad"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_20.json": {
+      "semanticSha256": "5b99c0193114f410e17f4b989b65f8ea754c2426f6212267a1bc45a1b477db36"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_48.json": {
+      "semanticSha256": "942f88e01a6530db6bfd0a9a8a2c6228e380178897f95961691b03496c8bbdf8"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_10_slok_7.json": {
+      "semanticSha256": "87398c77728a3b553248fc32b8eaa5206a88967cc42503b82e5f03b01c6a27ff"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_5.json": {
+      "semanticSha256": "3aad95a405e830e0fc2ab04ec72f38d5468cdadd854a6a2e1a426138e43f26b1"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_10_slok_43.json": {
+      "semanticSha256": "c6e57087ee0bfb8624a879234704242e56f30df9a0bf0c1204aefa70bdc4cdb6"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_27.json": {
+      "semanticSha256": "e2cb926aa50bf7a19f4f2a5971a43eebb1af8e98bd7d3a24eef51e4bff3dc28d"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_3_slok_36.json": {
+      "semanticSha256": "e4e7f32eecf58b25becc18f0ea0d030259a0e726a4f99c6c345b479a2fccf5da"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_36.json": {
+      "semanticSha256": "d978091db1d6c793644bdf3f0c3a0ceab45a6d8c71295e4d22db52ece85af0f6"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_17_slok_20.json": {
+      "semanticSha256": "c07010b345429525f9a387097674f7ac5ded4ca29b5aa937855f856cf553779e"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_16_slok_24.json": {
+      "semanticSha256": "4c2bcec92bd5bba2bc1a7dfe5c21a49b5814be36d4606921bf51913662224db6"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_15_slok_2.json": {
+      "semanticSha256": "7aa25fbe90f785e475ad376812e6961b9bc7f76c6825a8280525cd9a81a40dc3"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_27.json": {
+      "semanticSha256": "c8084d747904d8c02d89f37cd82e502ece420bd4e384686c8f14e1d1746e3fd0"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_15_slok_4.json": {
+      "semanticSha256": "ee38390f3cd95df171d15e989d88cafbdf36c6700bfa79b73e858739e137a282"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_66.json": {
+      "semanticSha256": "86d892668b36ab0e802baa1ca595f526c3f80553e55c71506932f0f5320256b2"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_16_slok_18.json": {
+      "semanticSha256": "e19eb6569e1cc56184aff16e8b46303a59da9e0f442eccdaac2625aa90e9f357"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_16_slok_17.json": {
+      "semanticSha256": "12bebc6b1342e6526ede1e714dd547e0800c365a8dae217d2efa7ee0bd68c946"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_9_slok_31.json": {
+      "semanticSha256": "5a9e5a5a3b2202e2faa7645530286edadbb693d97055541478c2b4744c24baee"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_31.json": {
+      "semanticSha256": "7b79f9fae119ef7458c587d366b493585d8fcd62d4c1a8d3fef73ad15c69999a"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_26.json": {
+      "semanticSha256": "d42672993df1c46b071c95ae47cf6edb172ec3e7e1bc7d89840cad36679ef719"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_9_slok_14.json": {
+      "semanticSha256": "b83c9744ded4be0a8089613b4f07b0dd20452963924fc4c393828825bbc27096"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_10_slok_5.json": {
+      "semanticSha256": "72a54e3dfd0af6cded7f762a75ec791c0cd71ec433a719630ff10810bff6c1c8"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_10_slok_35.json": {
+      "semanticSha256": "257f911c5f68d612503bfa10953e362f43ea6f139f1a09d583405c7ca9c74c85"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_12_slok_18.json": {
+      "semanticSha256": "b2757ccfeb22b5a9bafde923088bf36dc1eb3b0ccd0be0a3c7d1c438c65213a9"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_65.json": {
+      "semanticSha256": "a7b7e463e4bf67344fddb8bf0871de8293684c49c51245581b3f18b18e7266e1"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_17_slok_17.json": {
+      "semanticSha256": "98f4f3544d6225876e6d583a7ea1e3f0805abcf91ee34f84590f7c4d850947a3"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_39.json": {
+      "semanticSha256": "2dc4a3295611c66ee791fe972947bb50f22a49c0f2baf3f2da7b4ac5277944ff"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_33.json": {
+      "semanticSha256": "c77ec6cf40a5c100e2fd142f7cafa725b84eb3b3ec86184bd5b2446ba5e0ca5a"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_53.json": {
+      "semanticSha256": "0c09ff9f5b84e14ad8f03a50123aedaacea5c443b9c88b9693e1f803490153cd"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_75.json": {
+      "semanticSha256": "fb8db0247c6e0cd132a971d2476ae886e251c42aa1aa353a1708d4359354ed98"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_52.json": {
+      "semanticSha256": "513d768574ba9e1089523d5cc35e74b6ce9e5cce56d28f14cee3a759e8682176"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_17_slok_2.json": {
+      "semanticSha256": "030518d15d4374faed55d3abd82379d7714a712bc1c2fe3b6d269a212bfe2646"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_7_slok_8.json": {
+      "semanticSha256": "5d68a65092f8c690fc54483281c054eeb64ec36d14a9ee22f4cfaf3ea47975a0"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_8_slok_13.json": {
+      "semanticSha256": "e84c418082d77f9ab22155332dd928bc2ff2731bc1821372000dd41e07d7733a"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_41.json": {
+      "semanticSha256": "d2c74636f3042b827b12014320740d286d0294d8bc1a0c95a386b42dcf4673d8"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_4_slok_3.json": {
+      "semanticSha256": "ba48515d9b22ad2669763dbb7b9f93d7ff584f5ceebb2267df4c311150b55f6f"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_14_slok_27.json": {
+      "semanticSha256": "65cb2dc6a11d589a7f53389042da9d06272bd6ee31c8c0277f40358f9438add7"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_26.json": {
+      "semanticSha256": "e7191336ffa6f6476fd900bb1406dc50465be45ae1bbcbc9ab1ce3e9b34953cc"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_14_slok_13.json": {
+      "semanticSha256": "4d31bce3a7f7f4ee13fff2d2309b9a4e5e8ec9b27e05e9ce092af0544e87387b"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_35.json": {
+      "semanticSha256": "4500caf7004e2fb61e54f419ae6f249f6583cfed7c6bc49ff2ec03bce1e82b11"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_4_slok_35.json": {
+      "semanticSha256": "c3ef34a87cd72c6a6bf7250767c1514ee5c60324d3617358098363e3701c8242"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_36.json": {
+      "semanticSha256": "6d2233b8a161996e2118e44d855e0400fe3fc792d3d33018debf4113e3a4eb8c"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_40.json": {
+      "semanticSha256": "c4fe30a519fd5932b781099f8ea404c393a8de9aeae5495382c8afd5dcd072b3"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_17_slok_14.json": {
+      "semanticSha256": "163dffad8369cd74c3422907137b4ac68f51167fe363bf97942494b3b49533f1"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_72.json": {
+      "semanticSha256": "1e038a39d8f38497d6fbd6edd1822944a2169abe7111cbc7d53e8186ec2032ff"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_10_slok_13.json": {
+      "semanticSha256": "8fbf1cc451224d2c09cf51df907c98bf240a44b4ef1a9492e4286e89db405563"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_4_slok_26.json": {
+      "semanticSha256": "0ebe1fb98bce02a114a795c7161c0cf35760ec7b4caefe61becc6f20f1448421"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_35.json": {
+      "semanticSha256": "250e96906232ccfba9a7524214485330df4a0113827670af686ac235c987d00b"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_10_slok_15.json": {
+      "semanticSha256": "90a075377e8b71e0a8ddeead887125276aaab8641f1e30866044b9ce5c693c4d"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_5_slok_15.json": {
+      "semanticSha256": "20342295bc1b6a8dd4fe4e3402b5160988a6255d1ca6513ec45a1f647929982c"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_35.json": {
+      "semanticSha256": "25be7cd3479c7bb926d45589e1dd2b2b5e8de742f91ba5c1ae6f0bd77f1a1d1a"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_3_slok_21.json": {
+      "semanticSha256": "2ecf23746b7353aee5e3179798b815fd668143bae7b60b22c7bcbb2a0f04c848"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_7_slok_2.json": {
+      "semanticSha256": "b3a4333e7ce2a5db239ef4f65a3a5afab907b193ccb6dae7d4aa7cd139e689b4"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_17.json": {
+      "semanticSha256": "8e6ad1dd4cb88c99917c43d0ac1ee4d9ed3f1ba6d296a49684647ee3d78ba272"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_52.json": {
+      "semanticSha256": "0c6e1bc1c3f320772e332422a739752ab69d61351375a28136bf900990b6ed25"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_14_slok_5.json": {
+      "semanticSha256": "15f64fa454aed5e975d549d35e26400f245171b197e881e991382be101203c86"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_43.json": {
+      "semanticSha256": "ce4c40db4c978d9b412645f1470bcdb25331266cbe176eba2dcd344b5d404ee3"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_29.json": {
+      "semanticSha256": "491ee42a3a9ffb56d6d035c4fc9f3a3c22dbd0f4f4dd986c3758e289244c610d"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_42.json": {
+      "semanticSha256": "26b3d267b4fe0a3d87309d0edae7422f319a0bee7dc309aef8e9acf23fd3f940"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_34.json": {
+      "semanticSha256": "8e1810a3887940a3a83c583d01a3b6d2080aba19e2ea83a29f1ae4a6233ae27f"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_45.json": {
+      "semanticSha256": "f2a9dd2a37a8aabbea4958fb6082cb73343a4cc03f2e8a2a372c9cb338b03c04"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_13_slok_22.json": {
+      "semanticSha256": "15053db7617f1a8c8e30400af3d3b96747a4178932a6cd56e91aa3fffcaa52eb"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_7.json": {
+      "semanticSha256": "92b1df85f6098e6181bda484b03ed333612d6717a66f927db55a772bedf09820"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_23.json": {
+      "semanticSha256": "279a7c6e12126f2acbe2ed29674ef52884a34aa75e71428738aa09c5ee33a2ed"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_13_slok_8.json": {
+      "semanticSha256": "e0b46553695db7ce3ad141b8e1bc29c4d882be2febc86bd2c9760f4ca06d7c7a"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_14_slok_4.json": {
+      "semanticSha256": "15be8963ce3b00adb2c3cbfc099a6c5c04ae715d33983b5dbff8f96c3f4bfa12"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_64.json": {
+      "semanticSha256": "d9a791e0252b962fae2a2353fbc00f5eb1fca314f2c2e576b75097c9b8417274"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_3_slok_13.json": {
+      "semanticSha256": "b119046f521e2a32382851baf9bbe3e0a42fc7aa5da343d94dac5e09b1cab999"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_13_slok_14.json": {
+      "semanticSha256": "9e5b2e9097daaf9cf9de3813ae85c0f1bedd0fbd9017ef269af74a8e7bacd913"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_16_slok_15.json": {
+      "semanticSha256": "633e55f61144f538cd4440a556e1b5c962ae4b0dee6f47ff49ec2f59baa4ffa6"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_5_slok_24.json": {
+      "semanticSha256": "249e1c64e7ba16034e2b72473d94d7cb63d7139b826166ca4a12cf5d7eab3e46"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_19.json": {
+      "semanticSha256": "3cdb99100e2f84621418c3a6944ec6824b08be078c72fdbe279ad742f179fa0b"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_9.json": {
+      "semanticSha256": "bb29357aa0d09b01d2694ecf0eb861e56534e90517286693ca8aaf303d1059d0"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_47.json": {
+      "semanticSha256": "baf05082ef9b40825e107422f795b694b003961014db69797ff665cc281154e5"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_12_slok_11.json": {
+      "semanticSha256": "6e9a7a9d64a6094b8e3ff9ee923949fb7662972d543479ea4d4178f486aefecc"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_17_slok_25.json": {
+      "semanticSha256": "8790f90b909d88e7e99e2a21c506188ab0b772d311c3bdd0049c3062d3f44590"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_14.json": {
+      "semanticSha256": "ec3b29377d08983d54de14d2325a2eef17f5364c04f3c658d408a2edf4ab30d8"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_23.json": {
+      "semanticSha256": "4f3f4f8605dfee8541d7cbed35565475b51e17509bef956b7cdd3f9848992b3c"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_9_slok_32.json": {
+      "semanticSha256": "c593290a614206d3443489aa53329533b37aa7d12dec00b2061fbfa069048402"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_17_slok_24.json": {
+      "semanticSha256": "d5d87baaee8fa5f03b8caf59e89cf4a161fd47d03179816f702773f6dc18e17e"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_7.json": {
+      "semanticSha256": "22309f7b908687817031d0d482ccdb9d42e7f023acec8d1bdb9397317302733e"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_4.json": {
+      "semanticSha256": "8c50b103c48634bed1c40c28717ca9052e7d83ac9265ba8d46f9344d5d8ba6bc"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_5_slok_18.json": {
+      "semanticSha256": "b0f92fd8dfd68d34e55a870b6f5e2f3e69d6d3d01eed8c625fb1bd2466cbc3f9"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_19.json": {
+      "semanticSha256": "4516fc7773b63454c463af57abede005257b336ad0dbc0ac07177541284afd70"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_17_slok_18.json": {
+      "semanticSha256": "7963a1b4b74bb11008c16ce35fc1912d4445122ec73776f1e405e0ea67ba817f"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_28.json": {
+      "semanticSha256": "a32c7d995266c5dc45a46c645ccd8da447678df82f2a5c2bb426738cae56658e"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_9_slok_20.json": {
+      "semanticSha256": "dbcfe5435e14bbb0f817ae6530af135d9ba30a01b49317ffc2b65dc2609163ca"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_8_slok_18.json": {
+      "semanticSha256": "92e77c578225b574be9e7300582b8c1a328e5a495689227bb05d239ede27f272"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_7_slok_6.json": {
+      "semanticSha256": "817a37075a627e814a0af2672e9642ca1ee3a5e4d559d4f055aa783e2062d849"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_25.json": {
+      "semanticSha256": "c18857dfe8e7efd9ab0594d20a615e2d444304a0be659e30939e0dbc4fe243f4"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_17_slok_29.json": {
+      "semanticSha256": "356096c3cf12bc81fcbeaeea254127f35b745b5bc8ff0778fe1bdf12b4b38e9f"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_37.json": {
+      "semanticSha256": "71324efcdb305b7702e623c6714a2fc5bad6933376d2098a6920f43357f5ddd8"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_21.json": {
+      "semanticSha256": "5c945d9e4341839eb8c39f1e66e890cb2d4ca1e79040b003f4ffdbaec824fada"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_12_slok_7.json": {
+      "semanticSha256": "bb98e5fedbedcea4ff9286ebb70bce15a61717030752129b10ce19082695c601"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_4_slok_16.json": {
+      "semanticSha256": "0593a9d275eb94e07491affd9feaa7b8d34e02b4a30c4772e48ab0f4d1de162d"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_13_slok_16.json": {
+      "semanticSha256": "26b5667fee67e08a6f3849443ddc15340d1790876bbe832c48e0692fede23fa6"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_39.json": {
+      "semanticSha256": "523f35bf22102e103333784eacb0abe66e31a270f1a3938182e963071e60e36a"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_3_slok_25.json": {
+      "semanticSha256": "176b61659900d425bdac8dbfd911086b60aab16374819af70df0d0eab88475b3"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_12_slok_12.json": {
+      "semanticSha256": "4ab743ca8f465abade45c6eef33dba3383a8fbeb843413b17e86b72a5da30641"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_59.json": {
+      "semanticSha256": "4b1ad49709138dc5d5294aecf8412b63a8d3c29f798245316311b51efbcd5ab2"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_10_slok_9.json": {
+      "semanticSha256": "192f253baf0fc7ad5c25ba6c1d30818d345f7de96e2999e7c9420c9be2393f8d"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_17_slok_3.json": {
+      "semanticSha256": "52c02318c615600e54cfcea317fb647ac9aa94812ca48047246d39274ebd4486"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_17_slok_4.json": {
+      "semanticSha256": "2ed0295c1b23672174a1941776de02b60df4c4cbf3ff997d650a027b25c049d4"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_7_slok_5.json": {
+      "semanticSha256": "23c24f71045bf653a271be3a33432b3bc2e04df83a958856980e649ce3d0732f"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_31.json": {
+      "semanticSha256": "75033ff7ca2a96439abe798d9de9ec40ec29b61a4ac1fc0500c7df2d07dcb71a"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_4_slok_41.json": {
+      "semanticSha256": "523f94dc4b2e502e08e524a1d4b93614397a1a0703218ce3e986ffb3a7ef12c5"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_43.json": {
+      "semanticSha256": "57bca862faf62d6cbe5153fd854ddbfefca0e5f82859e80fd1cbed21cf136b7b"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_7_slok_24.json": {
+      "semanticSha256": "4f17344067a22544819fbb0040f50a2472b02fe50e9fe44ed522a2e7c16c5736"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_8.json": {
+      "semanticSha256": "5cbee2eca0f55edf8fa31eb32c78e55ba3bfae74c1ef4408dbb4d04b743588e5"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_10_slok_37.json": {
+      "semanticSha256": "10705f443bc898e58738b5a261dd2ccc5141ed9f1c8182e3ee613ac23bf265b5"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_26.json": {
+      "semanticSha256": "4ef34de82861ba844098d360745d392e4bceb6d5c6cd3939e83adb8e67a8025e"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_13_slok_2.json": {
+      "semanticSha256": "901eea6aeaffc6d5a6f874a851eac0c6c44b8c9a0c0921ed4c3307f383ca5cf1"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_10_slok_22.json": {
+      "semanticSha256": "e68e7722ebc71f79c370d73ad6b992de86463d9fdbe049ecb34e67124bce79e1"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_54.json": {
+      "semanticSha256": "92e3dd4e75b43925ed741b3f5a04db78ebdd34a71914dacacefb2f03e4460edc"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_51.json": {
+      "semanticSha256": "4d90f9c1cadd26deed16b5b312688ba2f4ef707587cf69acef7579e1bd161676"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_5_slok_23.json": {
+      "semanticSha256": "74a632e29ddf945ee897d5e78bf5d56e6b9983f7de2619c3fcda4f03b14050b9"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_55.json": {
+      "semanticSha256": "2e59718392d2c79058fa851b1558b2917a48201fd657138805a7c1cf1d140251"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_8_slok_27.json": {
+      "semanticSha256": "cd8f3007a8c8d1a7d0d7c8455c4c006940255705d571b0c837089e636b71c88c"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_14_slok_12.json": {
+      "semanticSha256": "7351c9c622a139a70e19e2c8b87363f2283851c97bdf0fc6d1135eb5125e7aae"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_16_slok_13.json": {
+      "semanticSha256": "74244b171ae10a05b07f54b426950cfe7ce47efba277269026675ea7ac782cd3"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_13_slok_35.json": {
+      "semanticSha256": "5404f767d12685e91263fe6cebb5108d375bceb6918922219e882010b0ec5d8e"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_7_slok_4.json": {
+      "semanticSha256": "9a4a64ccb7b4d9c3fc5d7512e202aa40280686aa9f2add2778f3cb758bc24c66"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_14.json": {
+      "semanticSha256": "1484b53659d39bf50fc7f91286fe877b27f0418e8adec1087e8c05646964e23b"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_4_slok_18.json": {
+      "semanticSha256": "f87f04a941eb7fd5ad3b66b3b7189656f0dced239ab03862c30769171dfe0770"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_9_slok_10.json": {
+      "semanticSha256": "e7162bb84e7b9611086cdd82d432af77363698f897c5f0044f86e38020dde108"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_65.json": {
+      "semanticSha256": "140815b85033542534513a03a15a56f95bea61de53e573fefe4959f0afb4d4d3"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_10_slok_24.json": {
+      "semanticSha256": "766486746b0c5ec767afe75ca579114f0e7683a3c5441b896726c1600e36e74d"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_13_slok_21.json": {
+      "semanticSha256": "4bd2f31cb1de178214b76a305de062727417230a616277ef30e948aab8f5b05e"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_23.json": {
+      "semanticSha256": "5ea9b757fe062b5ec211ff8bd310bb077167a8896ea90cc8cc97eb5d18129148"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_12_slok_15.json": {
+      "semanticSha256": "44fd634e1e5dcdaa9702df0a89448140c8f166e96b381a233b25039143b6fe37"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_4_slok_2.json": {
+      "semanticSha256": "53ff61ebbf8933ef442ddd85acdbe34f0dc67c81382e29fc87034fc653f52b93"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_13_slok_15.json": {
+      "semanticSha256": "3bbf007e338d0245bff5bc0bf13ae6c977d00b63058a62a51d90c1bdabf51742"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_5_slok_16.json": {
+      "semanticSha256": "2d94956ac0ee1ebb7fe83e3645cce7098273c9be69c30280955ddcdfa955b365"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_16_slok_8.json": {
+      "semanticSha256": "9c593c308e9aeb2beacb421fdd6ada0751533a9191f067ba64bb8722defa4f66"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_4_slok_1.json": {
+      "semanticSha256": "05f3b95d094b12ccb579a1dfadd1c929e0d0a0666f050511b6dd3bac05b2eedf"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_4_slok_32.json": {
+      "semanticSha256": "8c36ebff9aa9de533099176cc7f0e111bdb0734bc4132b75307fa91978f6accc"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_13_slok_34.json": {
+      "semanticSha256": "6319c25301e22f949d61209be3353a4f782b31b73ee0ac228430b953cf3d2500"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_3_slok_27.json": {
+      "semanticSha256": "cae18b40052110e083e2aa939df484c02b47aaa0a1b71f326de63e545d9f681f"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_10_slok_32.json": {
+      "semanticSha256": "a1e915a5fa8331ba5aebc67ae0341c3e68e1d65042330b41eb1036ef4d9de2e2"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_51.json": {
+      "semanticSha256": "5e1b878dccbfc8219f27718052e2ebc9fadb2f2e34db87d4621d329456ea5615"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_35.json": {
+      "semanticSha256": "3c2af957036fe769cf96140748ec4d0fd89384f2e6e6386c2dc331eaac3b1fea"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_4_slok_28.json": {
+      "semanticSha256": "0116fac27545260531f1eea420231c3f998c3923999a28f61a29bb9006210235"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_55.json": {
+      "semanticSha256": "232dd1c00fefa64149f5526f6b1c9c8d421b7d31106d3ed65fcae8cda0fcab67"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_4.json": {
+      "semanticSha256": "49ddc6845adf955e886b5cf873ed390a527ae414733305be6431facd0d2af1ed"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_8_slok_19.json": {
+      "semanticSha256": "bb1edefeb92a9b56718d8965461f0308671f27ae19775bc3619a0ce593eddc0b"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_14_slok_19.json": {
+      "semanticSha256": "0c1de9c8a263a283185385f13d8b2e956d5367ea8c831b25b8af388f5c4d7229"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_13.json": {
+      "semanticSha256": "d6c53693bfa27de3fcb2eab7eb44edc8493fcd14e2192d9c88ce4afe82fc97b6"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_5_slok_7.json": {
+      "semanticSha256": "d251b79b8575419b86dc68bb468de36eea2a2693538a21cdc8f8ba9e9c6b1ff5"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_7_slok_22.json": {
+      "semanticSha256": "b2c5e5d6858b38fee24f8b584d2c6f116a5f6ec799af6a57f7d5d38480dee08f"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_4_slok_25.json": {
+      "semanticSha256": "c6646509ad2c88f1f3e04140a09d549c3c4cf223d810c702d7fedde08a4f9459"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_15_slok_18.json": {
+      "semanticSha256": "efacc43c179f147683281f9eb941e79df79fe612980802c137d291ce5f32db0b"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_10_slok_23.json": {
+      "semanticSha256": "7488e21c717323ec298494a7d1d09a05b60394cdf66a13af5296ecab5657ba3f"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_39.json": {
+      "semanticSha256": "e86aa5e91b02774a425f0cbcc19b7cb6811db6da1d45043c95671ba70b3545db"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_14_slok_24.json": {
+      "semanticSha256": "be46187ff34a04aab32931316c339df9e8f5a206cf80a19bf146db00da6f90ed"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_3.json": {
+      "semanticSha256": "c0ebb233f53a82ee5f14d390f68755ffae6693b3e48619385aeec10646bf897d"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_10_slok_28.json": {
+      "semanticSha256": "5e44c91aba697ded32c6f7a3ce4607465b069da311351897fbe662d219d59597"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_26.json": {
+      "semanticSha256": "e9472220e167d152443773dd59b9f9bfe9230c6c1cb960ac0cc776889645eac0"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_16_slok_10.json": {
+      "semanticSha256": "4ed0ee2d035f1b0db9a7974f7dc2357a8761c762e664121d5c7b7cfb56ef3add"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_19.json": {
+      "semanticSha256": "a91dc0bd7c4bd82de43397d9a4ed852d8e616303891b7231e286ef11187f5229"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_37.json": {
+      "semanticSha256": "4bc7e09ccb50b6ade3e4bac231b5edcd5c2c4e44d31273e24f082db325ae9216"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_11.json": {
+      "semanticSha256": "8dda3266fdf169fcc09e8b370813dcefac6a8347b2f60ccde47321f8e0ed53dd"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_7.json": {
+      "semanticSha256": "1a8bb0fd0868b42b81724b7ffe7bf707ffe88f9c2a085e727899b5ad1a1cc6f5"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_14_slok_3.json": {
+      "semanticSha256": "08c25590b2b5c0df798e5989d9b688a41ff468f03aaee2bf0c03a8fe3d9192ca"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_44.json": {
+      "semanticSha256": "11e6dc693258acb953080fecfafb6bd9b92b38bc302dee2dd773d9de7384eb2a"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_9_slok_27.json": {
+      "semanticSha256": "4ed0a76103c3dc6081da5eeec9d44c715483206336428a2936fb613c4946c83c"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_10_slok_16.json": {
+      "semanticSha256": "5fc971163c3adea236b7da45e797ea543bf7accb5e036c4cefaed5b4a3bddb02"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_8_slok_28.json": {
+      "semanticSha256": "2df75c86c062381412112da9ced2fd4644b04b8154681f344436fc6d24a67555"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_15_slok_8.json": {
+      "semanticSha256": "6a4f14a327612f100c7054a27e7a23ba8b8bf2a523db75f334ad9ea81c6d49f1"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_9_slok_19.json": {
+      "semanticSha256": "108beadd4d5e10b062ff21d4ea193e4010c679b09735bfffc2bc97eba1f0db5b"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_9.json": {
+      "semanticSha256": "f2f88ccebe7a8802b5d563b9eeb31e8d6d2f5e81e8c64cd1782caaa12f846746"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_72.json": {
+      "semanticSha256": "64533d4eecc7d88c512644dbe69f83d44e682998b55674c1c16b852fe5342d3a"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_4_slok_14.json": {
+      "semanticSha256": "92e8d927a2ccf7dffd6261b7a2dc3bc0c507fdb41be56c0466388cb546e8e57f"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_36.json": {
+      "semanticSha256": "3896f31147eec416bae07f2f5d1dea081c334fb83482507ef88eb3ffa8adb927"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_8_slok_20.json": {
+      "semanticSha256": "55ab1eacdbca19f36904b2bc561b22489b408b8759a50b5ae52b8cc41f4735e5"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_32.json": {
+      "semanticSha256": "7455c23d9a34137cbd6cb57082cb7e7bc502e4c8b1fe63178ceb6ab9f1161912"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_8_slok_9.json": {
+      "semanticSha256": "1913e593f03e6e52ef192a9431f2b54a40366ccb2675a103ff174d95666e03b0"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_7_slok_20.json": {
+      "semanticSha256": "80b54c70c17da1f586ba1ae7e4f8f465cc810e6988c467063ac6c35c5dc15034"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_3_slok_4.json": {
+      "semanticSha256": "f36ad4f09eb6713960ab248b8a9f974559845dda8de4091ada597a24ad56818e"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_15_slok_5.json": {
+      "semanticSha256": "4ab0c6f158328f787ce4afd4aa0112bfc550f6c30bbb068adf77e54cf9052ddf"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_22.json": {
+      "semanticSha256": "42d2f8faf512bb880bedcb63f73628b3c40563050e9d1b39eb590646ab594bf5"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_32.json": {
+      "semanticSha256": "55854aacf9b6d963b1da6adce643e503011ed1e2b77356572883fcb959dfdaef"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_15_slok_11.json": {
+      "semanticSha256": "14bcbb1aa7b23fa30733cce8900db63c1f31c8223b8f21afe3b95cc33e3660bf"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_5_slok_12.json": {
+      "semanticSha256": "dbaec1401dc78f0558ea0638b03cb331ba94041245373024fee91bafc05813fe"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_2.json": {
+      "semanticSha256": "67e513ca40f3379f09fe92d037126298b5cdae5c17f262da83de63bc5aaecfb5"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_15_slok_1.json": {
+      "semanticSha256": "571fdc6f45d067b3db0e477c7c3e4029c77479e020a0abe155be808b402596e9"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_12.json": {
+      "semanticSha256": "6203ce68cac72fae38019d9338dacf5895bb64b6e441d845a3d0cb12f7c5904a"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_3.json": {
+      "semanticSha256": "bb74a80901a25a7e1878a41da0b35f3702d3a5c8bceed52b0f6cc75914f2287f"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_48.json": {
+      "semanticSha256": "2291422238e4108b8741c639440f32bd5d1f0e9b3d3b166ae46664efc596d1ac"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_30.json": {
+      "semanticSha256": "0da8da0f04c4e284daca4a4b17826acb0fb17e30086d89fd9554e3c756510936"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_7_slok_16.json": {
+      "semanticSha256": "2d4b9be9c91a43e3e187fd50c0e081edb067cd298157ab726c9a2292518a800f"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_15_slok_7.json": {
+      "semanticSha256": "9bc61733ab1cf1c53221ed9d688ab4db77e2f1f8b47f8d97f94064ca53b134f9"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_18.json": {
+      "semanticSha256": "e15813884f4a4d987b7fcc08263cabf6f0e16cbd2e41cf47604fd1d93fdbece3"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_9_slok_15.json": {
+      "semanticSha256": "bbda4fb26bb70790f4392a0b68896d8474764028370ff74deac51d407c4b8c51"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_12_slok_8.json": {
+      "semanticSha256": "6b885b7be67185bba0dce0f8781e181d1e6d4618ed89999a073989ac41ab6528"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_15_slok_12.json": {
+      "semanticSha256": "2d44bdc23408d0b4ecf431b37dd6a16c37f6f374d3d9b447d3bc53efdf413274"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_10_slok_18.json": {
+      "semanticSha256": "e55b016bb0a721da40f63e234d2b3b33c6b20c751699ffe8c12053068c1bb724"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_42.json": {
+      "semanticSha256": "c2dea563dcec752b69306b7f2bc6e7259b28a0dd0a9b661df63cbbce00225426"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_12_slok_14.json": {
+      "semanticSha256": "716cf63f656640db6e47cc0e3589417247d0d5fad1ce19d2a129e1a5a197ea86"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_40.json": {
+      "semanticSha256": "cbbb585fdae91d27e4923c97a7175defefe3f3f47e4170dd221d0e6702858401"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_13_slok_28.json": {
+      "semanticSha256": "cb4d425492ea9e255a9c143d6a3a0371dfe7bbf63566a638c89bb2535c13211e"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_50.json": {
+      "semanticSha256": "c7001c9c8bd1541fbd6d3120c003e0411bcf09375d9eded899653578accd2e1d"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_61.json": {
+      "semanticSha256": "1f0a2e691dff40186ef2ab7d80a230a2df98f69bc3907935fc214be6d29d9a52"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_12_slok_9.json": {
+      "semanticSha256": "e3dc1da58c25a3f5aed3127c258ef47197692d4943b86b950502f3ef320c6040"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_8_slok_2.json": {
+      "semanticSha256": "9db8e0efe21f842cdb6140a358134ec84b8ca9bb15130d78b7a6f17685315013"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_62.json": {
+      "semanticSha256": "b065729f5fe5886a70589a9be6c929d2314a73ffeba9caca4d569e4cb382a9a9"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_22.json": {
+      "semanticSha256": "bc57468eb55504776e6ac2a5d0d6cd178e3b91957c775ccb6ff8629c2a11c198"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_3_slok_26.json": {
+      "semanticSha256": "9c1f6d0a0eae4549130ae3a0a0b72057554a9c65de977ac00431511cbbb2c2fe"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_13_slok_19.json": {
+      "semanticSha256": "944f123b395ffeb1fc14f7bf6e04260c0f06cd208485ca363a71cc6352af80a3"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_60.json": {
+      "semanticSha256": "1c35cb4d4f51eb334d2bb0db99d2af5d53cef2ec0c410aca6b2b280b7f51e377"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_15_slok_17.json": {
+      "semanticSha256": "79217ee7e84c05bf8af5165da81dedf50d6808cc440b0ce1925155f8b9f62ee9"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_7_slok_29.json": {
+      "semanticSha256": "ab259ed6aa0f8e2b3fc39aa6a72529a8eb3925dc196bdd0bcca4e49c415e0b9c"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_10.json": {
+      "semanticSha256": "a9118961c13e5ecfba47bdf9329f0e58531b63b03aada82ece850bd0665c500f"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_13.json": {
+      "semanticSha256": "3b60b0dd3faa5524e8ae3de14a1aae08db42388bcbd4c48e4d76d9d2a4c07052"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_53.json": {
+      "semanticSha256": "a27366b22eb0de3241341e492ff70470b816ae6d8fed1f0667fbb50c4aa7e1e5"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_11.json": {
+      "semanticSha256": "2c3e103655dfc7ae98df45848f6a37bb072720af0496a2a4bd627e683069bf34"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_15_slok_13.json": {
+      "semanticSha256": "6896095ce8d5a43d3f63fd7f0878239758a3336ae66d88e1c8a25745368835af"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_14_slok_14.json": {
+      "semanticSha256": "e578275d510c0703fbe1ab2345b532796e43051ef446eb25883ec27129a8cc53"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_33.json": {
+      "semanticSha256": "1bb866295a57de859f295f3d0bdb9ea4fa3a6df39f8a7a6bf21e1bfd8437bf33"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_16_slok_16.json": {
+      "semanticSha256": "caa06c443336d811cb3c1bc877242e005612c854ef88744630d99e2017720e2c"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_7_slok_3.json": {
+      "semanticSha256": "b4e57764e71c5566b1b04b83025df7614ae90a7f58734e9cab2101b9ced37539"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_37.json": {
+      "semanticSha256": "9338abd62d11b27de2ca417f2cab955f35bfb3f153851b63abbb530e1495e1b2"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_47.json": {
+      "semanticSha256": "2ab20aaaee495a60f6073651b6d1626f370ccf2f3b0b270a8406982333603d24"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_17.json": {
+      "semanticSha256": "5b2f45e3e58d0db46fcd662388da014c9d6d3c10a573d59983a3af93deb37fbc"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_3_slok_15.json": {
+      "semanticSha256": "889000fc23e20bf61cae46ff2bf768cde7de7f05831ec2ce26846a5294e3edde"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_8_slok_5.json": {
+      "semanticSha256": "c3b78f1a60e97ef9e01ab1bf6c667216531a5e42c34d7d5b74283f4cf82586a4"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_15_slok_10.json": {
+      "semanticSha256": "59b5605bae4be5b4a7da7d6226aed746be629e2a81f75af10ec3019e0ec5639b"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_19.json": {
+      "semanticSha256": "90b5e4975e7e41e9e9d5727b15948e3eec10ff5f4ed77a7b6386bfd6d60e6aab"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_3_slok_6.json": {
+      "semanticSha256": "5859fd26f79d2efcb03b3de318e9d7c0fcea25bc29e607b174d33ec31494c492"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_56.json": {
+      "semanticSha256": "b99428d103e34b211128b9bea2e36faa27bbfe376adb3303bc73aa0cfee18457"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_41.json": {
+      "semanticSha256": "dd7bd3e0ae6c5b18010ac46f8eed92242a5ab427f797cb021326ad27f38dfdf9"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_12_slok_16.json": {
+      "semanticSha256": "0162dbed4ec8de47bdfb4bd6970db3916a97e9803e89a210c1ec72fd2b89f6ed"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_15_slok_21.json": {
+      "semanticSha256": "a7d7c811e0acb807f80a8fcb0bb847ef0c345a61520841493d72ed7e5336b94c"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_7_slok_27.json": {
+      "semanticSha256": "94706c8ee78a1ab02dbd1261792d0322c05144a8d0800d3c4605324fc2a4b662"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_17_slok_27.json": {
+      "semanticSha256": "0273131e8205e0553b41cfad4aeed93330cb6ebfb613de31e9145245d984635d"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_3_slok_41.json": {
+      "semanticSha256": "da4c332f769c0aafcbf02492093fff89c35557b8485426289f6581215e9a683f"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_17_slok_8.json": {
+      "semanticSha256": "eefbe0af37d4a9417d0e3e10f2c2d277cd728e4398543e8c371f1f6204d1e1ad"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_13_slok_3.json": {
+      "semanticSha256": "484c30284237ee22196bf4162d5d796959f0955a41e3388d60b45d150b1d290f"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_17.json": {
+      "semanticSha256": "17733c89798a932c8daca60b7d382dfb5f675012138a7dc4d254ca0c1c422470"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_49.json": {
+      "semanticSha256": "46b325fbf9e8bd87ac529d92220fecadc352b1c7d6178a452d8fe301a2511e7f"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_5_slok_19.json": {
+      "semanticSha256": "c066b43e0c36e18b268a61d66aec551916863b6bcc92c3cde43997a5e103eaea"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_15.json": {
+      "semanticSha256": "12cc626b82fd69b2647669242c99e689abcb78fe2e2ad6ade44053046ffe6f7b"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_3_slok_19.json": {
+      "semanticSha256": "950a61bffb8a3afada60b64902dee88729cd632ace028182d9149552d80fd208"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_5_slok_11.json": {
+      "semanticSha256": "ed029d2c583a1ce91ec12ed2372129832930a9c193c58be6ff8ba6717c3c97d9"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_8_slok_26.json": {
+      "semanticSha256": "48902cd065d644c69e4bccda8a750d5a0742b87652b6607b7049655dfa870121"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_13.json": {
+      "semanticSha256": "e2f0bcf358f03e6af5267112b748c26445627bc10d54d75a229c552bd4a4903e"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_8_slok_4.json": {
+      "semanticSha256": "750981edf3f21376bdccfc13a631595dbd34d2c9533ae7c7105e908a07a0a4fd"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_3_slok_29.json": {
+      "semanticSha256": "49b7775f224346b4d0e1b908e5c91c70ca5113e8c30c931c8e37c5d34c86bb94"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_43.json": {
+      "semanticSha256": "913b161c240ff26fb4c28c51ad77c4369b323736b48cfb3dbc00cf28ecb5b1bd"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_13_slok_4.json": {
+      "semanticSha256": "87d31eee9f67d24af1ce5696e39347c49a8de555a7245b5577b0e35fd190090d"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_8.json": {
+      "semanticSha256": "648cf5b2344d276e4a1c3b9e730b82ea3fb84b782bb1fa3393e5f18aebbad0aa"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_32.json": {
+      "semanticSha256": "d3b62aff6153b08d427b196f980396ce431ac17f5a713e3341e73efae7a24929"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_13_slok_30.json": {
+      "semanticSha256": "d3e2961ad1bfa5ff20fdea81c1bc87e388e2454f065b0f853a42d7ff14721141"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_4.json": {
+      "semanticSha256": "430015440f2839c8f01c2441682915b6f4a26bb79c3943e3b2223ef04cb42cba"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_9_slok_22.json": {
+      "semanticSha256": "07435da2f3083bf651ef8c4e7a51786be3903aa12ed6d3aab61a1c7b95ccbc3e"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_5_slok_5.json": {
+      "semanticSha256": "6e660c68debea60fb82500285b5915050484b156b4f73885d4167d477c2b7fb5"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_8_slok_23.json": {
+      "semanticSha256": "beac83530039e8fad07ef9ab4679e091c55f61cf26cff86f9dbca8a5ae8f10b6"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_4_slok_4.json": {
+      "semanticSha256": "40281532900c7ba39201224937b9ae846a886598ec2fbfaa6f9b950ce8751c6c"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_52.json": {
+      "semanticSha256": "3aea1d19a8060a14dab12856dbf81956db90b2faa1c311785a24647da68b5c09"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_77.json": {
+      "semanticSha256": "5e43cb93c9325522415d4bbf21111c48067d13ee67022d2de5657247bca3760d"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_3_slok_18.json": {
+      "semanticSha256": "6fd31198e9f07b9900ac38a57652f5677168481fdb6493e4bd0764d170e28aeb"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_17_slok_26.json": {
+      "semanticSha256": "f19fc4b7c780f1e21dede00b699d7d3cc544900ac02d44c9fdc0e8bdcc0b7134"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_12.json": {
+      "semanticSha256": "cc29e6e083de66c7bc58834629d42bad9d1ba993a73972d28290d8b624e28770"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_10_slok_38.json": {
+      "semanticSha256": "b05dfb93385a4ee890b3d6c915d1460104eac02f200c11a1edbfb59aed0e0361"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_5.json": {
+      "semanticSha256": "b9d85a988ae7f26d4dbb1682ddcaec2bc22858a34632c07a8b392ab1a2955615"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_7_slok_19.json": {
+      "semanticSha256": "556ae1b3b398495d09042e3793faf824cf26cd90ee382ae0c8b1e7f88967cb8e"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_67.json": {
+      "semanticSha256": "7e822a41d2be94d10b8acfc77a2d167ba7104f931d47dbd98abc269c0caef8d3"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_14_slok_17.json": {
+      "semanticSha256": "e747cc93bce9837f281f8948f3d723936466e16926405dd451ad20d9cff86850"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_9_slok_34.json": {
+      "semanticSha256": "caca12f958f2d2c65ff4c4eb0401711dcffdddc0a21d33df6d3f202c7c52f18d"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_10_slok_36.json": {
+      "semanticSha256": "e198b5c509050b98b4639a90197ec42a57adcdcc382a20eba5a913a4c931a483"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_16.json": {
+      "semanticSha256": "cb65797f6c675e09bbaf7138ee5f168709c7b0f42383d371e3e428062df190e5"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_8_slok_8.json": {
+      "semanticSha256": "1b33c4e773caa32ab451287f000cfcda08fee796962c8fa9af2eed58af4385cc"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_17_slok_1.json": {
+      "semanticSha256": "adf7c8d19859ace18a7aa57027a712bcae9d8286ecb4ddc8d1f76a9adc487dae"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_10.json": {
+      "semanticSha256": "dfa2216c2428f0061dc35b2a8841f5f58fdec63e6ea7f36ddbb66d37bbadf106"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_21.json": {
+      "semanticSha256": "839f56c32dbce68e168afbe86006ba821fab3ee8ba7919c47b536f18cc86f3d8"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_5_slok_3.json": {
+      "semanticSha256": "c91ec01e04e491504dad3ec4810f6402498e2df4b22565f2dc84335287c68457"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_12_slok_20.json": {
+      "semanticSha256": "3bd23146215e13676f772aff54fa7b1de68df266ee19e78b6e3b31b258236712"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_18.json": {
+      "semanticSha256": "9716b6366227475e2e1bd18788bac0520e8ca0dd95dec62cbd3c900eb4b0ca95"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_15_slok_6.json": {
+      "semanticSha256": "f6acf0789df085b7904ce4c35f221afb7f8d8fff6c8e3aebc3099540542d5a21"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_10_slok_19.json": {
+      "semanticSha256": "ceac532fdb47e23cfa012d8728ce81f6ea17e76a984aece848fc1eaf449806f2"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_57.json": {
+      "semanticSha256": "d62ea2484e879010547e5355e412ddc086dc19669b1fdf5500e61525baacec3d"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_8_slok_11.json": {
+      "semanticSha256": "dcf0d8111ed18634daa715a2953fdcc79ac53951758e2a0d659ae2304adf4435"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_4_slok_15.json": {
+      "semanticSha256": "df77a74a5b05654d23a00d28833d8f5076899576e272d58fc7a97bce3e2a65d7"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_5_slok_13.json": {
+      "semanticSha256": "4085bf3ed5eec3ebbb45fc3e43f366ed72cfc68884fc52b5ce5e19185251510e"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_12_slok_3.json": {
+      "semanticSha256": "327fe82af014c55dd4a4c55c38fbaa9453acfd64ed225e472e3fa1aeeaf6b0c2"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_10_slok_12.json": {
+      "semanticSha256": "727b4ce18ac456359afd66a88a329a5fd41dbdf3bf02a6aba1eb0fe82254a6f1"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_1.json": {
+      "semanticSha256": "5cdb0a4b6216e5a16d9da5ee4dcac8309b3054a14922778f8ce278714c124668"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_21.json": {
+      "semanticSha256": "ad54e84ea0fb47d463097e36e5009756f5bd01b2269fb8bf8bc7268d5271973d"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_46.json": {
+      "semanticSha256": "38016820f81b9dc197091ec675ce0412df159fd067da4ec1602334878d3be17f"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_5_slok_17.json": {
+      "semanticSha256": "4a07d2e7865791d15ec87101b2dcb902bc1d535d20c75cbc1ef476c2055bfc40"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_13_slok_1.json": {
+      "semanticSha256": "af6c59cd0a4390838f7b954680cc960de8f9c747bd129cfeb2f798651c1fdd46"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_14_slok_9.json": {
+      "semanticSha256": "289263fab7f36c7709044e7ad5c7f238f03ec7786b81e96231a857636fb5b642"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_5_slok_10.json": {
+      "semanticSha256": "a35cbf1d3949d381e10552c2d5942cad172cd5ac6bc149abb4b9f35bc6a59fe8"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_29.json": {
+      "semanticSha256": "5b18cb643a1a5d18eda763b62b091fd4b5fd186766aad4086a0c598085c8cc14"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_68.json": {
+      "semanticSha256": "5c30b5f017dcef6cdc3add2a20c56a0a224cefd2f4751efb1c0df9767ed43c18"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_71.json": {
+      "semanticSha256": "436112bf347802f90519fa13f1e1e2802ddc627a342636bf1b883bf1369c97e1"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_49.json": {
+      "semanticSha256": "1fbd67537707a1da3e3732452250df080844dfe015e3f8d5a2ef32c1340d87b2"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_10_slok_39.json": {
+      "semanticSha256": "7067910a1e9fe17790af316c732ef4b14c97da9d0a575ceeba1d926656cbf5f3"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_38.json": {
+      "semanticSha256": "0c9c515d2c9862465c2d3b67ff584b8490ae36dbb05209e9f1c6f2536b71cc25"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_5_slok_30.json": {
+      "semanticSha256": "e4f148b6aff4f60cc54b557befac3f045880cc3fd4c781198db33224114ceac5"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_7_slok_26.json": {
+      "semanticSha256": "507c289649b26a452d989db40e81ad76b8c7f5b1bdcc149414681d6a53bc1c00"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_16_slok_6.json": {
+      "semanticSha256": "952e0cfebb10810b01f245567339c9353dd39cd98a2831d34aa80048a21edb63"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_4_slok_43.json": {
+      "semanticSha256": "389e24a9cbeefccb3568de63f021e5076e5f4f03a28783eb8e65529e02250421"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_45.json": {
+      "semanticSha256": "8fe176141cf00fec914e3ff79901ec1d665bee4d8fd74730950d3927e17ccebb"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_48.json": {
+      "semanticSha256": "625295545415abeca1ee208835393b2020fbefbea0c2b32b11798510a5b8590f"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_11.json": {
+      "semanticSha256": "4396c3441624fa2a73b1549738e018d9abfd6b783573658564c3df69726f1b82"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_10_slok_29.json": {
+      "semanticSha256": "2200b4f0b84e53d319978432d1643942886f5e390067dd1e02b4f098f18d68ca"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_7_slok_7.json": {
+      "semanticSha256": "87883663568dfba9813e898308bf3c53a36991ef4a9e7fab0074a910a777c864"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_3_slok_11.json": {
+      "semanticSha256": "97d2248049697a958d66e5b9aa8a956870678d1ab4a3b623b2d8017d3652a57c"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_9_slok_13.json": {
+      "semanticSha256": "047dc5e6aa824308affb60cc937d49dcb70fb1495b4b522bce9ca9b622434448"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_24.json": {
+      "semanticSha256": "d3d31a16b46695148fc4cc47714a1422ea4282c40b439b8e6e59971d56f8cd16"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_10_slok_40.json": {
+      "semanticSha256": "6ec4f35e77f9e5e9185c617d431bb21fd5cc71eb71b82b6369168fcb88647e11"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_36.json": {
+      "semanticSha256": "e94d1f38692e2b6c8675a8e0036c9ac30603de5f61ff829ae0fa77f38cfbaa2d"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_3_slok_23.json": {
+      "semanticSha256": "b48ee96349d1ed1a0c30440a215337e2f9808bf44e4521cdb8a516db68d274de"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_5_slok_2.json": {
+      "semanticSha256": "ac3059d18f43b33e86211d1ca31d39da04d28086a26682bc6dc2fc8ee9ca06b9"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_7_slok_28.json": {
+      "semanticSha256": "7d7b0c782bc39bbbed5710f4fdf0489caf2038b3597d01b63c66271985ad8060"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_12_slok_5.json": {
+      "semanticSha256": "e04720875113695e3503cd0b61049154b3aba1d8f0057e329b34580fb490bd26"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_21.json": {
+      "semanticSha256": "f9cf419f1215615bc62cf271c6d81c307990442581e1b50523a334024155596d"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_38.json": {
+      "semanticSha256": "62c17e9265a138d3556b841410979e46189fb4ed371ff3c7a382b9ed0a3c040e"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_17_slok_23.json": {
+      "semanticSha256": "822662a96c0e878d4fec2a904068b7076e92e4e41df474ccc34e0b88b7fa0915"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_6.json": {
+      "semanticSha256": "49dc98385be54162cced8822a32fc9b5ad3f6b9b58ff24808ec2ead3fac2f13a"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_6_slok_28.json": {
+      "semanticSha256": "ae7c03922ddd4361cdf74d0d4d6bb9410ea67e45c08c9f47aa969d6f44aed3c3"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_4_slok_33.json": {
+      "semanticSha256": "61ae77a15b6e76b09a52bd679de85191610676b6d76882ff51aba61891d44fb0"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_3_slok_39.json": {
+      "semanticSha256": "302db93c2ed31f20951953e41abefec96eb809f6dfc1a4355877c736dd1edd77"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_70.json": {
+      "semanticSha256": "4c671b0be6f3be47869fe55a8588f55addbcbeab431741cbb8a73e3092055ace"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_4_slok_23.json": {
+      "semanticSha256": "fba2c207e677f9905f5af6d52f1db33cd481ba2e77cc95d8c1c47128123c8fe3"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_21.json": {
+      "semanticSha256": "3f1fa4398772451f8fb0b7c959f6bba65fbecd2e0076f8a6c9e768be20c14447"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_3.json": {
+      "semanticSha256": "cf50c6a9ea3c8bc08caca445cf387736e4785e8b35aeb277b86935f16aa229cf"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_10.json": {
+      "semanticSha256": "649ea14732409eab0a738e4712178a3aa65cd562c44a5a52c21b819e91037636"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_3_slok_1.json": {
+      "semanticSha256": "0fb404519df9ba533b292b97188d99d80ad8a4bf915e81f930e356b256c1f016"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_4_slok_39.json": {
+      "semanticSha256": "c60b2e4756cd3a3b252720ce7508642a27765a6f4962725147b3ae76c9772fc9"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_1_slok_6.json": {
+      "semanticSha256": "8d95695096eeeefb1c09f9cd6ddf9b3c4a7f912d50d799f07105e9b65e2d97bd"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_11_slok_14.json": {
+      "semanticSha256": "a6516eebb03c93e1d2ba2d66dbc36be6570533a106cb22b70eeac7dbb99d9400"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_3_slok_17.json": {
+      "semanticSha256": "c569af9ee443e836ba7ee3d2667df6f13d9617bc9f3e405b10202d42b25b1c64"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_25.json": {
+      "semanticSha256": "ac5a6a085f171463a91233fabd5eb465447be2bc31d092fc027b0d014e931c03"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_17_slok_7.json": {
+      "semanticSha256": "6c2b07df0a41d1680f960bd19f810526868745d2f532036d0149b7c1c327a54a"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_18_slok_63.json": {
+      "semanticSha256": "d49d709ea8d9ae1a037edcfaa7e62fc3356125fbbb7cb1eaa7cea66212056c91"
+    },
+    ".cache/commentaries/vedicscriptures-bhagavad-gita/slok/bhagavadgita_chapter_2_slok_2.json": {
+      "semanticSha256": "46959c011514a716f59f569592024eeaa6be8a5fc96f47db0f0128347462f142"
+    }
+  }
+}

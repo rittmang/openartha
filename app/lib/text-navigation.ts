@@ -1,4 +1,4 @@
-import navigation from '../../corpus/reader-navigation.json' with { type: 'json' };
+import navigation from '../../corpus/catalogs/reader-navigation.json' with { type: 'json' };
 import { currentRelease } from './v3/core.ts';
 import { textHref, type TextInfo } from './text-catalog.ts';
 

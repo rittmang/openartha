@@ -1,4 +1,4 @@
-import { corpus } from '@/app/lib/corpus';
+import { corpus } from '@/app/lib/gita';
 import { gitaSources } from '@/app/lib/sources';
 import { jsonResponse, markdownResponse, wantsMarkdown } from '@/app/lib/http';
 

@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "workId": "gita",
+  "title": "Bhagavad Gita",
+  "authority": "postgresql",
+  "description": "Frozen reviewed root and companion inputs; historical public editions are separately archived.",
+  "inputs": [
+    {
+      "path": "records/commentaries/en.jsonl",
+      "role": "records",
+      "bytes": 8077584,
+      "sha256": "cdc187f8a1042ab567b00c7b38efe8912d2872650c835e550fc141f6760b6246"
+    },
+    {
+      "path": "records/commentaries/hi.jsonl",
+      "role": "records",
+      "bytes": 15272843,
+      "sha256": "cee54255ffb06a5336df2e980bf58c16a87e8796a6017be5a9b105f6feae43ba"
+    },
+    {
+      "path": "records/commentaries/sa.jsonl",
+      "role": "records",
+      "bytes": 20642536,
+      "sha256": "c4fb44e315ce5a0be73d7f05021b292339bb3b0d069f7f4878d7228f133292ab"
+    },
+    {
+      "path": "records/edwin-arnold.json",
+      "role": "records",
+      "bytes": 2340439,
+      "sha256": "74a2b632e4df2ade9c490b2e2498cb6522d3bafdccc44a4f90c92eb076cc7b5c"
+    },
+    {
+      "path": "records/root.json",
+      "role": "records",
+      "bytes": 1414073,
+      "sha256": "2b2de936c6e739c29e198f719f27bbec43c1c55837b8b08dfb3bcea9d2e53886"
+    },
+    {
+      "path": "sources/commentaries/LICENSE-GPL-3.0.txt",
+      "role": "sources",
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "path": "sources/commentaries/alignment-report.json",
+      "role": "sources",
+      "bytes": 782,
+      "sha256": "87f13a0eb2abaa90a047a45488c187d4aaa7925f95160d01d08f590322f9fc59"
+    },
+    {
+      "path": "sources/commentaries/authors.json",
+      "role": "sources",
+      "bytes": 6547,
+      "sha256": "e4e7cca212fdb0362645b5ab2ddd421837082dbb79b5717033bda7ec90857709"
+    },
+    {
+      "path": "sources/commentaries/rights.json",
+      "role": "sources",
+      "bytes": 8694,
+      "sha256": "209598b4406e577d3618da29a0b37c040bc1ef7e059f4ec9f7fa2f30e26af5f0"
+    },
+    {
+      "path": "sources/commentaries/source.json",
+      "role": "sources",
+      "bytes": 1860,
+      "sha256": "f3518792637d6b50c53a738d802d87ed025af0f714fd7c045779e9191e9512d0"
+    },
+    {
+      "path": "sources/commentaries/staging-report.json",
+      "role": "sources",
+      "bytes": 12944,
+      "sha256": "4040ab776f7c6c51b489b8e86311b79fa5868ca9ca2e5b8b3cf5d91433aeae10"
+    },
+    {
+      "path": "sources/edwin-arnold/alignment.json",
+      "role": "sources",
+      "bytes": 18675,
+      "sha256": "dfc4ffa4bf9d9cd08e0953baa1887a23aa21ade47314638895f23595f4f62865"
+    },
+    {
+      "path": "sources/edwin-arnold/source.json",
+      "role": "sources",
+      "bytes": 1912,
+      "sha256": "042a1980a53ccf4348d0f91f75008e4e2c617bf498a17837ae92e98195e1e223"
+    },
+    {
+      "path": "sources/edwin-arnold/source/pg2388.txt",
+      "role": "sources",
+      "bytes": 147501,
+      "sha256": "85b22401a9d256179f9a2e407215eb516da9b8213f23c32e03d66709d839a9e0"
+    },
+    {
+      "path": "sources/root/CHANGELOG.md",
+      "role": "sources",
+      "bytes": 586,
+      "sha256": "224d7ee36103981ee20db0addd97af6617c9823dde400cc6100c5e2104cd0b51"
+    },
+    {
+      "path": "sources/root/rights.json",
+      "role": "sources",
+      "bytes": 1495,
+      "sha256": "d158557b8fa33cfd1f5af1a4fe77092cbd4ff8a633e12248733ebce01d2f870f"
+    }
+  ],
+  "readingCompanions": []
+}

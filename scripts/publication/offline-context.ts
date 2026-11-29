@@ -1,4 +1,4 @@
-import type { ReadingPage } from '../../app/lib/reader-data';
+import type { ReadingPage } from '../../app/lib/reading-assembler';
 import type { Commentary } from '../../app/lib/commentaries';
 export const context = { readings: new Map<string, ReadingPage>(), commentaries: [] as Commentary[] };
 export const key = (work: string, operation: string, query: Record<string,string>) => JSON.stringify([work, operation, Object.entries(query).sort(([a],[b]) => a.localeCompare(b))]);

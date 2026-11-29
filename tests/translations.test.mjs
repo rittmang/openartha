@@ -2,20 +2,18 @@ import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import test from 'node:test';
-import { DatabaseSync } from 'node:sqlite';
 import { parseGutenbergTranslation } from '../scripts/lib/parse-gutenberg-translation.mjs';
 import { alignArnoldTranslation } from '../scripts/lib/align-arnold-translation.mjs';
 import { attachArnoldFirstReview } from '../scripts/lib/arnold-review.mjs';
 
-const corpusDir = new URL('../corpus/gita-translations/edwin-arnold/', import.meta.url);
-const translation = JSON.parse(await readFile(new URL('translation.json', corpusDir), 'utf8'));
+const corpusDir = new URL('../corpus/works/gita/sources/edwin-arnold/', import.meta.url);
+const translation = JSON.parse(await readFile(new URL('../corpus/works/gita/records/edwin-arnold.json', import.meta.url), 'utf8'));
 const sourceMetadata = JSON.parse(await readFile(new URL('source.json', corpusDir), 'utf8'));
 const alignment = JSON.parse(await readFile(new URL('alignment.json', corpusDir), 'utf8'));
-const canonical = JSON.parse(await readFile(new URL('../corpus/gita/gita.json', import.meta.url), 'utf8'));
+const canonical = JSON.parse(await readFile(new URL('../corpus/works/gita/records/root.json', import.meta.url), 'utf8'));
 const raw = await readFile(new URL('source/pg2388.txt', corpusDir));
 const text = raw.toString('utf8');
 const sha256 = (value) => createHash('sha256').update(value).digest('hex');
-const releaseDir = new URL(`../public/data/${translation.corpusVersion}/`, import.meta.url);
 
 test('Arnold source retains its identity, original bytes, credits, and full license', async () => {
   assert.equal(translation.source.ebookNumber, 2388);
@@ -23,7 +21,6 @@ test('Arnold source retains its identity, original bytes, credits, and full lice
   assert.equal(translation.editionYear, 1900);
   assert.equal(translation.source.rights, 'Public domain in the USA');
   assert.equal(sha256(raw), translation.source.sha256);
-  assert.deepEqual(await readFile(new URL('pg2388.txt', releaseDir)), raw);
   assert.match(text, /Produced by J\. C\. Byers/);
   assert.match(text, /FULL PROJECT GUTENBERG™ LICENSE/);
   assert.match(text, /Truslove, Hanson & Comba, Ltd\.[\s\S]*?1900/);
@@ -80,25 +77,6 @@ test('import rejects missing or reordered chapters and missing translator notes'
   assert.throws(() => parseGutenbergTranslation(text.replace('*** END OF THE PROJECT', '*** MISSING END OF THE PROJECT')), /text boundaries/);
 });
 
-test('Arnold download manifest and every published checksum match the files', async () => {
-  const manifest = JSON.parse(await readFile(new URL('manifest.json', releaseDir), 'utf8'));
-  assert.equal(manifest.granularity, 'verse');
-  assert.equal(manifest.chapters, 18);
-  assert.equal(manifest.translatorNotes, 37);
-  assert.equal(manifest.sourceSha256, sha256(raw));
-  assert.deepEqual(JSON.parse(await readFile(new URL('translation.json', releaseDir), 'utf8')), translation);
-  for (const file of manifest.files) {
-    const data = await readFile(new URL(file.name, releaseDir));
-    assert.equal(file.bytes, data.byteLength);
-    assert.equal(file.sha256, sha256(data));
-  }
-  const checksums = await readFile(new URL('checksums.sha256', releaseDir), 'utf8');
-  for (const line of checksums.trim().split('\n')) {
-    const [checksum, name] = line.split('  ');
-    assert.equal(checksum, sha256(await readFile(new URL(name, releaseDir))));
-  }
-});
-
 test('all 700 canonical verse records bind their exact source spans and actual review provenance', async () => {
   assert.deepEqual(translation.verses.map((verse) => verse.canonicalRef), canonical.verses.map((verse) => verse.canonicalRef));
   for (const verse of translation.verses) {
@@ -115,8 +93,6 @@ test('all 700 canonical verse records bind their exact source spans and actual r
     assert.equal(verse.alignment.review.status, 'model-aligned; independent review pending');
     assert.ok(verse.alignment.references.includes(verse.canonicalRef));
   }
-  const jsonl = (await readFile(new URL('verses.jsonl', releaseDir), 'utf8')).trim().split('\n').map((line) => JSON.parse(line));
-  assert.deepEqual(jsonl, translation.verses);
   const parsed = parseGutenbergTranslation(text);
   const aligned = alignArnoldTranslation(parsed, alignment, canonical, sourceMetadata);
   if (translation.firstReview) {
@@ -175,38 +151,4 @@ test('alignment validation rejects a changed source, missing verse, and dropped 
   const dropped = structuredClone(alignment);
   dropped.chapters[0].segments[0][1] = 2;
   assert.throws(() => alignArnoldTranslation(parsed, dropped, canonical, sourceMetadata), /Unaccounted source/);
-});
-
-test('D1 migration registers Arnold in the existing schema and FTS without changing other editions', async () => {
-  const db = new DatabaseSync(':memory:');
-  try {
-    db.exec('PRAGMA foreign_keys=ON; CREATE TABLE passages(id TEXT PRIMARY KEY);');
-    const passage = db.prepare('INSERT INTO passages (id) VALUES (?)');
-    for (const verse of canonical.verses) passage.run(verse.canonicalRef);
-    db.exec(await readFile(new URL('../drizzle/0002_commentary_schema.sql', import.meta.url), 'utf8'));
-    db.exec("INSERT INTO commentary_sources VALUES ('control','Control source','https://example.org','pinned','Control rights','https://example.org/license','control-v1'); INSERT INTO commentary_authors VALUES ('control','control','Control author','[\"et\"]','[\"et\"]','full-text-allowed','Control rights'); INSERT INTO commentary_editions VALUES ('control-et','control','control','et','en','Latn','translation',1,'full-text-allowed','control-v1'); INSERT INTO commentary_units VALUES ('control-1','control-et','gita.1.1',1,1,'passage-commentary','same-number','pending','control','raw','display'); INSERT INTO commentary_unit_chunks VALUES ('control-1',0,'Unchanged control reading'); INSERT INTO commentary_fts VALUES ('control-1','Control author','gita.1.1','en','translation','Unchanged control reading');");
-    const journal = JSON.parse(await readFile(new URL('../drizzle/meta/_journal.json', import.meta.url), 'utf8'));
-    assert.equal(new Set(journal.entries.map((entry) => entry.tag.slice(0, 4))).size, journal.entries.length, 'Migration ordinals must be unique');
-    const migrationTag = translation.firstReview ? '0044_review_edwin_arnold_v100' : '0043_seed_edwin_arnold_v100';
-    assert.ok(journal.entries.some((entry) => entry.tag === migrationTag));
-    db.exec(await readFile(new URL('../drizzle/0043_seed_edwin_arnold_v100.sql', import.meta.url), 'utf8'));
-    const seed = await readFile(new URL(`../drizzle/${migrationTag}.sql`, import.meta.url), 'utf8');
-    db.exec(seed);
-    db.exec(seed);
-    assert.equal(db.prepare("SELECT count(*) AS total FROM commentary_units WHERE edition_id = 'edwin-arnold-et' AND passage_id IS NOT NULL").get().total, 700);
-    assert.equal(db.prepare("SELECT count(*) AS total FROM commentary_fts WHERE author = 'Sir Edwin Arnold'").get().total, 684);
-    assert.equal(db.prepare("SELECT content FROM commentary_unit_chunks WHERE unit_id = 'control-1'").get().content, 'Unchanged control reading');
-    assert.equal(db.prepare("SELECT count(*) AS total FROM commentary_fts WHERE author = 'Control author'").get().total, 1);
-    assert.equal(db.prepare("SELECT license FROM commentary_sources WHERE id = 'gutenberg-2388'").get().license, 'Public domain in the USA');
-    if (translation.firstReview) assert.match(db.prepare("SELECT rights_note FROM commentary_authors WHERE id = 'edwin-arnold'").get().rights_note, /Gemini 3\.8 Flash/);
-    const lookup = db.prepare("SELECT content FROM commentary_unit_chunks WHERE unit_id = ?");
-    const status = db.prepare('SELECT alignment_status FROM commentary_units WHERE id = ?');
-    for (const verse of translation.verses) {
-      assert.equal(lookup.get(verse.id).content, verse.content);
-      assert.equal(status.get(verse.id).alignment_status, verse.alignmentStatus);
-    }
-    const hits = db.prepare("SELECT canonical_ref FROM commentary_fts WHERE commentary_fts MATCH ?").all('"right deeds"');
-    assert.ok(hits.some((hit) => hit.canonical_ref === 'gita.2.47'));
-    assert.deepEqual(db.prepare('PRAGMA foreign_key_check').all(), []);
-  } finally { db.close(); }
 });

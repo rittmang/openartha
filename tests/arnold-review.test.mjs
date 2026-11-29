@@ -5,7 +5,7 @@ import { arnoldAlignmentFingerprint, attachArnoldFirstReview, reviewStatistics, 
 
 const directory = new URL('../research/arnold-first-review/', import.meta.url);
 const manifest = JSON.parse(await readFile(new URL('input-manifest.json', directory), 'utf8'));
-const translation = JSON.parse(await readFile(new URL('../corpus/gita-translations/edwin-arnold/translation.json', import.meta.url), 'utf8'));
+const translation = JSON.parse(await readFile(new URL('../corpus/works/gita/records/edwin-arnold.json', import.meta.url), 'utf8'));
 const input = JSON.parse(await readFile(new URL(manifest.chapters[0].path, directory), 'utf8'));
 
 test('review inputs pin the current alignment without inheriting approval labels', () => {
@@ -73,6 +73,4 @@ test('published first-review outcomes come from the exact Gemini review artifact
   }
   assert.equal(records.length, 700);
   assert.deepEqual(bundle.counts, reviewStatistics(records).counts);
-  const exported = JSON.parse(await readFile(new URL(`../public/data/${translation.corpusVersion}/first-review.json`, import.meta.url), 'utf8'));
-  assert.deepEqual(exported, bundle);
 });

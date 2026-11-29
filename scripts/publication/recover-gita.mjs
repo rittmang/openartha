@@ -1,3 +1,4 @@
+import { verifyPreservedDocument } from '../corpus/preservation.mjs';
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
@@ -20,7 +21,7 @@ try {
  for(const u of rows.filter(u=>u.edition_id==='gita-preservation-catalog-v1')){
   const m=JSON.parse(u.metadata_json);
   if(u.source_key.startsWith('file:')){const value=decode(m.template);files[u.source_key.slice(5)]=value;
-   const original=readFileSync(u.source_key.slice(5),'utf8');const expected=m.format==='jsonl'?original.trimEnd().split('\n').map(JSON.parse):JSON.parse(original);assert.deepEqual(value,expected,'Gita local input diverges from master reconstruction');
+   verifyPreservedDocument(u.source_key.slice(5),value);
   }else if(u.source_key.startsWith('sql:'))tables[m.table]=decode(m.template);
  }
  assert.equal(files['corpus/gita/gita.json'].verses.length,700);

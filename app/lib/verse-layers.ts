@@ -1,5 +1,5 @@
-import type { ReadingItem } from './reader-data.ts';
-import { readingRevision } from './reader-data.ts';
+import type { ReadingItem } from './reading-assembler.ts';
+import { readingRevision } from './reading-assembler.ts';
 import type { ReadingLayer, ReadingSource } from './reading-layers.ts';
 import type { TextInfo } from './text-catalog.ts';
 import { sourceEditionTitle } from './text-catalog.ts';

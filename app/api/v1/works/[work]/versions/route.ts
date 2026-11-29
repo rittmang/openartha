@@ -1,5 +1,5 @@
 import { commentarySource } from '@/app/lib/commentaries';
-import { corpus } from '@/app/lib/corpus';
+import { corpus } from '@/app/lib/gita';
 import { getWork } from '@/app/lib/works';
 import { jsonResponse, markdownResponse, wantsMarkdown } from '@/app/lib/http';
 

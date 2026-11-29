@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "workId": "bible",
+  "title": "Bible",
+  "authority": "postgresql",
+  "description": "Frozen WEB-reference reading companions, witnesses, recovery and commentary inputs with source locks.",
+  "inputs": [
+    {
+      "path": "records/bible-commentary.json",
+      "role": "records",
+      "bytes": 13409590,
+      "sha256": "bdb5718f58e17ad69d1dfd7ef6d1f69f4b81a3308329e80e373680354e28947a"
+    },
+    {
+      "path": "records/bible-headings.json",
+      "role": "records",
+      "bytes": 78048,
+      "sha256": "800c97c67ef2fa57e28561821f1203e47d16e684a7529914906c6fd9db74d005"
+    },
+    {
+      "path": "records/bible-web-recovery.json",
+      "role": "records",
+      "bytes": 885852,
+      "sha256": "7e4ac4bc9690d549a3cf1639b00281c10c09f714ef43773f6a08cc6632f45ded"
+    },
+    {
+      "path": "records/bible-witness-recovery.json",
+      "role": "records",
+      "bytes": 187132,
+      "sha256": "de09338446c310d3e96b282f4ea29f2c60f6120e58bb8312d123e517d93ae4a0"
+    },
+    {
+      "path": "records/bible-witnesses.json",
+      "role": "records",
+      "bytes": 26193908,
+      "sha256": "1d1c05a43a0940fa84fb89c01d732cc1949cc0a3a97a024050ac5fa5127f6e18"
+    },
+    {
+      "path": "records/bible.json",
+      "role": "records",
+      "bytes": 28781775,
+      "sha256": "fb2cd881e013d34ce86e20e4c5f28ddb725820a4747eaa12e27afc601a3d6ae2"
+    },
+    {
+      "path": "sources/bible-sources.lock.json",
+      "role": "sources",
+      "bytes": 29495,
+      "sha256": "9b882087a1679866471f80ab7ad2268f63677518db049bab7d58fd6475cad32d"
+    },
+    {
+      "path": "sources/bible-web-recovery.lock.json",
+      "role": "sources",
+      "bytes": 850,
+      "sha256": "31482239895566b3b26f979a23b1144f2fae5c6f45aa5e085c5b541b2fc91b70"
+    },
+    {
+      "path": "sources/bible-witness-recovery.lock.json",
+      "role": "sources",
+      "bytes": 7230,
+      "sha256": "a4e0f4fbc95f9af91454469517e72883c00bddef68279da270130341e3ed3eec"
+    },
+    {
+      "path": "sources/bible-witnesses.lock.json",
+      "role": "sources",
+      "bytes": 10123,
+      "sha256": "8885dc259e802055559c03f6a8b2830f94b0c04ec9b8697287e59e1a467b5e3c"
+    }
+  ],
+  "readingCompanions": [
+    "records/bible.json",
+    "records/bible-witnesses.json",
+    "records/bible-witness-recovery.json",
+    "records/bible-web-recovery.json",
+    "records/bible-headings.json",
+    "records/bible-commentary.json"
+  ]
+}

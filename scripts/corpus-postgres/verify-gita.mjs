@@ -1,9 +1,9 @@
 import assert from 'node:assert/strict';
 import { readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
-import { importPortable } from '../corpus-lab/portable.mjs';
-import { exportDataset } from '../corpus-lab/model.mjs';
-import { verifyGitaRoundTrip } from '../corpus-lab/import-gita.mjs';
+import { importPortable } from '../corpus/portable.mjs';
+import { exportDataset } from '../corpus/model.mjs';
+import { verifyGitaRoundTrip } from '../corpus/import-gita.mjs';
 
 const directory = path.resolve(process.argv[2]);
 const portable = path.resolve(process.argv[3]);

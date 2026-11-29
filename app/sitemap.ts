@@ -1,5 +1,5 @@
 import type { MetadataRoute } from 'next';
-import { corpus } from '@/app/lib/corpus';
+import { corpus } from '@/app/lib/gita';
 import { publicCommentaryAuthors } from '@/app/lib/commentaries';
 import { texts, textHref } from '@/app/lib/text-catalog';
 import { sectionsFor } from '@/app/lib/text-navigation';

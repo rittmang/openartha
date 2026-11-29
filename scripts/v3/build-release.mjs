@@ -1,6 +1,6 @@
 import { DatabaseSync } from 'node:sqlite';
 import { readFile, writeFile } from 'node:fs/promises';
-import { canonical, sha256 } from '../corpus-lab/model.mjs';
+import { canonical, sha256 } from '../corpus/model.mjs';
 
 // Explicitly offline: consumes the verified committed export restored locally.
 const db = new DatabaseSync(process.argv[2] || 'work/corpus-postgres/planetscale-committed-verify-20261114/reconstructed.sqlite', { readOnly: true });
@@ -44,7 +44,7 @@ try {
   // Publication policy and navigation are part of the immutable API snapshot.
   const identified = { id: `release_${sha256(canonical(payload))}`, ...payload };
   const release = { ...identified, checksum: sha256(canonical(identified)) };
-  await writeFile('corpus/releases/gita-bootstrap.json', `${JSON.stringify(release, null, 2)}\n`);
+  await writeFile('corpus/catalogs/releases/gita-bootstrap.json', `${JSON.stringify(release, null, 2)}\n`);
   console.log(JSON.stringify({ release: release.id, checksum: release.checksum, revisions: revisions.length,
     references: systems.map((s) => ({ id: s.id, count: s.references.length })) }));
 } finally { db.close(); }

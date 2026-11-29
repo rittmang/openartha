@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import test from 'node:test';
-import corpus from '../corpus/gita/gita.json' with { type: 'json' };
+import corpus from '../corpus/works/gita/records/root.json' with { type: 'json' };
 import { searchPassages } from '../app/lib/search.ts';
 
 const root = new URL('../', import.meta.url);

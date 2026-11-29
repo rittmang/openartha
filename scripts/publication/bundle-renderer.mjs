@@ -7,9 +7,9 @@ await build({entryPoints:['scripts/publication/render.tsx'],outfile:'work/public
  b.onResolve({filter:/next\/navigation$/},()=>({path:'navigation',namespace:'offline'}));
  b.onLoad({filter:/.*/,namespace:'offline'},()=>({contents:"export function notFound(){throw new Error('Offline route not found')}"}));
  b.onLoad({filter:/\.css$/},()=>({contents:'',loader:'js'}));
- b.onResolve({filter:/app\/lib\/corpus$|^\.\/corpus$/},()=>({path:path.resolve('scripts/publication/offline-corpus.ts')}));
+ b.onResolve({filter:/app\/lib\/gita$|^\.\/gita$/},()=>({path:path.resolve('scripts/publication/offline-corpus.ts')}));
  b.onResolve({filter:/app\/lib\/translations$|^\.\/translations$/},()=>({path:path.resolve('scripts/publication/offline-translations.ts')}));
- b.onResolve({filter:/reader-worker$/},()=>({path:path.resolve('scripts/publication/offline-context.ts')}));
+ b.onResolve({filter:/app\/lib\/reader$|^\.\/reader$/},()=>({path:path.resolve('scripts/publication/offline-context.ts')}));
  b.onLoad({filter:/app\/lib\/commentaries.ts$/},args=>{
   let contents=readFileSync(args.path,'utf8').replace("import { env } from 'cloudflare:workers';", "import { getPassageCommentaries, getAuthorChapterCommentaries } from '../../scripts/publication/offline-context'; export { getPassageCommentaries, getAuthorChapterCommentaries };");
   const start=contents.indexOf('export async function getPassageCommentaries');const end=contents.indexOf('function matchEvidence(');

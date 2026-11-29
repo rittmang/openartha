@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "workId": "quran",
+  "title": "Quran",
+  "authority": "postgresql",
+  "description": "Frozen numbered ayah, opening-basmala and tafsir companion inputs with source evidence.",
+  "inputs": [
+    {
+      "path": "records/quran-tafsir.json",
+      "role": "records",
+      "bytes": 5641566,
+      "sha256": "8f453e1defc57bb2c228ac1e7494112fd8b7bc034e3619ef4c53009c4f55aa1f"
+    },
+    {
+      "path": "records/quran.json",
+      "role": "records",
+      "bytes": 6450074,
+      "sha256": "4acb5ff54c56a58452077a96bc1d6e2d7db2d2718ce655ed85733d2cc60de6d2"
+    },
+    {
+      "path": "sources/quran-tafsir-sources.lock.json",
+      "role": "sources",
+      "bytes": 444492,
+      "sha256": "9655c22686491349ce40e7cbf9da417cecff323d825b64740f567432626d3a45"
+    },
+    {
+      "path": "sources/quran-tafsir.md",
+      "role": "sources",
+      "bytes": 4120,
+      "sha256": "d412a786a98bc38796bde64c27fcc3698e8a8f169ca9b2327f8a52fecfe7a4d2"
+    },
+    {
+      "path": "sources/quran.md",
+      "role": "sources",
+      "bytes": 4420,
+      "sha256": "c9e1a6364ce2ad834c2a9f8df5d27519ce66f9229c6bbaca575cce9e941e78b5"
+    }
+  ],
+  "readingCompanions": [
+    "records/quran.json",
+    "records/quran-tafsir.json"
+  ]
+}

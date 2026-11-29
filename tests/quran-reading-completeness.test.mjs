@@ -3,7 +3,7 @@ import { readFileSync } from 'node:fs';
 import test from 'node:test';
 
 const root = new URL('../', import.meta.url);
-const load = (name) => JSON.parse(readFileSync(new URL(`corpus/reading-layers/${name}`, root), 'utf8'));
+const load = (name) => JSON.parse(readFileSync(new URL(`corpus/works/quran/records/${name}`, root), 'utf8'));
 const layers = load('quran.json');
 
 test('Quran opening companions preserve numbered references and the absent ninth-surah opening', () => {

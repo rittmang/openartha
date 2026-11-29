@@ -1,0 +1,212 @@
+{
+  "schemaVersion": 1,
+  "origin": "https://f000.backblazeb2.com/file/openartha",
+  "release": "reading-972254d26834a904d37869cb",
+  "files": [
+    {
+      "path": "data/gita-1.0.0-rc.1/checksums.sha256",
+      "bytes": 227,
+      "sha256": "bcfafec040378cc05b1d25b908bbdd5a3b613cd461ffab6cd413a8cf613caa27"
+    },
+    {
+      "path": "data/gita-1.0.0-rc.1/gita.csv",
+      "bytes": 464117,
+      "sha256": "e07079c4b65767ddeec1cba606cfb8c972d3fb95c6a871c49e0e53afc1e7482e"
+    },
+    {
+      "path": "data/gita-1.0.0-rc.1/gita.jsonl",
+      "bytes": 1126299,
+      "sha256": "038408678c12beb203560e1a5d0bf669e602f7f17d95ac32ea71fa1633bf3c2f"
+    },
+    {
+      "path": "data/gita-1.0.0-rc.1/gita.xml",
+      "bytes": 705309,
+      "sha256": "5e5ad1741d68af984d6b40622b48e2b3e01ddd5b62bf086bde56a447071bf617"
+    },
+    {
+      "path": "data/gita-1.0.0-rc.1/manifest.json",
+      "bytes": 829,
+      "sha256": "c21d1c7c49a92a61435d803e595ed2a9abf6787bf57f23ab43e430fc6ddb88d1"
+    },
+    {
+      "path": "data/gita-commentaries-0.1.0/alignment-report.json",
+      "bytes": 671,
+      "sha256": "d8518ba08c72c4bea7e5ed88fde279f25517e635c89674365dd962e994fb9183"
+    },
+    {
+      "path": "data/gita-commentaries-0.1.0/checksums.sha256",
+      "bytes": 334,
+      "sha256": "a099ba9921cc17e12da51bbbeca285cdb265f734b045f9969588ad0da0014f30"
+    },
+    {
+      "path": "data/gita-commentaries-0.1.0/commentaries.jsonl",
+      "bytes": 20050632,
+      "sha256": "d70f52f8566fd1d27632bbddd7b8b58ac1075a4cb6c42a06c9d971f737b09b6c"
+    },
+    {
+      "path": "data/gita-commentaries-0.1.0/commentaries.xml",
+      "bytes": 17843099,
+      "sha256": "2aee32a8925442b86f86ea7ebc07e54f8b99195cca29f417b38b60a160096b51"
+    },
+    {
+      "path": "data/gita-commentaries-0.1.0/manifest.json",
+      "bytes": 936,
+      "sha256": "4e53f9e66d909ec0b11abe6b7a4bcb84f48680aa77401223b502e59ea738b01b"
+    },
+    {
+      "path": "data/gita-commentaries-0.1.0/rights.json",
+      "bytes": 8311,
+      "sha256": "452ced2ccf85447647a48b7eba7bac25b3c0b1677dc7ec018e03033a222aa1b0"
+    },
+    {
+      "path": "data/gita-commentaries-0.2.0/LICENSE-GPL-3.0.txt",
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "path": "data/gita-commentaries-0.2.0/alignment-report.json",
+      "bytes": 813,
+      "sha256": "2f3da2fb8be918cae51ac83f39261ffd14e194647910f16b82106338f7aadcf8"
+    },
+    {
+      "path": "data/gita-commentaries-0.2.0/checksums.sha256",
+      "bytes": 774,
+      "sha256": "d99072dbaba3587898f4f1eba3518452d64b6b64cc4c3ed6d2d7bb4f1be7e378"
+    },
+    {
+      "path": "data/gita-commentaries-0.2.0/commentaries-en.jsonl",
+      "bytes": 8316284,
+      "sha256": "689ef8821dfbadab331bf683dbf9409fc4d9c9da69a897674f3ec9e927c37243"
+    },
+    {
+      "path": "data/gita-commentaries-0.2.0/commentaries-en.xml",
+      "bytes": 5687209,
+      "sha256": "6f46698f5c64368b9746371ef7f9a1e7c2ee0c9d21ad4f82bc3e66da3dbcb47f"
+    },
+    {
+      "path": "data/gita-commentaries-0.2.0/commentaries-hi.jsonl",
+      "bytes": 15381343,
+      "sha256": "2240e10490b1d8eb8e15d5bd3c4da48786e607d5f98a73a0dbc4552ed1410c60"
+    },
+    {
+      "path": "data/gita-commentaries-0.2.0/commentaries-hi.xml",
+      "bytes": 14164635,
+      "sha256": "1782c6157b35ba2280aa10696cc01a6ca7f239edaad3c9ccaf4821cad2f7c7bf"
+    },
+    {
+      "path": "data/gita-commentaries-0.2.0/commentaries-sa.jsonl",
+      "bytes": 20924636,
+      "sha256": "7534023567792a3652dc3d6164272843e645ab53ef9bdf665bdd4709bafa076d"
+    },
+    {
+      "path": "data/gita-commentaries-0.2.0/commentaries-sa.xml",
+      "bytes": 17843118,
+      "sha256": "b990f3ab2c6fd55491a0a459c826e750a4b0baaec26768a301b4feb93f51b644"
+    },
+    {
+      "path": "data/gita-commentaries-0.2.0/manifest.json",
+      "bytes": 1732,
+      "sha256": "8235dbe36a5979340737a706a6f8e85e9d04fc9cdffbb9a169d9261bbc15dc85"
+    },
+    {
+      "path": "data/gita-commentaries-0.2.0/rights.json",
+      "bytes": 8694,
+      "sha256": "105114b991cd3002e906a9bf97c8bf5a004d3facf198446e3af67228a60dbbd8"
+    },
+    {
+      "path": "data/gita-commentaries-0.2.1/LICENSE-GPL-3.0.txt",
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    {
+      "path": "data/gita-commentaries-0.2.1/alignment-report.json",
+      "bytes": 782,
+      "sha256": "87f13a0eb2abaa90a047a45488c187d4aaa7925f95160d01d08f590322f9fc59"
+    },
+    {
+      "path": "data/gita-commentaries-0.2.1/checksums.sha256",
+      "bytes": 774,
+      "sha256": "17a0308ed3a4aaf2b51f7ea19f001eaf4ee31af426a0509021147ceac7b97d82"
+    },
+    {
+      "path": "data/gita-commentaries-0.2.1/commentaries-en.jsonl",
+      "bytes": 8077584,
+      "sha256": "cdc187f8a1042ab567b00c7b38efe8912d2872650c835e550fc141f6760b6246"
+    },
+    {
+      "path": "data/gita-commentaries-0.2.1/commentaries-en.xml",
+      "bytes": 5687209,
+      "sha256": "6f46698f5c64368b9746371ef7f9a1e7c2ee0c9d21ad4f82bc3e66da3dbcb47f"
+    },
+    {
+      "path": "data/gita-commentaries-0.2.1/commentaries-hi.jsonl",
+      "bytes": 15272843,
+      "sha256": "cee54255ffb06a5336df2e980bf58c16a87e8796a6017be5a9b105f6feae43ba"
+    },
+    {
+      "path": "data/gita-commentaries-0.2.1/commentaries-hi.xml",
+      "bytes": 14164635,
+      "sha256": "1782c6157b35ba2280aa10696cc01a6ca7f239edaad3c9ccaf4821cad2f7c7bf"
+    },
+    {
+      "path": "data/gita-commentaries-0.2.1/commentaries-sa.jsonl",
+      "bytes": 20642536,
+      "sha256": "c4fb44e315ce5a0be73d7f05021b292339bb3b0d069f7f4878d7228f133292ab"
+    },
+    {
+      "path": "data/gita-commentaries-0.2.1/commentaries-sa.xml",
+      "bytes": 17843118,
+      "sha256": "b990f3ab2c6fd55491a0a459c826e750a4b0baaec26768a301b4feb93f51b644"
+    },
+    {
+      "path": "data/gita-commentaries-0.2.1/manifest.json",
+      "bytes": 1732,
+      "sha256": "2d13eebc1e4f1ac83707a8bf4541366a70c13992dca116419fe702a5d6763ae8"
+    },
+    {
+      "path": "data/gita-commentaries-0.2.1/rights.json",
+      "bytes": 8694,
+      "sha256": "209598b4406e577d3618da29a0b37c040bc1ef7e059f4ec9f7fa2f30e26af5f0"
+    },
+    {
+      "path": "data/gita-edwin-arnold-1.0.0/alignment-report.json",
+      "bytes": 295838,
+      "sha256": "420b8cefe5c8c8172d22ff4257cf1dbeb57d38ed21323d722bf69e607cabf0af"
+    },
+    {
+      "path": "data/gita-edwin-arnold-1.0.0/checksums.sha256",
+      "bytes": 569,
+      "sha256": "56f7fb43fbf5ce400592863ba45ed0dbe7a109ee266456fd67d271be82186520"
+    },
+    {
+      "path": "data/gita-edwin-arnold-1.0.0/first-review.json",
+      "bytes": 568738,
+      "sha256": "1828cad96767be1c8cbe8dc554cd234495c7fb927805079a53330569efab5e18"
+    },
+    {
+      "path": "data/gita-edwin-arnold-1.0.0/manifest.json",
+      "bytes": 1289,
+      "sha256": "6e1449bef3e51c57a6466c07852c65b823237fce5905cdf396879fc229cb6ed0"
+    },
+    {
+      "path": "data/gita-edwin-arnold-1.0.0/pg2388.txt",
+      "bytes": 147501,
+      "sha256": "85b22401a9d256179f9a2e407215eb516da9b8213f23c32e03d66709d839a9e0"
+    },
+    {
+      "path": "data/gita-edwin-arnold-1.0.0/rights.json",
+      "bytes": 1182,
+      "sha256": "bee44c294e73791d408fc3edc17b6064f535d14e168c35cdc1ccd9b1abeec535"
+    },
+    {
+      "path": "data/gita-edwin-arnold-1.0.0/translation.json",
+      "bytes": 2340439,
+      "sha256": "74a2b632e4df2ade9c490b2e2498cb6522d3bafdccc44a4f90c92eb076cc7b5c"
+    },
+    {
+      "path": "data/gita-edwin-arnold-1.0.0/verses.jsonl",
+      "bytes": 1748144,
+      "sha256": "4f628cb524054b532f6aa98ebfe18b7a290e4b030badbd614035ecd1d9f3ee2c"
+    }
+  ]
+}

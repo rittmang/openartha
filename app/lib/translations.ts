@@ -1,4 +1,4 @@
-import summaries from '@/corpus/publication/translations.json';
+import summaries from '@/corpus/catalogs/gita-translations.json';
 
 export type TranslationCorpus = (typeof summaries)[number];
 export const translations: TranslationCorpus[] = summaries;

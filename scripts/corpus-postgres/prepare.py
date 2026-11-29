@@ -22,7 +22,7 @@ def sha(path):
 
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
-    proof_spec = importlib.util.spec_from_file_location('proof', ROOT / 'scripts/corpus-lab/verify-postgres.py')
+    proof_spec = importlib.util.spec_from_file_location('proof', ROOT / 'scripts/corpus/verify-postgres.py')
     proof = importlib.util.module_from_spec(proof_spec)
     proof_spec.loader.exec_module(proof)
     expected = json.loads((ROOT / 'research/corpus-model/results.json').read_text())
@@ -106,7 +106,7 @@ def main():
         'sourceAssetEntries': len(inventory), 'distinctSourceAssets': len(assets),
         'sourceAssetBytes': sum(path.stat().st_size for path in assets.values()),
         'archiveLayout': 'reading.jsonl + source-inventory.json + assets/<sha256> + release.json',
-        'baseline': 'Checked-in corpus/releases/migrations and pinned source assets; no live D1 access.',
+        'baseline': 'Checked-in corpus/catalogs/releases/migrations and pinned source assets; no live D1 access.',
     }
     (OUT / 'release.json').write_text(json.dumps(release, ensure_ascii=False, indent=2) + '\n')
     with (OUT / 'gita-bootstrap.tar.gz').open('wb') as raw:

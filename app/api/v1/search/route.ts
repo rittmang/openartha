@@ -1,4 +1,4 @@
-import { publicPassage, searchCorpusDetailed } from '@/app/lib/corpus';
+import { publicPassage, searchCorpusDetailed } from '@/app/lib/gita';
 import { jsonResponse, markdownResponse, wantsMarkdown } from '@/app/lib/http';
 
 export async function GET(request: Request) {

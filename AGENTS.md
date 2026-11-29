@@ -6,6 +6,14 @@
 - Keep scope changes, decisions, blockers, and completion state in the relevant plan file so the project does not depend on chat history.
 - Prefer one maintained plan per milestone instead of creating duplicate planning documents.
 
+## Corpus and data boundaries
+
+- Follow `docs/architecture.md`, `corpus/README.md` and `CONTRIBUTING.md` for storage, folders and adding texts.
+- Every work uses `corpus/works/<work-id>/manifest.json`, `records/` and `sources/`. Keep editions, commentaries and witnesses inside their work; update and validate the shared input inventory after reviewed input changes.
+- PostgreSQL is authoritative. Runtime code may import only small corpus catalogues and publication pins; ordinary reads use immutable B2 artifacts. Do not import frozen text bodies or offline tools into the app.
+- Generated SQL, exports, indexes, caches, local databases and publication bodies belong in ignored `work/`, not `public/` or tracked corpus inputs. Preserve source rights, exact required original bytes and unique review evidence.
+- Do not reintroduce the retired D1 runtime, migration commands or Drizzle dependencies. Historical replay belongs in isolated scratch space and never accesses remote D1.
+
 ## Browser and deployment verification
 
 - Never use a real browser, in-app browser, browser-control tool, Chrome automation, or Computer Use to inspect or test this project. Browser usage is intentionally reserved.

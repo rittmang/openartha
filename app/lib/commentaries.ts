@@ -1,13 +1,13 @@
 import { env } from 'cloudflare:workers';
-import authorRegistry from '@/corpus/gita-commentaries/authors.json';
-import sourceRegistry from '@/corpus/gita-commentaries/source.json';
+import authorRegistry from '@/corpus/catalogs/gita-commentary-authors.json';
+import sourceRegistry from '@/corpus/catalogs/gita-commentary-source.json';
 import { findSearchTerms, normalizeSearchText, type SearchMatchKind, type SearchRange } from '@/app/lib/search';
 import { translationAuthors } from '@/app/lib/translations';
 import { publishedJson } from './publication';
 import { postgresReader } from './v3/postgres';
 import { currentRelease } from './v3/core';
 import { unit as checkedUnit } from './v3/repository';
-import { toCommentary, type CommentaryRow } from './commentary-repository';
+import { toCommentary, type CommentaryRow } from './commentary-record';
 
 export type CommentaryAuthor = {
   id: string;

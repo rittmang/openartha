@@ -1,0 +1,59 @@
+# Repository cleanup and corpus standards
+
+Status: local implementation and validation complete. The user confirmed local review and authorized PR creation, merge and deployment with “pr merge deploy” on November 28, 2026. Publishing is in progress; no further review confirmation is needed for this cleanup.
+
+## Goal and agreed architecture
+
+Make the repository explain and enforce the architecture in `docs/architecture.md`: reviewed sources → PostgreSQL master (`openartha` schema only) → offline immutable publication → Backblaze B2 → Cloudflare. Ordinary readers must not regain a bundled corpus or D1 dependency.
+
+## Work
+
+- [x] Trace runtime, import, publication, and validation dependencies; distinguish evidence from reproducible output.
+- [x] Give each text the same corpus/source layout and document the contract for future texts.
+- [x] Retire dead D1 code, duplicate generated exports, obsolete experiments, and commands after checking references.
+- [x] Clarify data delivery boundaries and update scripts, tests, existing CI entry points, and documentation together.
+- [x] Run non-browser validation and record the result and remaining limitations.
+- [x] Prepare concrete local changes and contributor instructions for review before any push/deployment.
+- [x] Receive user confirmation for PR creation, merge and deployment.
+- [ ] Commit the cleanup and open its PR.
+- [ ] Merge after required checks pass and complete the Cloudflare deployment.
+- [ ] Record the merge and deployment outcome without post-deployment application checks.
+
+## Decisions and safeguards
+
+- Preserve unique source, rights, checksum, review, and import evidence. Git history can retain superseded implementation and generated SQL/export duplicates.
+- Do not alter hosted PostgreSQL, D1, B2 objects, release pins, credentials, subscriptions, or billing during this cleanup.
+- Keep existing public URLs, payloads, approved reading content, and shared social-image behavior.
+- Research receipts remain historical evidence; current operational guidance belongs in the architecture and contributor documentation.
+
+## Audit
+
+The initial inventory found text-specific inputs split among `corpus/gita*` and `corpus/reading-layers`, duplicate generated downloads under `public/data`, retired D1 seed/migration files, and root build commands from the former runtime. Tracing showed the D1 commentary mapper still served publication/PostgreSQL conversion, and hosted companion import reused safeguards from a completed work-removal script. Those live functions were retained separately; their obsolete SQL queries/removal operations were deleted.
+
+## Implemented decisions
+
+- All three works now use `corpus/works/<work-id>/manifest.json`, `records/` and `sources/`. Manifests inventory every input by role, size and SHA-256. Reading-companion preparation discovers inputs through these manifests, rather than a fixed Bible/Quran list.
+- Shared runtime metadata lives in `corpus/catalogs/`; `corpus/publication/` contains the active pin only. Automated checks reject runtime imports of text bodies, archives, scratch output and retired D1 code.
+- Renamed the Gita-specific runtime helper to `app/lib/gita.ts`, the pure commentary converter to `commentary-record.ts`, and shared reading entry/assembly modules to `reader.ts` and `reading-assembler.ts`. Source adapters now have clearly named `scripts/corpus/` and `scripts/import/` homes.
+- Removed `db/`, all checked-in Drizzle migrations/seeds/configuration, Drizzle dependencies, D1 binding/migration commands, D1-only tests, obsolete export/seed builders, scale/prototype workers, and completed work-removal tools. Extracted the still-required hosted import safeguards to `scripts/corpus-postgres/safety.py`.
+- Removed all 41 duplicate `public/data/` download bodies. Retained one current normalized commentary input per language under Gita records, with the GPL license and source evidence. Small download descriptors remain available to the `/data` page. Archive restoration and publication verify original bytes against a committed B2 checksum index; URLs and published objects are unchanged.
+- Search indexes and TEI are reproducible scratch output under `work/derived/`; the app build no longer needs an asset-pruning workaround. Type checks and normal builds do not require an existing compiler cache.
+- Historical reconstruction keys remain unchanged database identities. A semantic digest index and relocation map verify all preserved documents without recreating retired folders in Git. Exceptional migration replay restores only the original Gita-era inputs from pinned local Git history into scratch space; ordinary CI/builds never restore or execute legacy SQL.
+- Added `CONTRIBUTING.md`, the corpus/tool/documentation indexes and durable standards in `AGENTS.md`; updated the canonical architecture and current operational links. Unique research/review receipts retain their original historical paths.
+- Tracked file contents fell from 434,416,482 bytes to about 146.6 MB: **287.8 MB / 274.46 MiB removed**, with 86 fewer files at measurement. This measures the current checkout, not Git history or ignored source caches.
+
+## Verification
+
+- `pnpm install --frozen-lockfile`: passed with retired dependencies removed.
+- `pnpm corpus:validate`: passed shared manifests, 700 Gita passage checksums, all 20,300 current commentary records and derived TEI P5 Relax NG validation.
+- `pnpm test`: **84 passed**, including actual local workerd streaming/social-image checks, corpus boundaries, catalogue projections, archive restore/refusal/repair, source identity, APIs and reader regressions. D1-only tests were retired with their implementation.
+- Python independent source tests: **48 passed**, using the existing checksum-pinned source cache and explicitly selected `work/corpus-model/reading.sqlite` reference snapshot. The default union snapshot had previously been pruned; no hosted data was accessed to replace it.
+- TypeScript, ESLint (zero warnings), production build and whitespace checks: passed. Built client assets are about **1.8 MiB**, with no corpus `data/` directory.
+- Byte comparison against pre-cleanup Git inputs: **27 retained/moved JSON/JSONL/source-lock/original files matched exactly**. Operational Markdown paths were intentionally updated.
+- Offline Gita master reconstruction: **756 documents** verified against the indexed originals and relocated retained inputs. Historical replay: **110 datasets, 79,676 records, 823 source assets, 756 JSON documents and 16 logical SQL tables** verified.
+- Full local Gita publication: **5,641 artifacts**, **1,251 HTML pages**, **700 passages**, **21,000 interpretations**. Independent output audit checked all object hashes and **209,403,907 bytes across 41 original downloads**. Largest ordinary object: 6,371,087 bytes, below the 8 MiB bound. No hydration bundle was introduced.
+- Python operator modules load and all literal tool paths resolve after moves. The shared hosted safeguards remain importable without opening a connection.
+
+Logs and detailed local receipts are under ignored `work/repository-cleanup/`. The generated Gita publication remains under ignored `work/publication/reading-3deab9eef94b1db4f25a23dd/` for local inspection. The temporary historical input tree was removed after replay. The disposable PostgreSQL fixture started for verification was stopped with its pre-existing state preserved.
+
+No source text, public route, API envelope or active publication pin changed. Full Bible/Quran republication was unnecessary for this structural cleanup; their source checks and reader/API regressions passed. The Gita compiler check used the existing parity-verified offline replica; this task did not query the hosted master, upload objects, deploy, browse the application, or change subscriptions/credentials. Historical reports are intentionally not rewritten into current setup instructions.

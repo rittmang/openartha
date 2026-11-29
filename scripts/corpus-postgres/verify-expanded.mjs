@@ -4,9 +4,9 @@ import assert from 'node:assert/strict';
 import { readFile, writeFile } from 'node:fs/promises';
 import { execFileSync } from 'node:child_process';
 import { DatabaseSync } from 'node:sqlite';
-import { importPortable } from '../corpus-lab/portable.mjs';
-import { canonical, exportDataset } from '../corpus-lab/model.mjs';
-import { verifyGitaRoundTrip } from '../corpus-lab/import-gita.mjs';
+import { importPortable } from '../corpus/portable.mjs';
+import { canonical, exportDataset } from '../corpus/model.mjs';
+import { verifyGitaRoundTrip } from '../corpus/import-gita.mjs';
 
 const [portable, target] = process.argv.slice(2);
 if (!portable || !target) throw new Error('Usage: verify-expanded.mjs <returned portable.jsonl> <new local SQLite path>');
@@ -27,7 +27,7 @@ try {
     }
   }
   // Reparse the pinned originals as well as comparing the frozen projection.
-  const ramayana = JSON.parse(execFileSync('python3', ['scripts/corpus-lab/parse-ramayana-check.py'], { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 }));
+  const ramayana = JSON.parse(execFileSync('python3', ['scripts/corpus/parse-ramayana-check.py'], { encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 }));
   for (const expected of ramayana) {
     const actual = datasets.find((d) => d.dataset.id === expected.id).dataset;
     assert.equal(canonical(actual), canonical(expected), `Reparsed source: ${expected.id}`);

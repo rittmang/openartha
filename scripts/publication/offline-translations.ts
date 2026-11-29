@@ -1,4 +1,4 @@
-import arnoldTranslation from '@/corpus/gita-translations/edwin-arnold/translation.json';
+import arnoldTranslation from '@/corpus/works/gita/records/edwin-arnold.json';
 
 export type TranslationCorpus = typeof arnoldTranslation;
 export const translations: TranslationCorpus[] = [arnoldTranslation];

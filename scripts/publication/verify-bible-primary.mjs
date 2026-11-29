@@ -22,7 +22,7 @@ const decode = (value) => value.replace(/<!--.*?-->/gs, '').replace(/&(#x[\da-f]
 });
 const codes = 'GEN EXO LEV NUM DEU JOS JDG RUT 1SA 2SA 1KI 2KI 1CH 2CH EZR NEH EST JOB PSA PRO ECC SNG ISA JER LAM EZK DAN HOS JOL AMO OBA JON MIC NAM HAB ZEP HAG ZEC MAL MAT MRK LUK JHN ACT ROM 1CO 2CO GAL EPH PHP COL 1TH 2TH 1TI 2TI TIT PHM HEB JAS 1PE 2PE 1JN 2JN 3JN JUD REV'.split(' ');
 const sourceBytes = readFileSync('work/reading-layers/bible/KJV.json');
-const sourceInfo = JSON.parse(readFileSync('corpus/reading-layers/manifest.json')).works.bible.sources.find((source) => source.id === 'kjv-1769');
+const sourceInfo = JSON.parse(readFileSync('corpus/catalogs/reading-layers.json')).works.bible.sources.find((source) => source.id === 'kjv-1769');
 assert.equal(sha(sourceBytes), sourceInfo.sha256);
 const source = new Map();
 for (const [i, book] of JSON.parse(sourceBytes).books.entries()) for (const chapter of book.chapters) for (const verse of chapter.verses) {

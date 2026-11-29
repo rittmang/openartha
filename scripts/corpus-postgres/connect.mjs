@@ -31,8 +31,8 @@ if (!existsSync(ca)) throw new Error('Verified PostgreSQL CA bundle is missing.'
 let port = url.port || '5432';
 const operationIndex = args.indexOf('--operation');
 const operation = operationIndex < 0 ? 'bootstrap' : args.splice(operationIndex, 2)[1];
-if (!['bootstrap', 'expand', 'discover', 'remove', 'reading-layers', 'reading-layers-batched'].includes(operation)) {
-  throw new Error('Operation must be bootstrap, expand, discover, remove, reading-layers, or reading-layers-batched.');
+if (!['bootstrap', 'expand', 'discover', 'reading-layers', 'reading-layers-batched'].includes(operation)) {
+  throw new Error('Operation must be bootstrap, expand, discover, reading-layers, or reading-layers-batched.');
 }
 // A direct endpoint must be selected explicitly and pinned with its own target
 // fingerprint after read-only identity verification; never switch implicitly.
@@ -60,7 +60,7 @@ Object.assign(env, {
 });
 if (tlsMax) env.PGSSLMAXPROTOCOLVERSION = tlsMax;
 env.OPENARTHA_TARGET_FINGERPRINT = createHash('sha256').update(`${url.hostname}:${env.PGPORT}/${env.PGDATABASE}`).digest('hex');
-const script = operation === 'bootstrap' ? './operate.py' : operation === 'remove' ? './remove-works.py' : operation === 'reading-layers' ? '../reading-layers/import-hosted.py' : operation === 'reading-layers-batched' ? '../reading-layers/import-hosted-batched.py' : './expand.py';
+const script = operation === 'bootstrap' ? './operate.py' : operation === 'reading-layers' ? '../import/import-hosted.py' : operation === 'reading-layers-batched' ? '../import/import-hosted-batched.py' : './expand.py';
 const result = spawnSync('python3', [fileURLToPath(new URL(script, import.meta.url)), ...(operation === 'discover' ? ['--discover'] : []), ...args], {
   env, stdio: ['ignore', 'inherit', 'pipe'], encoding: 'utf8', timeout: 5400000,
 });

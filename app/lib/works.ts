@@ -1,4 +1,4 @@
-import { corpus } from '@/app/lib/corpus';
+import { corpus } from '@/app/lib/gita';
 import { commentarySource } from '@/app/lib/commentaries';
 
 export type WorkRecord = {

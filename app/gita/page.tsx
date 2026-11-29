@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { corpus, chapterTitles, searchCorpusDetailed, type PassageSearchResult, type Passage } from '@/app/lib/corpus';
+import { corpus, chapterTitles, searchCorpusDetailed, type PassageSearchResult, type Passage } from '@/app/lib/gita';
 import { searchCommentaries, publicCommentaryWitnessCount, type CommentarySearchResult } from '@/app/lib/commentaries';
 import { PassageCard } from '@/components/passage-card';
 import { CommentarySearchCard } from '@/components/commentary-search-card';

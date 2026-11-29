@@ -21,7 +21,7 @@ ORDERS = {table: 'id' for table in TABLES} | {'realizations': 'unit_id, ref_ordi
 NUMBERS = {'revisions': {'record_count'}, 'units': {'ordinal'}, 'realizations': {'ref_ordinal', 'start_offset', 'end_offset'}, 'relations': {'ordinal'}}
 SCHEMA = ROOT / 'scripts/corpus-postgres/schema.sql'
 PSQL = '/Applications/Postgres.app/Contents/Versions/latest/bin/psql'
-spec = importlib.util.spec_from_file_location('proof', ROOT / 'scripts/corpus-lab/verify-postgres.py')
+spec = importlib.util.spec_from_file_location('proof', ROOT / 'scripts/corpus/verify-postgres.py')
 proof = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(proof)
 
