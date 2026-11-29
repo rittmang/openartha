@@ -1,6 +1,60 @@
 # Multi-text website
 
-Historical implementation/import record. Current production architecture and setup are maintained only in [the architecture guide](../../architecture.md). Bundled Gita bodies and request-time D1 reading are retired by the Backblaze publication migration; retain historical source and rollback evidence.
+Current disposition — November 28, 2026: The Gita/Bible/Quran website is deployed. Later removal and B2 publication milestones supersede the original availability list and request-time delivery below. See [current architecture](../architecture.md) and [the cleanup deployment](repository-cleanup.md#publication).
+
+## Library neutrality follow-up — November 28, 2026
+
+Status: audit and local fixes complete; user-authorized publication is in progress. The user requested removing book-specific promotion from the homepage and auditing equivalent shared surfaces.
+
+- [x] Audit `/`, `/texts`, `/commentaries`, `/sources`, `/data`, `/methodology`, global navigation, metadata, 404 recovery, discovery copy and publication dispatch.
+- [x] Remove featured readings and work-specific summary defaults; give available texts consistent access to interpretations, sources and data.
+- [x] Keep source-specific rights, coverage, review limitations and download availability clearly scoped to their work. Do not invent uniform coverage, licenses or exports.
+- [x] Validate actual server-rendered shared pages and publication route selection without a browser, database mutation or deployed-site requests; run appropriate checks.
+- [x] Record findings and local review state before any push or deployment.
+
+Shared entry points must describe the library rather than treating a single book as the default corpus. Dedicated work/author/reference pages and immutable V1/V2 APIs retain their accurate scope. Future works should join shared navigation and per-work sections through the existing text catalogue. Source bodies, publication pins, approval state and required rights notices are preserved.
+
+Findings and fixes:
+
+| Surface | Corrected behavior |
+| --- | --- |
+| Homepage | Removed the featured Gita reading and its fetch/styles, replaced the Gita-only statistic, used a library-wide introduction, and linked comparison to the shared interpretations hub. Review status is explicitly source-specific. |
+| Global navigation and 404 | Interpretations leads to `/commentaries`; missing-page recovery leads to `/texts`. Neither selects a default work. |
+| Interpretations | `/commentaries` covers every available reading text with consistent sections. The original Gita author registry remains byte-identical at `/gita/commentaries`; author/reference compatibility URLs retain their canonical scope. |
+| Sources | Replaced unlabelled Gita-first bibliography/commentary sections and “More reading editions” with one consistently structured section per available text. All source links, rights and review descriptions remain available in expandable details. |
+| Data | Removed the global Gita release badge and unscoped review gate. Each text has matching API/version/rights links. Existing Gita download packages and their release gate remain labelled within Gita; no Bible/Quran archives are fabricated. |
+| Methodology | Replaced a Gita-specific default method with a shared edition/source/validation/versioning process, followed by equally structured coverage, alignment, rights and review limitations for each text. |
+| Discovery and standards | Generalized default/library metadata; updated `llms.txt`, README and contributor/product guidance. Marked old Gita-first copy recommendations as historical. Sitemap includes the shared hub; work landing priorities remain equal. Robots and shared social-card branding needed no change. |
+| Publication | Added the shared hub to offline compilation and immutable HTML selection while keeping Gita author dispatch separate. |
+
+Verification: **87 JavaScript tests passed**, including the added shared-hub route case. TypeScript, ESLint, repository validation and production build passed. An independent HTML parser checked **15 rendered shared/work/availability/compatibility/recovery pages with 318 assertions**: neutral shared introductions/metadata/navigation, twelve consistently grouped work sections, 31 internal fragment links, all 18 current download file links, and retained source rights/review links. Rendering ran with network access explicitly refused; no database was used. All corpus inputs, catalogues and active pins match the pre-change Git tree. Local HTML and the detailed verification receipt are under ignored `work/library-neutrality/`.
+
+Publication prerequisite: these edits are local. Shared navigation appears inside every immutable reading page. Before activation, rebuild and verify shared HTML and all affected work HTML, stage the immutable artifacts, then install the reviewed new pin. A Worker code deployment alone would continue serving the earlier published homepage and navigation. No B2 upload, active-pin change, push, deployment, browser inspection or post-deployment request occurred in this audit. The user subsequently confirmed local review and authorized PR, merge and deployment with “ok pr merge deploy” on November 28, 2026. Full all-work publication, B2 staging, pin activation and deployment receipts are pending; no browser or post-deployment application checks will be performed.
+
+### Publication progress
+
+- [x] Receive local-review confirmation and authorization for PR, merge and deployment.
+- [x] Compare all six tables for all three works against a read-only PostgreSQL master snapshot; parity passed.
+- [x] Verify all 41 preserved download bodies before compilation.
+- [x] Regenerate and independently verify all work and shared artifacts, including `/commentaries`.
+- [x] Stage and verify the immutable publication in the existing `openartha` B2 bucket.
+- [x] Install the proposed pin, complete local gates and commit the publication receipt.
+- [ ] Create the PR, merge the verified head after checks, and complete Cloudflare deployment.
+- [ ] Record deployment logs and outcome without post-deployment application requests.
+
+### Verified publication
+
+Proposed site and all-work pin: `reading-6fa606dc520a5e9b84e6f24e`. The full release contains **96,806 immutable objects**, **46,834 HTML pages**, **45,582 layered reading JSON objects**, **700 Gita passages** and **21,000 public Gita interpretations**. Coverage includes all 37,654 Bible readings across 1,391 chapters, all 6,236 Quran ayahs across 114 surahs, 112 opening basmalas, 138 Psalm headings and all 17 combined-verse aliases. Stored output is 681,564,153 bytes; the largest ordinary object is 6,371,087 bytes, below the 8 MiB limit.
+
+Independent output verification passed all compressed/decoded checksums, **589,201 text hashes** and **209,403,907 original download bytes**. Every rendered page has the neutral shared navigation; all six shared pages and 12 per-work resource sections passed. All 4,390 existing Gita/API/download artifacts match their prior decoded checksums. All 45,582 layered reading artifacts preserve their bytes, with 6,426 differing only in the reviewed Quran tafsir source-lock path relocation; reversing that exact metadata path restores each prior checksum. Source text, rights, notes and review state remain unchanged.
+
+The compiler's SQL-backed sample check initially refused a stale chapter cache retaining the retired source-lock path. The cache key now includes the entire layer-manifest checksum, and the full regenerated build and exact samples pass. This changes offline cache invalidation, not source content or hosted database state.
+
+Final local gates passed: corpus validation, **87 JavaScript tests**, TypeScript, ESLint, repository boundary/link checks, production build and whitespace checks. The final app build retains the exact stylesheet referenced by the staged HTML. The disposable PostgreSQL fixture was stopped with state preserved. Local receipts are under ignored `work/library-neutrality/` and the release directory; B2 staging and complete remote inventory verification passed for all **96,806 objects** (681,564,153 stored bytes), including compressed lengths, SHA-256 metadata, MIME types and server-validated upload SHA-1. The operator used only the existing `openartha` bucket and did not activate the site. PR/deployment receipts remain pending.
+
+The dated implementation record below predates this follow-up; its former Gita-led homepage/navigation decisions are superseded by this neutrality requirement.
+
+Historical implementation/import record. Current production architecture and setup are maintained only in [the architecture guide](../architecture.md). Bundled Gita bodies and request-time D1 reading are retired by the Backblaze publication migration; retain historical source and rollback evidence.
 
 
 Current scope update (2026-11-15): standalone `hebrew-bible` / Ruth and `ashtavakragita` were explicitly removed, including stored data and exclusive sources. Bible’s Ruth and its shared Hebrew witness remain. See [removal milestone](remove-research-texts.md), which supersedes the historical preservation and publication scope below.
@@ -30,7 +84,7 @@ Completed 2026-11-14 local time (2026-11-15 UTC). TypeScript, lint, production b
 
 Independent review found and resolved repeated-query handling, surah-opening basmala omission and missing displayed bibliographic credits. Only fixed, parameterized SELECT queries were added; public release and database structure are unchanged. No browser, remote database access or D1 query was used for this website milestone. Generated client JavaScript contains no PostgreSQL URL or database binding name.
 
-Evidence: [website report](../reports/multi-text-website.md), [independent HTTP receipt](../../research/corpus-model/reader-pages.json), [verification script](../../scripts/corpus-lab/verify-reader-pages.py). Earlier corpus/API receipts remain historical and are not represented as website verification.
+Evidence: [website report](../reports/multi-text-website.md), [independent HTTP receipt](../../research/corpus-model/reader-pages.json), [verification script](../../scripts/corpus/verify-reader-pages.py). Earlier corpus/API receipts remain historical and are not represented as website verification.
 
 ## Initial completion (historical)
 

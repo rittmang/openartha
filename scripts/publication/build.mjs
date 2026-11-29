@@ -14,6 +14,8 @@ import { layerManifest } from '../../app/lib/reading-layers.ts';
 const requestedWorks=process.argv.flatMap((argument,index)=>argument==='--work'?[process.argv[index+1]]:[]);
 const selectedWorks=requestedWorks.length?[...new Set(requestedWorks)]:['gita','bible','quran'];assert(selectedWorks.every(w=>['gita','bible','quran'].includes(w)),'Unsupported work');
 const sha=x=>createHash('sha256').update(x).digest('hex');
+// Source metadata can change without changing the immutable text revision ID.
+const layerManifestChecksum=sha(JSON.stringify(layerManifest));
 const parity=JSON.parse(readFileSync('work/publication/master-parity.json','utf8'));assert.equal(parity.status,'passed');assert.equal(parity.release,currentRelease.id);
 let release='reading-'+sha(JSON.stringify([currentRelease.checksum,layerManifest.id,parity.tables,readFileSync('scripts/publication/render.tsx','utf8')])).slice(0,24);
 let directory='work/publication/'+release;mkdirSync(directory+'/objects',{recursive:true});
@@ -44,7 +46,7 @@ try{
   for(const section of sections){
    let cursor;do{
     const query={path:JSON.stringify(section.path),scope:'section',limit:'50',layers:'1',...(cursor?{cursor}:{})};
-    const cacheFile='work/publication/cache/'+sha(JSON.stringify([parity.tables,layerManifest.id,query,work]))+'.gz';
+    const cacheFile='work/publication/cache/'+sha(JSON.stringify([parity.tables,layerManifestChecksum,query,work]))+'.gz';
     const page=existsSync(cacheFile)?JSON.parse(gunzipSync(readFileSync(cacheFile))):await read(work,'passages',query);
     mkdirSync('work/publication/cache',{recursive:true});if(!existsSync(cacheFile))writeFileSync(cacheFile,gzipSync(Buffer.from(JSON.stringify(page))));
     function verify(value){if(!value||typeof value!=='object')return;if(typeof value.text==='string'&&typeof value.checksum==='string')assert.equal(sha(value.text),value.checksum);if(typeof value.displayText==='string')assert.equal(sha(value.displayText),value.displayChecksum);for(const v of Object.values(value))verify(v);}
@@ -89,7 +91,7 @@ try{
  }
  for(const author of R.publicCommentaryAuthors)await html(`/gita/commentaries/${author.id}`);
  }
- for(const path of ['/','/texts','/gita','/bible','/quran','/gita/commentaries','/data','/sources','/methodology','/valmiki-ramayana','/ramcharitmanas','/diamond-sutra'])await html(path);
+ for(const path of ['/','/texts','/commentaries','/gita','/bible','/quran','/gita/commentaries','/data','/sources','/methodology','/valmiki-ramayana','/ramcharitmanas','/diamond-sutra'])await html(path);
  for(const group of new Set(sectionsFor(getText('bible')).map(s=>s.group)))if(group)await html('/bible/'+group);
  if(selectedWorks.includes('gita')) object('gita/search-index.json',readFileSync('work/derived/gita-search-index.json','utf8'),'application/json; charset=utf-8');
  if(selectedWorks.includes('gita')) object('gita/core.json',corpus,'application/json; charset=utf-8');

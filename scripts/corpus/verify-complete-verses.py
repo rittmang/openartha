@@ -19,7 +19,7 @@ import sqlite3
 import sys
 import time
 from urllib.error import HTTPError
-from urllib.parse import quote, unquote, urlencode, urljoin, urlparse
+from urllib.parse import quote, unquote, urlencode, urlparse
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 import xml.etree.ElementTree as ET
 

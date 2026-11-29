@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import test from 'node:test';
-import { arnoldAlignmentFingerprint, attachArnoldFirstReview, reviewStatistics, sha256, validateArnoldChapterReview } from '../scripts/lib/arnold-review.mjs';
+import { arnoldAlignmentFingerprint, attachArnoldFirstReview, reviewStatistics, sha256, validateArnoldChapterReview } from '../scripts/review/gita/arnold-review.mjs';
 
 const directory = new URL('../research/arnold-first-review/', import.meta.url);
 const manifest = JSON.parse(await readFile(new URL('input-manifest.json', directory), 'utf8'));

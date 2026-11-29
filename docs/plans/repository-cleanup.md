@@ -1,6 +1,6 @@
 # Repository cleanup and corpus standards
 
-Status: complete. PR #3 merged and Cloudflare deployment succeeded on November 28, 2026 (November 29 UTC). The user confirmed local review and authorized PR creation, merge and deployment with “pr merge deploy” on November 28, 2026.
+Status: PR #3 completed and deployed. The requested second repository-wide audit is complete with additional fixes validated and committed locally on `chore/repository-audit-followup`; those follow-up changes are now authorized for PR, merge and deployment, together with the shared-page neutrality milestone. The user confirmed local review and authorized the original PR creation, merge and deployment with “pr merge deploy” on November 28, 2026.
 
 ## Goal and agreed architecture
 
@@ -67,3 +67,53 @@ No source text, public route, API envelope or active publication pin changed. Fu
 - Cloudflare Worker `openartha` version: `f31c884d-3b13-46f3-a3d8-5ffcafabf6ed`. The workflow log reports the Worker and its triggers deployed successfully; the local log is retained under ignored `work/repository-cleanup/cloudflare-deployment.log`.
 - Active Bible/Quran/site and Gita publication pins remain unchanged. No new local publication was uploaded or activated.
 - No browser or post-deployment application checks were performed, per `AGENTS.md`. Completion is established by the deployment workflow outcome and deployment log. This documentation-only receipt is committed with `[skip ci]` to avoid another deployment.
+
+## Second audit
+
+Requested after deployment on November 28, 2026. Re-examine every tracked area for obsolete files, unused code/assets/dependencies, broken active instructions, inconsistent tool locations, and generated-file or corpus-boundary violations. Preserve source/provenance evidence and avoid assuming an unreferenced operator is dead. Work remains local until the concrete follow-up is ready for review; no hosted data or deployed application checks are part of this audit.
+
+- [x] Inventory all tracked areas and examine active code/tool/documentation dependencies.
+- [x] Fix verified leftovers and add proportionate regression guards.
+- [x] Run relevant local checks and record findings, intentional retentions, and remaining limits.
+
+### Findings fixed
+
+- Removed the unreferenced early heuristic review-scoring script, the empty Next configuration, the unused author-list CSS and unused runtime exports. Removed nine unused Python imports; TypeScript now rejects unused local declarations and parameters.
+- Moved Gita validators under `scripts/corpus/`, review/parsing tools under `scripts/review/gita/` and the independent V1/V2 auditor under `scripts/api/`. Updated all active callers. Review preparation writes only new packets under ignored `work/`, refuses existing destinations and leaves pinned research evidence alone. Existing Arnold evidence can still be validated independently.
+- Moved the exact reviewed Bensly transcription beside the Bible source locks and added it to the work's shared input inventory. Its historical source identity and checksum stay unchanged. The separate unpublished Ramayana/Manas experimental lock now lives with its research evidence, rather than executable tools.
+- Replaced the PostgreSQL operator README with current responsibilities and safeguards; retained its original migration procedures in a dated report. Moved the dated V3 verification record into `docs/reports/`. Replaced the research directory's stale operational introduction with an evidence index while retaining the complete original storage-experiment report byte-for-byte in `storage-experiment.md`.
+- Corrected obsolete D1 retrieval and pending-activation statements in the roadmap/API guide. Updated `llms.txt` and product context for the three available readers. Marked superseded deployment/rename status in older milestone plans explicitly as historical.
+- Added `.dev.vars*` to Git's ignored secret configuration. Git-based tests verify the documented environment/Cloudflare secret filenames are actually ignored.
+- Added `pnpm repository:validate`, included by normal corpus validation and tests. It resolves aliases, path traversal, re-exports and imports before checking runtime boundaries; rejects new text-bearing/oversized catalogues and per-reference inventories; checks tool/source-lock placement, public assets, retired D1 dependencies/configuration and documentation links, including plans and reports. Work roots and input folders reject symlinks.
+- The final diff review found and repaired 14 broken documentation links. Current architecture and moved-tool links resolve locally; links to retired experiments now point to exact files in pinned Git history, verified from local Git objects. Historical findings and receipts are unchanged.
+- TEI schema validation now reuses its existing cache under ignored `work/cache/tei/`, matching the documented first-run behavior instead of fetching it on every validation.
+
+### Audit evidence and local checks
+
+- Inventoried **600 baseline tracked files** at `2b35e614ad30eefdcefbfb469cff09510180d759`; the follow-up contains **603 files**, with small guides/guards added and original evidence retained.
+- Parsed/resolved **156 code modules** from **40 framework/configuration entry points**: no unresolved local imports, orphaned runtime modules or unused runtime exports remain in the static audit. Standalone operators were reviewed separately because they are explicit command-line tools, not runtime dependencies. All 39 Python modules parse; the unused-import scan is clear.
+- Checked all **77 runtime source modules**, **11 catalogues** and **57 Markdown documents** with the repository guard. This includes all 46 Markdown files under `docs/`, plus root, corpus and tool guides. No active old-tool paths or obsolete migration-status strings remain in the searched maintained surfaces.
+- **312 protected source, rights, catalogue, publication-pin and evidence files** match their pre-audit Git bytes, including intentional relocations. The only input-manifest change inventories the already reviewed Bible transcription. No reading body, approval label, release catalogue or active publication pin changed.
+- Regenerated all **71 Bible witness-recovery references and paired Roman readings** from the relocated source into scratch: the complete 187,132-byte reading artifact matches the frozen input byte-for-byte. The unchanged research lock still parses all eight Ramayana/Manas datasets with their recorded record counts, without acquisition or database writes.
+- `pnpm corpus:validate`, **87 JavaScript tests**, **48 independent Python source tests**, TypeScript with unused-declaration checks, ESLint, production build and whitespace checks passed. The source-backed Python checks use the explicitly selected existing `work/corpus-model/reading.sqlite` snapshot. After expanding documentation coverage, reran the guard and all seven repository-layout tests successfully; whitespace checks remained clear.
+- Exercised the relocated review CLIs: 700 prepared records across 18 chapters; existing-output and evidence-directory refusal; source inspection; validation of all existing Arnold review records. The compatibility auditor retains explicit-origin and argument validation.
+
+Detailed audit reports and logs are in ignored `work/repository-cleanup/second-audit-*`. No browser, hosted data operation, production request, push or deployment was used for this follow-up.
+
+### Intentional retentions and assurance limit
+
+Supported immutable V3 releases retain their original Gita reference inventories; new works must use database-backed reference systems, and the new guard enforces that distinction. Per-run receipts may repeat schema/metadata bytes because the separate run context is evidence. Copyright/license notices, public API specifications, public rights metadata and installed contributor skills are maintained assets, not corpus-output junk. Historical bootstrap/replay operators remain isolated recovery/audit tools with current guidance distinguishing them from onboarding future works. Ignored source caches and frozen import packages were not pruned.
+
+No confirmed cleanup finding remains open in this audit of the current tracked tree. Static analysis, tests and source comparisons establish the checks listed above; they do not prove that no future maintainer will find another simplification or that arbitrary new code can never bypass a boundary. The first sweep missed real items; an absolute “100% nothing left” claim would exceed this evidence.
+
+### Follow-up publication authorization
+
+The user confirmed local review with “ok pr merge deploy” on November 28, 2026. Publish the second audit and library-neutrality changes together. Rebuild all three works and shared HTML, verify master parity read-only, stage the existing `openartha` B2 bucket, and activate the reviewed immutable pin through a checked PR and Cloudflare deployment. No browser or post-deployment application checks are authorized or planned. Publication and deployment receipts remain pending.
+
+Publication validation found a stale chapter-cache entry retaining the Quran tafsir source-lock path from before the folder migration. The cache key used the unchanged layer release ID; it now includes the complete layer-manifest checksum. The SQL-backed exact-reading assertion refused the stale build before upload. Regeneration must preserve every reading byte except the reviewed source-lock path relocation in source metadata.
+
+Follow-up publication is ready for PR: `reading-6fa606dc520a5e9b84e6f24e` rebuilds every work and shared page. All 96,806 objects were staged and independently inventoried in the existing `openartha` bucket. The local pin is installed; corpus validation, 87 JavaScript tests, TypeScript, ESLint, production build and repository guards pass. The independent output audit verified 589,201 text hashes, preserved original downloads and neutral navigation on all 46,834 HTML pages. The source-lock path relocation is the only reading-JSON metadata difference. See the [website milestone](multi-text-website.md) for the complete publication receipt. Merge and Cloudflare deployment are pending.
+
+### PR #4 CI portability correction
+
+The first validation run on `07e7464` failed because 22 historical Quran screenshot/observation links targeted ignored `work/` files present on the maintainer machine but absent in a fresh checkout. The link guard previously checked local existence alone. Those references now explicitly identify local-only evidence as code paths, with observation text and original paths preserved. The guard now requires relative Markdown link targets to be tracked files/directories as well as locally present. A regression fixture checks that an existing ignored artifact is rejected while tracked file/directory links pass. Validation passed in an isolated Git-index fixture copied from repository files with no local `work/` artifacts or credentials: full corpus validation and all **88 JavaScript tests**, including the new ignored-file regression. ESLint, focused repository tests and whitespace checks pass. The temporary checkout was removed after verification; logs remain under ignored `work/library-neutrality/ci-fix-*`. The next PR check remains pending; staged publication bytes and pin are unchanged.

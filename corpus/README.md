@@ -22,4 +22,6 @@ Source payloads retain their original import contracts and review states. A Gita
 
 Generated search/TEI output lives in ignored `work/derived/`. Publication JSON/HTML and historical download bodies live in B2, with optional local copies under ignored `work/`. `public/` contains application assets, fonts, rights and API specifications; it contains no corpus download bodies.
 
+`pnpm repository:validate` resolves runtime import paths, checks maintained documentation links, rejects misplaced tools/downloads and limits each runtime catalogue to 1 MiB with no text bodies. Two immutable API releases retain their original Gita reference inventories for compatibility; new works must use database-backed reference systems. Required license notices remain metadata.
+
 The archive index pins the existing Gita downloads to their immutable B2 release. `pnpm corpus:restore-downloads` restores and checks those bytes into `work/archives/gita-downloads/` for offline audits or publication. Public `/data/...` URLs are unchanged. The historical Gita preservation index retains old file names as **database identities** and maps retained records to their current locations; those strings are not instructions to recreate old folders in the repository.

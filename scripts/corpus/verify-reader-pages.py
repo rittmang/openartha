@@ -19,7 +19,7 @@ import sys
 import time
 from xml.etree import ElementTree
 from urllib.error import HTTPError
-from urllib.parse import quote, urlencode, urljoin, urlparse
+from urllib.parse import quote, urlencode, urlparse
 from urllib.request import build_opener, HTTPRedirectHandler, Request
 
 

@@ -8,7 +8,6 @@ the Quran.com API or a third-party scraper's software licence.
 """
 import argparse
 from concurrent.futures import ThreadPoolExecutor
-import hashlib
 from html.parser import HTMLParser
 import importlib.util
 import json

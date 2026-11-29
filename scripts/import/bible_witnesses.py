@@ -2,13 +2,11 @@
 """Pinned supplemental Bible witnesses with explicit, source-backed boundaries.
 
 This module never writes to a database. ``generate`` is offline; ``acquire``
-downloads only inputs enumerated and SHA-256 pinned in the adjacent lock file.
+downloads only inputs enumerated and SHA-256 pinned in the work's source lock file.
 """
 import argparse
-import collections
 import concurrent.futures
 import csv
-import difflib
 import hashlib
 import html
 import importlib.util

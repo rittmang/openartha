@@ -1,6 +1,8 @@
 # Generalized multicultural corpus model plan
 
-Historical implementation/import record. Current production architecture and setup are maintained only in [the architecture guide](../../architecture.md). Bundled Gita bodies and request-time D1 reading are retired by the Backblaze publication migration; retain historical source and rollback evidence.
+Current disposition — November 28, 2026: The PostgreSQL/V3 milestone was subsequently deployed, and ordinary reads now use B2 publications. The dated status and D1 rollout statements below are historical. See [current architecture](../architecture.md) and [the completed cleanup deployment](repository-cleanup.md#publication).
+
+Historical implementation/import record. Current production architecture and setup are maintained only in [the architecture guide](../architecture.md). Bundled Gita bodies and request-time D1 reading are retired by the Backblaze publication migration; retain historical source and rollback evidence.
 
 
 Current scope update (2026-11-15): standalone `hebrew-bible` / Ruth and `ashtavakragita` were explicitly removed, including stored data and exclusive sources. Bible’s Ruth and its shared Hebrew witness remain. See [removal milestone](remove-research-texts.md), which supersedes the historical preservation and publication scope below.
@@ -120,7 +122,7 @@ Two independent audits passed. The source audit derived expectations directly fr
 
 Explicit Gita source acquisition and a complete import using that isolated clone were also exercised without changing the original cache. Byte-identical release checksums currently assume the same local evidence-path layout; replace those paths with storage-independent source locators before freezing the production format. No experiment blocker remains. The broader fixture matrix and production milestones remain open, with no claim of a universally optimal or complete scholarly schema.
 
-Results and reproduction: [experiment report](../../research/corpus-model/README.md), [machine-readable results](../../research/corpus-model/results.json), [source catalogue](../../research/corpus-model/source-catalog.json). Independent reviews and PostgreSQL results will be linked from that report.
+Results and reproduction: [experiment report](../../research/corpus-model/storage-experiment.md), [machine-readable results](../../research/corpus-model/results.json), [source catalogue](../../research/corpus-model/source-catalog.json). Independent reviews and PostgreSQL results will be linked from that report.
 
 ### Valmiki Ramayana / Ramcharitmanas confirmation — November 14, 2026
 

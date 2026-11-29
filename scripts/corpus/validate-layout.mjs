@@ -16,12 +16,20 @@ export async function filesBelow(directory) {
 const sha256 = value => createHash('sha256').update(value).digest('hex');
 export async function validateLayout({ update = false } = {}) {
   const allowed = ['README.md', 'archives', 'catalogs', 'publication', 'works'];
-  for (const item of await readdir('corpus')) assert(allowed.includes(item), `Unexpected corpus root: ${item}`);
+  for (const item of await readdir('corpus', { withFileTypes: true })) {
+    assert(allowed.includes(item.name), `Unexpected corpus root: ${item.name}`);
+    assert(!item.isSymbolicLink(), `Corpus roots must not be symlinks: ${item.name}`);
+  }
   const summary = [];
-  for (const workId of (await readdir('corpus/works')).sort()) {
+  for (const work of (await readdir('corpus/works', { withFileTypes: true })).sort((a, b) => a.name.localeCompare(b.name))) {
+    const workId = work.name;
+    assert(work.isDirectory() && !work.isSymbolicLink(), `Work inputs must be directories: ${workId}`);
     assert.match(workId, /^[a-z][a-z0-9-]*$/);
     const directory = `corpus/works/${workId}`;
-    for (const item of await readdir(directory)) assert(['manifest.json', 'records', 'sources'].includes(item), `Unexpected work input: ${directory}/${item}`);
+    for (const item of await readdir(directory, { withFileTypes: true })) {
+      assert(['manifest.json', 'records', 'sources'].includes(item.name), `Unexpected work input: ${directory}/${item.name}`);
+      assert(!item.isSymbolicLink(), `Work inputs must not be symlinks: ${directory}/${item.name}`);
+    }
     const manifestPath = `${directory}/manifest.json`;
     const manifest = JSON.parse(await readFile(manifestPath, 'utf8'));
     assert.equal(manifest.schemaVersion, 1);

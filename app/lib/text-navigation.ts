@@ -21,7 +21,7 @@ const index = navigation as Navigation;
 if (index.release !== currentRelease.id) throw new Error('Reader navigation must match the public corpus release.');
 export const sectionsFor = (text: TextInfo) => index.works[text.id]?.sections || [];
 export const readingLanguage = (text: TextInfo) => index.works[text.id]?.language || text.language;
-export const samePath = (a: readonly string[], b: readonly string[]) => a.length === b.length && a.every((part, i) => part === b[i]);
+const samePath = (a: readonly string[], b: readonly string[]) => a.length === b.length && a.every((part, i) => part === b[i]);
 export const sectionFor = (text: TextInfo, path: string[]) => sectionsFor(text).find((section) => samePath(section.path, path));
 export function referenceLabel(text: TextInfo, path: string[]) {
   const section = sectionFor(text, path.slice(0, -1));

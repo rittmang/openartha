@@ -128,11 +128,11 @@ Before release, implement the bounded exporter and selected UI/HTML delivery pat
 
 ## Reproduction and retained evidence
 
-- [Offline full Bible measurement](../../scripts/scale/measure-bible.py); input data stays under ignored `work/`. The measurement refuses to overwrite an existing fixture.
-- [Disposable PostgreSQL benchmark](../../scripts/scale/verify-postgres-capacity.py), default stages `1,10,100,1000`. Needs local Postgres.app and at least 40 GiB free scratch disk; it never reads hosted credentials.
-- [Local workerd/R2 verification](../../scripts/scale/verify-delivery.mjs), run with `pnpm exec node scripts/scale/verify-delivery.mjs` using the already installed Wrangler/Miniflare dependency.
-- [Streaming prototype](../../scripts/scale/stream-reader-worker.mjs), experimental and not deployed.
-- [Capacity arithmetic](../../scripts/scale/build-capacity-model.py), run after the experiments complete.
+- [Offline full Bible measurement](https://github.com/rittmang/openartha/blob/db6e4ee0caa3ca2476e74a29ff45207671b04bec/scripts/scale/measure-bible.py); input data stays under ignored `work/`. The measurement refuses to overwrite an existing fixture.
+- [Disposable PostgreSQL benchmark](https://github.com/rittmang/openartha/blob/db6e4ee0caa3ca2476e74a29ff45207671b04bec/scripts/scale/verify-postgres-capacity.py), default stages `1,10,100,1000`. Needs local Postgres.app and at least 40 GiB free scratch disk; it never reads hosted credentials.
+- [Local workerd/R2 verification](https://github.com/rittmang/openartha/blob/db6e4ee0caa3ca2476e74a29ff45207671b04bec/scripts/scale/verify-delivery.mjs), run with `pnpm exec node scripts/scale/verify-delivery.mjs` using the already installed Wrangler/Miniflare dependency.
+- [Streaming prototype](https://github.com/rittmang/openartha/blob/db6e4ee0caa3ca2476e74a29ff45207671b04bec/scripts/scale/stream-reader-worker.mjs), experimental and not deployed.
+- [Capacity arithmetic](https://github.com/rittmang/openartha/blob/db6e4ee0caa3ca2476e74a29ff45207671b04bec/scripts/scale/build-capacity-model.py), run after the experiments complete.
 - [Bible measurement receipt](../../research/corpus-model/scale-1000/bible-measurements.json), [PostgreSQL receipt](../../research/corpus-model/scale-1000/postgres-capacity.json), [delivery receipt](../../research/corpus-model/scale-1000/delivery-verification.json), [capacity model](../../research/corpus-model/scale-1000/capacity-model.json).
 - [Official-source receipts](../../research/corpus-model/scale-1000/sources/receipts.json), with retrieval times and hashes. The PlanetScale local snapshot omits public example connection parameters; its sanitized hash is recorded separately. Two failed exploratory URLs are recorded as failures and are not evidence.
 

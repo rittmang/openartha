@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { artifactFor, createArtifactDelivery } from '../app/lib/artifact-delivery.ts';
 const request=(path,init)=>new Request('https://openartha.test'+path,init);
 test('bounded routes: ordinary pages and APIs select artifacts, dynamic searches remain separate',()=>{
- for(const path of ['/','/bible/GEN/1','/bible/GEN/1/1','/quran/2/255','/gita/2/47','/gita/commentaries/edwin-arnold/1','/api/reader/bible/GEN/1/1','/api/v2/passages/gita/2/47','/data/gita-1.0.0-rc.1/gita.json'])assert(artifactFor(request(path)),path);
+ for(const path of ['/','/commentaries','/bible/GEN/1','/bible/GEN/1/1','/quran/2/255','/gita/2/47','/gita/commentaries/edwin-arnold/1','/api/reader/bible/GEN/1/1','/api/v2/passages/gita/2/47','/data/gita-1.0.0-rc.1/gita.json'])assert(artifactFor(request(path)),path);
  for(const path of ['/bible?q=light','/bible/edition','/bible/source/unit_abc','/api/v3/works','/gita?cursor=a&cursor=b','/gita?_rsc=a'])assert.equal(artifactFor(request(path)),undefined,path);
  assert.equal(artifactFor(request('/gita',{method:'POST'})),undefined);
  assert.equal(artifactFor(request('/gita',{headers:{rsc:'1'}})),undefined);

@@ -11,7 +11,6 @@ from pathlib import Path
 import re
 import sqlite3
 import struct
-import sys
 from urllib.request import Request, urlopen
 import xml.etree.ElementTree as ET
 import zipfile

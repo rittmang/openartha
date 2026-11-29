@@ -1,6 +1,6 @@
 # V2 commentary corpus plan
 
-Historical implementation/import record. Current production architecture and setup are maintained only in [the architecture guide](../../architecture.md). Bundled Gita bodies and request-time D1 reading are retired by the Backblaze publication migration; retain historical source and rollback evidence.
+Historical implementation/import record. Current production architecture and setup are maintained only in [the architecture guide](../architecture.md). Bundled Gita bodies and request-time D1 reading are retired by the Backblaze publication migration; retain historical source and rollback evidence.
 
 Status: full-source research preview deployed; stable editorial release remains blocked on human review
 

@@ -2,6 +2,8 @@
 
 Status: deployed
 
+Current disposition — November 28, 2026: The dated Gita-first actions and proof counts below describe the earlier product. The [library neutrality follow-up](multi-text-website.md#library-neutrality-follow-up--november-28-2026) supersedes those recommendations for shared pages, navigation, metadata and recovery links. Work-specific pages retain their own accurate scope.
+
 Last updated: 2026-08-27
 
 Related milestone: [OpenArtha rebrand and text-scoped API plan](./openartha-rebrand.md)

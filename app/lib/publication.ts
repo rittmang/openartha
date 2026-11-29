@@ -1,5 +1,4 @@
 import pin from '../../corpus/publication/active.json' with { type: 'json' };
-export const publication = pin;
 export async function publishedJson<T>(key: string, work?: string): Promise<T> {
   const workPins: Record<string,string> = pin.workReleases;
   const workId = work || key.split('/')[0];

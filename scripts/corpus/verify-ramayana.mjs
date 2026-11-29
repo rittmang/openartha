@@ -5,7 +5,7 @@ import { canonical, counts, createStore, importDatasets, resolveReference, sha25
 import { verifyDataset } from './verify.mjs';
 
 const directory = 'work/corpus-model/sources/ramayana-check';
-const lock = JSON.parse(await readFile('scripts/corpus/ramayana-sources.lock.json', 'utf8'));
+const lock = JSON.parse(await readFile('research/corpus-model/ramayana-sources.lock.json', 'utf8'));
 await mkdir(directory, { recursive: true });
 for (const source of lock) {
   const file = `${directory}/${source.file}`;

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Publication-only Backblaze operator. Never prints credentials or touches another bucket."""
-import argparse, base64, concurrent.futures, hashlib, http.client, json, os, threading, urllib.error, urllib.request
+import argparse, base64, concurrent.futures, hashlib, http.client, json, threading, urllib.error, urllib.request
 from pathlib import Path
 BUCKET = 'openartha'
 

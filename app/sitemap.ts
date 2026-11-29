@@ -6,7 +6,7 @@ import { sectionsFor } from '@/app/lib/text-navigation';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://openartha.rittmang.xyz';
-  const staticRoutes = ['', '/texts', ...texts.map((text) => textHref(text)), '/gita/commentaries', '/sources', '/data', '/methodology'];
+  const staticRoutes = ['', '/texts', '/commentaries', ...texts.map((text) => textHref(text)), '/gita/commentaries', '/sources', '/data', '/methodology'];
   return [
     ...staticRoutes.map((route) => ({ url: `${base}${route}`, changeFrequency: 'monthly' as const, priority: route === '' ? 1 : .8 })),
     ...texts.filter((text) => text.available && text.id !== 'gita').flatMap((text) => [

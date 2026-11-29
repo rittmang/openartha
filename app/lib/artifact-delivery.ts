@@ -34,7 +34,7 @@ export function artifactFor(request: Request): { key: string; api: boolean; work
     const canonical = path.replace(/\/works\/gita\/passages\//, '/passages/gita/');
     return { key: `api/${digest([canonical, format])}.${format === 'markdown' ? 'md' : 'json'}`, api: true, work: 'gita' };
   }
-  const html = /^\/(?:gita(?:\/(?:\d+(?:\/\d+)?|commentaries(?:\/[a-z0-9-]+(?:\/\d+)?)?))?|bible(?:\/[A-Z0-9]+(?:\/\d+(?:\/[\d-]+)?)?)?|quran(?:\/\d+(?:\/\d+)?)?|texts|sources|data|methodology|valmiki-ramayana|ramcharitmanas|diamond-sutra)?$/.test(path);
+  const html = /^\/(?:gita(?:\/(?:\d+(?:\/\d+)?|commentaries(?:\/[a-z0-9-]+(?:\/\d+)?)?))?|bible(?:\/[A-Z0-9]+(?:\/\d+(?:\/[\d-]+)?)?)?|quran(?:\/\d+(?:\/\d+)?)?|texts|commentaries|sources|data|methodology|valmiki-ramayana|ramcharitmanas|diamond-sutra)?$/.test(path);
   const futureReading = /^\/[a-z][a-z0-9-]{0,63}(?:\/[A-Za-z0-9._~-]{1,128}){0,16}$/.test(path) && !/^\/(api|_next|commentaries)(?:\/|$)/.test(path) && !/\/(edition|source)(?:\/|$)/.test(path);
   if (!html && !futureReading) return;
   const entries = [...url.searchParams.entries()];

@@ -4,7 +4,7 @@ OpenArtha is an open, source-aware library for reading primary texts, comparing 
 
 Production: https://openartha.rittmang.xyz
 
-The stable `gita-1.0.0` corpus is intentionally blocked until every passage receives two independent human review passes.
+Shared pages describe the library; coverage, source rights and review requirements belong to each edition. Choose a text at `/texts`, explore available interpretations at `/commentaries`, and consult the per-text sections of `/sources`, `/data` and `/methodology`. The stable Gita release retains its requirement for two independent human review passes per passage.
 
 ## Architecture and operation
 
