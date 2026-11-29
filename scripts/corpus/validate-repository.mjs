@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { execFileSync } from 'node:child_process';
 import { existsSync, realpathSync } from 'node:fs';
 import { readFile, readdir } from 'node:fs/promises';
 import { dirname, relative, resolve } from 'node:path';
@@ -64,16 +65,25 @@ export function validateCatalogue(file, document, bytes) {
   visit(document);
 }
 
-export async function validateDocumentation() {
-  const files = ['README.md', 'CONTRIBUTING.md', 'AGENTS.md', '.agents/product-marketing.md', 'corpus/README.md',
+export async function validateDocumentation(files) {
+  files ??= ['README.md', 'CONTRIBUTING.md', 'AGENTS.md', '.agents/product-marketing.md', 'corpus/README.md',
     ...await filesBelow('docs'), ...await filesBelow('scripts')]
     .filter(file => file.endsWith('.md'));
+  // Local scratch evidence must not make a link pass only on one machine.
+  const repositoryPaths = new Set();
+  for (const file of execFileSync('git', ['ls-files', '-z'], { encoding: 'utf8' }).split('\0').filter(Boolean)) {
+    for (let path = file; path !== '.'; path = dirname(path)) repositoryPaths.add(path);
+  }
   for (const file of files) {
     const source = await readFile(file, 'utf8');
     for (const [, link] of source.matchAll(/\]\(([^\s)]+)/g)) {
       const target = link.split('#')[0].replace(/^<|>$/g, '');
       if (!target || /^(?:[a-z][a-z0-9+.-]*:|\/)/i.test(target)) continue;
-      assert(existsSync(resolve(dirname(file), decodeURIComponent(target))), `${file}: broken maintained link ${target}`);
+      const resolved = resolve(dirname(file), decodeURIComponent(target));
+      const path = relative(root, resolved).replaceAll('\\', '/') || '.';
+      assert(path === '.' || repositoryPaths.has(path),
+        `${file}: maintained link must target a tracked file or directory: ${target}; record local-only artifacts as code paths.`);
+      assert(existsSync(resolved), `${file}: broken maintained link ${target}`);
     }
   }
   return files.length;

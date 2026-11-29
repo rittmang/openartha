@@ -1,9 +1,10 @@
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
-import { readFile } from 'node:fs/promises';
+import { mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
+import { join } from 'node:path';
 import test from 'node:test';
 import { validateLayout } from '../scripts/corpus/validate-layout.mjs';
-import { validateCatalogue, validateRepository, validateRuntimeSource } from '../scripts/corpus/validate-repository.mjs';
+import { validateCatalogue, validateDocumentation, validateRepository, validateRuntimeSource } from '../scripts/corpus/validate-repository.mjs';
 import { verifyPreservedDocument } from '../scripts/corpus/preservation.mjs';
 
 test('every work uses the same complete, checksummed input manifest', async () => {
@@ -23,6 +24,23 @@ test('small Gita runtime catalogues are exact source projections', async () => {
 
 test('active runtime, tools, catalogues, assets and maintained links respect repository boundaries', async () => {
   await validateRepository();
+});
+
+test('maintained links cannot depend on ignored evidence present only in the local workspace', async () => {
+  await mkdir('work', { recursive: true });
+  const directory = await mkdtemp('work/documentation-link-test-');
+  const file = join(directory, 'README.md');
+  try {
+    await writeFile(join(directory, 'evidence.txt'), 'Local audit evidence.');
+    await writeFile(file, '[Evidence](./evidence.txt)');
+    await assert.rejects(validateDocumentation([file]), /must target a tracked file or directory/);
+    await writeFile(file, '[Missing guide](../../docs/missing-guide.md)');
+    await assert.rejects(validateDocumentation([file]), /must target a tracked file or directory/);
+    await writeFile(file, '[Guide](../../README.md) [Catalogues](../../corpus/catalogs/)');
+    assert.equal(await validateDocumentation([file]), 1);
+  } finally {
+    await rm(directory, { recursive: true, force: true });
+  }
 });
 
 test('runtime boundaries reject re-exports, aliases, traversal and computed offline imports', () => {
