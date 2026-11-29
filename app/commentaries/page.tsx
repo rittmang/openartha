@@ -1,29 +1,42 @@
 import type { Metadata } from 'next';
-import { commentaryAuthors, commentaryFieldLabels, commentarySource, publicCommentaryWitnessCount } from '@/app/lib/commentaries';
-import { StatusPill } from '@/components/status-pill';
+import { publicCommentaryAuthors } from '@/app/lib/commentaries';
+import { readingSources } from '@/app/lib/reading-layers';
+import { readingRevision } from '@/app/lib/reading-assembler';
+import { readingTexts, sourceEditionTitle, textHref } from '@/app/lib/text-catalog';
+import { WorkNavigation } from '@/components/work-navigation';
+
 export const metadata: Metadata = {
-  title: 'Translations and commentaries on the Bhagavad Gita',
-  description: `Compare ${publicCommentaryWitnessCount} supplied translations and commentaries from ${commentaryAuthors.length} authors across Sanskrit, English, and Hindi, aligned verse by verse.`,
-  alternates: { canonical: '/gita/commentaries' },
+  title: 'Translations and interpretations',
+  description: 'Choose a text to compare its available translations, commentaries and translator notes, with attribution and source-specific coverage.',
+  alternates: { canonical: '/commentaries' },
 };
 
-export default function CommentariesPage() {
-  const published = commentaryAuthors.filter((author) => author.publicFields.length);
-  const witnessCount = published.reduce((total, author) => total + author.publicFields.length, 0);
-  return (
-    <main className="shell page-shell prose-page">
-      <header className="page-header split-header">
-        <div><div className="eyebrow">Interpretations across the Gita</div><h1>One text. Many paths to meaning.</h1><p>Read Sanskrit, English, and Hindi translations and commentaries beside the verses they interpret. Every reading stays linked to its source.</p></div>
-        <StatusPill>{commentarySource.status}</StatusPill>
-      </header>
-      <section aria-labelledby="published-title">
-        <div className="section-heading"><h2 id="published-title">Explore by author</h2><span>{published.length} authors · {witnessCount} translations and commentaries</span></div>
-        <div className="author-grid">{published.map((author) => <a className="author-card" key={author.id} href={`/gita/commentaries/${author.id}`}><span className="eyebrow">{author.publicFields.map((field) => commentaryFieldLabels[field]).join(' · ')}</span><h3>{author.displayName}</h3><p>{author.rightsNote}</p><span className="text-link">Read by chapter →</span></a>)}</div>
-      </section>
-      <section className="metadata-authors" aria-labelledby="license-title">
-        <div className="section-heading"><h2 id="license-title">Where these readings come from</h2><span>GPL-3.0</span></div>
-        <p>One pinned repository snapshot supplies every reading and is redistributed under GPL-3.0. The verse alignments are machine-generated and still await independent human review.</p>
-      </section>
-    </main>
-  );
+export default function InterpretationsPage() {
+  return <main className="shell page-shell prose-page">
+    <header className="page-header">
+      <div className="eyebrow">Across the library</div>
+      <h1>Read alongside other interpretations.</h1>
+      <p>Choose a text to explore the translations, commentaries and notes available for it. Coverage and review status belong to each source.</p>
+    </header>
+    <WorkNavigation label="Interpretations by text" />
+    {readingTexts.map((text) => {
+      const sources = readingSources(text.id).filter((source) => ['translation', 'commentary'].includes(source.kind));
+      const revision = readingRevision(text.id);
+      return <section className="work-section" id={text.id} key={text.id} aria-labelledby={`${text.id}-title`}>
+        <div className="section-heading"><h2 id={`${text.id}-title`}>{text.title}</h2><a href={textHref(text)}>Read and compare →</a></div>
+        <p>{text.description}</p>
+        <details>
+          <summary>Available translations and commentaries</summary>
+          <ul className="interpretation-list">
+            {text.id === 'gita' ? publicCommentaryAuthors.map((author) => <li key={author.id}><a href={`/gita/commentaries/${author.id}`}>{author.displayName}</a></li>) : <>
+              {revision?.kind === 'translation' ? <li>{sourceEditionTitle(text)} · Reference translation</li> : null}
+              {sources.map((source) => <li key={source.id}>{source.title} · {source.kind === 'commentary' ? 'Commentary or notes' : 'Translation'}</li>)}
+            </>}
+          </ul>
+          {text.id === 'gita' ? <p>The reader also includes the provisional Telang English alignment. <a href="/gita/commentaries">Explore Gita authors and chapters →</a></p> : <p>Available interpretations appear beside each reading. A source may cover only part of this text.</p>}
+        </details>
+        <div className="source-links"><a href={`/sources#${text.id}`}>Sources and rights →</a><a href={`/methodology#${text.id}`}>Review and limitations →</a></div>
+      </section>;
+    })}
+  </main>;
 }

@@ -4,7 +4,7 @@
 
 OpenArtha is an open, source-aware library for finding meaning in primary texts by reading the text, comparing interpretations, and following every reading to its source. Artha (AR-tha) means meaning, purpose, or sense in Sanskrit. Available readers cover the Gita, Bible and Quran.
 
-The current product contains the 700-verse Gita reader with 29 supplied translation/commentary fields from 22 authors, Bible and Quran readers with source-specific reading aids and interpretations, search, source and rights records, versioned Gita downloads, and read-only APIs. The Bible prefers KJV where available and retains WEB comparisons. It does not contain AI analysis or a curator chatbot.
+The current product contains Gita, Bible and Quran readers with source-specific reading aids and interpretations, work-scoped search, source and rights records, versioned Gita downloads, and read-only APIs. Shared pages provide library-wide entry points; per-text sections explain the available coverage and limits. The Gita has 700 verses and 29 supplied translation/commentary fields from 22 authors. The Bible prefers KJV where available and retains WEB comparisons. It does not contain AI analysis or a curator chatbot.
 
 ## Audiences
 
@@ -38,5 +38,6 @@ Primary action: Choose a text and start reading.
 - Explain specialist terms when they are necessary.
 - State review limits clearly. Do not imply that the release candidate has completed human review.
 - Do not claim religious authority or a definitive interpretation.
+- Shared pages, navigation, metadata and recovery links must give texts equal standing. Use library-wide actions and summaries; scope book-specific counts, licenses, review gates and examples to that book. Do not feature a default verse or book on the homepage.
 - Do not use false urgency, scarcity, popularity, or social proof.
 - Do not advertise planned AI or commentary features as if they exist.

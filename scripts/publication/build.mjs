@@ -89,7 +89,7 @@ try{
  }
  for(const author of R.publicCommentaryAuthors)await html(`/gita/commentaries/${author.id}`);
  }
- for(const path of ['/','/texts','/gita','/bible','/quran','/gita/commentaries','/data','/sources','/methodology','/valmiki-ramayana','/ramcharitmanas','/diamond-sutra'])await html(path);
+ for(const path of ['/','/texts','/commentaries','/gita','/bible','/quran','/gita/commentaries','/data','/sources','/methodology','/valmiki-ramayana','/ramcharitmanas','/diamond-sutra'])await html(path);
  for(const group of new Set(sectionsFor(getText('bible')).map(s=>s.group)))if(group)await html('/bible/'+group);
  if(selectedWorks.includes('gita')) object('gita/search-index.json',readFileSync('work/derived/gita-search-index.json','utf8'),'application/json; charset=utf-8');
  if(selectedWorks.includes('gita')) object('gita/core.json',corpus,'application/json; charset=utf-8');

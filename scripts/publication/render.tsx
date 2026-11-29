@@ -5,7 +5,8 @@ import * as Home from '../../app/page';
 import * as Gita from '../../app/gita/page';
 import * as GitaChapter from '../../app/gita/[chapter]/page';
 import * as GitaVerse from '../../app/gita/[chapter]/[verse]/page';
-import * as Authors from '../../app/commentaries/page';
+import * as Interpretations from '../../app/commentaries/page';
+import * as Authors from '../../app/gita/commentaries/page';
 import * as Author from '../../app/commentaries/[author]/page';
 import * as AuthorChapter from '../../app/commentaries/[author]/[chapter]/page';
 import * as Landing from '../../app/[text]/page';
@@ -30,6 +31,7 @@ export async function render(pathname: string, search: Record<string,string>, cs
   if(p[1]==='commentaries') {mod=p.length===2?Authors:p.length===3?Author:AuthorChapter;values={author:p[2],chapter:p[3]};}
   else {mod=p.length===1?Gita:p.length===2?GitaChapter:GitaVerse;values={chapter:p[1],verse:p[2]};}
  }else if(p[0]==='texts')mod=Library;
+ else if(p[0]==='commentaries'&&p.length===1)mod=Interpretations;
  else if(p[0]==='data')mod=Data;
  else if(p[0]==='sources')mod=Sources;
  else if(p[0]==='methodology')mod=Methodology;
