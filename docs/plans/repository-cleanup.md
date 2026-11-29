@@ -1,6 +1,6 @@
 # Repository cleanup and corpus standards
 
-Status: local implementation and validation complete. The user confirmed local review and authorized PR creation, merge and deployment with “pr merge deploy” on November 28, 2026. Publishing is in progress; no further review confirmation is needed for this cleanup.
+Status: complete. PR #3 merged and Cloudflare deployment succeeded on November 28, 2026 (November 29 UTC). The user confirmed local review and authorized PR creation, merge and deployment with “pr merge deploy” on November 28, 2026.
 
 ## Goal and agreed architecture
 
@@ -15,9 +15,9 @@ Make the repository explain and enforce the architecture in `docs/architecture.m
 - [x] Run non-browser validation and record the result and remaining limitations.
 - [x] Prepare concrete local changes and contributor instructions for review before any push/deployment.
 - [x] Receive user confirmation for PR creation, merge and deployment.
-- [ ] Commit the cleanup and open its PR.
-- [ ] Merge after required checks pass and complete the Cloudflare deployment.
-- [ ] Record the merge and deployment outcome without post-deployment application checks.
+- [x] Commit the cleanup and open its PR.
+- [x] Merge after required checks pass and complete the Cloudflare deployment.
+- [x] Record the merge and deployment outcome without post-deployment application checks.
 
 ## Decisions and safeguards
 
@@ -56,4 +56,14 @@ The initial inventory found text-specific inputs split among `corpus/gita*` and 
 
 Logs and detailed local receipts are under ignored `work/repository-cleanup/`. The generated Gita publication remains under ignored `work/publication/reading-3deab9eef94b1db4f25a23dd/` for local inspection. The temporary historical input tree was removed after replay. The disposable PostgreSQL fixture started for verification was stopped with its pre-existing state preserved.
 
-No source text, public route, API envelope or active publication pin changed. Full Bible/Quran republication was unnecessary for this structural cleanup; their source checks and reader/API regressions passed. The Gita compiler check used the existing parity-verified offline replica; this task did not query the hosted master, upload objects, deploy, browse the application, or change subscriptions/credentials. Historical reports are intentionally not rewritten into current setup instructions.
+No source text, public route, API envelope or active publication pin changed. Full Bible/Quran republication was unnecessary for this structural cleanup; their source checks and reader/API regressions passed. The Gita compiler check used the existing parity-verified offline replica; the local validation phase did not query the hosted master, upload objects, deploy, browse the application, or change subscriptions/credentials. Historical reports are intentionally not rewritten into current setup instructions.
+
+## Publication
+
+- User local-review confirmation and PR/merge/deploy authorization received November 28, 2026.
+- Cleanup commit: `1b30b5d8b8881a709f59758b1e6c3a00ee00bdf4`.
+- [PR #3](https://github.com/rittmang/openartha/pull/3) merged as `6cca28c2bf59881c67229577f7cfa3668ec15c96` after the [GitHub validation check](https://github.com/rittmang/openartha/actions/runs/46204302892) passed, with no unresolved review threads or merge conflicts.
+- [Cloudflare deployment workflow](https://github.com/rittmang/openartha/actions/runs/46204428993) succeeded for the merge commit. Corpus validation, all 84 JavaScript tests, TypeScript, ESLint, production build and deployment passed in GitHub Actions. The deployment step completed at `2026-11-29T00:03:17Z`; the job completed successfully at `2026-11-29T00:03:22Z`.
+- Cloudflare Worker `openartha` version: `f31c884d-3b13-46f3-a3d8-5ffcafabf6ed`. The workflow log reports the Worker and its triggers deployed successfully; the local log is retained under ignored `work/repository-cleanup/cloudflare-deployment.log`.
+- Active Bible/Quran/site and Gita publication pins remain unchanged. No new local publication was uploaded or activated.
+- No browser or post-deployment application checks were performed, per `AGENTS.md`. Completion is established by the deployment workflow outcome and deployment log. This documentation-only receipt is committed with `[skip ci]` to avoid another deployment.
